@@ -1,0 +1,70 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuentes-de-ingresos
+enunciado:
+  es: ¿Qué va en el bloque marcado con "?" del lienzo de esta academia de baile?
+  en: What goes in the block marked "?" on this dance school's canvas?
+figura:
+  diagrama:
+    tipo: lienzo
+    descripcion: 'Lienzo de una academia de baile con el bloque de abajo a la derecha marcado con una
+      interrogación. Segmentos: adultos de 30 a 50 años del barrio. Propuesta: bailar sin pareja ni experiencia.
+      Costes: sueldos y seguro.|Canvas of a dance school with the bottom-right block marked with a question
+      mark. Segments: local adults aged 30 to 50. Proposition: dance with no partner or experience. Costs:
+      salaries and insurance.'
+    bloques:
+      socios:
+      - Ayuntamiento (cede la sala)|Council (lends the hall)
+      actividades:
+      - Dar las clases|Teaching classes
+      recursos:
+      - La sala|The hall
+      - Dos profesoras|Two teachers
+      propuesta:
+      - Bailar sin pareja ni experiencia|Dance with no partner or experience
+      relaciones:
+      - Grupo de alumnos en el móvil|Students group chat
+      canales:
+      - Redes sociales del barrio|Neighbourhood social media
+      segmentos:
+      - Adultos de 30 a 50 años del barrio|Local adults aged 30 to 50
+      costes:
+      - Sueldos|Salaries
+      - Seguro|Insurance
+    pregunta: ingresos
+    ancho: 560
+opciones:
+- texto:
+    es: Sueldos de las profesoras
+    en: The teachers' salaries
+  porque:
+    es: 'Es un coste: va a la izquierda.'
+    en: 'It is a cost: it goes on the left.'
+- texto:
+    es: Cuota de 35 € al mes
+    en: €35 monthly fee
+  correcta: true
+  porque:
+    es: Es el bloque de las fuentes de ingresos.
+    en: It is the revenue streams block.
+- texto:
+    es: Grupo de alumnos en el móvil
+    en: Students group chat
+  porque:
+    es: Es una relación con clientes.
+    en: It is a customer relationship.
+- texto:
+    es: Clases para bailar sin pareja
+    en: Classes to dance without a partner
+  porque:
+    es: Es la propuesta de valor.
+    en: It is the value proposition.
+pistas:
+- es: Abajo a la derecha está el dinero que entra.
+  en: Bottom right is the money coming in.
+explicacion:
+  es: 'Abajo a la derecha del [[lienzo-del-modelo-de-negocio|lienzo]] van las [[fuentes-de-ingresos|fuentes
+    de ingresos]]: cómo y cuánto paga cada segmento.'
+  en: 'Bottom right of the [[lienzo-del-modelo-de-negocio|canvas]] go the [[fuentes-de-ingresos|revenue
+    streams]]: how and how much each segment pays.'

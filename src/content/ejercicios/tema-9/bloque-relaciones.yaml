@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- relaciones-con-clientes
+enunciado:
+  es: 'Un banco online: "atención por chat las 24 horas y un foro donde los clientes se ayudan". ¿En qué
+    bloque va?'
+  en: 'An online bank: "24-hour chat support and a forum where customers help each other". Which block
+    does it go in?'
+opciones:
+- texto:
+    es: Actividades clave
+    en: Key activities
+  porque:
+    es: Describe el trato con el cliente.
+    en: It describes the contact with the customer.
+- texto:
+    es: Relaciones con clientes
+    en: Customer relationships
+  correcta: true
+  porque:
+    es: Asistencia personal y comunidad.
+    en: Personal assistance and community.
+- texto:
+    es: Canales
+    en: Channels
+  porque:
+    es: No es por dónde llega el producto.
+    en: It is not how the product arrives.
+- texto:
+    es: Fuentes de ingresos
+    en: Revenue streams
+  porque:
+    es: No dice cómo paga.
+    en: It does not say how they pay.
+pistas:
+- es: ¿Qué trato tiene con el cliente?
+  en: What contact does it have with the customer?
+explicacion:
+  es: 'Las [[relaciones-con-clientes|relaciones con clientes]] describen el trato con cada segmento: asistencia
+    personal, autoservicio, automatizada o comunidad.'
+  en: '[[relaciones-con-clientes|Customer relationships]] describe the contact with each segment: personal
+    assistance, self-service, automated or community.'

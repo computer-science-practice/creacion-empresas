@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lean-canvas
+enunciado:
+  es: ¿Qué bloque del lienzo del modelo de negocio pasa a ser "problema" en el Lean Canvas?
+  en: Which Business Model Canvas block becomes "problem" in the Lean Canvas?
+opciones:
+- texto:
+    es: Estructura de costes
+    en: Cost structure
+  porque:
+    es: Se mantiene en el Lean Canvas.
+    en: It stays in the Lean Canvas.
+- texto:
+    es: Segmentos de clientes
+    en: Customer segments
+  porque:
+    es: Se mantiene en el Lean Canvas.
+    en: It stays in the Lean Canvas.
+- texto:
+    es: Socios clave
+    en: Key partners
+  correcta: true
+  porque:
+    es: Para una startup, lo arriesgado es el problema, no los socios.
+    en: For a startup, the risk is the problem, not the partners.
+- texto:
+    es: Canales
+    en: Channels
+  porque:
+    es: Se mantiene en el Lean Canvas.
+    en: It stays in the Lean Canvas.
+pistas:
+- es: El de la izquierda del todo.
+  en: The one on the far left.
+explicacion:
+  es: El [[lean-canvas|Lean Canvas]] cambia socios por problema, actividades por solución, recursos por
+    métricas clave y relaciones por ventaja injusta.
+  en: The [[lean-canvas|Lean Canvas]] changes partners for problem, activities for solution, resources
+    for key metrics and relationships for unfair advantage.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-negocio
+enunciado:
+  es: ¿Qué describe un modelo de negocio?
+  en: What does a business model describe?
+opciones:
+- texto:
+    es: Cómo la empresa crea, entrega y captura valor
+    en: How the business creates, delivers and captures value
+  correcta: true
+  porque:
+    es: Qué resuelve, cómo llega y cómo cobra.
+    en: What it solves, how it reaches customers and how it charges.
+- texto:
+    es: El organigrama de la empresa por departamentos
+    en: The company's organisation chart by department
+  porque:
+    es: Es la estructura interna, no el modelo.
+    en: That is the internal structure, not the model.
+- texto:
+    es: Solo el precio al que se vende el producto
+    en: Only the price at which the product is sold
+  porque:
+    es: El precio es una parte pequeña del modelo.
+    en: Price is a small part of the model.
+- texto:
+    es: La forma jurídica que tiene la empresa
+    en: The legal form of the business
+  porque:
+    es: Eso no dice cómo gana dinero.
+    en: That does not say how it makes money.
+pistas:
+- es: 'Tres verbos: crear, entregar, capturar.'
+  en: 'Three verbs: create, deliver, capture.'
+explicacion:
+  es: El [[modelo-de-negocio|modelo de negocio]] describe cómo se crea valor, cómo se entrega y cómo se
+    captura una parte.
+  en: The [[modelo-de-negocio|business model]] describes how value is created, how it is delivered and
+    how part of it is captured.

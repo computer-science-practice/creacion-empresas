@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- recursos-clave
+enunciado:
+  es: ¿Qué tipo de recurso clave son los datos de compra de los clientes de una tienda online?
+  en: What type of key resource is an online shop's customer purchase data?
+opciones:
+- texto:
+    es: Humano
+    en: Human
+  porque:
+    es: No son personas.
+    en: They are not people.
+- texto:
+    es: Financiero
+    en: Financial
+  porque:
+    es: No es dinero.
+    en: It is not money.
+- texto:
+    es: Físico
+    en: Physical
+  porque:
+    es: No es un local ni una máquina.
+    en: It is not premises or a machine.
+- texto:
+    es: Intelectual
+    en: Intellectual
+  correcta: true
+  porque:
+    es: Como las marcas, las patentes y los programas.
+    en: Like brands, patents and programs.
+pistas:
+- es: No se puede tocar, pero es de la empresa.
+  en: It cannot be touched, but it belongs to the business.
+explicacion:
+  es: Los [[recursos-clave|recursos clave]] son físicos, intelectuales (marcas, patentes, programas, datos),
+    humanos y financieros.
+  en: '[[recursos-clave|Key resources]] are physical, intellectual (brands, patents, programs, data),
+    human and financial.'

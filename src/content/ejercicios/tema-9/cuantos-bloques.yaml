@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lienzo-del-modelo-de-negocio
+enunciado:
+  es: ¿Cuántos bloques tiene el lienzo del modelo de negocio?
+  en: How many blocks does the Business Model Canvas have?
+opciones:
+- texto:
+    es: Siete
+    en: Seven
+  porque:
+    es: Faltan dos.
+    en: Two are missing.
+- texto:
+    es: Cuatro
+    en: Four
+  porque:
+    es: Son más.
+    en: There are more.
+- texto:
+    es: Nueve
+    en: Nine
+  correcta: true
+  porque:
+    es: Cinco del cliente, tres de la empresa y los costes.
+    en: Five for the customer, three for the company and costs.
+- texto:
+    es: Doce
+    en: Twelve
+  porque:
+    es: Son menos.
+    en: There are fewer.
+pistas:
+- es: Cinco a la derecha y abajo, tres a la izquierda y uno abajo.
+  en: Five on the right and bottom, three on the left and one at the bottom.
+explicacion:
+  es: El [[lienzo-del-modelo-de-negocio|lienzo del modelo de negocio]] tiene nueve bloques en una sola
+    página.
+  en: The [[lienzo-del-modelo-de-negocio|Business Model Canvas]] has nine blocks on a single page.

@@ -1,0 +1,69 @@
+tipo: test
+dificultad: media
+conceptos:
+- socios-clave
+enunciado:
+  es: ¿Qué va en el bloque marcado con "?" del lienzo de esta academia de baile?
+  en: What goes in the block marked "?" on this dance school's canvas?
+figura:
+  diagrama:
+    tipo: lienzo
+    descripcion: 'Lienzo de una academia de baile con el bloque de la izquierda del todo marcado con una
+      interrogación. Recursos: la sala y dos profesoras. Actividades: dar las clases. Costes: sueldos
+      y seguro.|Canvas of a dance school with the far-left block marked with a question mark. Resources:
+      the hall and two teachers. Activities: teaching classes. Costs: salaries and insurance.'
+    bloques:
+      actividades:
+      - Dar las clases|Teaching classes
+      recursos:
+      - La sala|The hall
+      - Dos profesoras|Two teachers
+      propuesta:
+      - Bailar sin pareja ni experiencia|Dance with no partner or experience
+      relaciones:
+      - Grupo de alumnos en el móvil|Students group chat
+      canales:
+      - Redes sociales del barrio|Neighbourhood social media
+      segmentos:
+      - Adultos de 30 a 50 años del barrio|Local adults aged 30 to 50
+      costes:
+      - Sueldos|Salaries
+      - Seguro|Insurance
+      ingresos:
+      - Cuota de 35 € al mes|€35 monthly fee
+    pregunta: socios
+    ancho: 560
+opciones:
+- texto:
+    es: Las dos profesoras de la academia
+    en: The school's two teachers
+  porque:
+    es: Son recursos humanos propios.
+    en: They are its own human resources.
+- texto:
+    es: El ayuntamiento, que cede la sala
+    en: The council, which lends the hall
+  correcta: true
+  porque:
+    es: Es una organización de fuera de la que depende.
+    en: It is an outside organisation it depends on.
+- texto:
+    es: Adultos de 30 a 50 años del barrio
+    en: Local adults aged 30 to 50
+  porque:
+    es: Son el segmento de clientes.
+    en: They are the customer segment.
+- texto:
+    es: Dar las clases cada semana
+    en: Teaching the classes every week
+  porque:
+    es: Es una actividad clave.
+    en: It is a key activity.
+pistas:
+- es: El bloque de la izquierda del todo.
+  en: The far-left block.
+explicacion:
+  es: 'A la izquierda del todo del [[lienzo-del-modelo-de-negocio|lienzo]] van los [[socios-clave|socios
+    clave]]: las organizaciones de fuera de las que depende el modelo.'
+  en: 'On the far left of the [[lienzo-del-modelo-de-negocio|canvas]] go the [[socios-clave|key partners]]:
+    the outside organisations the model depends on.'

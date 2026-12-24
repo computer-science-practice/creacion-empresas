@@ -1,0 +1,70 @@
+tipo: test
+dificultad: media
+conceptos:
+- lean-canvas
+enunciado:
+  es: ¿Qué va en el bloque marcado con "?" de este Lean Canvas?
+  en: What goes in the block marked "?" in this Lean Canvas?
+figura:
+  diagrama:
+    tipo: lienzo
+    descripcion: 'Lean Canvas de una aplicación para encontrar compañeros de piso, con el bloque de abajo
+      de la segunda columna marcado con una interrogación. Problema: no saber con quién vas a vivir. Solución:
+      perfiles con hábitos y horarios. Segmentos: estudiantes que llegan a la ciudad.|Lean Canvas of an
+      app for finding flatmates, with the bottom block of the second column marked with a question mark.
+      Problem: not knowing who you will live with. Solution: profiles with habits and schedules. Segments:
+      students arriving in the city.'
+    bloques:
+      problema:
+      - No saber con quién vas a vivir|Not knowing who you will live with
+      solucion:
+      - Perfiles con hábitos y horarios|Profiles with habits and schedules
+      propuesta:
+      - Encuentra compañeros como tú|Find flatmates like you
+      ventaja:
+      - Acuerdo con la universidad|Agreement with the university
+      canales:
+      - Jornadas de bienvenida|Welcome days
+      segmentos:
+      - Estudiantes que llegan a la ciudad|Students arriving in the city
+      costes:
+      - Desarrollo de la aplicación|App development
+      ingresos:
+      - 10 € por piso cerrado|€10 per flat closed
+    pregunta: metricas
+    ancho: 560
+    variante: lean
+opciones:
+- texto:
+    es: Desarrollo de la aplicación
+    en: App development
+  porque:
+    es: Es un coste.
+    en: It is a cost.
+- texto:
+    es: Acuerdo con la universidad
+    en: Agreement with the university
+  porque:
+    es: Es la ventaja injusta.
+    en: It is the unfair advantage.
+- texto:
+    es: Pisos cerrados al mes
+    en: Flats closed per month
+  correcta: true
+  porque:
+    es: Es el bloque de las métricas clave.
+    en: It is the key metrics block.
+- texto:
+    es: Jornadas de bienvenida
+    en: Welcome days
+  porque:
+    es: Es un canal.
+    en: It is a channel.
+pistas:
+- es: En el Lean Canvas, debajo de la solución van los números que dicen si va bien.
+  en: In the Lean Canvas, below the solution go the numbers that say whether it is going well.
+explicacion:
+  es: 'En el [[lean-canvas|Lean Canvas]], las métricas clave ocupan el sitio de los recursos clave: los
+    pocos números que dicen si va bien.'
+  en: 'In the [[lean-canvas|Lean Canvas]], key metrics take the place of key resources: the few numbers
+    that say whether it is going well.'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recursos-clave
+- socios-clave
+enunciado:
+  es: Una empresa de visitas guiadas tiene sus propios guías en plantilla y, además, un acuerdo con una
+    agencia de viajes que le manda grupos. ¿Dónde va cada cosa?
+  en: A guided tours company has its own guides on staff and also an agreement with a travel agency that
+    sends it groups. Where does each thing go?
+opciones:
+- texto:
+    es: Las dos cosas, en socios clave
+    en: Both, in key partners
+  porque:
+    es: Los guías de plantilla son propios.
+    en: Staff guides are its own.
+- texto:
+    es: Los guías, en recursos clave; la agencia, en socios clave
+    en: The guides, in key resources; the agency, in key partners
+  correcta: true
+  porque:
+    es: Los guías son suyos; la agencia es de fuera.
+    en: The guides are its own; the agency is outside.
+- texto:
+    es: Los guías, en actividades; la agencia, en segmentos
+    en: The guides, in activities; the agency, in segments
+  porque:
+    es: Los guías se tienen y la agencia no es un cliente final.
+    en: Guides are had, and the agency is not an end customer.
+- texto:
+    es: Las dos cosas, en recursos clave
+    en: Both, in key resources
+  porque:
+    es: La agencia es otra empresa.
+    en: The agency is another business.
+pistas:
+- es: ¿Qué es propio y qué es de fuera?
+  en: What is its own and what is outside?
+explicacion:
+  es: Los [[recursos-clave|recursos clave]] son lo que la empresa tiene; los [[socios-clave|socios clave]],
+    las organizaciones de fuera de las que depende.
+  en: '[[recursos-clave|Key resources]] are what the business has; [[socios-clave|key partners]], the
+    outside organisations it depends on.'

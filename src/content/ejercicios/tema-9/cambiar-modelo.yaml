@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-de-negocio
+- pivotar
+enunciado:
+  es: Una aplicación de recetas descubre que los usuarios no pagan la cuota mensual, pero los supermercados
+    sí pagarían por aparecer en las recetas. Cambia a cobrar a los supermercados. ¿Qué ha pasado?
+  en: A recipe app discovers users will not pay the monthly fee, but supermarkets would pay to appear
+    in the recipes. It switches to charging supermarkets. What has happened?
+opciones:
+- texto:
+    es: Ha cerrado la empresa y ha empezado otra
+    en: It has closed the business and started another
+  porque:
+    es: Conserva el producto y los usuarios.
+    en: It keeps the product and the users.
+- texto:
+    es: Ha cambiado su propuesta de valor a los usuarios
+    en: It has changed its value proposition to users
+  porque:
+    es: A los usuarios les ofrece lo mismo.
+    en: It offers users the same.
+- texto:
+    es: 'No ha cambiado nada: el modelo es el producto'
+    en: 'Nothing has changed: the model is the product'
+  porque:
+    es: El modelo cambia aunque el producto no.
+    en: The model changes even if the product does not.
+- texto:
+    es: 'Ha pivotado: cambia quién paga, sin tirar el producto'
+    en: 'It has pivoted: who pays changes, without throwing away the product'
+  correcta: true
+  porque:
+    es: El producto es el mismo; el modelo, no.
+    en: The product is the same; the model is not.
+pistas:
+- es: ¿Ha cambiado el producto o quién paga?
+  en: Has the product changed or who pays?
+explicacion:
+  es: El [[modelo-de-negocio|modelo de negocio]] se puede cambiar sin cambiar el producto. Cambiar un
+    bloque, aquí quién paga, es [[pivotar|pivotar]].
+  en: The [[modelo-de-negocio|business model]] can be changed without changing the product. Changing one
+    block, here who pays, is [[pivotar|pivoting]].

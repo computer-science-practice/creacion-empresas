@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- canales
+enunciado:
+  es: Un cliente prueba gratis una semana un programa de contabilidad antes de decidir si lo compra. ¿Qué
+    fase del canal es?
+  en: A customer tries an accounting program free for a week before deciding whether to buy it. Which
+    channel phase is it?
+opciones:
+- texto:
+    es: Después de la compra
+    en: After the purchase
+  porque:
+    es: No ha comprado.
+    en: They have not bought.
+- texto:
+    es: Comprar
+    en: Purchase
+  porque:
+    es: Todavía no ha pagado.
+    en: They have not paid yet.
+- texto:
+    es: Evaluar
+    en: Evaluation
+  correcta: true
+  porque:
+    es: Decide si le sirve.
+    en: They decide whether it suits them.
+- texto:
+    es: Conocer
+    en: Awareness
+  porque:
+    es: Ya sabe que existe.
+    en: They already know it exists.
+pistas:
+- es: ¿Ha decidido ya?
+  en: Have they decided yet?
+explicacion:
+  es: 'Los [[canales|canales]] cubren cinco fases: conocer, evaluar, comprar, recibir y después de la
+    compra. Probar gratis es evaluar.'
+  en: '[[canales|Channels]] cover five phases: awareness, evaluation, purchase, delivery and after the
+    purchase. A free trial is evaluation.'

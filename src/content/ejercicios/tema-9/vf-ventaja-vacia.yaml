@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ventaja-injusta
+- lean-canvas
+enunciado:
+  es: ¿Verdadero o falso? En el Lean Canvas de una startup recién creada, es mejor dejar vacía la ventaja
+    injusta que llenarla con algo que no lo es.
+  en: True or false? In a newly created startup's Lean Canvas, it is better to leave the unfair advantage
+    empty than fill it with something that is not one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Tienen todas las startups una ventaja injusta al empezar?
+  en: Do all startups have an unfair advantage at the start?
+explicacion:
+  es: Verdadero. Al principio muchas no tienen [[ventaja-injusta|ventaja injusta]], y reconocerlo en el
+    [[lean-canvas|Lean Canvas]] es más útil que inventarla.
+  en: True. At the start many have no [[ventaja-injusta|unfair advantage]], and admitting it in the [[lean-canvas|Lean
+    Canvas]] is more useful than inventing one.

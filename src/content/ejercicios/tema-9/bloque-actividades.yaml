@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- actividades-clave
+enunciado:
+  es: 'Una consultora informática: "estudiar el problema de cada cliente y proponerle una solución". ¿En
+    qué bloque va?'
+  en: 'An IT consultancy: "studying each customer''s problem and proposing a solution". Which block does
+    it go in?'
+opciones:
+- texto:
+    es: Propuesta de valor
+    en: Value proposition
+  porque:
+    es: Describe el trabajo de la empresa, no lo que gana el cliente.
+    en: It describes the firm's work, not what the customer gains.
+- texto:
+    es: Recursos clave
+    en: Key resources
+  porque:
+    es: Es algo que hace, no que tiene.
+    en: It is something it does, not has.
+- texto:
+    es: Canales
+    en: Channels
+  porque:
+    es: No es cómo llega al cliente.
+    en: It is not how it reaches the customer.
+- texto:
+    es: Actividades clave
+    en: Key activities
+  correcta: true
+  porque:
+    es: 'Es lo que tiene que hacer bien: resolver problemas.'
+    en: 'It is what it must do well: solve problems.'
+pistas:
+- es: ¿Lo tiene o lo hace?
+  en: Does it have it or do it?
+explicacion:
+  es: 'Las [[actividades-clave|actividades clave]] son lo que la empresa tiene que hacer bien: producir,
+    resolver problemas o mantener una plataforma.'
+  en: '[[actividades-clave|Key activities]] are what the business must do well: producing, solving problems
+    or maintaining a platform.'

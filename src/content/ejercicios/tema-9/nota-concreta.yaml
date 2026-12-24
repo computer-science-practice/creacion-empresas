@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lienzo-del-modelo-de-negocio
+enunciado:
+  es: ¿Cuál es la mejor nota para el bloque de segmentos de clientes de una aplicación de entrenamiento?
+  en: Which is the best note for the customer segments block of a fitness app?
+opciones:
+- texto:
+    es: Todo el mundo que quiera estar en forma
+    en: Everyone who wants to get fit
+  porque:
+    es: No es un segmento.
+    en: It is not a segment.
+- texto:
+    es: Deportistas
+    en: Athletes
+  porque:
+    es: Demasiado vaga.
+    en: Too vague.
+- texto:
+    es: Personas, sobre todo jóvenes, y algunos mayores
+    en: People, mostly young, and some older
+  porque:
+    es: No describe a nadie.
+    en: It describes nobody.
+- texto:
+    es: Corredores aficionados que preparan su primera carrera
+    en: Amateur runners preparing for their first race
+  correcta: true
+  porque:
+    es: Corta y concreta.
+    en: Short and specific.
+pistas:
+- es: ¿Cuál podrías encontrar y reconocer?
+  en: Which could you find and recognise?
+explicacion:
+  es: 'En el [[lienzo-del-modelo-de-negocio|lienzo]], cada nota es corta y concreta: "corredores que preparan
+    su primera carrera", no "deportistas".'
+  en: 'On the [[lienzo-del-modelo-de-negocio|canvas]], each note is short and specific: "runners preparing
+    their first race", not "athletes".'

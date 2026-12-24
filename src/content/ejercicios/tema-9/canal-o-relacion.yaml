@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- canales
+- relaciones-con-clientes
+enunciado:
+  es: Una tienda de bicis vende por su web y, además, organiza salidas en grupo los domingos con sus clientes.
+    ¿Dónde va cada cosa?
+  en: A bike shop sells through its website and also organises Sunday group rides with its customers.
+    Where does each thing go?
+opciones:
+- texto:
+    es: Las dos, en canales
+    en: Both, in channels
+  porque:
+    es: Las salidas no son por donde llega el producto.
+    en: The rides are not how the product arrives.
+- texto:
+    es: Las dos, en relaciones con clientes
+    en: Both, in customer relationships
+  porque:
+    es: La web es por donde compra.
+    en: The website is where they buy.
+- texto:
+    es: La web, en canales; las salidas, en relaciones
+    en: The website, in channels; the rides, in relationships
+  correcta: true
+  porque:
+    es: Una es por dónde compra; la otra, el trato con el cliente.
+    en: One is where they buy; the other, the contact with the customer.
+- texto:
+    es: La web, en relaciones; las salidas, en canales
+    en: The website, in relationships; the rides, in channels
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+pistas:
+- es: ¿Cuál es por dónde llega el producto?
+  en: Which is how the product arrives?
+explicacion:
+  es: Los [[canales|canales]] son por dónde llega el producto; las [[relaciones-con-clientes|relaciones
+    con clientes]], qué trato se tiene con ellos (aquí, una comunidad).
+  en: '[[canales|Channels]] are how the product arrives; [[relaciones-con-clientes|customer relationships]],
+    what contact there is with customers (here, a community).'

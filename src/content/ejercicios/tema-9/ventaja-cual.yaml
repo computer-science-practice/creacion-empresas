@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ventaja-injusta
+enunciado:
+  es: Cuatro startups dicen tener una ventaja injusta. ¿Cuál lo es de verdad?
+  en: Four startups claim an unfair advantage. Which one really has one?
+opciones:
+- texto:
+    es: La que tiene la aplicación más bonita del mercado
+    en: The one with the nicest-looking app on the market
+  porque:
+    es: Otro puede hacer una más bonita.
+    en: Someone else can make a nicer one.
+- texto:
+    es: La que tiene en exclusiva los datos de un hospital
+    en: The one with a hospital's data, exclusively
+  correcta: true
+  porque:
+    es: Nadie más los tiene ni los puede comprar.
+    en: Nobody else has them or can buy them.
+- texto:
+    es: La que fue la primera en lanzar su producto
+    en: The one that launched its product first
+  porque:
+    es: Llegar primero se copia llegando después con más dinero.
+    en: Being first is copied by arriving later with more money.
+- texto:
+    es: La que cobra la mitad que sus competidores
+    en: The one that charges half what competitors do
+  porque:
+    es: Cualquiera puede bajar el precio.
+    en: Anyone can lower the price.
+pistas:
+- es: ¿Cuál no se puede copiar ni comprar?
+  en: Which cannot be copied or bought?
+explicacion:
+  es: Una [[ventaja-injusta|ventaja injusta]] es lo que no se puede copiar ni comprar fácilmente, como
+    unos datos en exclusiva.
+  en: An [[ventaja-injusta|unfair advantage]] is what cannot easily be copied or bought, such as exclusive
+    data.

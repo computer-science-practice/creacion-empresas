@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- socios-clave
+enunciado:
+  es: Una startup de software aloja su programa en servidores alquilados a una gran empresa, en lugar
+    de comprar los suyos. ¿Por qué razón se asocia?
+  en: A software startup hosts its program on servers rented from a large company, instead of buying its
+    own. Why does it partner up?
+opciones:
+- texto:
+    es: Para reducir el riesgo de un desarrollo compartido
+    en: To reduce the risk of a shared development
+  porque:
+    es: No desarrollan nada juntas.
+    en: They do not develop anything together.
+- texto:
+    es: Para conseguir un permiso que no tiene
+    en: To obtain a licence it lacks
+  porque:
+    es: No necesita ningún permiso.
+    en: It needs no licence.
+- texto:
+    es: 'Para ahorrar: otro lo hace más barato a gran escala'
+    en: 'To save money: someone else does it more cheaply at scale'
+  correcta: true
+  porque:
+    es: Una gran empresa de servidores tiene costes más bajos.
+    en: A large server company has lower costs.
+- texto:
+    es: Porque el proveedor es uno de sus clientes
+    en: Because the provider is one of its customers
+  porque:
+    es: No es un cliente.
+    en: It is not a customer.
+pistas:
+- es: ¿Quién lo hace más barato?
+  en: Who does it more cheaply?
+explicacion:
+  es: Una empresa busca [[socios-clave|socios clave]] para ahorrar, reducir el riesgo o conseguir recursos
+    o actividades que no tiene.
+  en: A business looks for [[socios-clave|key partners]] to save money, reduce risk or obtain resources
+    or activities it lacks.

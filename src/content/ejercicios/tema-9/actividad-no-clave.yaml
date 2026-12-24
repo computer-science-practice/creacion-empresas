@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- actividades-clave
+enunciado:
+  es: Para una aplicación de citas médicas, ¿cuál de estas NO es una actividad clave?
+  en: For a medical appointment app, which of these is NOT a key activity?
+opciones:
+- texto:
+    es: Pagar el alquiler de la oficina cada mes
+    en: Paying the office rent every month
+  correcta: true
+  porque:
+    es: Se hace, pero no hunde el modelo si se hace regular.
+    en: It is done, but it does not sink the model if done so-so.
+- texto:
+    es: Desarrollar y mejorar la aplicación
+    en: Developing and improving the app
+  porque:
+    es: Si falla, no hay producto.
+    en: If it fails, there is no product.
+- texto:
+    es: Atender a las clínicas cuando tienen un problema
+    en: Supporting clinics when they have a problem
+  porque:
+    es: Si falla, las clínicas se van.
+    en: If it fails, clinics leave.
+- texto:
+    es: Mantener seguros los datos de los pacientes
+    en: Keeping patient data secure
+  porque:
+    es: Si falla, el modelo se hunde.
+    en: If it fails, the model sinks.
+pistas:
+- es: ¿Cuál no hunde el modelo si se hace mal?
+  en: Which does not sink the model if done badly?
+explicacion:
+  es: Las [[actividades-clave|actividades clave]] no son todo lo que se hace, sino lo que hunde el modelo
+    si se hace mal.
+  en: '[[actividades-clave|Key activities]] are not everything that is done, but what sinks the model
+    if done badly.'

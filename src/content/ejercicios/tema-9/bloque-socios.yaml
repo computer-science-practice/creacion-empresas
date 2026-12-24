@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- socios-clave
+enunciado:
+  es: 'Una aplicación de reparto: "la empresa de pagos que cobra las tarjetas". ¿En qué bloque va?'
+  en: 'A delivery app: "the payments company that processes cards". Which block does it go in?'
+opciones:
+- texto:
+    es: Canales
+    en: Channels
+  porque:
+    es: Cobrar no es cómo llega el producto.
+    en: Charging is not how the product arrives.
+- texto:
+    es: Segmentos de clientes
+    en: Customer segments
+  porque:
+    es: No es un cliente.
+    en: It is not a customer.
+- texto:
+    es: Socios clave
+    en: Key partners
+  correcta: true
+  porque:
+    es: Es una empresa de fuera de la que depende.
+    en: It is an outside business it depends on.
+- texto:
+    es: Recursos clave
+    en: Key resources
+  porque:
+    es: No es algo propio.
+    en: It is not its own.
+pistas:
+- es: ¿Es de la empresa o de fuera?
+  en: Is it the company's or from outside?
+explicacion:
+  es: Los [[socios-clave|socios clave]] son las empresas de fuera de las que depende el modelo, como un
+    proveedor de pagos.
+  en: '[[socios-clave|Key partners]] are the outside businesses the model depends on, such as a payments
+    provider.'

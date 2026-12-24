@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lienzo-del-modelo-de-negocio
+- hipotesis-de-negocio
+enunciado:
+  es: Un equipo ha rellenado su lienzo. La nota "las academias pagarán 50 € al mes" no la ha comprobado
+    nadie, y si es falsa, no hay negocio. ¿Qué toca hacer?
+  en: A team has filled in its canvas. The note "academies will pay €50 a month" has been checked by nobody,
+    and if it is false, there is no business. What should be done?
+opciones:
+- texto:
+    es: Diseñar un experimento para esa nota antes que para otras
+    en: Design an experiment for that note before others
+  correcta: true
+  porque:
+    es: Es la más arriesgada.
+    en: It is the riskiest.
+- texto:
+    es: Borrarla del lienzo para que no moleste
+    en: Delete it from the canvas so it does not bother anyone
+  porque:
+    es: Sigue siendo la clave del negocio.
+    en: It is still the key to the business.
+- texto:
+    es: Escribir el plan de negocio completo cuanto antes
+    en: Write the full business plan as soon as possible
+  porque:
+    es: Primero hay que comprobar lo más arriesgado.
+    en: First the riskiest thing must be checked.
+- texto:
+    es: Darla por buena, porque ya está en el lienzo
+    en: Accept it, because it is already on the canvas
+  porque:
+    es: Estar en el lienzo no la hace cierta.
+    en: Being on the canvas does not make it true.
+pistas:
+- es: ¿Qué es cada nota del lienzo?
+  en: What is each note on the canvas?
+explicacion:
+  es: 'Cada nota del [[lienzo-del-modelo-de-negocio|lienzo]] es una [[hipotesis-de-negocio|hipótesis]]:
+    se marcan las más arriesgadas y se comprueban primero.'
+  en: 'Each note on the [[lienzo-del-modelo-de-negocio|canvas]] is a [[hipotesis-de-negocio|hypothesis]]:
+    the riskiest are marked and checked first.'

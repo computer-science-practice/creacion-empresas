@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- canales
+enunciado:
+  es: 'Una tienda online de plantas: "anuncios en redes y entrega a domicilio". ¿En qué bloque del lienzo
+    va?'
+  en: 'An online plant shop: "adverts on social media and home delivery". Which canvas block does it go
+    in?'
+opciones:
+- texto:
+    es: Canales
+    en: Channels
+  correcta: true
+  porque:
+    es: Cómo se entera el cliente y cómo le llega.
+    en: How the customer finds out and how it reaches them.
+- texto:
+    es: Relaciones con clientes
+    en: Customer relationships
+  porque:
+    es: No es el trato con el cliente.
+    en: It is not the contact with the customer.
+- texto:
+    es: Propuesta de valor
+    en: Value proposition
+  porque:
+    es: No es por qué se elige el producto.
+    en: It is not why the product is chosen.
+- texto:
+    es: Recursos clave
+    en: Key resources
+  porque:
+    es: No es algo que la empresa tenga.
+    en: It is not something the business has.
+pistas:
+- es: ¿Cómo llega la propuesta al cliente?
+  en: How does the proposition reach the customer?
+explicacion:
+  es: Los [[canales|canales]] cubren cómo conoce el cliente el producto, cómo lo compra y cómo le llega.
+  en: '[[canales|Channels]] cover how the customer learns about the product, how they buy it and how it
+    reaches them.'

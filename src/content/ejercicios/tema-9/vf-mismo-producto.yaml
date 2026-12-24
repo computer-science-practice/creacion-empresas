@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-negocio
+enunciado:
+  es: ¿Verdadero o falso? Dos empresas con el mismo producto pueden tener modelos de negocio muy distintos.
+  en: True or false? Two businesses with the same product can have very different business models.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Piensa en las formas en que podría cobrar Turnia.
+  en: Think of the ways Turnia could charge.
+explicacion:
+  es: 'Verdadero. El [[modelo-de-negocio|modelo de negocio]] no es el producto: el mismo programa puede
+    venderse con una cuota, cobrarse por uso o ser gratis y cobrar a otro.'
+  en: 'True. The [[modelo-de-negocio|business model]] is not the product: the same program can be sold
+    with a fee, charged by use or be free and charge someone else.'

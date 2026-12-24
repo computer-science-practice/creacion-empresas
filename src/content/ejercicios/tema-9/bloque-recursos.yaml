@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recursos-clave
+enunciado:
+  es: 'Una panadería: "el horno y la receta de la masa madre". ¿En qué bloque del lienzo va?'
+  en: 'A bakery: "the oven and the sourdough recipe". Which canvas block does it go in?'
+opciones:
+- texto:
+    es: Estructura de costes
+    en: Cost structure
+  porque:
+    es: Cuestan, pero son recursos.
+    en: They cost money, but they are resources.
+- texto:
+    es: Socios clave
+    en: Key partners
+  porque:
+    es: No son empresas de fuera.
+    en: They are not outside businesses.
+- texto:
+    es: Actividades clave
+    en: Key activities
+  porque:
+    es: Son cosas que tiene, no que hace.
+    en: They are things it has, not does.
+- texto:
+    es: Recursos clave
+    en: Key resources
+  correcta: true
+  porque:
+    es: Uno físico y otro intelectual.
+    en: One physical and one intellectual.
+pistas:
+- es: ¿Lo tiene o lo hace?
+  en: Does it have it or do it?
+explicacion:
+  es: 'Los [[recursos-clave|recursos clave]] son lo que la empresa tiene: físicos, intelectuales, humanos
+    y financieros.'
+  en: '[[recursos-clave|Key resources]] are what the business has: physical, intellectual, human and financial.'

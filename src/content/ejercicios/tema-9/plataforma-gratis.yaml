@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fuentes-de-ingresos
+- segmentacion-de-clientes
+enunciado:
+  es: Una plataforma de ofertas de trabajo es gratis para quien busca empleo y cobra a las empresas que
+    publican ofertas. ¿Qué es correcto?
+  en: A job board is free for job seekers and charges the companies that post offers. Which is correct?
+opciones:
+- texto:
+    es: No tiene fuentes de ingresos, porque es gratis
+    en: It has no revenue streams, because it is free
+  porque:
+    es: Es gratis solo para uno de los dos.
+    en: It is free only for one of the two.
+- texto:
+    es: Quien busca empleo no es un segmento, porque no paga
+    en: Job seekers are not a segment, because they pay nothing
+  porque:
+    es: Es un segmento imprescindible, aunque no pague.
+    en: It is an essential segment, even though it pays nothing.
+- texto:
+    es: Tiene dos segmentos, y solo uno paga
+    en: It has two segments, and only one pays
+  correcta: true
+  porque:
+    es: Quien busca empleo no paga, pero sin él las empresas no pagarían.
+    en: Job seekers pay nothing, but without them companies would not pay.
+- texto:
+    es: 'Tiene un solo segmento: las empresas'
+    en: 'It has a single segment: companies'
+  porque:
+    es: Sin quienes buscan empleo, no hay nada que ofrecer.
+    en: Without job seekers, there is nothing to offer.
+pistas:
+- es: ¿Quién paga y quién no? ¿Hacen falta los dos?
+  en: Who pays and who does not? Are both needed?
+explicacion:
+  es: Una empresa puede tener dos segmentos en la [[segmentacion-de-clientes|segmentación]], y en las
+    [[fuentes-de-ingresos|fuentes de ingresos]] uno puede no pagar y ser imprescindible.
+  en: A business can have two segments in its [[segmentacion-de-clientes|segmentation]], and in its [[fuentes-de-ingresos|revenue
+    streams]] one may pay nothing and be essential.

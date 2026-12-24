@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ventaja-injusta
+enunciado:
+  es: ¿Verdadero o falso? "Somos los más baratos del mercado" es una buena ventaja injusta.
+  en: True or false? "We are the cheapest on the market" is a good unfair advantage.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Puede otro bajar el precio?
+  en: Can someone else lower the price?
+explicacion:
+  es: Falso. Cualquiera con dinero puede bajar el precio. Una [[ventaja-injusta|ventaja injusta]] es lo
+    que no se puede copiar ni comprar fácilmente.
+  en: False. Anyone with money can lower the price. An [[ventaja-injusta|unfair advantage]] is what cannot
+    easily be copied or bought.

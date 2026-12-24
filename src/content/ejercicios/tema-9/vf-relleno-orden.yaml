@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lienzo-del-modelo-de-negocio
+enunciado:
+  es: ¿Verdadero o falso? El lienzo del modelo de negocio se suele rellenar empezando por los socios y
+    los recursos, porque son la base de la empresa.
+  en: True or false? The Business Model Canvas is usually filled in starting with partners and resources,
+    because they are the basis of the business.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Por qué lado se empieza?
+  en: Which side do you start from?
+explicacion:
+  es: 'Falso. El [[lienzo-del-modelo-de-negocio|lienzo]] se suele rellenar de derecha a izquierda: primero
+    el cliente (segmentos y propuesta de valor) y al final los costes.'
+  en: 'False. The [[lienzo-del-modelo-de-negocio|canvas]] is usually filled in from right to left: first
+    the customer (segments and value proposition) and finally costs.'

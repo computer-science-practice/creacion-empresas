@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- relaciones-con-clientes
+enunciado:
+  es: Una aplicación de música recomienda canciones a cada usuario según lo que escucha, sin que intervenga
+    nadie. ¿Qué tipo de relación con clientes es?
+  en: A music app recommends songs to each user based on what they listen to, with nobody involved. What
+    type of customer relationship is it?
+opciones:
+- texto:
+    es: 'Ninguna: no hay relación'
+    en: 'None: there is no relationship'
+  porque:
+    es: Hay una relación, aunque sea automática.
+    en: There is a relationship, even if automatic.
+- texto:
+    es: Asistencia personal
+    en: Personal assistance
+  porque:
+    es: No hay ninguna persona.
+    en: There is no person.
+- texto:
+    es: Comunidad
+    en: Community
+  porque:
+    es: Los clientes no se ayudan entre sí.
+    en: Customers do not help each other.
+- texto:
+    es: Automatizada
+    en: Automated
+  correcta: true
+  porque:
+    es: El propio producto atiende al cliente.
+    en: The product itself attends to the customer.
+pistas:
+- es: ¿Quién atiende al usuario?
+  en: Who attends to the user?
+explicacion:
+  es: Las [[relaciones-con-clientes|relaciones con clientes]] pueden ser de asistencia personal, autoservicio,
+    automatizadas o en comunidad.
+  en: '[[relaciones-con-clientes|Customer relationships]] can be personal assistance, self-service, automated
+    or community.'

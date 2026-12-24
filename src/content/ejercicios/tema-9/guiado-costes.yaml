@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- estructura-de-costes
+enunciado:
+  es: Una cadena de hoteles quita la recepción, usa habitaciones pequeñas y deja que los clientes hagan
+    todo con el móvil para cobrar muy poco. ¿Cómo es su estructura de costes?
+  en: A hotel chain removes reception, uses small rooms and lets guests do everything by phone so it can
+    charge very little. What is its cost structure like?
+opciones:
+- texto:
+    es: Guiada por los socios
+    en: Partner-driven
+  porque:
+    es: No es uno de los dos tipos.
+    en: It is not one of the two types.
+- texto:
+    es: Guiada por el valor
+    en: Value-driven
+  porque:
+    es: Ese sería un hotel de lujo.
+    en: That would be a luxury hotel.
+- texto:
+    es: Guiada por los costes
+    en: Cost-driven
+  correcta: true
+  porque:
+    es: Todo se diseña para gastar lo mínimo.
+    en: Everything is designed to spend the minimum.
+- texto:
+    es: Sin costes fijos
+    en: With no fixed costs
+  porque:
+    es: Sigue teniendo edificios y sueldos.
+    en: It still has buildings and salaries.
+pistas:
+- es: ¿Qué importa más, gastar poco o ofrecer mucho?
+  en: What matters more, spending little or offering a lot?
+explicacion:
+  es: Una [[estructura-de-costes|estructura de costes]] puede estar guiada por los costes (gastar lo mínimo)
+    o por el valor (lo que se ofrece).
+  en: A [[estructura-de-costes|cost structure]] can be cost-driven (spend the minimum) or value-driven
+    (what is offered).

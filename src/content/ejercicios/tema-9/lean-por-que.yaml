@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lean-canvas
+enunciado:
+  es: ¿Por qué el Lean Canvas cambia los socios clave por el problema?
+  en: Why does the Lean Canvas replace key partners with the problem?
+opciones:
+- texto:
+    es: Porque el problema es más fácil de rellenar
+    en: Because the problem is easier to fill in
+  porque:
+    es: No es por facilidad, sino por riesgo.
+    en: It is not about ease, but risk.
+- texto:
+    es: Porque las startups no pueden tener socios
+    en: Because startups cannot have partners
+  porque:
+    es: Pueden tenerlos; solo importan menos al principio.
+    en: They can; they just matter less at first.
+- texto:
+    es: Porque los socios van en la estructura de costes
+    en: Because partners go in the cost structure
+  porque:
+    es: Los socios no son costes.
+    en: Partners are not costs.
+- texto:
+    es: Porque lo más arriesgado es que el problema no exista
+    en: Because the biggest risk is that the problem does not exist
+  correcta: true
+  porque:
+    es: Los socios importan cuando el modelo ya funciona.
+    en: Partners matter once the model works.
+pistas:
+- es: ¿Qué no sabe todavía una startup?
+  en: What does a startup not know yet?
+explicacion:
+  es: 'El [[lean-canvas|Lean Canvas]] pone delante lo más arriesgado para una startup: el problema, la
+    solución, las métricas y la ventaja injusta.'
+  en: 'The [[lean-canvas|Lean Canvas]] puts first what is riskiest for a startup: the problem, the solution,
+    the metrics and the unfair advantage.'

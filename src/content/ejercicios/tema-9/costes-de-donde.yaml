@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estructura-de-costes
+- recursos-clave
+- actividades-clave
+enunciado:
+  es: Una empresa de comida a domicilio tiene una cocina, cinco cocineros y un acuerdo con una flota de
+    repartidores. ¿De dónde salen, sobre todo, los costes del lienzo?
+  en: A home food business has a kitchen, five cooks and an agreement with a delivery fleet. Where do
+    the canvas's costs mainly come from?
+opciones:
+- texto:
+    es: De los segmentos de clientes y los canales
+    en: From the customer segments and channels
+  porque:
+    es: Los costes salen sobre todo de la izquierda.
+    en: Costs come mainly from the left.
+- texto:
+    es: De las fuentes de ingresos
+    en: From the revenue streams
+  porque:
+    es: Los ingresos son lo contrario de los costes.
+    en: Revenue is the opposite of costs.
+- texto:
+    es: De los recursos, las actividades y los socios
+    en: From the resources, activities and partners
+  correcta: true
+  porque:
+    es: La cocina, los cocineros y la flota cuestan.
+    en: The kitchen, the cooks and the fleet cost money.
+- texto:
+    es: Solo de la propuesta de valor
+    en: Only from the value proposition
+  porque:
+    es: La propuesta no es un coste por sí misma.
+    en: The proposition is not a cost in itself.
+pistas:
+- es: ¿Qué lado del lienzo es la empresa?
+  en: Which side of the canvas is the company?
+explicacion:
+  es: 'La [[estructura-de-costes|estructura de costes]] sale sobre todo de los [[recursos-clave|recursos]],
+    las [[actividades-clave|actividades]] y los socios: la parte izquierda del lienzo.'
+  en: 'The [[estructura-de-costes|cost structure]] comes mainly from [[recursos-clave|resources]], [[actividades-clave|activities]]
+    and partners: the left side of the canvas.'
