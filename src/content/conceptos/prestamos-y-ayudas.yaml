@@ -1,0 +1,13 @@
+nombre: { es: "Préstamos y ayudas públicas", en: "Loans and public grants" }
+tipo: definicion
+definicion:
+  es: 'Un préstamo bancario pide historial y garantías, y a una startup suele pedirle un aval personal de los fundadores. Hay préstamos públicos para empresas nuevas e innovadoras, a menudo participativos: el interés depende de los resultados y no piden garantías personales. Las subvenciones no se devuelven, pero tienen requisitos, son lentas y suelen cobrarse después de gastar.'
+  en: 'A bank loan requires a track record and collateral, and from a startup it usually requires a personal guarantee from the founders. There are public loans for new, innovative companies, often participating loans: interest depends on results and no personal guarantees are required. Grants are not repaid, but have requirements, are slow and are usually paid after the money has been spent.'
+ejemplo:
+  es: 'Un banco pide a Nerea e Ilyas que avalen con su casa un préstamo para Turnia: si la empresa no paga, pagan ellos.'
+  en: 'A bank asks Nerea and Ilyas to guarantee a loan for Turnia with their home: if the company does not pay, they do.'
+alias: { es: ["préstamo bancario", "aval personal", "préstamo participativo", "subvención", "ayudas públicas"], en: ["bank loan", "personal guarantee", "participating loan", "grant", "public funding"] }
+relacionados: [deuda-o-capital, { id: organizaciones/instrumentos-de-financiacion, nombre: { es: "Instrumentos de financiación ajena", en: "Debt finance instruments" } }]
+errores:
+  - es: 'Contar con una subvención para pagar este mes: suele cobrarse después de haber gastado el dinero.'
+    en: 'Counting on a grant to pay this month: it is usually paid after the money has been spent.'

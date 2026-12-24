@@ -1,0 +1,13 @@
+nombre: { es: "Dinero propio", en: "Own money" }
+tipo: definicion
+definicion:
+  es: 'El dinero de los fundadores y el que deja el propio negocio. Crecer solo con él es el bootstrapping: no se cede ni se debe nada y obliga a gastar con cuidado, pero se crece más despacio y no siempre basta. Un inversor quiere ver que los fundadores han puesto algo suyo.'
+  en: 'The founders'' money and what the business itself brings in. Growing with it alone is bootstrapping: nothing is given away or owed and it forces careful spending, but growth is slower and it is not always enough. An investor wants to see that the founders have put in something of their own.'
+ejemplo:
+  es: 'Nerea aporta 10 000 € de sus ahorros a Turnia.'
+  en: 'Nerea puts €10 000 of her savings into Turnia.'
+alias: { es: ["bootstrapping", "autofinanciación", "ahorros de los fundadores"], en: ["bootstrapping", "self-funding", "founders' savings"] }
+relacionados: [deuda-o-capital, familia-y-amigos]
+errores:
+  - es: 'Pensar que un inversor prefiere que los fundadores no arriesguen nada suyo.'
+    en: 'Thinking an investor prefers founders to risk nothing of their own.'

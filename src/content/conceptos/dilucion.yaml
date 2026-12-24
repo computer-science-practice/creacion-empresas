@@ -1,0 +1,15 @@
+nombre: { es: "Dilución", en: "Dilution" }
+tipo: regla
+definicion:
+  es: 'Cuando entra un inversor, los socios de antes pasan a tener un porcentaje menor: nuevo porcentaje = porcentaje de antes · (1 − parte del inversor). Diluirse no es perder dinero: si la inversión entra a un precio justo, la parte vale lo mismo, y lo que importa es que la empresa llegue a valer más.'
+  en: 'When an investor comes in, the existing partners end up with a smaller percentage: new percentage = previous percentage · (1 − investor''s share). Being diluted is not losing money: if the investment comes in at a fair price, the stake is worth the same, and what matters is that the company becomes worth more.'
+ejemplo:
+  es: 'Con Marta al 20 %, Ilyas pasa del 55 % al 55 · 0,80 = 44 %. Su parte vale lo mismo: 0,55 · 320 000 = 0,44 · 400 000 = 176 000 €.'
+  en: 'With Marta at 20%, Ilyas goes from 55% to 55 · 0,80 = 44%. His stake is worth the same: 0,55 · 320 000 = 0,44 · 400 000 = €176 000.'
+alias: { es: ["diluirse", "tabla de participaciones", "cap table", "porcentaje después de la ronda"], en: ["diluted", "cap table", "share after the round", "ownership dilution"] }
+relacionados: [valoracion-antes-y-despues, reparto-de-participaciones]
+errores:
+  - es: 'Restar la parte del inversor al porcentaje de cada socio (55 − 20 = 35) en lugar de multiplicar.'
+    en: "Subtracting the investor's share from each partner's percentage (55 − 20 = 35) instead of multiplying."
+  - es: 'Pensar que diluirse siempre es perder dinero.'
+    en: 'Thinking that dilution always means losing money.'

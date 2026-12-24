@@ -1,0 +1,13 @@
+nombre: { es: "Rondas de financiación", en: "Funding rounds" }
+tipo: definicion
+definicion:
+  es: 'Las veces que una startup consigue dinero, cada una para llegar a la siguiente etapa: presemilla (fundadores, familia y amigos, ayudas), semilla (business angels, aceleradoras, crowdfunding) y series A, B, C (capital riesgo). Cada ronda se pide para alcanzar unos hitos, con 18 a 24 meses de autonomía, y se empieza a buscar mucho antes de que se acabe la caja.'
+  en: 'The occasions when a startup raises money, each one to reach the next stage: pre-seed (founders, family and friends, grants), seed (business angels, accelerators, crowdfunding) and series A, B, C (venture capital). Each round is raised to reach milestones, with 18 to 24 months of runway, and the search starts well before cash runs out.'
+ejemplo:
+  es: 'Turnia: presemilla con los ahorros de Nerea y el préstamo familiar; semilla con los 80 000 € de Marta; serie A, años después, con un fondo.'
+  en: "Turnia: pre-seed with Nerea's savings and the family loan; seed with Marta's €80 000; series A, years later, with a fund."
+alias: { es: ["ronda", "presemilla", "semilla", "serie A", "hitos"], en: ["round", "pre-seed", "seed", "series A", "milestones"] }
+relacionados: [business-angel, capital-riesgo, meses-de-autonomia]
+errores:
+  - es: 'Pedir solo lo justo para unos meses: conseguir la siguiente ronda también lleva tiempo.'
+    en: 'Raising just enough for a few months: getting the next round also takes time.'

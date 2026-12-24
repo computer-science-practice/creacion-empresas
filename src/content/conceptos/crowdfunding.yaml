@@ -1,0 +1,13 @@
+nombre: { es: "Crowdfunding", en: "Crowdfunding" }
+tipo: definicion
+definicion:
+  es: 'Financiación colectiva: dinero de muchas personas, cada una con poco, a través de una plataforma. Según lo que se recibe, es de recompensa (el producto por adelantado), donación (nada), inversión (participaciones) o préstamo (devolución con intereses). El de recompensa sirve también como prueba de que el producto interesa.'
+  en: 'Collective funding: money from many people, each giving a little, through a platform. Depending on what contributors receive, it is reward-based (the product in advance), donation (nothing), equity (shares) or lending (repayment with interest). Reward crowdfunding also tests whether the product interests people.'
+ejemplo:
+  es: 'Una empresa de mochilas consigue 400 pedidos por adelantado en una campaña de recompensa: tiene dinero para fabricar y la prueba de que se venden.'
+  en: 'A backpack company gets 400 advance orders in a reward campaign: it has the money to manufacture and proof that they sell.'
+alias: { es: ["financiación colectiva", "micromecenazgo", "crowdfunding de recompensa", "crowdfunding de inversión", "crowdlending"], en: ["reward crowdfunding", "equity crowdfunding", "crowdlending", "donation crowdfunding"] }
+relacionados: [tipos-de-pmv, deuda-o-capital]
+errores:
+  - es: 'Pensar que en el de recompensa se reciben participaciones: se recibe el producto.'
+    en: 'Thinking reward crowdfunding gives shares: it gives the product.'

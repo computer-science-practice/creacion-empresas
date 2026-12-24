@@ -1,0 +1,13 @@
+nombre: { es: "Business angel", en: "Business angel" }
+tipo: definicion
+definicion:
+  es: 'Una persona que invierte su propio dinero, de miles a decenas de miles de euros, en startups que empiezan, a cambio de participaciones. Suele haber sido emprendedora o directiva y aporta experiencia y contactos ("dinero inteligente"). Sabe que la mayoría de sus inversiones saldrán mal y espera que alguna se multiplique.'
+  en: 'A person who invests their own money, from thousands to tens of thousands of euros, in startups that are starting out, in exchange for shares. They have often been an entrepreneur or executive and bring experience and contacts ("smart money"). They know most of their investments will fail and hope one will multiply.'
+ejemplo:
+  es: 'Marta, que tuvo tres clínicas de fisioterapia, ofrece 80 000 € por el 20 % de Turnia, y con ellos sus contactos en el sector.'
+  en: 'Marta, who owned three physiotherapy clinics, offers €80 000 for 20% of Turnia, and with it her contacts in the sector.'
+alias: { es: ["inversor ángel", "ángel inversor", "dinero inteligente", "red de business angels"], en: ["angel investor", "angel", "smart money", "angel network"] }
+relacionados: [capital-riesgo, rondas-de-financiacion, deuda-o-capital]
+errores:
+  - es: 'Confundirlo con un fondo de capital riesgo: el business angel invierte su propio dinero, y antes.'
+    en: 'Confusing them with a venture capital fund: a business angel invests their own money, and earlier.'

@@ -1,0 +1,15 @@
+nombre: { es: "Valoración antes y después de la inversión", en: "Pre-money and post-money valuation" }
+tipo: regla
+definicion:
+  es: 'Lo que vale la empresa sin el dinero nuevo (pre-money) y con él (post-money): después = antes + inversión, y la parte del inversor = inversión / después. En una empresa que empieza, la valoración no se calcula: se negocia, según el equipo, la tracción, el mercado y empresas parecidas.'
+  en: 'What the company is worth without the new money (pre-money) and with it (post-money): post = pre + investment, and the investor''s share = investment / post. In a company that is starting out, valuation is not calculated: it is negotiated, based on the team, traction, the market and similar companies.'
+ejemplo:
+  es: '80 000 € por el 20 %: después vale 80 000 / 0,20 = 400 000 €, y antes, 400 000 − 80 000 = 320 000 €.'
+  en: '€80 000 for 20%: post-money is 80 000 / 0,20 = €400 000, and pre-money, 400 000 − 80 000 = €320 000.'
+alias: { es: ["pre-money", "post-money", "valoración", "valoración previa", "valoración posterior"], en: ["pre-money", "post-money", "valuation"] }
+relacionados: [dilucion, rondas-de-financiacion]
+errores:
+  - es: 'Calcular la parte del inversor sobre la valoración de antes en lugar de la de después.'
+    en: 'Calculating the investor''s share on the pre-money valuation instead of the post-money one.'
+  - es: 'Tomar la valoración de después por la de antes: la de después ya incluye el dinero del inversor.'
+    en: 'Taking the post-money valuation for the pre-money one: post-money already includes the investor''s money.'

@@ -1,0 +1,15 @@
+nombre: { es: "Deuda o capital", en: "Debt or equity" }
+tipo: definicion
+definicion:
+  es: 'Las dos formas de dinero de fuera. La deuda es un préstamo: se devuelve con intereses, vaya bien o mal, pero no se cede nada de la empresa. El capital son participaciones: no se devuelve y el inversor comparte el riesgo, pero se cede una parte. Las startups, que pierden dinero, se financian sobre todo con capital.'
+  en: 'The two kinds of outside money. Debt is a loan: it is repaid with interest, whether things go well or badly, but nothing of the company is given away. Equity is shares: it is not repaid and the investor shares the risk, but a part of the company is given away. Startups, which lose money, are funded mainly with equity.'
+ejemplo:
+  es: 'El préstamo de la familia de Ilyas es deuda: hay que devolverlo. Los 80 000 € de Marta por el 20 % son capital: no se devuelven, pero ella es dueña de una parte.'
+  en: "The loan from Ilyas's family is debt: it must be repaid. Marta's €80 000 for 20% is equity: it is not repaid, but she owns a part."
+alias: { es: ["deuda", "capital", "financiación con deuda", "financiación con capital", "fondos propios"], en: ["debt", "equity", "debt financing", "equity financing"] }
+relacionados: [prestamos-y-ayudas, business-angel, { id: organizaciones/fuentes-de-financiacion, nombre: { es: "Fuentes de financiación", en: "Sources of finance" } }]
+errores:
+  - es: 'Pensar que el dinero de un inversor hay que devolverlo como un préstamo.'
+    en: "Thinking that an investor's money must be repaid like a loan."
+  - es: 'Creer que la deuda es siempre mejor porque no se cede nada: hay que pagar cada mes aunque se pierda dinero.'
+    en: 'Believing debt is always better because nothing is given away: it must be paid every month even when losing money.'

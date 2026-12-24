@@ -33,4 +33,4 @@ Versión condensada de cada tema, pensada para repasar.
 12. [Estimar la demanda](tema-12/)
 13. [Costes y punto de equilibrio](tema-13/)
 14. [Tesorería y plan económico-financiero](tema-14/)
-15. Financiar la empresa
+15. [Financiar la empresa](tema-15/)

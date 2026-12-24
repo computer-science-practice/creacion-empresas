@@ -1,0 +1,13 @@
+nombre: { es: "Familia y amigos", en: "Family and friends" }
+tipo: definicion
+definicion:
+  es: 'Suele ser el primer dinero de fuera: personas que confían en los fundadores más que en un negocio que apenas existe, con un préstamo o entrando como socios. El riesgo es para la relación; conviene hacerlo por escrito, como con cualquier inversor, y explicar que se puede perder todo.'
+  en: 'It is usually the first outside money: people who trust the founders more than a business that barely exists, through a loan or by becoming partners. The risk is to the relationship; it is best done in writing, as with any investor, explaining that everything could be lost.'
+ejemplo:
+  es: 'La familia de Ilyas presta 20 000 € sin intereses a Turnia, que los devolverá cuando la caja lo permita.'
+  en: "Ilyas's family lends Turnia €20 000 interest-free, to be repaid when cash allows."
+alias: { es: ["FFF", "familia, amigos y locos", "préstamo familiar"], en: ["FFF", "friends, family and fools", "family loan"] }
+relacionados: [dinero-propio, rondas-de-financiacion]
+errores:
+  - es: 'Hacerlo de palabra, sin dejar por escrito el importe y las condiciones.'
+    en: 'Doing it by word of mouth, without putting the amount and conditions in writing.'

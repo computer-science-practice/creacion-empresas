@@ -1,0 +1,13 @@
+nombre: { es: "Capital riesgo", en: "Venture capital" }
+tipo: definicion
+definicion:
+  es: 'Fondos que invierten el dinero de otros, de cientos de miles a millones de euros, en startups con tracción que pueden crecer muy deprisa. Piden participaciones, un sitio en las decisiones y cláusulas en el pacto de socios, y esperan recuperar el dinero en cinco a diez años con la venta o la salida a bolsa. Un negocio rentable pero pequeño no les sirve.'
+  en: 'Funds that invest other people''s money, from hundreds of thousands to millions of euros, in startups with traction that can grow very fast. They ask for shares, a say in decisions and clauses in the shareholders'' agreement, and expect to get their money back in five to ten years through a sale or a stock market listing. A profitable but small business is of no use to them.'
+ejemplo:
+  es: 'Un fondo invierte 600 000 € en Turnia cuando ya tiene cientos de clínicas, a cambio del 20 %.'
+  en: 'A fund invests €600 000 in Turnia once it has hundreds of clinics, in exchange for 20%.'
+alias: { es: ["venture capital", "fondo de capital riesgo", "salida", "salida a bolsa"], en: ["VC", "venture capital fund", "exit", "IPO"] }
+relacionados: [business-angel, rondas-de-financiacion, clausulas-de-arrastre-y-acompanamiento]
+errores:
+  - es: 'Buscarlo para un negocio que será rentable pero no puede hacerse muy grande, como una tienda de barrio.'
+    en: 'Seeking it for a business that will be profitable but cannot become very large, such as a neighbourhood shop.'
