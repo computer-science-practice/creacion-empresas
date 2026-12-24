@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- plataforma-multilateral
+- modelos-de-ingresos
+enunciado:
+  es: Una plataforma de clases de música une a profesores y alumnos. Se hacen 900 clases al mes, a 20
+    € cada una, y la plataforma se queda el 15 %. ¿Cuánto ingresa al mes?
+  en: A music lessons platform connects teachers and students. 900 lessons are given a month, at €20 each,
+    and the platform keeps 15%. How much does it take in per month?
+opciones:
+- texto:
+    es: 2700 € al mes
+    en: €2700 a month
+  correcta: true
+  porque:
+    es: 900 · 20 = 18 000 € en clases, y el 15 % son 2700 €.
+    en: 900 · 20 = €18 000 in lessons, and 15% is €2700.
+- texto:
+    es: 15 300 € al mes
+    en: €15 300 a month
+  porque:
+    es: Es lo que reciben los profesores, el 85 %.
+    en: That is what teachers receive, the 85%.
+- texto:
+    es: 135 € al mes
+    en: €135 a month
+  porque:
+    es: Aplica el 15 % al número de clases, sin el precio.
+    en: It applies 15% to the number of lessons, without the price.
+- texto:
+    es: 18 000 € al mes
+    en: €18 000 a month
+  porque:
+    es: Es lo que se paga por todas las clases, no la comisión.
+    en: That is what is paid for all lessons, not the commission.
+pistas:
+- es: ¿Cuánto dinero pasa por la plataforma? ¿Qué parte se queda?
+  en: How much money goes through the platform? What part does it keep?
+explicacion:
+  es: En una [[plataforma-multilateral|plataforma]] que cobra una comisión, ingresos = operaciones · importe
+    · comisión = 900 · 20 · 0,15 = 2700 € al mes.
+  en: On a [[plataforma-multilateral|platform]] charging a commission, revenue = transactions · amount
+    · commission = 900 · 20 · 0,15 = €2700 a month.

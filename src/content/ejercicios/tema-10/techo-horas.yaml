@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- precio-por-valor
+enunciado:
+  es: Un programa ahorra a cada taller mecánico unas 15 horas de trabajo al mes, y cada hora le cuesta
+    al taller 20 €. ¿Cuál es el techo del precio por el valor?
+  en: A program saves each car workshop about 15 hours of work a month, and each hour costs the workshop
+    €20. What is the ceiling of the value-based price?
+opciones:
+- texto:
+    es: 15 € al mes
+    en: €15 a month
+  porque:
+    es: Son las horas, no los euros.
+    en: Those are the hours, not euros.
+- texto:
+    es: 3600 € al mes
+    en: €3600 a month
+  porque:
+    es: Es lo que ahorra en un año, no al mes.
+    en: That is what it saves in a year, not a month.
+- texto:
+    es: 300 € al mes
+    en: €300 a month
+  correcta: true
+  porque:
+    es: '15 · 20 = 300 € al mes: lo que ahorra el taller.'
+    en: '15 · 20 = €300 a month: what the workshop saves.'
+- texto:
+    es: 20 € al mes
+    en: €20 a month
+  porque:
+    es: Es lo que vale una hora, no lo que ahorra en el mes.
+    en: That is what one hour is worth, not what it saves in the month.
+pistas:
+- es: ¿Cuánto vale todo el tiempo que ahorra?
+  en: How much is all the time it saves worth?
+explicacion:
+  es: 'En el [[precio-por-valor|precio por el valor]], el techo es lo que ahorra el cliente: 15 · 20 =
+    300 € al mes. El precio tiene que quedar bastante por debajo.'
+  en: 'In [[precio-por-valor|value-based pricing]], the ceiling is what the customer saves: 15 · 20 =
+    €300 a month. The price must stay well below it.'

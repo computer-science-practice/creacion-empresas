@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelos-de-ingresos
+enunciado:
+  es: Una empresa vende un termostato inteligente por 120 € y cobra 3 € al mes por la aplicación que lo
+    controla desde fuera de casa. ¿Qué es correcto?
+  en: A company sells a smart thermostat for €120 and charges €3 a month for the app that controls it
+    from outside the home. Which is correct?
+opciones:
+- texto:
+    es: Es solo una venta, porque el aparato se compra
+    en: It is only a sale, because the device is bought
+  porque:
+    es: También hay una cuota mensual.
+    en: There is also a monthly fee.
+- texto:
+    es: Es una comisión sobre el uso del aparato
+    en: It is a commission on the device's use
+  porque:
+    es: No hay operación entre otros.
+    en: There is no transaction between others.
+- texto:
+    es: Es un freemium, porque el aparato es gratis
+    en: It is freemium, because the device is free
+  porque:
+    es: El aparato se paga.
+    en: The device is paid for.
+- texto:
+    es: Combina una venta con una suscripción
+    en: It combines a sale with a subscription
+  correcta: true
+  porque:
+    es: Un pago único y una cuota periódica.
+    en: A one-off payment and a periodic fee.
+pistas:
+- es: ¿Cuántas veces paga el cliente?
+  en: How many times does the customer pay?
+explicacion:
+  es: 'Una empresa puede combinar [[modelos-de-ingresos|formas de cobrar]]: aquí, una venta del aparato
+    y una suscripción al servicio.'
+  en: 'A business can combine [[modelos-de-ingresos|revenue models]]: here, a sale of the device and a
+    subscription to the service.'

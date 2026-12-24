@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelos-de-ingresos
+enunciado:
+  es: ¿Qué ventaja tienen los ingresos recurrentes, como los de una suscripción, frente a una venta?
+  en: What advantage does recurring revenue, like a subscription's, have over a sale?
+opciones:
+- texto:
+    es: El cliente nunca se puede dar de baja
+    en: The customer can never cancel
+  porque:
+    es: Sí puede, en cualquier momento.
+    en: They can, at any time.
+- texto:
+    es: Siempre dan más dinero que una venta
+    en: They always bring in more money than a sale
+  porque:
+    es: Depende del precio y de cuánto se quede.
+    en: It depends on the price and how long they stay.
+- texto:
+    es: Son más previsibles mientras el cliente siga
+    en: They are more predictable while the customer stays
+  correcta: true
+  porque:
+    es: No hay que volver a vender cada mes.
+    en: You do not have to sell again every month.
+- texto:
+    es: No hace falta seguir mejorando el producto
+    en: The product no longer needs improving
+  porque:
+    es: Hay que darle motivos para quedarse.
+    en: You must give them reasons to stay.
+pistas:
+- es: ¿Hay que volver a vender cada mes?
+  en: Do you have to sell again every month?
+explicacion:
+  es: Entre las [[modelos-de-ingresos|formas de cobrar]], los ingresos recurrentes son más previsibles,
+    aunque el cliente puede irse.
+  en: Among [[modelos-de-ingresos|revenue models]], recurring revenue is more predictable, although the
+    customer can leave.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- freemium
+enunciado:
+  es: ¿Qué es el freemium?
+  en: What is freemium?
+opciones:
+- texto:
+    es: Un producto gratis durante el primer mes
+    en: A product free for the first month
+  porque:
+    es: Eso es una prueba gratis.
+    en: That is a free trial.
+- texto:
+    es: Un producto gratis que vive de la publicidad
+    en: A free product that lives on advertising
+  porque:
+    es: Eso es publicidad.
+    en: That is advertising.
+- texto:
+    es: Una versión básica gratis y una completa de pago
+    en: A free basic version and a paid full version
+  correcta: true
+  porque:
+    es: Una parte pequeña de los usuarios paga.
+    en: A small share of users pays.
+- texto:
+    es: Un descuento para los primeros clientes
+    en: A discount for the first customers
+  porque:
+    es: No es una versión gratis.
+    en: It is not a free version.
+pistas:
+- es: Gratis para siempre, pero con un límite.
+  en: Free for ever, but with a limit.
+explicacion:
+  es: El [[freemium|freemium]] da gratis una versión básica para siempre y cobra la completa.
+  en: '[[freemium|Freemium]] gives a basic version free for ever and charges for the full one.'

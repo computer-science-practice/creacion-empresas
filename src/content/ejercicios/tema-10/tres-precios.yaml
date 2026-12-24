@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precio-por-valor
+- precio-por-costes
+- precio-por-competencia
+enunciado:
+  es: Un servicio de limpieza para oficinas cuesta a la empresa 200 € al mes por oficina. La competencia
+    cobra unos 350 €, y a cada oficina le ahorraría unos 600 € al mes frente a tener personal propio.
+    ¿Qué precio tiene más sentido?
+  en: An office cleaning service costs the business €200 a month per office. Competitors charge about
+    €350, and it would save each office about €600 a month compared with having its own staff. Which price
+    makes most sense?
+opciones:
+- texto:
+    es: 600 €, que es lo que vale para el cliente
+    en: €600, which is what it is worth to the customer
+  porque:
+    es: El cliente no ganaría nada.
+    en: The customer would gain nothing.
+- texto:
+    es: 150 €, para ganar a la competencia
+    en: €150, to beat the competition
+  porque:
+    es: Por debajo del coste pierde con cada cliente.
+    en: Below cost it loses on every customer.
+- texto:
+    es: 200 €, para no perder dinero y vender mucho
+    en: €200, so as not to lose money and sell a lot
+  porque:
+    es: 'Es el suelo: no gana nada.'
+    en: 'It is the floor: it earns nothing.'
+- texto:
+    es: Unos 350 €, entre el suelo y el techo
+    en: About €350, between floor and ceiling
+  correcta: true
+  porque:
+    es: Valor como techo, coste como suelo, competencia como referencia.
+    en: Value as ceiling, cost as floor, competition as reference.
+pistas:
+- es: ¿Dónde está el suelo y dónde el techo?
+  en: Where are the floor and the ceiling?
+explicacion:
+  es: 'Se usan las tres: el [[precio-por-costes|coste]] es el suelo (200 €), el [[precio-por-valor|valor]]
+    el techo (600 €) y la [[precio-por-competencia|competencia]], una referencia (350 €).'
+  en: 'All three are used: [[precio-por-costes|cost]] is the floor (€200), [[precio-por-valor|value]]
+    the ceiling (€600) and [[precio-por-competencia|competition]] a reference (€350).'

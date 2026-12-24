@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- precio-por-costes
+enunciado:
+  es: ¿Verdadero o falso? En una empresa de software, el precio por costes es la mejor forma de fijar
+    el precio.
+  en: True or false? In a software business, cost-based pricing is the best way to set the price.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuánto cuesta cada cliente nuevo de un programa?
+  en: How much does each new customer of a program cost?
+explicacion:
+  es: Falso. En el software cada cliente nuevo cuesta casi nada, y el [[precio-por-costes|precio por costes]]
+    apenas dice nada de lo que pagaría el cliente.
+  en: False. In software each new customer costs almost nothing, and [[precio-por-costes|cost-based pricing]]
+    says hardly anything about what the customer would pay.

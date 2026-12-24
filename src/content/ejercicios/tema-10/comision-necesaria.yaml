@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plataforma-multilateral
+enunciado:
+  es: Huerto Vecino cobra una comisión sobre los 25 € al mes de cada huerto. Tiene 150 huertos alquilados
+    y necesita ingresar 900 € al mes. ¿Qué comisión tiene que cobrar?
+  en: Huerto Vecino charges a commission on the €25 a month for each plot. It has 150 plots rented and
+    needs to take in €900 a month. What commission must it charge?
+opciones:
+- texto:
+    es: 24 %
+    en: 24%
+  correcta: true
+  porque:
+    es: 150 · 25 = 3750 € al mes pasan por la plataforma; 900 / 3750 = 0,24, un 24 %.
+    en: 150 · 25 = €3750 a month goes through the platform; 900 / 3750 = 0,24, 24%.
+- texto:
+    es: 36 %
+    en: 36%
+  porque:
+    es: Divide entre el precio de un huerto, no entre todo lo que pasa por la plataforma.
+    en: It divides by the price of one plot, not by everything going through the platform.
+- texto:
+    es: 0,24 %
+    en: 0,24%
+  porque:
+    es: 'Es el tanto por uno (0,24): falta multiplicar por 100.'
+    en: 'That is the decimal fraction (0,24): it must be multiplied by 100.'
+- texto:
+    es: 6 %
+    en: 6%
+  porque:
+    es: Son los euros por huerto (6 €), no el porcentaje.
+    en: That is euros per plot (€6), not the percentage.
+pistas:
+- es: ¿Cuánto dinero pasa al mes por la plataforma?
+  en: How much money goes through the platform each month?
+explicacion:
+  es: En una [[plataforma-multilateral|plataforma]], comisión = ingresos que se necesitan / dinero que
+    pasa por ella = 900 / (150 · 25) = 24 %.
+  en: On a [[plataforma-multilateral|platform]], commission = revenue needed / money going through it
+    = 900 / (150 · 25) = 24%.

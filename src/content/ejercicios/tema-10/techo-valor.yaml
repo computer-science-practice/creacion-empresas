@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- precio-por-valor
+enunciado:
+  es: En el precio por el valor, ¿qué marca el techo del precio?
+  en: In value-based pricing, what sets the price ceiling?
+opciones:
+- texto:
+    es: Lo que la empresa quiere ganar al año
+    en: What the business wants to earn a year
+  porque:
+    es: No depende del cliente.
+    en: It does not depend on the customer.
+- texto:
+    es: Lo que cuesta fabricar cada unidad
+    en: What each unit costs to make
+  porque:
+    es: Eso es el suelo.
+    en: That is the floor.
+- texto:
+    es: Lo que cobra el competidor más caro
+    en: What the most expensive competitor charges
+  porque:
+    es: Es una referencia, no el techo.
+    en: It is a reference, not the ceiling.
+- texto:
+    es: Lo que el cliente ahorra o gana con el producto
+    en: What the customer saves or earns with the product
+  correcta: true
+  porque:
+    es: Nadie paga más de lo que gana.
+    en: Nobody pays more than they gain.
+pistas:
+- es: ¿Quién decide si vale la pena pagar?
+  en: Who decides whether it is worth paying?
+explicacion:
+  es: En el [[precio-por-valor|precio por el valor]], el techo es lo que el cliente ahorra o gana, y el
+    suelo, el coste.
+  en: In [[precio-por-valor|value-based pricing]], the ceiling is what the customer saves or earns, and
+    the floor, the cost.

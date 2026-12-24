@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precio-por-costes
+enunciado:
+  es: Un taller fabrica sillas que le cuestan 60 € cada una. Quiere que el margen sea el 25 % del precio
+    de venta. ¿A qué precio debe venderlas?
+  en: A workshop makes chairs that cost it €60 each. It wants the margin to be 25% of the selling price.
+    At what price should it sell them?
+opciones:
+- texto:
+    es: 80 €
+    en: €80
+  correcta: true
+  porque:
+    es: 60 / (1 − 0,25) = 80 €; el margen, 20 €, es el 25 % de 80.
+    en: 60 / (1 − 0,25) = €80; the margin, €20, is 25% of 80.
+- texto:
+    es: 45 €
+    en: €45
+  porque:
+    es: Resta el margen en lugar de sumarlo.
+    en: It subtracts the margin instead of adding it.
+- texto:
+    es: 75 €
+    en: €75
+  porque:
+    es: 'Es el margen sobre el coste: 15 € son el 25 % de 60, pero solo el 20 % de 75.'
+    en: 'That is the margin on cost: €15 is 25% of 60, but only 20% of 75.'
+- texto:
+    es: 240 €
+    en: €240
+  porque:
+    es: Divide entre el margen, no entre 1 − m.
+    en: It divides by the margin, not by 1 − m.
+pistas:
+- es: El margen es un porcentaje del precio, no del coste.
+  en: The margin is a percentage of the price, not the cost.
+explicacion:
+  es: Con el margen sobre el precio, el [[precio-por-costes|precio por costes]] es coste / (1 − m) = 60
+    / 0,75 = 80 €. Con el margen sobre el coste saldría 75 €, y el margen no sería el 25 % del precio.
+  en: With the margin on price, the [[precio-por-costes|cost-based price]] is cost / (1 − m) = 60 / 0,75
+    = €80. With the margin on cost it would be €75, and the margin would not be 25% of the price.

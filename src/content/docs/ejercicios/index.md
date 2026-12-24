@@ -26,3 +26,4 @@ momento y explican por qué cada opción es correcta o no. Muchas tratan de un c
 ## El modelo de negocio
 
 9. [El modelo de negocio](tema-9/) · [examen](tema-9/examen/)
+10. [Ingresos y precio](tema-10/) · [examen](tema-10/examen/)

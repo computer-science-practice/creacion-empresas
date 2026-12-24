@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- freemium
+enunciado:
+  es: Una aplicación freemium tiene 40 000 usuarios. El 2 % paga 8 € al mes. Cada usuario, pague o no,
+    le cuesta 0,30 € al mes. ¿Cuál es el resultado mensual (ingresos menos costes)?
+  en: A freemium app has 40 000 users. 2% pay €8 a month. Each user, paying or not, costs it €0,30 a month.
+    What is the monthly result (revenue minus costs)?
+opciones:
+- texto:
+    es: 5600 € al mes
+    en: €5600 a month
+  porque:
+    es: 'Resta al revés: los costes superan a los ingresos, así que el resultado es negativo.'
+    en: 'It subtracts the wrong way round: costs exceed revenue, so the result is negative.'
+- texto:
+    es: 6400 € al mes
+    en: €6400 a month
+  porque:
+    es: Son solo los ingresos, sin restar los costes.
+    en: That is only revenue, without subtracting costs.
+- texto:
+    es: −5600 € al mes
+    en: −€5600 a month
+  correcta: true
+  porque:
+    es: 'Ingresos: 800 · 8 = 6400 €. Costes: 40 000 · 0,30 = 12 000 €. Resultado: −5600 €.'
+    en: 'Revenue: 800 · 8 = €6400. Costs: 40 000 · 0,30 = €12 000. Result: −€5600.'
+- texto:
+    es: 6160 € al mes
+    en: €6160 a month
+  porque:
+    es: Resta solo lo que cuestan los usuarios de pago; los gratis también cuestan.
+    en: It subtracts only what paying users cost; free users cost too.
+pistas:
+- es: Los costes son de todos los usuarios.
+  en: Costs are for all users.
+explicacion:
+  es: 'En el [[freemium|freemium]], lo que pagan unos tiene que cubrir lo que cuestan todos: 6400 − 12
+    000 = −5600 € al mes. Muchos usuarios no significan beneficios.'
+  en: 'In [[freemium|freemium]], what some pay must cover what everyone costs: 6400 − 12 000 = −€5600
+    a month. Many users do not mean profit.'

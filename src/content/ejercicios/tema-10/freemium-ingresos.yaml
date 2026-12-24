@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- freemium
+enunciado:
+  es: Una aplicación para aprender a dibujar tiene 20 000 usuarios. El 4 % paga la versión completa, de
+    6 € al mes. ¿Cuánto ingresa al mes?
+  en: A drawing app has 20 000 users. 4% pay for the full version, at €6 a month. How much does it take
+    in per month?
+opciones:
+- texto:
+    es: 120 000 € al mes
+    en: €120 000 a month
+  porque:
+    es: Cuenta a todos los usuarios, pero solo paga el 4 %.
+    en: It counts every user, but only 4% pay.
+- texto:
+    es: 800 € al mes
+    en: €800 a month
+  porque:
+    es: Son los usuarios de pago, no los euros.
+    en: Those are the paying users, not euros.
+- texto:
+    es: 48 000 € al mes
+    en: €48 000 a month
+  porque:
+    es: Usa 0,4 en lugar de 0,04.
+    en: It uses 0,4 instead of 0,04.
+- texto:
+    es: 4800 € al mes
+    en: €4800 a month
+  correcta: true
+  porque:
+    es: 20 000 · 0,04 = 800 usuarios de pago, y 800 · 6 = 4800 €.
+    en: 20 000 · 0,04 = 800 paying users, and 800 · 6 = €4800.
+pistas:
+- es: Primero cuántos pagan; después, por el precio.
+  en: First how many pay; then times the price.
+explicacion:
+  es: En el [[freemium|freemium]], ingresos = usuarios · porcentaje que paga · precio = 20 000 · 0,04
+    · 6 = 4800 € al mes.
+  en: In [[freemium|freemium]], revenue = users · share who pay · price = 20 000 · 0,04 · 6 = €4800 a
+    month.

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precio-por-valor
+enunciado:
+  es: ¿Verdadero o falso? Con el precio por el valor, lo mejor es cobrar exactamente lo que el cliente
+    ahorra con el producto.
+  en: True or false? With value-based pricing, the best thing is to charge exactly what the customer saves
+    with the product.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué gana entonces el cliente?
+  en: What does the customer gain then?
+explicacion:
+  es: Falso. Si el precio es igual al valor, el cliente no gana nada y no tiene motivo para comprar. En
+    el [[precio-por-valor|precio por el valor]], el precio queda bastante por debajo del techo.
+  en: False. If the price equals the value, the customer gains nothing and has no reason to buy. In [[precio-por-valor|value-based
+    pricing]], the price stays well below the ceiling.

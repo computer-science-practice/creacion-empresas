@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- precio-por-costes
+enunciado:
+  es: Una tienda compra mochilas a 30 € y quiere un margen del 40 % sobre el coste. ¿A qué precio las
+    vende?
+  en: A shop buys backpacks at €30 and wants a 40% margin on cost. At what price does it sell them?
+opciones:
+- texto:
+    es: 42 €
+    en: €42
+  correcta: true
+  porque:
+    es: 30 · (1 + 0,40) = 42 €.
+    en: 30 · (1 + 0,40) = €42.
+- texto:
+    es: 34 €
+    en: €34
+  porque:
+    es: Suma 4 € en lugar del 40 %.
+    en: It adds €4 instead of 40%.
+- texto:
+    es: 50 €
+    en: €50
+  porque:
+    es: Es el margen sobre el precio, no sobre el coste.
+    en: That is the margin on price, not on cost.
+- texto:
+    es: 12 €
+    en: €12
+  porque:
+    es: Es solo el margen, sin el coste.
+    en: That is only the margin, without the cost.
+pistas:
+- es: Precio = coste · (1 + m).
+  en: Price = cost · (1 + m).
+explicacion:
+  es: Con el margen sobre el coste, el [[precio-por-costes|precio por costes]] es coste · (1 + m) = 30
+    · 1,40 = 42 €.
+  en: With the margin on cost, the [[precio-por-costes|cost-based price]] is cost · (1 + m) = 30 · 1,40
+    = €42.

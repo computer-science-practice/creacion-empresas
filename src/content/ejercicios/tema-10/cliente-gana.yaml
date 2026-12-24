@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precio-por-valor
+enunciado:
+  es: Un programa de inventario evita a cada tienda perder unos 450 € al mes en productos caducados. Cobra
+    90 € al mes, y a la empresa cada tienda le cuesta 10 € al mes. ¿Cuánto gana al mes la tienda con el
+    programa?
+  en: An inventory program saves each shop about €450 a month in expired products. It charges €90 a month,
+    and each shop costs the business €10 a month. How much does the shop gain per month with the program?
+opciones:
+- texto:
+    es: 80 € al mes
+    en: €80 a month
+  porque:
+    es: Es lo que gana la empresa con cada tienda, no la tienda.
+    en: That is what the business gains per shop, not the shop.
+- texto:
+    es: 450 € al mes
+    en: €450 a month
+  porque:
+    es: Es lo que ahorra, sin restar lo que paga.
+    en: That is what it saves, without subtracting what it pays.
+- texto:
+    es: 350 € al mes
+    en: €350 a month
+  porque:
+    es: Los 10 € los paga la empresa, no la tienda.
+    en: The €10 is paid by the business, not the shop.
+- texto:
+    es: 360 € al mes
+    en: €360 a month
+  correcta: true
+  porque:
+    es: '450 − 90 = 360 € al mes: lo que ahorra menos lo que paga.'
+    en: '450 − 90 = €360 a month: what it saves minus what it pays.'
+pistas:
+- es: Lo que ahorra la tienda menos lo que paga por el programa.
+  en: What the shop saves minus what it pays for the program.
+explicacion:
+  es: 'En el [[precio-por-valor|precio por el valor]], el precio queda entre el suelo (10 €) y el techo
+    (450 €), y el cliente gana la diferencia con el techo: 450 − 90 = 360 € al mes.'
+  en: 'In [[precio-por-valor|value-based pricing]], the price sits between the floor (€10) and the ceiling
+    (€450), and the customer gains the difference to the ceiling: 450 − 90 = €360 a month.'

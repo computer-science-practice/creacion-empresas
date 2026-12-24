@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- plataforma-multilateral
+enunciado:
+  es: Una plataforma une a restaurantes y comensales que buscan mesa. ¿A qué lado suele tener más sentido
+    no cobrar?
+  en: A platform connects restaurants and diners looking for a table. Which side usually makes most sense
+    not to charge?
+opciones:
+- texto:
+    es: A los comensales, para atraer muchos
+    en: The diners, to attract many
+  correcta: true
+  porque:
+    es: Cuantos más haya, más pagan los restaurantes.
+    en: The more there are, the more restaurants pay.
+- texto:
+    es: A los restaurantes, porque ganan dinero
+    en: The restaurants, because they make money
+  porque:
+    es: Ganar dinero es justo por lo que pagarían.
+    en: Making money is exactly why they would pay.
+- texto:
+    es: 'A ninguno: los dos deben pagar lo mismo'
+    en: 'Neither: both should pay the same'
+  porque:
+    es: Suele convenir que un lado no pague.
+    en: It usually pays for one side not to pay.
+- texto:
+    es: A los dos, para crecer más rápido
+    en: Both, to grow faster
+  porque:
+    es: Sin ingresos, no hay negocio.
+    en: With no revenue, there is no business.
+pistas:
+- es: ¿Cuál atrae al otro?
+  en: Which attracts the other?
+explicacion:
+  es: 'En una [[plataforma-multilateral|plataforma multilateral]], uno de los lados suele no pagar para
+    atraerlo: el que más atrae al otro.'
+  en: 'On a [[plataforma-multilateral|multi-sided platform]], one side usually pays nothing to attract
+    it: the one that most attracts the other.'

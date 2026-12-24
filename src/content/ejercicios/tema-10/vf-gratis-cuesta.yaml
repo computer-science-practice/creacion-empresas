@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- freemium
+enunciado:
+  es: ¿Verdadero o falso? En un freemium, los usuarios que no pagan también le cuestan dinero a la empresa.
+  en: True or false? In freemium, users who do not pay also cost the business money.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Piensa en los servidores y la atención.
+  en: Think of servers and support.
+explicacion:
+  es: Verdadero. En el [[freemium|freemium]], lo que pagan unos tiene que cubrir lo que cuestan todos,
+    también los gratis.
+  en: True. In [[freemium|freemium]], what some pay must cover what everyone costs, free users included.

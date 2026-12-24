@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- precio-por-valor
+- tipos-de-pmv
+enunciado:
+  es: Un equipo duda entre cobrar 15 o 25 € al mes. ¿Qué es lo mejor para decidirlo?
+  en: A team is unsure whether to charge €15 or €25 a month. What is the best way to decide?
+opciones:
+- texto:
+    es: Esperar a lanzar para ver qué pasa
+    en: Wait until launch to see what happens
+  porque:
+    es: Se puede probar antes, y barato.
+    en: It can be tested beforehand, and cheaply.
+- texto:
+    es: Dos páginas iguales con cada precio, a grupos parecidos
+    en: Two identical pages with each price, to similar groups
+  correcta: true
+  porque:
+    es: Se compara cuánta gente da el paso en cada una.
+    en: You compare how many take the step on each.
+- texto:
+    es: Preguntar a los amigos qué precio les gusta más
+    en: Ask friends which price they like better
+  porque:
+    es: Es una opinión, y con cortesía.
+    en: It is an opinion, and a polite one.
+- texto:
+    es: Elegir 15 €, porque más barato siempre vende más
+    en: Choose €15, because cheaper always sells more
+  porque:
+    es: Puede dejar dinero y no se ha comprobado.
+    en: It may leave money on the table and has not been checked.
+pistas:
+- es: ¿Lo que dicen o lo que hacen?
+  en: What they say or what they do?
+explicacion:
+  es: 'El precio es una hipótesis: se prueba con una preventa o con páginas de aterrizaje, [[tipos-de-pmv|tipos
+    de PMV]], y el [[precio-por-valor|valor]] marca hasta dónde se puede subir.'
+  en: 'Price is a hypothesis: it is tested with a pre-sale or landing pages, [[tipos-de-pmv|types of MVP]],
+    and [[precio-por-valor|value]] sets how high it can go.'

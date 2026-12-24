@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- precio-por-competencia
+enunciado:
+  es: Una startup de reparto baja sus precios por debajo de los de una gran empresa del sector. La gran
+    empresa responde bajando aún más. ¿Qué riesgo tiene la startup?
+  en: A delivery startup cuts its prices below those of a large company in the sector. The large company
+    responds by cutting even more. What risk does the startup face?
+opciones:
+- texto:
+    es: 'Perder la guerra de precios: tiene menos dinero para aguantar'
+    en: 'Losing the price war: it has less money to hold out'
+  correcta: true
+  porque:
+    es: Una empresa grande aguanta más con pérdidas.
+    en: A large company withstands losses longer.
+- texto:
+    es: Que la gran empresa tenga que cerrar enseguida
+    en: That the large company has to close at once
+  porque:
+    es: Es la que más aguanta.
+    en: It is the one that lasts longest.
+- texto:
+    es: Que los clientes paguen más que antes
+    en: That customers pay more than before
+  porque:
+    es: Pagan menos.
+    en: They pay less.
+- texto:
+    es: 'Ninguno: los clientes siempre eligen al más barato'
+    en: 'None: customers always choose the cheapest'
+  porque:
+    es: Si los dos bajan, nadie gana.
+    en: If both cut, nobody wins.
+pistas:
+- es: ¿Quién aguanta más tiempo perdiendo dinero?
+  en: Who can lose money for longer?
+explicacion:
+  es: 'El [[precio-por-competencia|precio por la competencia]] tiene un riesgo: una guerra de precios,
+    que una startup aguanta peor que una empresa grande.'
+  en: '[[precio-por-competencia|Competition-based pricing]] has a risk: a price war, which a startup withstands
+    worse than a large company.'

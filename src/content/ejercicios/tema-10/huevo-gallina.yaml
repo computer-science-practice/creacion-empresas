@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- plataforma-multilateral
+enunciado:
+  es: Una aplicación quiere unir a cuidadores de perros con dueños. Al empezar no tiene ninguno de los
+    dos. ¿Qué suele funcionar?
+  en: An app wants to connect dog sitters with owners. At the start it has neither. What usually works?
+opciones:
+- texto:
+    es: Empezar por un lado, aunque sea gratis o a mano
+    en: Start with one side, even if free or by hand
+  correcta: true
+  porque:
+    es: Así el otro lado tiene motivos para venir.
+    en: That way the other side has a reason to come.
+- texto:
+    es: Esperar a que lleguen los dos lados solos
+    en: Wait for both sides to arrive on their own
+  porque:
+    es: Ninguno entra si no está el otro.
+    en: Neither joins unless the other is there.
+- texto:
+    es: Cobrar a los dos lados desde el primer día
+    en: Charge both sides from day one
+  porque:
+    es: Hace aún más difícil que entren.
+    en: It makes it even harder for them to join.
+- texto:
+    es: Lanzar en todo el país a la vez
+    en: Launch nationwide at once
+  porque:
+    es: No resuelve que falte un lado.
+    en: It does not solve a missing side.
+pistas:
+- es: Es el problema del huevo y la gallina.
+  en: It is the chicken-and-egg problem.
+explicacion:
+  es: 'Una [[plataforma-multilateral|plataforma multilateral]] tiene el problema del huevo y la gallina:
+    se empieza por un lado hasta que el otro tiene motivos para venir.'
+  en: 'A [[plataforma-multilateral|multi-sided platform]] faces the chicken-and-egg problem: you start
+    with one side until the other has a reason to come.'

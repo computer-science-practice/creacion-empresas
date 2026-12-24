@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plataforma-multilateral
+enunciado:
+  es: ¿Qué es una plataforma multilateral?
+  en: What is a multi-sided platform?
+opciones:
+- texto:
+    es: Una empresa que vende en muchos países a la vez
+    en: A business that sells in many countries at once
+  porque:
+    es: No es cuestión de países.
+    en: It is not a question of countries.
+- texto:
+    es: Un negocio que une a tipos de cliente que se necesitan
+    en: A business connecting types of customer who need each other
+  correcta: true
+  porque:
+    es: Como compradores y vendedores.
+    en: Like buyers and sellers.
+- texto:
+    es: Una empresa con muchos socios dueños
+    en: A company with many partner-owners
+  porque:
+    es: No tiene que ver con los dueños.
+    en: It has nothing to do with owners.
+- texto:
+    es: Un programa que funciona en el móvil y en el ordenador
+    en: A program that runs on phone and computer
+  porque:
+    es: No tiene que ver con dispositivos.
+    en: It has nothing to do with devices.
+pistas:
+- es: ¿Cuántos tipos de cliente une?
+  en: How many types of customer does it connect?
+explicacion:
+  es: Una [[plataforma-multilateral|plataforma multilateral]] une a dos o más tipos de cliente que se
+    necesitan.
+  en: A [[plataforma-multilateral|multi-sided platform]] connects two or more types of customer who need
+    each other.

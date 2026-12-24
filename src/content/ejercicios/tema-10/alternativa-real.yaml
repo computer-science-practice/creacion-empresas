@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- precio-por-competencia
+- tipos-de-competidores
+enunciado:
+  es: Un programa de turnos para pequeñas residencias quiere fijar su precio mirando a la competencia.
+    Casi todas las residencias hacen los turnos a mano en una hoja de cálculo. ¿Con qué debe comparar?
+  en: A shift program for small care homes wants to set its price by looking at the competition. Almost
+    all care homes do shifts by hand in a spreadsheet. What should it compare with?
+opciones:
+- texto:
+    es: Con el programa de turnos más caro del mercado
+    en: With the most expensive shift program on the market
+  porque:
+    es: Las residencias no lo usan.
+    en: The care homes do not use it.
+- texto:
+    es: Con lo que le cuesta a la residencia hacerlo a mano
+    en: With what doing it by hand costs the care home
+  correcta: true
+  porque:
+    es: Es su alternativa real.
+    en: It is their real alternative.
+- texto:
+    es: 'Con nada: si no hay competidores, el precio es libre'
+    en: 'With nothing: with no competitors, the price is free'
+  porque:
+    es: El sustitutivo también compite.
+    en: The substitute competes too.
+- texto:
+    es: Con lo que cuesta la hoja de cálculo, que es gratis
+    en: With what the spreadsheet costs, which is free
+  porque:
+    es: Lo que cuesta es el tiempo, no el programa.
+    en: What costs is the time, not the program.
+pistas:
+- es: ¿Qué hacen hoy las residencias?
+  en: What do the care homes do today?
+explicacion:
+  es: 'En el [[precio-por-competencia|precio por la competencia]] se compara con la alternativa real del
+    cliente, que aquí es un sustitutivo de los [[tipos-de-competidores|tipos de competidores]]: el tiempo
+    de hacerlo a mano.'
+  en: 'In [[precio-por-competencia|competition-based pricing]] you compare with the customer''s real alternative,
+    here a substitute among the [[tipos-de-competidores|types of competitors]]: the time spent doing it
+    by hand.'

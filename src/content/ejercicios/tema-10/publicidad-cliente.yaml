@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelos-de-ingresos
+- segmentacion-de-clientes
+enunciado:
+  es: En una red social gratuita que vive de la publicidad, ¿quién es el cliente que paga?
+  en: In a free social network that lives on advertising, who is the paying customer?
+opciones:
+- texto:
+    es: Nadie, porque es gratis
+    en: Nobody, because it is free
+  porque:
+    es: Es gratis para los usuarios, no para los anunciantes.
+    en: It is free for users, not for advertisers.
+- texto:
+    es: Los anunciantes; los usuarios son el otro segmento
+    en: The advertisers; users are the other segment
+  correcta: true
+  porque:
+    es: Sin usuarios, los anunciantes no pagarían.
+    en: Without users, advertisers would not pay.
+- texto:
+    es: Los usuarios, porque usan la red social
+    en: The users, because they use the social network
+  porque:
+    es: No pagan nada.
+    en: They pay nothing.
+- texto:
+    es: Los programadores que la hacen
+    en: The programmers who make it
+  porque:
+    es: Son recursos, no clientes.
+    en: They are resources, not customers.
+pistas:
+- es: ¿Quién paga por llegar a quién?
+  en: Who pays to reach whom?
+explicacion:
+  es: Con la publicidad, una de las [[modelos-de-ingresos|formas de cobrar]], pagan los anunciantes; los
+    usuarios son un segmento de la [[segmentacion-de-clientes|segmentación]] que no paga, pero sin el
+    que no hay negocio.
+  en: With advertising, one of the [[modelos-de-ingresos|revenue models]], advertisers pay; users are
+    a segment in the [[segmentacion-de-clientes|segmentation]] who pay nothing, but without whom there
+    is no business.

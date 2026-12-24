@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelos-de-ingresos
+enunciado:
+  es: Una empresa de coches compartidos cobra 0,30 € por cada minuto que el cliente conduce. ¿Qué forma
+    de cobrar es?
+  en: A car-sharing company charges €0,30 for each minute the customer drives. What way of charging is
+    it?
+opciones:
+- texto:
+    es: Comisión
+    en: Commission
+  porque:
+    es: No hay una operación entre otros.
+    en: There is no transaction between others.
+- texto:
+    es: Pago por uso
+    en: Pay-per-use
+  correcta: true
+  porque:
+    es: Paga según cuánto usa.
+    en: They pay according to how much they use.
+- texto:
+    es: Freemium
+    en: Freemium
+  porque:
+    es: No hay una versión gratis.
+    en: There is no free version.
+- texto:
+    es: Venta
+    en: Sale
+  porque:
+    es: No compra el coche.
+    en: They do not buy the car.
+pistas:
+- es: ¿De qué depende lo que paga?
+  en: What does what they pay depend on?
+explicacion:
+  es: El pago por uso, entre las [[modelos-de-ingresos|formas de cobrar]], cobra según cuánto usa el cliente.
+  en: Pay-per-use, among [[modelos-de-ingresos|revenue models]], charges according to how much the customer
+    uses.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelos-de-ingresos
+enunciado:
+  es: Una aplicación de alquiler de vacaciones se queda el 12 % de cada reserva entre un propietario y
+    un viajero. ¿Qué forma de cobrar es?
+  en: A holiday rental app keeps 12% of each booking between an owner and a traveller. What way of charging
+    is it?
+opciones:
+- texto:
+    es: Suscripción
+    en: Subscription
+  porque:
+    es: No es una cuota periódica.
+    en: It is not a periodic fee.
+- texto:
+    es: Pago por uso
+    en: Pay-per-use
+  porque:
+    es: No cobra según cuánto usa el propio cliente.
+    en: It does not charge by how much the customer uses.
+- texto:
+    es: Comisión
+    en: Commission
+  correcta: true
+  porque:
+    es: Un porcentaje de cada operación entre otros.
+    en: A percentage of each transaction between others.
+- texto:
+    es: Publicidad
+    en: Advertising
+  porque:
+    es: No pagan anunciantes.
+    en: Advertisers do not pay.
+pistas:
+- es: ¿Entre quiénes es la operación?
+  en: Between whom is the transaction?
+explicacion:
+  es: La comisión, una de las [[modelos-de-ingresos|formas de cobrar]], es un porcentaje de cada operación
+    entre otros.
+  en: Commission, one of the [[modelos-de-ingresos|revenue models]], is a percentage of each transaction
+    between others.

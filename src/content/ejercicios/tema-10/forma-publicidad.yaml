@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelos-de-ingresos
+enunciado:
+  es: Una aplicación del tiempo es gratis y enseña anuncios de tiendas de la zona. ¿Quién paga?
+  en: A weather app is free and shows adverts from local shops. Who pays?
+opciones:
+- texto:
+    es: Los usuarios, con una cuota escondida
+    en: The users, through a hidden fee
+  porque:
+    es: La aplicación es gratis.
+    en: The app is free.
+- texto:
+    es: 'Nadie: la aplicación no tiene ingresos'
+    en: 'Nobody: the app has no revenue'
+  porque:
+    es: Tiene ingresos por publicidad.
+    en: It has advertising revenue.
+- texto:
+    es: El servicio meteorológico que da los datos
+    en: The weather service providing the data
+  porque:
+    es: No paga por los anuncios.
+    en: It does not pay for the adverts.
+- texto:
+    es: Los anunciantes, por llegar a los usuarios
+    en: The advertisers, to reach the users
+  correcta: true
+  porque:
+    es: El usuario no paga.
+    en: The user does not pay.
+pistas:
+- es: Gratis para el usuario no es gratis para todos.
+  en: Free for the user is not free for everyone.
+explicacion:
+  es: 'Con la publicidad, una de las [[modelos-de-ingresos|formas de cobrar]], el usuario no paga: pagan
+    los anunciantes por llegar a él.'
+  en: 'With advertising, one of the [[modelos-de-ingresos|revenue models]], the user does not pay: advertisers
+    pay to reach them.'

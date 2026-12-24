@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- freemium
+enunciado:
+  es: Una aplicación de fotos freemium da gratis todas sus funciones y almacenamiento sin límite. Casi
+    nadie paga la versión de pago. ¿Qué falla?
+  en: A freemium photo app gives all its features and unlimited storage for free. Almost nobody pays for
+    the paid version. What is wrong?
+opciones:
+- texto:
+    es: El precio de la versión de pago es muy bajo
+    en: The paid version's price is very low
+  porque:
+    es: Ni a un precio bajo pagarían por lo que ya tienen.
+    en: Not even at a low price would they pay for what they have.
+- texto:
+    es: Tiene pocos usuarios gratis
+    en: It has few free users
+  porque:
+    es: El problema no es cuántos hay.
+    en: The problem is not how many there are.
+- texto:
+    es: La versión gratis no deja motivos para pagar
+    en: The free version leaves no reason to pay
+  correcta: true
+  porque:
+    es: Si lo gratis lo da todo, nadie sube.
+    en: If the free one gives everything, nobody upgrades.
+- texto:
+    es: La versión gratis no sirve para nada
+    en: The free version is useless
+  porque:
+    es: 'Sirve de sobra: ese es el problema.'
+    en: 'It is more than useful: that is the problem.'
+pistas:
+- es: ¿Qué gana quien paga?
+  en: What does a paying user gain?
+explicacion:
+  es: En el [[freemium|freemium]], la versión gratis tiene que servir y, a la vez, dejar motivos claros
+    para pagar.
+  en: In [[freemium|freemium]], the free version must be useful and, at the same time, leave clear reasons
+    to pay.

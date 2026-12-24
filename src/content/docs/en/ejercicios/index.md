@@ -26,3 +26,4 @@ and explaining why each option is right or wrong. Many are about a short case or
 ## The business model
 
 9. [The business model](tema-9/) · [exam](tema-9/examen/)
+10. [Revenue and pricing](tema-10/) · [exam](tema-10/examen/)

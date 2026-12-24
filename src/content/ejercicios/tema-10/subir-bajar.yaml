@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precio-por-valor
+enunciado:
+  es: Una startup duda entre empezar con un precio bajo e ir subiéndolo, o empezar algo más alto y dar
+    descuentos a los primeros clientes. ¿Qué se recomienda?
+  en: A startup is torn between starting with a low price and raising it, or starting somewhat higher
+    and giving discounts to the first customers. What is recommended?
+opciones:
+- texto:
+    es: Empezar bajo, porque luego se sube sin problema
+    en: Start low, because it can be raised later without trouble
+  porque:
+    es: Subir un precio suele costar clientes.
+    en: Raising a price usually costs customers.
+- texto:
+    es: Empezar algo más alto y dar descuentos a los primeros
+    en: Start somewhat higher and give discounts to the first ones
+  correcta: true
+  porque:
+    es: Bajar un precio es fácil; subirlo, difícil.
+    en: Lowering a price is easy; raising it, hard.
+- texto:
+    es: Empezar gratis para todos y cobrar después
+    en: Start free for everyone and charge later
+  porque:
+    es: Es aún más difícil pasar de gratis a pagar.
+    en: Going from free to paid is even harder.
+- texto:
+    es: Da igual, porque el precio no se puede probar
+    en: It does not matter, because price cannot be tested
+  porque:
+    es: El precio se puede probar.
+    en: Price can be tested.
+pistas:
+- es: ¿Qué es más fácil, subir o bajar un precio?
+  en: What is easier, raising or lowering a price?
+explicacion:
+  es: El precio es una hipótesis que se prueba, con el [[precio-por-valor|valor]] como techo. Como bajarlo
+    es más fácil que subirlo, conviene empezar algo alto.
+  en: Price is a hypothesis to be tested, with [[precio-por-valor|value]] as the ceiling. As lowering
+    it is easier than raising it, it pays to start somewhat high.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- freemium
+- modelos-de-ingresos
+enunciado:
+  es: Un programa de diseño deja usar todas sus funciones gratis durante 30 días; después, hay que pagar
+    12 € al mes o se deja de usar. ¿Es un freemium?
+  en: A design program lets you use all its features free for 30 days; afterwards, you must pay €12 a
+    month or stop using it. Is it freemium?
+opciones:
+- texto:
+    es: Sí, porque al principio es gratis
+    en: Yes, because at first it is free
+  porque:
+    es: Lo gratis acaba a los 30 días.
+    en: The free part ends after 30 days.
+- texto:
+    es: 'No: es una suscripción con prueba gratis'
+    en: 'No: it is a subscription with a free trial'
+  correcta: true
+  porque:
+    es: En el freemium, la versión gratis dura para siempre.
+    en: In freemium, the free version lasts for ever.
+- texto:
+    es: Sí, porque tiene una versión de pago
+    en: Yes, because it has a paid version
+  porque:
+    es: Falta una versión gratis permanente.
+    en: A permanent free version is missing.
+- texto:
+    es: 'No: es un pago por uso'
+    en: 'No: it is pay-per-use'
+  porque:
+    es: Se paga una cuota, no según el uso.
+    en: A fee is paid, not according to use.
+pistas:
+- es: ¿Se puede seguir usando gratis después de 30 días?
+  en: Can you keep using it free after 30 days?
+explicacion:
+  es: El [[freemium|freemium]] da una versión básica gratis para siempre; una prueba gratis que acaba
+    es una suscripción, una de las [[modelos-de-ingresos|formas de cobrar]].
+  en: '[[freemium|Freemium]] gives a basic version free for ever; a free trial that ends is a subscription,
+    one of the [[modelos-de-ingresos|revenue models]].'

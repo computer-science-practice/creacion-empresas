@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelos-de-ingresos
+enunciado:
+  es: Un gimnasio cobra 30 € cada mes mientras el socio siga apuntado. ¿Qué forma de cobrar es?
+  en: A gym charges €30 every month while the member stays signed up. What way of charging is it?
+opciones:
+- texto:
+    es: Suscripción
+    en: Subscription
+  correcta: true
+  porque:
+    es: Una cuota periódica mientras se usa.
+    en: A periodic fee while it is used.
+- texto:
+    es: Licencia
+    en: Licensing
+  porque:
+    es: No paga por usar algo de otro.
+    en: It does not pay to use something of someone else's.
+- texto:
+    es: Comisión
+    en: Commission
+  porque:
+    es: No cobra un porcentaje de una operación entre otros.
+    en: It does not charge a percentage of a transaction between others.
+- texto:
+    es: Venta
+    en: Sale
+  porque:
+    es: Una venta es un pago único.
+    en: A sale is a one-off payment.
+pistas:
+- es: ¿Se paga una vez o cada mes?
+  en: Is it paid once or every month?
+explicacion:
+  es: Entre las [[modelos-de-ingresos|formas de cobrar]], la suscripción es una cuota periódica mientras
+    se usa el producto.
+  en: Among [[modelos-de-ingresos|revenue models]], a subscription is a periodic fee while the product
+    is used.
