@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrevista-de-problema
+enunciado:
+  es: En una entrevista de problema, ¿cuándo se enseña la solución?
+  en: In a problem interview, when is the solution shown?
+opciones:
+- texto:
+    es: 'No se enseña: se hace en otra entrevista, más adelante'
+    en: 'It is not shown: that is done in another interview, later on'
+  correcta: true
+  porque:
+    es: Si se enseña, el cliente opina de ella y deja de contar su problema.
+    en: If it is shown, the customer gives opinions on it and stops talking about their problem.
+- texto:
+    es: A la mitad, cuando el cliente ya ha contado su problema
+    en: Halfway, when the customer has already told their problem
+  porque:
+    es: Aun así, la conversación pasaría a la idea.
+    en: Even so, the conversation would move to the idea.
+- texto:
+    es: Al principio, para que el cliente sepa de qué se habla
+    en: At the start, so the customer knows what it is about
+  porque:
+    es: Desde ese momento, la entrevista gira sobre la idea.
+    en: From then on, the interview revolves around the idea.
+- texto:
+    es: Al final, para pedirle que la compre
+    en: At the end, to ask them to buy it
+  porque:
+    es: No se vende nada en una entrevista de problema.
+    en: Nothing is sold in a problem interview.
+pistas:
+- es: ¿De qué trata esta entrevista?
+  en: What is this interview about?
+explicacion:
+  es: 'En una [[entrevista-de-problema|entrevista de problema]] no se enseña la solución: se entiende
+    el problema.'
+  en: 'In a [[entrevista-de-problema|problem interview]] the solution is not shown: the problem is understood.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- senales-de-compromiso
+enunciado:
+  es: ¿Qué tres cosas puede dar un cliente como señal de compromiso?
+  en: What three things can a customer give as a commitment signal?
+opciones:
+- texto:
+    es: Halagos, promesas y opiniones
+    en: Compliments, promises and opinions
+  porque:
+    es: Ninguna de las tres le cuesta nada.
+    en: None of the three costs them anything.
+- texto:
+    es: Su nombre, su correo y su teléfono
+    en: Their name, email and phone number
+  porque:
+    es: Dar el correo cuesta poco; no son las tres del tema.
+    en: Giving an email costs little; they are not the topic's three.
+- texto:
+    es: Tiempo, reputación y dinero
+    en: Time, reputation and money
+  correcta: true
+  porque:
+    es: Todas le cuestan algo.
+    en: All of them cost them something.
+- texto:
+    es: Ideas, quejas y sugerencias
+    en: Ideas, complaints and suggestions
+  porque:
+    es: Son útiles, pero no comprometen.
+    en: They are useful, but do not commit.
+pistas:
+- es: Piensa en lo que le cuesta algo al cliente.
+  en: Think of what costs the customer something.
+explicacion:
+  es: Las [[senales-de-compromiso|señales de compromiso]] son tiempo (otra reunión), reputación (presentar
+    a otros) y dinero (una señal).
+  en: '[[senales-de-compromiso|Commitment signals]] are time (another meeting), reputation (introducing
+    others) and money (a deposit).'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- senales-de-compromiso
+enunciado:
+  es: 'Ordena de menos a más fiable estas respuestas al final de una entrevista: A, "me encanta"; B, "te
+    presento a mi jefa"; C, "te pago ya 100 € de señal".'
+  en: 'Order these end-of-interview answers from least to most reliable: A, "I love it"; B, "let me introduce
+    you to my boss"; C, "I''ll pay you a €100 deposit now".'
+opciones:
+- texto:
+    es: B, A, C
+    en: B, A, C
+  porque:
+    es: 'El halago no cuesta nada: va el primero.'
+    en: 'The compliment costs nothing: it goes first.'
+- texto:
+    es: A, C, B
+    en: A, C, B
+  porque:
+    es: Pagar cuesta más que presentar a alguien.
+    en: Paying costs more than introducing someone.
+- texto:
+    es: A, B, C
+    en: A, B, C
+  correcta: true
+  porque:
+    es: 'Halago, reputación y dinero: cada una cuesta más.'
+    en: 'Compliment, reputation and money: each costs more.'
+- texto:
+    es: C, B, A
+    en: C, B, A
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+pistas:
+- es: ¿Cuánto le cuesta cada una al cliente?
+  en: How much does each cost the customer?
+explicacion:
+  es: 'Las [[senales-de-compromiso|señales de compromiso]] son más fiables cuanto más cuestan: un halago
+    no cuesta nada; la reputación, algo; el dinero, más.'
+  en: '[[senales-de-compromiso|Commitment signals]] are more reliable the more they cost: a compliment
+    costs nothing; reputation, something; money, more.'

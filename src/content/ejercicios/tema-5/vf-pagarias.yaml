@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- preguntas-sobre-hechos
+enunciado:
+  es: ¿Verdadero o falso? Preguntar "¿pagarías 30 € al mes por esto?" es una buena forma de saber si el
+    cliente pagará.
+  en: True or false? Asking "would you pay €30 a month for this?" is a good way to find out whether the
+    customer will pay.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Le cuesta algo decir que sí?
+  en: Does saying yes cost them anything?
+explicacion:
+  es: Falso. Todo el mundo es generoso con el dinero que no tiene que sacar. Con [[preguntas-sobre-hechos|preguntas
+    sobre hechos]] se pregunta cuánto gasta hoy en resolverlo.
+  en: False. Everyone is generous with money they do not have to spend. With [[preguntas-sobre-hechos|questions
+    about facts]] you ask how much they spend on solving it today.

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-de-validacion
+enunciado:
+  es: 'Criterio fijado antes: el problema está validado si al menos el 60 % de los entrevistados lo menciona
+    sin que se le sugiera. De 25 entrevistados, 13 lo mencionan solos y otros 7 dicen que sí cuando se
+    les pregunta directamente. ¿Qué resultado da?'
+  en: 'Criterion set beforehand: the problem is validated if at least 60% of interviewees mention it without
+    being prompted. Of 25 interviewees, 13 mention it on their own and another 7 say yes when asked directly.
+    What is the result?'
+opciones:
+- texto:
+    es: '52 %: validado'
+    en: '52%: validated'
+  porque:
+    es: El porcentaje está bien, pero 52 % es menos que 60 %.
+    en: The percentage is right, but 52% is less than 60%.
+- texto:
+    es: '52 %: no validado'
+    en: '52%: not validated'
+  correcta: true
+  porque:
+    es: 'Solo cuentan los 13 que lo mencionan solos: 13/25 = 52 %.'
+    en: 'Only the 13 who mention it on their own count: 13/25 = 52%.'
+- texto:
+    es: '80 %: validado'
+    en: '80%: validated'
+  porque:
+    es: Suma a quienes dijeron que sí cuando se les sugirió, pero esos no cuentan.
+    en: It adds those who said yes when prompted, but they do not count.
+- texto:
+    es: '65 %: validado'
+    en: '65%: validated'
+  porque:
+    es: Divide entre 20, pero entrevistaron a 25.
+    en: It divides by 20, but 25 were interviewed.
+pistas:
+- es: '¿Quién cuenta: quien lo menciona solo o también a quien se le sugiere?'
+  en: 'Who counts: those who mention it alone or also those prompted?'
+explicacion:
+  es: 'En el [[criterio-de-validacion|criterio de validación]] solo cuenta quien menciona el problema
+    sin que se le sugiera: 13/25 = 52 %, por debajo del 60 %.'
+  en: 'In the [[criterio-de-validacion|validation criterion]] only those who mention the problem unprompted
+    count: 13/25 = 52%, below 60%.'

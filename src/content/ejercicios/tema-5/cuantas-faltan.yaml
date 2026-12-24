@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- criterio-de-validacion
+enunciado:
+  es: El criterio es que al menos el 70 % de 20 entrevistados mencione el problema sin sugerírselo. Llevas
+    16 entrevistas y lo han mencionado 10. ¿Cuántas de las 4 que quedan tienen que mencionarlo, como mínimo,
+    para validarlo?
+  en: The criterion is that at least 70% of 20 interviewees mention the problem unprompted. You have done
+    16 interviews and 10 have mentioned it. How many of the remaining 4 must mention it, at least, to
+    validate it?
+opciones:
+- texto:
+    es: 0 de las 4
+    en: 0 of the 4
+  porque:
+    es: Hoy lo menciona el 62,5 % de 16, menos del 70 %.
+    en: Today 62,5% of 16 mention it, less than 70%.
+- texto:
+    es: 2,8 de las 4
+    en: 2,8 of the 4
+  porque:
+    es: Aplica el 70 % solo a las que quedan, pero el criterio es sobre las 20.
+    en: It applies 70% only to the remaining ones, but the criterion is over the 20.
+- texto:
+    es: 1,2 de las 4
+    en: 1,2 of the 4
+  porque:
+    es: Calcula el 70 % de 16, pero el criterio es sobre 20.
+    en: It calculates 70% of 16, but the criterion is over 20.
+- texto:
+    es: 4 de las 4
+    en: 4 of the 4
+  correcta: true
+  porque:
+    es: 'Hacen falta 0,7 · 20 = 14 y hay 10: faltan 4, las cuatro.'
+    en: '0,7 · 20 = 14 are needed and there are 10: 4 are missing, all four.'
+pistas:
+- es: ¿Cuántas menciones hacen falta en total?
+  en: How many mentions are needed in total?
+explicacion:
+  es: 'El [[criterio-de-validacion|criterio]] es sobre las 20: hacen falta 14 menciones, y con 10 faltan
+    4. Tendrían que mencionarlo todas las que quedan.'
+  en: 'The [[criterio-de-validacion|criterion]] is over the 20: 14 mentions are needed, and with 10, 4
+    are missing. All the remaining ones would have to mention it.'

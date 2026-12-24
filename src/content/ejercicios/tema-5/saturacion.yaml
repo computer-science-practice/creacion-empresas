@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterio-de-validacion
+enunciado:
+  es: Tras 15 entrevistas al mismo tipo de cliente, las cinco últimas han repetido las mismas historias
+    y no han traído nada nuevo. ¿Qué indica esto?
+  en: After 15 interviews with the same type of customer, the last five have repeated the same stories
+    and brought nothing new. What does this indicate?
+opciones:
+- texto:
+    es: Que hay que hacer otras 50 entrevistas iguales
+    en: That another 50 identical interviews are needed
+  porque:
+    es: Aportarían muy poco.
+    en: They would add very little.
+- texto:
+    es: Que las entrevistas se están haciendo mal
+    en: That the interviews are being done badly
+  porque:
+    es: Repetirse es normal cuando ya se conoce el segmento.
+    en: Repetition is normal when the segment is already known.
+- texto:
+    es: 'Saturación: más entrevistas a ese segmento aportarán poco'
+    en: 'Saturation: more interviews with that segment will add little'
+  correcta: true
+  porque:
+    es: Es una señal de que se puede parar, si se cumple el criterio.
+    en: It is a sign that you can stop, if the criterion is met.
+- texto:
+    es: Que hay que cambiar de problema enseguida
+    en: That the problem must be changed at once
+  porque:
+    es: Repetirse no dice que el problema sea malo.
+    en: Repetition does not say the problem is bad.
+pistas:
+- es: ¿Qué aporta una entrevista más que no trae nada nuevo?
+  en: What does one more interview that brings nothing new add?
+explicacion:
+  es: La saturación, cuando ya no aparece nada nuevo, es una señal del [[criterio-de-validacion|criterio
+    de validación]] para dejar de entrevistar a un segmento.
+  en: Saturation, when nothing new appears, is a [[criterio-de-validacion|validation criterion]] signal
+    to stop interviewing a segment.

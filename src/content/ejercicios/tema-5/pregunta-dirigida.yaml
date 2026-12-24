@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sesgos-en-la-entrevista
+enunciado:
+  es: '"Seguro que te pasas horas haciendo facturas, ¿verdad?" ¿Qué tiene de malo esta pregunta?'
+  en: '"I bet you spend hours making invoices, right?" What is wrong with this question?'
+opciones:
+- texto:
+    es: Es demasiado concreta para responderla
+    en: It is too concrete to answer
+  porque:
+    es: El problema no es que sea concreta, sino que empuja al sí.
+    en: The problem is not that it is concrete, but that it pushes towards yes.
+- texto:
+    es: No tiene nada de malo
+    en: There is nothing wrong with it
+  porque:
+    es: Sugiere la respuesta que se quiere oír.
+    en: It suggests the answer one wants to hear.
+- texto:
+    es: Pregunta por el futuro
+    en: It asks about the future
+  porque:
+    es: Habla del presente; el fallo es otro.
+    en: It talks about the present; the flaw is another.
+- texto:
+    es: 'Es dirigida: lleva a la respuesta'
+    en: 'It is leading: it leads to the answer'
+  correcta: true
+  porque:
+    es: Solo admite un sí.
+    en: It only allows a yes.
+pistas:
+- es: ¿Puede el entrevistado contestar que no con facilidad?
+  en: Can the interviewee easily answer no?
+explicacion:
+  es: 'Una pregunta dirigida es uno de los [[sesgos-en-la-entrevista|sesgos en la entrevista]]: sugiere
+    la respuesta que se quiere oír.'
+  en: 'A leading question is one of the [[sesgos-en-la-entrevista|interview biases]]: it suggests the
+    answer one wants to hear.'

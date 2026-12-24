@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- preguntas-sobre-hechos
+enunciado:
+  es: Un entrevistador quiere saber si los estudiantes tienen problemas para encontrar piso. ¿Qué pregunta
+    le dará el dato más fiable?
+  en: An interviewer wants to know whether students have trouble finding a flat. Which question will give
+    them the most reliable data?
+opciones:
+- texto:
+    es: ¿Cuánto tardaste en encontrar tu piso actual y qué hiciste para buscarlo?
+    en: How long did it take you to find your current flat and what did you do to look for it?
+  correcta: true
+  porque:
+    es: Pide un caso concreto del pasado.
+    en: It asks for a specific past case.
+- texto:
+    es: ¿Te resultaría útil una aplicación para buscar piso con compañeros?
+    en: Would an app for finding a flat with flatmates be useful to you?
+  porque:
+    es: Pregunta por una idea y por el futuro.
+    en: It asks about an idea and the future.
+- texto:
+    es: ¿Crees que es difícil encontrar piso siendo estudiante en esta ciudad?
+    en: Do you think it is hard to find a flat as a student in this city?
+  porque:
+    es: Pide una opinión.
+    en: It asks for an opinion.
+- texto:
+    es: ¿Te molesta mucho tener que buscar piso cada año, verdad?
+    en: It really bothers you to look for a flat every year, right?
+  porque:
+    es: Es dirigida.
+    en: It is leading.
+pistas:
+- es: ¿Cuál pregunta por lo que hizo?
+  en: Which asks about what they did?
+explicacion:
+  es: Las [[preguntas-sobre-hechos|preguntas sobre hechos]] piden lo que el cliente hizo, en un caso concreto,
+    no lo que opina ni lo que haría.
+  en: '[[preguntas-sobre-hechos|Questions about facts]] ask what the customer did, in a specific case,
+    not what they think or would do.'

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: alta
+conceptos:
+- criterio-de-validacion
+enunciado:
+  es: ¿Verdadero o falso? Si en 20 entrevistas el problema no llega al criterio, lo mejor es seguir entrevistando
+    hasta que llegue.
+  en: True or false? If the problem does not reach the criterion in 20 interviews, the best thing is to
+    keep interviewing until it does.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Para qué se fijó el criterio antes de empezar?
+  en: Why was the criterion set before starting?
+explicacion:
+  es: 'Falso. Seguir hasta que salga lo que se quiere es cambiar el [[criterio-de-validacion|criterio]]
+    a conveniencia. Toca preguntarse por qué no se cumple: quizá el problema o el segmento no son los
+    buenos.'
+  en: 'False. Carrying on until you get what you want is changing the [[criterio-de-validacion|criterion]]
+    to suit yourself. It is time to ask why it is not met: perhaps the problem or the segment is not the
+    right one.'

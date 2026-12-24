@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-de-validacion
+enunciado:
+  es: De 20 entrevistas, 10 son a autónomos y 10 a empresas de más de 100 personas. El 50 % del total
+    menciona el problema. Después se ve que lo mencionan 9 de los 10 autónomos y 1 de las 10 empresas.
+    ¿Qué conclusión es correcta?
+  en: Of 20 interviews, 10 are with self-employed people and 10 with companies of over 100 staff. 50%
+    of the total mention the problem. Then it emerges that 9 of the 10 self-employed and 1 of the 10 companies
+    mention it. Which conclusion is correct?
+opciones:
+- texto:
+    es: El problema es de los autónomos; el 50 % mezclado no decía nada
+    en: The problem belongs to the self-employed; the mixed 50% said nothing
+  correcta: true
+  porque:
+    es: Cada segmento se cuenta por separado.
+    en: Each segment is counted separately.
+- texto:
+    es: El problema es de la mitad de los clientes de los dos segmentos
+    en: The problem belongs to half the customers in both segments
+  porque:
+    es: En un segmento es el 90 % y en el otro, el 10 %.
+    en: In one segment it is 90% and in the other, 10%.
+- texto:
+    es: El problema no está validado en ningún segmento
+    en: The problem is not validated in any segment
+  porque:
+    es: En los autónomos, el 90 % lo menciona.
+    en: Among the self-employed, 90% mention it.
+- texto:
+    es: Hay que repetir las 20 entrevistas con otras preguntas
+    en: The 20 interviews must be repeated with other questions
+  porque:
+    es: Los datos son claros si se separan.
+    en: The data are clear if separated.
+pistas:
+- es: Calcula el porcentaje de cada grupo por separado.
+  en: Work out each group's percentage separately.
+explicacion:
+  es: 'El [[criterio-de-validacion|criterio de validación]] se aplica a un segmento: mezclados, un 90
+    % y un 10 % parecen un 50 % que no describe a nadie.'
+  en: 'The [[criterio-de-validacion|validation criterion]] applies to one segment: mixed, 90% and 10%
+    look like a 50% that describes nobody.'

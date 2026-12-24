@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sesgos-en-la-entrevista
+enunciado:
+  es: ¿Por qué casi todas las entrevistas a amigos acaban con un "¡qué buena idea!"?
+  en: Why do almost all interviews with friends end with "what a great idea!"?
+opciones:
+- texto:
+    es: 'Por cortesía: quieren ser amables y no decepcionarte'
+    en: 'Out of politeness: they want to be kind and not disappoint you'
+  correcta: true
+  porque:
+    es: Es un sesgo del entrevistado.
+    en: It is an interviewee bias.
+- texto:
+    es: Porque los amigos conocen bien el mercado
+    en: Because friends know the market well
+  porque:
+    es: No tienen por qué conocerlo.
+    en: They need not know it.
+- texto:
+    es: Porque la idea es buena de verdad
+    en: Because the idea really is good
+  porque:
+    es: Puede serlo, pero esa frase no lo demuestra.
+    en: It may be, but that phrase does not prove it.
+- texto:
+    es: Porque se han hecho preguntas sobre hechos
+    en: Because questions about facts were asked
+  porque:
+    es: Las preguntas sobre hechos no dan halagos, sino datos.
+    en: Questions about facts give data, not compliments.
+pistas:
+- es: ¿Qué quiere evitar un amigo?
+  en: What does a friend want to avoid?
+explicacion:
+  es: 'La cortesía es uno de los [[sesgos-en-la-entrevista|sesgos en la entrevista]]: el entrevistado
+    dice lo que cree que el otro quiere oír.'
+  en: 'Politeness is one of the [[sesgos-en-la-entrevista|interview biases]]: the interviewee says what
+    they think the other wants to hear.'

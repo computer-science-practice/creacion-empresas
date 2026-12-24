@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- criterio-de-validacion
+- senales-de-compromiso
+enunciado:
+  es: 'Un equipo fija dos condiciones antes de empezar: al menos 12 de 20 entrevistados mencionan el problema
+    sin sugerírselo, y al menos 5 dan una señal de compromiso. Resultado: 14 lo mencionan; al final, 8
+    dicen "me encanta", 3 piden probarlo y 1 paga una señal. ¿Qué es correcto?'
+  en: 'A team sets two conditions before starting: at least 12 of 20 interviewees mention the problem
+    unprompted, and at least 5 give a commitment signal. Result: 14 mention it; at the end, 8 say "I love
+    it", 3 ask to try it and 1 pays a deposit. Which is correct?'
+opciones:
+- texto:
+    es: No se cumple ninguna, porque 14 no es el 70 %
+    en: Neither is met, because 14 is not 70%
+  porque:
+    es: La primera pedía 12, y hay 14.
+    en: The first asked for 12, and there are 14.
+- texto:
+    es: Se cumplen las dos, porque 14 es más que 12
+    en: Both are met, because 14 is more than 12
+  porque:
+    es: Eso es solo la primera condición.
+    en: That is only the first condition.
+- texto:
+    es: Se cumple la primera, pero no la segunda
+    en: The first is met, but not the second
+  correcta: true
+  porque:
+    es: 'Solo hay 4 compromisos: "me encanta" es un halago.'
+    en: 'There are only 4 commitments: "I love it" is a compliment.'
+- texto:
+    es: 'Se cumplen las dos: hay 12 compromisos'
+    en: 'Both are met: there are 12 commitments'
+  porque:
+    es: Cuenta los halagos como compromisos.
+    en: It counts compliments as commitments.
+pistas:
+- es: Cuenta solo lo que le cuesta algo al cliente.
+  en: Count only what costs the customer something.
+explicacion:
+  es: 'El [[criterio-de-validacion|criterio]] tiene dos partes. La segunda pide [[senales-de-compromiso|señales
+    de compromiso]]: probarlo (3) y pagar (1) suman 4, menos de 5.'
+  en: 'The [[criterio-de-validacion|criterion]] has two parts. The second asks for [[senales-de-compromiso|commitment
+    signals]]: trying it (3) and paying (1) add up to 4, fewer than 5.'

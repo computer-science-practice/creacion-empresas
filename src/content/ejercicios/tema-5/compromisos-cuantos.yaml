@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- senales-de-compromiso
+- criterio-de-validacion
+enunciado:
+  es: 'El criterio era que al menos un tercio de las clínicas entrevistadas diera una señal de compromiso.
+    De 18 entrevistas: 9 acabaron con "me encanta", 4 con "avísame cuando esté", 3 pidieron probarlo un
+    mes y 2 presentaron a otra clínica. ¿Qué porcentaje dio una señal de compromiso?'
+  en: 'The criterion was that at least a third of interviewed clinics give a commitment signal. Of 18
+    interviews: 9 ended with "I love it", 4 with "let me know when it is ready", 3 asked to try it for
+    a month and 2 introduced another clinic. What percentage gave a commitment signal?'
+opciones:
+- texto:
+    es: '16,7 %: no se cumple'
+    en: '16,7%: it is not met'
+  porque:
+    es: Olvida que presentar a otra clínica pone en juego su reputación.
+    en: It forgets that introducing another clinic stakes their reputation.
+- texto:
+    es: '50,0 %: se cumple'
+    en: '50,0%: it is met'
+  porque:
+    es: Cuenta las promesas, pero "avísame cuando esté" no cuesta nada.
+    en: It counts promises, but "let me know when it is ready" costs nothing.
+- texto:
+    es: '100,0 %: se cumple'
+    en: '100,0%: it is met'
+  porque:
+    es: Cuenta a todos, también los halagos.
+    en: It counts everyone, compliments included.
+- texto:
+    es: '27,8 %: no se cumple'
+    en: '27,8%: it is not met'
+  correcta: true
+  porque:
+    es: 'Solo son compromisos probarlo (tiempo) y presentar a otra clínica (reputación): 5/18 = 27,8 %.'
+    en: 'Only trying it (time) and introducing another clinic (reputation) are commitments: 5/18 = 27,8%.'
+pistas:
+- es: ¿Cuáles de las cuatro respuestas le cuestan algo a la clínica?
+  en: Which of the four answers cost the clinic something?
+explicacion:
+  es: 'Las [[senales-de-compromiso|señales de compromiso]] cuestan tiempo, reputación o dinero: 3 + 2
+    = 5 de 18, un 27,8 %, por debajo de un tercio. El [[criterio-de-validacion|criterio]] no se cumple.'
+  en: '[[senales-de-compromiso|Commitment signals]] cost time, reputation or money: 3 + 2 = 5 out of 18,
+    27,8%, below a third. The [[criterio-de-validacion|criterion]] is not met.'

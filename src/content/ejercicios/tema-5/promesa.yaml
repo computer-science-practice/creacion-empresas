@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- senales-de-compromiso
+enunciado:
+  es: 'Un director de colegio dice al final de la entrevista: "Si lo tenéis en septiembre, lo compramos
+    seguro para todo el colegio". No da nada más. ¿Cómo se clasifica?'
+  en: 'A school head says at the end of the interview: "If you have it in September, we will definitely
+    buy it for the whole school". He gives nothing else. How is it classified?'
+opciones:
+- texto:
+    es: Una señal de compromiso de dinero
+    en: A money commitment signal
+  porque:
+    es: No ha pagado ni firmado nada.
+    en: He has not paid or signed anything.
+- texto:
+    es: 'Una promesa: no le cuesta nada y no compromete'
+    en: 'A promise: it costs him nothing and does not commit'
+  correcta: true
+  porque:
+    es: Es un halago sobre el futuro.
+    en: It is a compliment about the future.
+- texto:
+    es: Una señal de compromiso de reputación
+    en: A reputation commitment signal
+  porque:
+    es: No ha presentado a nadie ni ha puesto su nombre en juego.
+    en: He has introduced nobody or staked his name.
+- texto:
+    es: Una venta cerrada
+    en: A closed sale
+  porque:
+    es: Sin dinero ni firma, no hay venta.
+    en: Without money or signature, there is no sale.
+pistas:
+- es: ¿Qué ha dado a cambio?
+  en: What has he given in return?
+explicacion:
+  es: 'Las promesas no son [[senales-de-compromiso|señales de compromiso]]: solo lo son el tiempo, la
+    reputación o el dinero que el cliente da de verdad.'
+  en: 'Promises are not [[senales-de-compromiso|commitment signals]]: only the time, reputation or money
+    the customer really gives are.'

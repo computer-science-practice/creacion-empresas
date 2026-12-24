@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterio-de-validacion
+enunciado:
+  es: ¿Cuándo se fija el criterio para dar un problema por validado en las entrevistas?
+  en: When is the criterion for considering a problem validated in interviews set?
+opciones:
+- texto:
+    es: Cuando se tienen diez entrevistas, a mitad de camino
+    en: When there are ten interviews, halfway through
+  porque:
+    es: Ya se habría visto parte del resultado.
+    en: Part of the result would already have been seen.
+- texto:
+    es: 'Nunca: se valida cuando uno lo tiene claro'
+    en: 'Never: it is validated when you feel sure'
+  porque:
+    es: Sentirse seguro no es un criterio.
+    en: Feeling sure is not a criterion.
+- texto:
+    es: Al terminar, según lo que hayan dicho
+    en: At the end, depending on what they said
+  porque:
+    es: Así cualquier resultado parece una validación.
+    en: That way any result looks like validation.
+- texto:
+    es: Antes de empezar las entrevistas
+    en: Before starting the interviews
+  correcta: true
+  porque:
+    es: Como en cualquier experimento.
+    en: As in any experiment.
+pistas:
+- es: Es como el criterio de éxito de un experimento.
+  en: It is like an experiment's success criterion.
+explicacion:
+  es: 'El [[criterio-de-validacion|criterio de validación]] se fija antes: a quién, cuántas entrevistas
+    y qué tiene que pasar.'
+  en: 'The [[criterio-de-validacion|validation criterion]] is set beforehand: whom, how many interviews
+    and what has to happen.'

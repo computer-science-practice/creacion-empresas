@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgos-en-la-entrevista
+enunciado:
+  es: 'Tras diez entrevistas, Ana relee sus notas: subrayó cada queja sobre los horarios, que es lo que
+    su aplicación resuelve, y apenas apuntó que ocho clientes se quejaron más de los precios. ¿Qué sesgo
+    muestra?'
+  en: 'After ten interviews, Ana rereads her notes: she underlined every complaint about schedules, which
+    is what her app solves, and barely noted that eight customers complained more about prices. What bias
+    does she show?'
+opciones:
+- texto:
+    es: 'Preguntas dirigidas: preguntó por los horarios'
+    en: 'Leading questions: she asked about schedules'
+  porque:
+    es: El caso habla de cómo apunta, no de cómo pregunta.
+    en: The case is about how she takes notes, not how she asks.
+- texto:
+    es: 'Confirmación: se fija en lo que apoya su idea'
+    en: 'Confirmation: she notices what supports her idea'
+  correcta: true
+  porque:
+    es: Ignora lo que la contradice.
+    en: She ignores what contradicts it.
+- texto:
+    es: 'Cortesía: los clientes querían ser amables'
+    en: 'Politeness: customers wanted to be kind'
+  porque:
+    es: El sesgo está en cómo ella apunta, no en ellos.
+    en: The bias is in how she takes notes, not in them.
+- texto:
+    es: 'Ninguno: los precios no tienen que ver con su idea'
+    en: 'None: prices have nothing to do with her idea'
+  porque:
+    es: Justo por eso tiene que fijarse en ellos.
+    en: That is exactly why she should pay attention to them.
+pistas:
+- es: ¿Qué apuntó y qué dejó de apuntar?
+  en: What did she note and what did she leave out?
+explicacion:
+  es: 'El sesgo de confirmación es uno de los [[sesgos-en-la-entrevista|sesgos en la entrevista]]: oír
+    solo lo que confirma la idea. Por eso se releen las notas buscando lo que la contradice.'
+  en: 'Confirmation bias is one of the [[sesgos-en-la-entrevista|interview biases]]: hearing only what
+    confirms the idea. That is why notes are reread looking for what contradicts it.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sesgos-en-la-entrevista
+enunciado:
+  es: 'Pedro entrevista a sus compañeros de clase sobre una aplicación de apuntes que él mismo está programando.
+    Les pregunta: "Sería útil tener todos los apuntes ordenados, ¿no?". ¿Qué sesgos aparecen?'
+  en: 'Pedro interviews his classmates about a notes app he is programming himself. He asks them: "It
+    would be useful to have all the notes organised, wouldn''t it?". What biases appear?'
+opciones:
+- texto:
+    es: Pregunta dirigida, y cortesía de quienes le conocen
+    en: A leading question, and politeness from people who know him
+  correcta: true
+  porque:
+    es: La pregunta empuja al sí y sus compañeros no quieren decepcionarle.
+    en: The question pushes towards yes and his classmates do not want to disappoint him.
+- texto:
+    es: Solo confirmación
+    en: Only confirmation
+  porque:
+    es: Puede haberla, pero hay otros dos más claros.
+    en: There may be some, but two others are clearer.
+- texto:
+    es: Solo cortesía, porque la pregunta es buena
+    en: Only politeness, because the question is good
+  porque:
+    es: 'La pregunta sugiere la respuesta: es dirigida.'
+    en: 'The question suggests the answer: it is leading.'
+- texto:
+    es: Ninguno, porque son posibles clientes
+    en: None, because they are possible customers
+  porque:
+    es: Ser clientes no evita la pregunta dirigida ni la cortesía.
+    en: Being customers does not prevent the leading question or politeness.
+pistas:
+- es: Mira la pregunta y a quién se la hace.
+  en: Look at the question and whom he asks.
+explicacion:
+  es: 'Los [[sesgos-en-la-entrevista|sesgos]] se suman: una pregunta dirigida, a personas que por cortesía
+    dirán que sí, da un resultado que no vale nada.'
+  en: '[[sesgos-en-la-entrevista|Biases]] add up: a leading question, to people who will say yes out of
+    politeness, gives a worthless result.'

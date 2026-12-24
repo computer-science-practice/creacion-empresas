@@ -18,3 +18,4 @@ momento y explican por qué cada opción es correcta o no. Muchas tratan de un c
 ## Del problema a la solución
 
 4. [Encontrar un problema](tema-4/) · [examen](tema-4/examen/)
+5. [Entrevistar a clientes](tema-5/) · [examen](tema-5/examen/)

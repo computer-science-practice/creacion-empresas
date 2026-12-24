@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- preguntas-sobre-hechos
+enunciado:
+  es: En las entrevistas, casi todos los dueños de gimnasios dicen que llevar las cuotas es un gran problema,
+    pero ninguno ha probado nada para arreglarlo ni gasta nada en ello. ¿Qué sugiere esto?
+  en: In the interviews, almost all gym owners say that managing fees is a big problem, but none has tried
+    anything to fix it or spends anything on it. What does this suggest?
+opciones:
+- texto:
+    es: Que las entrevistas no sirven con dueños de gimnasios
+    en: That interviews do not work with gym owners
+  porque:
+    es: 'Han servido: han dado un dato muy útil.'
+    en: 'They have worked: they have given very useful data.'
+- texto:
+    es: Que probablemente no les duele tanto como dicen
+    en: That it probably does not hurt them as much as they say
+  correcta: true
+  porque:
+    es: Si doliera, habrían hecho algo, aunque fuera a medias.
+    en: If it hurt, they would have done something, even halfway.
+- texto:
+    es: Que pagarán muy bien por la primera solución
+    en: That they will pay very well for the first solution
+  porque:
+    es: Hoy no gastan nada en ello.
+    en: Today they spend nothing on it.
+- texto:
+    es: Que es un problema enorme que nadie ha sabido resolver
+    en: That it is a huge problem nobody has managed to solve
+  porque:
+    es: Si fuera enorme, alguno lo habría intentado.
+    en: If it were huge, some would have tried.
+pistas:
+- es: Compara lo que dicen con lo que hacen.
+  en: Compare what they say with what they do.
+explicacion:
+  es: 'Con [[preguntas-sobre-hechos|preguntas sobre hechos]] se ve lo que hacen: si nunca han intentado
+    resolverlo, el problema duele menos de lo que dicen.'
+  en: 'With [[preguntas-sobre-hechos|questions about facts]] you see what they do: if they have never
+    tried to solve it, the problem hurts less than they say.'

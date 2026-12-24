@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrevista-de-problema
+- preguntas-sobre-hechos
+enunciado:
+  es: 'En una entrevista, la clienta empieza a contar cómo perdió un pedido grande la semana pasada. El
+    entrevistador la interrumpe: "Eso lo resuelve nuestra aplicación, mira…", y le enseña la maqueta.
+    ¿Qué ha estropeado?'
+  en: 'In an interview, the customer starts telling how she lost a big order last week. The interviewer
+    interrupts: "Our app solves that, look…", and shows her the mock-up. What has he spoiled?'
+opciones:
+- texto:
+    es: 'Nada: así la clienta ve que hay solución'
+    en: 'Nothing: that way the customer sees there is a solution'
+  porque:
+    es: Enseñar la solución estropea una entrevista de problema.
+    en: Showing the solution spoils a problem interview.
+- texto:
+    es: 'Solo el orden: tendría que haber enseñado la maqueta al principio'
+    en: 'Only the order: he should have shown the mock-up at the start'
+  porque:
+    es: No se enseña en esta entrevista, ni al principio ni después.
+    en: It is not shown in this interview, neither at the start nor later.
+- texto:
+    es: Que no ha pedido dinero
+    en: That he has not asked for money
+  porque:
+    es: 'El fallo es otro: ha dejado de escuchar.'
+    en: 'The flaw is another: he has stopped listening.'
+- texto:
+    es: Ha cortado el hecho más valioso para hablar de su idea
+    en: He has cut off the most valuable fact to talk about his idea
+  correcta: true
+  porque:
+    es: A partir de ahí, ella opinará de la maqueta.
+    en: From then on, she will give opinions on the mock-up.
+pistas:
+- es: ¿Qué estaba contando ella?
+  en: What was she telling?
+explicacion:
+  es: En la [[entrevista-de-problema|entrevista de problema]] no se enseña la solución, y una historia
+    concreta del pasado es justo lo que buscan las [[preguntas-sobre-hechos|preguntas sobre hechos]].
+  en: In a [[entrevista-de-problema|problem interview]] the solution is not shown, and a specific past
+    story is exactly what [[preguntas-sobre-hechos|questions about facts]] seek.

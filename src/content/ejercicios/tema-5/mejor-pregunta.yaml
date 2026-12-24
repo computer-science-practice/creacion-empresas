@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- preguntas-sobre-hechos
+enunciado:
+  es: ¿Cuál es la mejor pregunta para una entrevista de problema con el dueño de un bar?
+  en: Which is the best question for a problem interview with a bar owner?
+opciones:
+- texto:
+    es: ¿Te parece buena idea controlar el almacén con el móvil?
+    en: Do you think controlling the storeroom by phone is a good idea?
+  porque:
+    es: Pide una opinión sobre una idea.
+    en: It asks for an opinion about an idea.
+- texto:
+    es: ¿Usarías una aplicación que te avisara de cuándo pedir bebidas?
+    en: Would you use an app that told you when to order drinks?
+  porque:
+    es: 'Pregunta por el futuro: decir que sí no cuesta nada.'
+    en: 'It asks about the future: saying yes costs nothing.'
+- texto:
+    es: ¿Pagarías 20 € al mes por no quedarte sin bebidas?
+    en: Would you pay €20 a month never to run out of drinks?
+  porque:
+    es: Pregunta por dinero que no tiene que sacar.
+    en: It asks about money they do not have to spend.
+- texto:
+    es: ¿Qué pasó la última vez que se te acabó una bebida en pleno servicio?
+    en: What happened the last time you ran out of a drink in the middle of service?
+  correcta: true
+  porque:
+    es: Pregunta por un hecho concreto del pasado.
+    en: It asks about a specific past fact.
+pistas:
+- es: ¿Cuál pregunta por algo que ya ha pasado?
+  en: Which asks about something that has already happened?
+explicacion:
+  es: 'Las [[preguntas-sobre-hechos|preguntas sobre hechos]] piden casos concretos del pasado: lo que
+    alguien hizo no se puede adornar.'
+  en: '[[preguntas-sobre-hechos|Questions about facts]] ask for specific past cases: what someone did
+    cannot be embellished.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- preguntas-sobre-hechos
+enunciado:
+  es: Quieres saber si un taller pagaría por un programa de citas. ¿Qué pregunta da la mejor pista sobre
+    cuánto podría pagar?
+  en: You want to know whether a garage would pay for an appointment program. Which question gives the
+    best clue about how much it could pay?
+opciones:
+- texto:
+    es: ¿Pagarías más si el programa tuviera más funciones?
+    en: Would you pay more if the program had more features?
+  porque:
+    es: Es hipotética.
+    en: It is hypothetical.
+- texto:
+    es: ¿Cuánto pagarías como máximo por un programa de citas?
+    en: What is the most you would pay for an appointment program?
+  porque:
+    es: Pregunta por dinero imaginado.
+    en: It asks about imagined money.
+- texto:
+    es: ¿Te parece caro pagar 30 € al mes por un programa así?
+    en: Do you think €30 a month is expensive for such a program?
+  porque:
+    es: Pide una opinión sobre un precio.
+    en: It asks for an opinion about a price.
+- texto:
+    es: ¿Cuánto te cuesta ahora coger las citas?
+    en: How much does taking bookings cost you now?
+  correcta: true
+  porque:
+    es: Lo que ya gasta (agenda, teléfono, una persona) es un dato, no una opinión.
+    en: What it already spends (diary, phone, a person) is a fact, not an opinion.
+pistas:
+- es: ¿Qué gasta ya hoy en resolverlo?
+  en: What does it already spend today on solving it?
+explicacion:
+  es: Con [[preguntas-sobre-hechos|preguntas sobre hechos]] no se pregunta qué pagaría, sino cuánto gasta
+    hoy en resolverlo.
+  en: With [[preguntas-sobre-hechos|questions about facts]] you do not ask what they would pay, but how
+    much they spend today on solving it.

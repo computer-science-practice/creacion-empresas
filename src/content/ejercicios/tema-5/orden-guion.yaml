@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrevista-de-problema
+enunciado:
+  es: ¿Qué orden tiene una entrevista de problema?
+  en: What order does a problem interview follow?
+opciones:
+- texto:
+    es: Presentar la idea, preguntar si gusta y pedir que la compre
+    en: Present the idea, ask whether they like it and ask them to buy it
+  porque:
+    es: Es una venta, no una entrevista de problema.
+    en: It is a sale, not a problem interview.
+- texto:
+    es: Presentarse, contexto, la última vez, cómo lo resuelve y pedir algo
+    en: Introduce yourself, context, the last time, how they solve it, ask for something
+  correcta: true
+  porque:
+    es: De lo general al caso concreto, y un cierre con compromiso.
+    en: From the general to the specific case, and a close with commitment.
+- texto:
+    es: Pedir algo, presentarse, contexto y la última vez que pasó
+    en: Ask for something, introduce yourself, context and the last time it happened
+  porque:
+    es: Pedir algo va al final, cuando ya hay confianza.
+    en: Asking for something goes at the end, when there is trust.
+- texto:
+    es: Cómo lo resuelve hoy, presentar la idea y despedirse
+    en: How they solve it today, present the idea and say goodbye
+  porque:
+    es: No se presenta la idea y falta la historia.
+    en: The idea is not presented and the story is missing.
+pistas:
+- es: ¿Qué va al final?
+  en: What goes at the end?
+explicacion:
+  es: 'La [[entrevista-de-problema|entrevista de problema]]: presentarse, contexto, la historia de la
+    última vez, cómo lo resuelve hoy y cerrar pidiendo algo concreto.'
+  en: 'The [[entrevista-de-problema|problem interview]]: introduce yourself, context, the story of the
+    last time, how they solve it today and close by asking for something concrete.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- senales-de-compromiso
+enunciado:
+  es: Al final de una entrevista, ¿cuál de estas respuestas es una señal de compromiso?
+  en: At the end of an interview, which of these answers is a commitment signal?
+opciones:
+- texto:
+    es: Cuando lo tengáis, lo compro seguro
+    en: When you have it, I will definitely buy it
+  porque:
+    es: 'Es una promesa: no cuesta nada decirla.'
+    en: 'It is a promise: it costs nothing to say.'
+- texto:
+    es: ¡Qué idea tan buena, me encanta, de verdad!
+    en: What a great idea, I really love it!
+  porque:
+    es: 'Es un halago: no cuesta nada.'
+    en: 'It is a compliment: it costs nothing.'
+- texto:
+    es: Avísame en cuanto esté terminado, por favor
+    en: Please let me know as soon as it is finished
+  porque:
+    es: No da nada a cambio.
+    en: It gives nothing in return.
+- texto:
+    es: Te presento a mi socia, que es quien lleva las cuentas
+    en: Let me introduce you to my partner, who does the accounts
+  correcta: true
+  porque:
+    es: Pone en juego su reputación.
+    en: It stakes their reputation.
+pistas:
+- es: ¿Cuál le cuesta algo al cliente?
+  en: Which one costs the customer something?
+explicacion:
+  es: Las [[senales-de-compromiso|señales de compromiso]] cuestan tiempo, reputación o dinero; los halagos
+    y las promesas, no.
+  en: '[[senales-de-compromiso|Commitment signals]] cost time, reputation or money; compliments and promises
+    do not.'

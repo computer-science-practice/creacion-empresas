@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- criterio-de-validacion
+enunciado:
+  es: 'Criterio fijado antes: validado si al menos el 60 % de las academias pequeñas menciona el problema
+    sin que se le sugiera. Se entrevista a 30: 18 son academias pequeñas y 12, grandes. Lo mencionan solas
+    11 pequeñas y 9 grandes. ¿Qué resultado da para las academias pequeñas?'
+  en: 'Criterion set beforehand: validated if at least 60% of small academies mention the problem unprompted.
+    30 are interviewed: 18 are small academies and 12, large. 11 small and 9 large ones mention it unprompted.
+    What is the result for small academies?'
+opciones:
+- texto:
+    es: '61,1 %: no validado'
+    en: '61,1%: not validated'
+  porque:
+    es: El porcentaje está bien, y 61,1 % sí llega al 60 %.
+    en: The percentage is right, and 61,1% does reach 60%.
+- texto:
+    es: '61,1 %: validado'
+    en: '61,1%: validated'
+  correcta: true
+  porque:
+    es: 11/18 = 61,1 %, justo por encima del 60 %.
+    en: 11/18 = 61,1%, just above 60%.
+- texto:
+    es: '66,7 %: validado'
+    en: '66,7%: validated'
+  porque:
+    es: 'Mezcla los dos segmentos: el criterio es solo para las pequeñas.'
+    en: 'It mixes both segments: the criterion is only for small ones.'
+- texto:
+    es: '36,7 %: no validado'
+    en: '36,7%: not validated'
+  porque:
+    es: Divide entre todas las entrevistas, no entre las pequeñas.
+    en: It divides by all interviews, not by small ones.
+pistas:
+- es: ¿Entre cuántas entrevistas hay que dividir?
+  en: By how many interviews must you divide?
+explicacion:
+  es: 'El [[criterio-de-validacion|criterio de validación]] se aplica al segmento fijado: 11 de 18 academias
+    pequeñas, un 61,1 %, llega al 60 %.'
+  en: 'The [[criterio-de-validacion|validation criterion]] applies to the set segment: 11 out of 18 small
+    academies, 61,1%, reaches 60%.'

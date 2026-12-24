@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrevista-de-problema
+enunciado:
+  es: ¿Qué reparto del tiempo es mejor en una entrevista de problema?
+  en: What split of time is best in a problem interview?
+opciones:
+- texto:
+    es: Que el entrevistado hable mucho más que el entrevistador
+    en: The interviewee talking much more than the interviewer
+  correcta: true
+  porque:
+    es: Se escucha más de lo que se habla.
+    en: You listen more than you talk.
+- texto:
+    es: Que el entrevistador hable casi todo el tiempo, explicando bien su idea
+    en: The interviewer talking almost all the time, explaining their idea well
+  porque:
+    es: Eso es una presentación, no una entrevista.
+    en: That is a pitch, not an interview.
+- texto:
+    es: Da igual, si al final se pide algo concreto
+    en: It does not matter, if something concrete is asked for at the end
+  porque:
+    es: 'Importa: si hablas tú, aprendes poco.'
+    en: 'It matters: if you talk, you learn little.'
+- texto:
+    es: A partes iguales, como en una conversación normal
+    en: Half and half, as in a normal conversation
+  porque:
+    es: 'El objetivo es escuchar: el entrevistador habla menos.'
+    en: 'The aim is to listen: the interviewer talks less.'
+pistas:
+- es: ¿Quién sabe más del problema?
+  en: Who knows more about the problem?
+explicacion:
+  es: En una [[entrevista-de-problema|entrevista de problema]] se escucha más de lo que se habla; si el
+    entrevistador habla más de la mitad, algo va mal.
+  en: In a [[entrevista-de-problema|problem interview]] you listen more than you talk; if the interviewer
+    talks more than half the time, something is wrong.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- sesgos-en-la-entrevista
+- criterio-de-validacion
+enunciado:
+  es: Un equipo quiere vender a los hospitales un programa de turnos. Para ir rápido, entrevista a doce
+    amigos y familiares que trabajan en cualquier cosa. ¿Cuál es el problema principal?
+  en: A team wants to sell hospitals a shift program. To go quickly, it interviews twelve friends and
+    relatives who work in all sorts of jobs. What is the main problem?
+opciones:
+- texto:
+    es: Ninguno, si las preguntas son sobre hechos
+    en: None, if the questions are about facts
+  porque:
+    es: Los hechos de alguien que no es cliente no sirven para validar.
+    en: The facts of someone who is not a customer do not help validate.
+- texto:
+    es: Pregunta a quien no toca
+    en: It asks the wrong people
+  correcta: true
+  porque:
+    es: 'Ni son el segmento ni son imparciales: sus respuestas no dicen nada de los hospitales.'
+    en: 'They are neither the segment nor impartial: their answers say nothing about hospitals.'
+- texto:
+    es: Doce entrevistas son demasiadas
+    en: Twelve interviews are too many
+  porque:
+    es: El número es razonable; el problema es a quién.
+    en: The number is reasonable; the problem is whom.
+- texto:
+    es: No ha preguntado por el precio
+    en: It has not asked about the price
+  porque:
+    es: 'El problema es anterior: no son los clientes.'
+    en: 'The problem comes earlier: they are not the customers.'
+pistas:
+- es: ¿Quién decidirá comprar el programa?
+  en: Who will decide to buy the program?
+explicacion:
+  es: Elegir mal a quién se pregunta es uno de los [[sesgos-en-la-entrevista|sesgos en la entrevista]],
+    y el [[criterio-de-validacion|criterio de validación]] dice a qué segmento hay que entrevistar.
+  en: Choosing badly whom to ask is one of the [[sesgos-en-la-entrevista|interview biases]], and the [[criterio-de-validacion|validation
+    criterion]] says which segment to interview.

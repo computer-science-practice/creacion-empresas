@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- preguntas-sobre-hechos
+- sesgos-en-la-entrevista
+enunciado:
+  es: ¿Cuál de estas preguntas, aunque parezca buena, sigue teniendo un problema?
+  en: Which of these questions, though it looks good, still has a problem?
+opciones:
+- texto:
+    es: ¿Qué hiciste la última vez que un cliente no pagó?
+    en: What did you do the last time a customer did not pay?
+  porque:
+    es: 'Pregunta por un hecho concreto: está bien.'
+    en: 'It asks about a specific fact: it is fine.'
+- texto:
+    es: ¿Con qué frecuencia te pasaría si tuvieras más clientes?
+    en: How often would it happen to you if you had more customers?
+  correcta: true
+  porque:
+    es: 'Es hipotética: pregunta por un futuro imaginado.'
+    en: 'It is hypothetical: it asks about an imagined future.'
+- texto:
+    es: ¿Qué has probado hasta ahora para cobrar antes?
+    en: What have you tried so far to get paid sooner?
+  porque:
+    es: 'Pregunta por lo que ha hecho: está bien.'
+    en: 'It asks about what they have done: it is fine.'
+- texto:
+    es: ¿Cuánto tiempo dedicaste el mes pasado a reclamar pagos?
+    en: How much time did you spend last month chasing payments?
+  porque:
+    es: 'Pide un dato del pasado: está bien.'
+    en: 'It asks for past data: it is fine.'
+pistas:
+- es: Busca la que habla de algo que no ha pasado.
+  en: Look for the one about something that has not happened.
+explicacion:
+  es: 'Las [[preguntas-sobre-hechos|preguntas sobre hechos]] no dejan imaginar: "¿qué pasaría si…?" invita
+    a adornar, como cualquier pregunta sobre el futuro. Es uno de los [[sesgos-en-la-entrevista|sesgos]]
+    que hay que evitar.'
+  en: '[[preguntas-sobre-hechos|Questions about facts]] leave no room for imagining: "what would happen
+    if…?" invites embellishment, like any question about the future. It is one of the [[sesgos-en-la-entrevista|biases]]
+    to avoid.'

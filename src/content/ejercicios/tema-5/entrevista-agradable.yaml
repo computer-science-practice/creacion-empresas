@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- senales-de-compromiso
+- entrevista-de-problema
+enunciado:
+  es: Una entrevista ha durado una hora y ha sido muy agradable. El cliente ha dicho que el problema es
+    "horrible", que la idea es "genial" y que "seguro que la compra". Al pedirle una segunda reunión con
+    su socio, dice que está muy liado. ¿Cómo hay que valorarla?
+  en: An interview lasted an hour and was very pleasant. The customer said the problem is "horrible",
+    the idea "brilliant" and that "they will surely buy it". When asked for a second meeting with their
+    partner, they say they are very busy. How should it be assessed?
+opciones:
+- texto:
+    es: Como una venta casi cerrada
+    en: As an almost closed sale
+  porque:
+    es: Ha dicho que la compraría, pero no ha dado nada.
+    en: They said they would buy it, but gave nothing.
+- texto:
+    es: 'Como neutra: estar liado es algo normal'
+    en: 'As neutral: being busy is quite normal'
+  porque:
+    es: Puede ser, pero sin compromiso no se puede contar como validación.
+    en: It may be, but without commitment it cannot count as validation.
+- texto:
+    es: Como una mala señal, sin ningún compromiso
+    en: As a bad sign, with no commitment
+  correcta: true
+  porque:
+    es: Halagos y promesas; al pedirle algo que cuesta, se ha echado atrás.
+    en: Compliments and promises; when asked for something that costs, they backed off.
+- texto:
+    es: 'Como una muy buena entrevista: está entusiasmado'
+    en: 'As a very good interview: they are enthusiastic'
+  porque:
+    es: El entusiasmo no le ha costado nada.
+    en: The enthusiasm cost them nothing.
+pistas:
+- es: ¿Qué ha dado el cliente que le cueste algo?
+  en: What has the customer given that costs them something?
+explicacion:
+  es: Una entrevista que acaba sin [[senales-de-compromiso|señales de compromiso]] es casi siempre una
+    mala señal, aunque sea agradable. Por eso la [[entrevista-de-problema|entrevista]] se cierra pidiendo
+    algo concreto.
+  en: An interview ending without [[senales-de-compromiso|commitment signals]] is almost always a bad
+    sign, even if pleasant. That is why the [[entrevista-de-problema|interview]] closes by asking for
+    something concrete.
