@@ -1,0 +1,254 @@
+---
+title: 'Topic 11. Marketing, sales and traction'
+description: Traction, the channels for winning customers, the conversion funnel and its rates, marketing tests, the acquisition cost, churn, the customer lifetime value and how it compares with the acquisition cost, and vanity metrics.
+sidebar:
+  label: '11. Marketing, sales and traction'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Turnia already has a tested problem, a solution the clinics use and a way of charging. What is missing decides
+whether the company survives: **winning customers again and again**, at a cost the business can afford. This
+topic covers how they are won, how each step is measured and which numbers are worth watching. The
+[[organizaciones/marketing|marketing]] of an established company, with its four variables, is covered in
+Business and Organisations; what matters here is the marketing of a company that is starting out and still
+looking for what works.
+
+<Explica concepto="traccion">
+
+## Traction
+
+**Traction** is proof that the market wants the product: customers who **pay**, who **stay** and who **grow**
+month after month. It is how you show that [[encaje-producto-mercado|product-market fit]] has been reached, and
+the first thing an investor looks at.
+
+What costs the customer nothing is not traction: followers, visits or people who say they like it. Nor is a
+one-month spike from a press story, if everything then goes back to how it was. What counts is growth that
+**repeats**, and whose source is known.
+
+</Explica>
+
+<Explica concepto="canales-de-adquisicion">
+
+## Channels for winning customers
+
+In the canvas of topic 9, the [[canales|channels]] block said how the proposition reaches the customer. Here
+one part matters: the **acquisition channels**, through which a new customer learns about the product and takes
+the first step. They can be grouped like this:
+
+| Type | Examples | What it is like |
+|---|---|---|
+| **Organic** | Useful content, search engines, social media, word of mouth | Cheap in money, but slow: they take months to give results |
+| **Paid** | Adverts on search engines and social media | Fast and easy to measure, but you pay for every visit |
+| **Direct sales** | A salesperson, calls, visits, trade fairs | Expensive per customer, but useful for what needs explaining |
+| **Partnerships** | Partners who already reach the customers: associations, distributors | They reach many at once, but depend on someone else |
+
+No channel is good for everything. It is chosen by **where the customer is** and **how much they bring in**: a
+€40-a-month product cannot pay for many salesperson visits per sale, and a €20 000 one almost needs them. The
+usual approach is to **try several with little money** and keep **one or two** that work, instead of being a
+little in all of them.
+
+**Example.** Turnia's clinics do not look for software online: they ask other physiotherapists. Turnia tries
+three channels: adverts on social media, a stand at a trade fair and an agreement with a physiotherapists'
+association that sends a newsletter to its members.
+
+</Explica>
+
+## The conversion funnel
+
+<Explica concepto="embudo-de-conversion">
+
+The **conversion funnel** is the steps a customer takes from learning about the product to paying. At each step
+some people drop out, and the funnel says **how many reach each one**. That shows where they are lost.
+
+The steps depend on the business. Turnia's in one month are these:
+
+<Diagrama nombre="tema-11/embudo-turnia" />
+
+A well-known way of ordering the steps is the **pirate metrics**, named after their initials, AARRR:
+**acquisition** (they arrive), **activation** (they try it and it works for them), **retention** (they come
+back), **referral** (they bring others) and **revenue** (they pay). You do not have to use those names, but they
+are a reminder that the funnel does not end at the first payment: a customer who leaves the next month has
+barely been worth it.
+
+</Explica>
+
+<Explica concepto="tasa-de-conversion">
+
+### The conversion rate
+
+The **conversion rate** of a step is the share of those who reach it who move on to the next:
+
+$$
+\text{conversion} = \frac{\text{those who move on}}{\text{those who arrive}}
+$$
+
+At Turnia, of 4000 visits, 200 clinics start the trial: $200 : 4000 = 0{,}05$, that is 5%. Of those, 80 actually
+use it (40%) and 20 pay (25%).
+
+The **overall conversion**, from the first stage to the last, is the **product** of the step conversions, and
+also those who reach the end divided by those who started:
+
+$$
+0{,}05 \cdot 0{,}40 \cdot 0{,}25 = 0{,}005 = \frac{20}{4000}
+$$
+
+Only 0,5% of the visits end up paying. Two consequences:
+
+- **Improving one step multiplies the end.** If the conversion from trial to use rises from 40% to 60%, with the
+  same visits $4000 \cdot 0{,}05 \cdot 0{,}60 \cdot 0{,}25 = 30$ clinics pay instead of 20. Fixing a step is
+  usually cheaper than bringing in more visits.
+- **It can be worked backwards.** To win 50 paying clinics with an overall conversion of 0,5%, you need
+  $50 : 0{,}005 = 10\,000$ visits.
+
+A percentage on its own does not say whether it is good or bad: it depends on the product and the channel. What
+is useful is to **compare** it: with the previous month, between channels or between two versions of a page.
+
+</Explica>
+
+<Explica concepto="prueba-de-marketing">
+
+## Marketing tests
+
+A **marketing test** is a small, cheap [[experimento|experiment]] with a channel or a message: little is spent,
+conversion and cost are measured, and a decision is made on whether to continue. Like any experiment, it has a
+[[criterio-de-validacion|criterion]] set **beforehand**: "if €300 of adverts brings at least 10 trials, we carry
+on with this channel".
+
+A widely used test is the **A/B test**: two versions that differ **in a single thing** (the headline, the price,
+the button) are shown at the same time to similar groups, and the number who take the step with each is
+compared. If several things change at once, you cannot tell which one made the difference.
+
+**Example.** Turnia tests two adverts with 1000 people each. "Fill the gaps in your diary" gets 30 clicks; "An
+appointment program for your clinic", 12. The first talks about the customer's problem, not about the product.
+
+Be careful with **small numbers**: 5 sign-ups against 3 may be chance. Before deciding, enough people need to
+reach each version.
+
+</Explica>
+
+## What a customer costs and what they bring in
+
+<Explica concepto="coste-de-captacion">
+
+### The acquisition cost
+
+The **customer acquisition cost** (CAC) is what it costs to win a new customer:
+
+$$
+\text{CAC} = \frac{\text{spending on winning customers}}{\text{new customers}}
+$$
+
+The spending includes **everything** devoted to winning customers in that period: adverts, trade fairs,
+salespeople, materials. If something is left out, the cost comes out lower than it is.
+
+**Example.** In one month, Turnia spends €2500 on adverts and €1500 on the trade fair, and wins 20 new clinics:
+
+$$
+\text{CAC} = \frac{2500 + 1500}{20} = 200 \text{ €}
+$$
+
+Calculating it **per channel** shows which one pays off best. If the 8 clinics from the fair cost €1500, each one
+cost €187,50; if the 12 from adverts cost €2500, about €208.
+
+</Explica>
+
+<Explica concepto="tasa-de-abandono">
+
+### Churn
+
+The **churn rate** is the share of customers who cancel in a period:
+
+$$
+\text{churn} = \frac{\text{cancellations in the period}}{\text{customers at the start of the period}}
+$$
+
+**Example.** Turnia starts the month with 250 clinics and 10 cancel: $10 : 250 = 0{,}04$, a churn of 4% a month.
+
+With constant churn, a customer lasts on average **one divided by the churn**: with 4% a month,
+$1 : 0{,}04 = 25$ months. High churn is like a leaking bucket: customers come in at the top and escape at the
+bottom, and the business does not grow even when acquisition goes well.
+
+</Explica>
+
+<Explica concepto="valor-de-vida-del-cliente">
+
+### Customer lifetime value
+
+The **customer lifetime value** (LTV) is what a customer brings in over the whole time they remain one. It is
+calculated with the **margin**, what is left of what they pay after what it costs to serve them, not with the
+price:
+
+$$
+\text{LTV} = \text{monthly margin per customer} \cdot \text{months they stay}
+$$
+
+**Example.** Each clinic pays €40 a month and costs Turnia about €6 (topic 10): the margin is €34 a month. With
+4% churn, it stays 25 months:
+
+$$
+\text{LTV} = 34 \cdot 25 = 850 \text{ €}
+$$
+
+With the price instead of the margin it would come to $40 \cdot 25 = 1000$ €: the customer would seem worth more
+than they are.
+
+</Explica>
+
+<Explica concepto="ltv-frente-a-cac">
+
+### What they bring in against what they cost
+
+A business works if each customer **brings in much more than it costs to win them**. This is measured with the
+ratio of the two:
+
+$$
+\frac{\text{LTV}}{\text{CAC}} = \frac{850}{200} = 4{,}25
+$$
+
+Each clinic brings in a little over four times what it cost. As a common **guide**:
+
+- **Below 1**, each new customer loses money: growing makes things worse.
+- **Around 3 or more** is considered healthy: there is enough to cover fixed costs and make a profit.
+- **Far above**, for example 10, may mean too little is being spent on growth and the company could go faster.
+
+It also matters **how long it takes to recover** what the customer cost: the acquisition cost divided by the
+monthly margin. At Turnia, $200 : 34 \approx 5{,}9$ months. During that time the money has already been spent
+and has not yet come back, and a startup with little money feels it.
+
+</Explica>
+
+<Explica concepto="metricas-de-vanidad">
+
+## Vanity metrics
+
+**Vanity metrics** are numbers that grow and look good but do not help decide anything: users signed up since
+the start, visits, downloads or followers. A cumulative total **can only go up**, even when the business is doing
+badly.
+
+In contrast, **useful metrics** measure what customers do and lead to a decision: the conversion of each step,
+**active** customers, churn, the acquisition cost. They are usually **per period** (this month against the
+previous one) or **by groups** of customers who started at the same time, to see whether those arriving now
+behave better than earlier ones.
+
+One question tells them apart: **what would I do differently if this number changed?** If the answer is
+"nothing", it is a vanity metric.
+
+**Example.** Huerto Vecino's social media account has 3000 followers. It looks good, but Sofía decides nothing
+with that number. What she watches is how many plots are rented each month and how many growers **renew** at the
+end of the season: if few renew, the problem lies in the experience, not in acquisition.
+
+</Explica>
+
+## Practice
+
+- A funnel has 5000 visits, 400 sign-ups and 60 purchases. Calculate the conversion of each step and the overall
+  conversion.
+- With an overall conversion of 2%, how many visits are needed to win 30 customers?
+- A company spends €6000 a month on winning customers and gets 40. What is its acquisition cost?
+- A service charges €25 a month, each customer costs it €5 and churn is 5% a month. Calculate the customer
+  lifetime value. If the acquisition cost is €150, is it a healthy business?
+- Say whether these metrics are useful or vanity metrics: total downloads of an app, percentage of users who
+  come back in the second week, social media followers, customers paying this month.

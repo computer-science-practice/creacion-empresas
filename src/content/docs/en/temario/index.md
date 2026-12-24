@@ -26,7 +26,7 @@ A full explanation of each topic in the subject. Topics are published one at a t
 
 9. [The business model](tema-9/)
 10. [Revenue and pricing](tema-10/)
-11. Marketing, sales and traction
+11. [Marketing, sales and traction](tema-11/)
 
 ## The numbers
 

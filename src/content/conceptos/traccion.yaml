@@ -1,0 +1,15 @@
+nombre: { es: "Tracción", en: "Traction" }
+tipo: definicion
+definicion:
+  es: 'La prueba de que el mercado quiere el producto: clientes que pagan, que siguen y que crecen mes a mes, con un crecimiento que se repite y del que se sabe de dónde viene. No cuentan lo que no cuesta nada al cliente, como seguidores o visitas, ni un pico de un solo mes.'
+  en: 'Proof that the market wants the product: customers who pay, who stay and who grow month after month, with growth that repeats and whose source is known. What costs the customer nothing, such as followers or visits, does not count, nor does a one-month spike.'
+ejemplo:
+  es: 'Turnia pasa de 190 a 250 clínicas de pago en seis meses, con un abandono bajo y sabiendo qué canal trae a cada una: eso es tracción. Mil personas que se apuntan a una lista de espera, todavía no.'
+  en: 'Turnia goes from 190 to 250 paying clinics in six months, with low churn and knowing which channel brings each one: that is traction. A thousand people joining a waiting list is not yet.'
+alias: { es: ["crecimiento", "clientes que pagan"], en: ["growth", "paying customers"] }
+relacionados: [encaje-producto-mercado, metricas-de-vanidad]
+errores:
+  - es: 'Llamar tracción a seguidores, visitas o registros gratis: no muestran que alguien pague.'
+    en: 'Calling followers, visits or free sign-ups traction: they do not show that anyone pays.'
+  - es: 'Tomar un pico puntual, por una noticia o una promoción, por un crecimiento que se repite.'
+    en: 'Taking a one-off spike, from a news story or a promotion, for growth that repeats.'

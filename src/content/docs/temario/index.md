@@ -26,7 +26,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 
 9. [El modelo de negocio](tema-9/)
 10. [Ingresos y precio](tema-10/)
-11. Marketing, ventas y tracción
+11. [Marketing, ventas y tracción](tema-11/)
 
 ## Los números
 

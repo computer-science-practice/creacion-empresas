@@ -51,7 +51,7 @@ orden.
 
 9. [El modelo de negocio](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/) · [examen](ejercicios/tema-9/examen/)
 10. [Ingresos y precio](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
-11. Marketing, ventas y tracción
+11. [Marketing, ventas y tracción](temario/tema-11/) · [resumen](resumen/tema-11/)
 
 ### Los números
 

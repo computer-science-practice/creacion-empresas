@@ -26,7 +26,7 @@ A condensed version of each topic, for revision.
 
 9. [The business model](tema-9/)
 10. [Revenue and pricing](tema-10/)
-11. Marketing, sales and traction
+11. [Marketing, sales and traction](tema-11/)
 
 ## The numbers
 

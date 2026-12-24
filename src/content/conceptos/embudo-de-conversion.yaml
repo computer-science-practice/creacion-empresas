@@ -1,0 +1,13 @@
+nombre: { es: "Embudo de conversión", en: "Conversion funnel" }
+tipo: definicion
+definicion:
+  es: 'Los pasos que da un cliente desde que conoce el producto hasta que paga, con cuántos llegan a cada uno. Muestra dónde se pierde la gente. Una forma conocida de ordenarlos son las métricas pirata, AARRR: adquisición, activación, retención, recomendación e ingresos.'
+  en: 'The steps a customer takes from learning about the product to paying, with how many reach each one. It shows where people are lost. A well-known way of ordering them is the pirate metrics, AARRR: acquisition, activation, retention, referral and revenue.'
+ejemplo:
+  es: 'En un mes, Turnia tiene 4000 visitas a la web, 200 clínicas que empiezan la prueba gratis, 80 que la usan de verdad y 20 que pagan.'
+  en: 'In one month, Turnia has 4000 visits to its website, 200 clinics that start the free trial, 80 that actually use it and 20 that pay.'
+alias: { es: ["embudo", "embudo de ventas", "métricas pirata", "AARRR", "activación", "retención"], en: ["funnel", "sales funnel", "pirate metrics", "AARRR", "activation", "retention"] }
+relacionados: [tasa-de-conversion, canales-de-adquisicion]
+errores:
+  - es: 'Terminar el embudo en el primer pago: un cliente que se va al mes siguiente apenas ha servido.'
+    en: 'Ending the funnel at the first payment: a customer who leaves the next month has barely been worth it.'

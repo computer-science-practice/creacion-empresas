@@ -1,0 +1,15 @@
+nombre: { es: "Prueba de marketing", en: "Marketing test" }
+tipo: metodo
+definicion:
+  es: 'Un experimento pequeño y barato con un canal o un mensaje, con un criterio fijado antes: se gasta poco, se mide la conversión y el coste, y se decide si seguir. En una prueba A/B, dos versiones que se diferencian en una sola cosa se enseñan a la vez a grupos parecidos y se comparan; con números pequeños, la diferencia puede ser casualidad.'
+  en: 'A small, cheap experiment with a channel or a message, with a criterion set beforehand: little is spent, conversion and cost are measured, and a decision is made on whether to continue. In an A/B test, two versions that differ in a single thing are shown at the same time to similar groups and compared; with small numbers, the difference may be chance.'
+ejemplo:
+  es: 'Turnia enseña dos anuncios a 1000 personas cada uno: "Llena los huecos de tu agenda" consigue 30 clics y "Un programa de citas para tu clínica", 12. Gana el que habla del problema del cliente.'
+  en: 'Turnia shows two adverts to 1000 people each: "Fill the gaps in your diary" gets 30 clicks and "An appointment program for your clinic", 12. The one that talks about the customer''s problem wins.'
+alias: { es: ["prueba A/B", "test A/B", "probar un canal"], en: ["A/B test", "split test", "testing a channel"] }
+relacionados: [experimento, criterio-de-validacion, canales-de-adquisicion]
+errores:
+  - es: 'Cambiar varias cosas a la vez entre las dos versiones: no se sabe cuál ha hecho el efecto.'
+    en: 'Changing several things at once between the two versions: you cannot tell which one made the difference.'
+  - es: 'Decidir con números muy pequeños, como 5 registros frente a 3.'
+    en: 'Deciding with very small numbers, such as 5 sign-ups against 3.'

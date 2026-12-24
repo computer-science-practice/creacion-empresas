@@ -1,0 +1,253 @@
+---
+title: 'Tema 11. Marketing, ventas y tracción'
+description: La tracción, los canales para conseguir clientes, el embudo de conversión y sus tasas, las pruebas de marketing, el coste de captación, el abandono, el valor de vida del cliente y su relación con el coste de captación, y las métricas de vanidad.
+sidebar:
+  label: '11. Marketing, ventas y tracción'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Turnia ya tiene un problema comprobado, una solución que las clínicas usan y una forma de cobrar. Falta lo que
+decide si la empresa sale adelante: **conseguir clientes una y otra vez**, a un coste que el negocio pueda
+pagar. Este tema trata de cómo se consiguen, cómo se mide cada paso y qué números conviene mirar. El
+[[organizaciones/marketing|marketing]] de una empresa ya establecida, con sus cuatro variables, se explica en
+Empresas y Organizaciones; aquí interesa el de una empresa que empieza y todavía está buscando qué funciona.
+
+<Explica concepto="traccion">
+
+## La tracción
+
+La **tracción** es la prueba de que el mercado quiere el producto: clientes que **pagan**, que **siguen** y que
+**crecen** mes a mes. Es la forma de mostrar que se ha llegado al [[encaje-producto-mercado|encaje
+producto-mercado]], y lo primero que mira un inversor.
+
+No es tracción lo que no cuesta nada al cliente: los seguidores, las visitas o los que dicen que les gusta.
+Tampoco lo es un pico de un mes por una noticia en la prensa, si después todo vuelve a estar como antes. Lo que
+cuenta es un crecimiento que se **repite**, y que se sabe de dónde viene.
+
+</Explica>
+
+<Explica concepto="canales-de-adquisicion">
+
+## Los canales para conseguir clientes
+
+En el lienzo del tema 9, el bloque de los [[canales|canales]] decía cómo llega la propuesta al cliente. Aquí
+interesa una parte: los **canales de adquisición**, por los que un cliente nuevo conoce el producto y da el
+primer paso. Se pueden agrupar así:
+
+| Tipo | Ejemplos | Cómo es |
+|---|---|---|
+| **Orgánicos** | Contenido útil, buscadores, redes sociales, boca a boca | Baratos en dinero, pero lentos: tardan meses en dar resultados |
+| **De pago** | Anuncios en buscadores y redes sociales | Rápidos y fáciles de medir, pero se paga por cada visita |
+| **Venta directa** | Un comercial, llamadas, visitas, ferias | Caros por cliente, pero sirven para lo que necesita explicarse |
+| **Alianzas** | Socios que ya llegan a los clientes: asociaciones, distribuidores | Llegan a muchos de golpe, pero dependen de otro |
+
+No hay un canal bueno para todo. Se elige según **dónde está el cliente** y **cuánto deja**: un producto de 40 €
+al mes no puede pagar muchas visitas de un comercial para cada venta, y uno de 20 000 € casi la necesita. Lo
+habitual es **probar varios con poco dinero** y quedarse con **uno o dos** que funcionen, en lugar de estar un
+poco en todos.
+
+**Ejemplo.** Las clínicas de Turnia no buscan programas en Internet: preguntan a otros fisioterapeutas. Turnia
+prueba tres canales: anuncios en redes, un puesto en una feria del sector y un acuerdo con una asociación de
+fisioterapeutas que envía un boletín a sus socios.
+
+</Explica>
+
+## El embudo de conversión
+
+<Explica concepto="embudo-de-conversion">
+
+El **embudo de conversión** son los pasos que da un cliente desde que conoce el producto hasta que paga. En
+cada paso se queda gente fuera, y el embudo dice **cuántos llegan a cada uno**. Así se ve dónde se pierden.
+
+Los pasos dependen del negocio. Los de Turnia en un mes son estos:
+
+<Diagrama nombre="tema-11/embudo-turnia" />
+
+Una forma conocida de ordenar los pasos son las **métricas pirata**, llamadas así por sus iniciales en inglés,
+AARRR: **adquisición** (llegan), **activación** (prueban y les sirve), **retención** (vuelven), **recomendación**
+(traen a otros) e **ingresos** (pagan). No hace falta usar esos nombres, pero recuerdan que el embudo no termina
+en el primer pago: un cliente que se va al mes siguiente apenas ha servido.
+
+</Explica>
+
+<Explica concepto="tasa-de-conversion">
+
+### La tasa de conversión
+
+La **tasa de conversión** de un paso es la parte de los que llegan a él que pasa al siguiente:
+
+$$
+\text{conversión} = \frac{\text{los que pasan}}{\text{los que llegan}}
+$$
+
+En Turnia, de 4000 visitas, 200 clínicas empiezan la prueba: $200 : 4000 = 0{,}05$, el 5 %. De esas, 80 la usan de
+verdad (el 40 %) y 20 pagan (el 25 %).
+
+La **conversión total**, de la primera etapa a la última, es el **producto** de las de cada paso, y también los
+que llegan al final entre los que empezaron:
+
+$$
+0{,}05 \cdot 0{,}40 \cdot 0{,}25 = 0{,}005 = \frac{20}{4000}
+$$
+
+Solo el 0,5 % de las visitas acaba pagando. Dos consecuencias:
+
+- **Mejorar un paso multiplica el final.** Si la conversión de la prueba al uso sube del 40 % al 60 %, con las
+  mismas visitas pagan $4000 \cdot 0{,}05 \cdot 0{,}60 \cdot 0{,}25 = 30$ clínicas en lugar de 20. Suele ser más
+  barato arreglar un paso que traer más visitas.
+- **Se puede calcular al revés.** Para conseguir 50 clínicas de pago con una conversión total del 0,5 % hacen
+  falta $50 : 0{,}005 = 10\,000$ visitas.
+
+Un porcentaje por sí solo no dice si es bueno o malo: depende del producto y del canal. Lo útil es
+**compararlo**: con el mes anterior, entre canales o entre dos versiones de una página.
+
+</Explica>
+
+<Explica concepto="prueba-de-marketing">
+
+## Las pruebas de marketing
+
+Una **prueba de marketing** es un [[experimento|experimento]] pequeño y barato con un canal o con un mensaje:
+se gasta poco, se mide la conversión y el coste, y se decide si seguir. Como cualquier experimento, lleva un
+[[criterio-de-validacion|criterio]] fijado **antes**: "si con 300 € en anuncios conseguimos al menos 10 pruebas,
+seguimos con este canal".
+
+Una prueba muy usada es la **prueba A/B**: dos versiones que se diferencian **en una sola cosa** (el titular, el
+precio, el botón) se enseñan a la vez a grupos parecidos, y se compara cuántos dan el paso con cada una. Si se
+cambian varias cosas a la vez, no se sabe cuál ha hecho el efecto.
+
+**Ejemplo.** Turnia prueba dos anuncios con 1000 personas cada uno. "Llena los huecos de tu agenda" consigue 30
+clics; "Un programa de citas para tu clínica", 12. El primero habla del problema del cliente, y no del producto.
+
+Hay que tener cuidado con los **números pequeños**: 5 registros frente a 3 pueden ser casualidad. Antes de decidir,
+hace falta que lleguen bastantes personas a cada versión.
+
+</Explica>
+
+## Lo que cuesta un cliente y lo que deja
+
+<Explica concepto="coste-de-captacion">
+
+### El coste de captación
+
+El **coste de captación** (en inglés, CAC, de *customer acquisition cost*) es lo que cuesta conseguir un cliente
+nuevo:
+
+$$
+\text{CAC} = \frac{\text{gasto en conseguir clientes}}{\text{clientes nuevos}}
+$$
+
+El gasto incluye **todo** lo que se dedica a conseguir clientes en ese periodo: anuncios, ferias, comerciales,
+materiales. Si se deja fuera algo, el coste sale más bajo de lo que es.
+
+**Ejemplo.** En un mes, Turnia gasta 2500 € en anuncios y 1500 € en la feria, y consigue 20 clínicas nuevas:
+
+$$
+\text{CAC} = \frac{2500 + 1500}{20} = 200 \text{ €}
+$$
+
+Calcularlo **por canal** dice cuál sale más a cuenta. Si las 8 clínicas de la feria costaron 1500 €, cada una
+costó 187,50 €; si las 12 de los anuncios costaron 2500 €, unos 208 €.
+
+</Explica>
+
+<Explica concepto="tasa-de-abandono">
+
+### El abandono
+
+La **tasa de abandono** (en inglés, *churn*) es la parte de los clientes que se da de baja en un periodo:
+
+$$
+\text{abandono} = \frac{\text{bajas del periodo}}{\text{clientes al principio del periodo}}
+$$
+
+**Ejemplo.** Turnia empieza el mes con 250 clínicas y 10 se dan de baja: $10 : 250 = 0{,}04$, un abandono del
+4 % al mes.
+
+Con un abandono constante, un cliente dura de media **uno entre el abandono**: con el 4 % al mes,
+$1 : 0{,}04 = 25$ meses. Un abandono alto es como un cubo con agujeros: se consiguen clientes por arriba y se
+escapan por abajo, y el negocio no crece aunque la captación vaya bien.
+
+</Explica>
+
+<Explica concepto="valor-de-vida-del-cliente">
+
+### El valor de vida del cliente
+
+El **valor de vida del cliente** (en inglés, LTV, de *lifetime value*) es lo que deja un cliente en todo el tiempo
+que sigue siéndolo. Se calcula con el **margen**, lo que queda de lo que paga después de lo que cuesta atenderle,
+y no con el precio:
+
+$$
+\text{LTV} = \text{margen al mes por cliente} \cdot \text{meses que dura}
+$$
+
+**Ejemplo.** Cada clínica paga 40 € al mes y a Turnia le cuesta unos 6 € (tema 10): el margen es de 34 € al mes.
+Con un abandono del 4 %, dura 25 meses:
+
+$$
+\text{LTV} = 34 \cdot 25 = 850 \text{ €}
+$$
+
+Con el precio en lugar del margen saldrían $40 \cdot 25 = 1000$ €: el cliente parecería valer más de lo que
+vale.
+
+</Explica>
+
+<Explica concepto="ltv-frente-a-cac">
+
+### Lo que deja frente a lo que cuesta
+
+Un negocio funciona si cada cliente **deja bastante más de lo que cuesta conseguirlo**. Se mide con el cociente
+entre los dos:
+
+$$
+\frac{\text{LTV}}{\text{CAC}} = \frac{850}{200} = 4{,}25
+$$
+
+Cada clínica deja algo más de cuatro veces lo que costó. Como **referencia** habitual:
+
+- **Por debajo de 1**, cada cliente nuevo hace perder dinero: crecer empeora las cosas.
+- **Alrededor de 3 o más** se considera sano: queda para cubrir los costes fijos y ganar.
+- **Muy por encima**, por ejemplo 10, puede querer decir que se gasta poco en crecer y se podría ir más rápido.
+
+Importa también **cuánto se tarda en recuperar** lo que costó el cliente: el coste de captación entre el margen
+al mes. En Turnia, $200 : 34 \approx 5{,}9$ meses. Durante ese tiempo, el dinero ya se ha gastado y todavía no
+ha vuelto, y una *startup* con poco dinero lo nota.
+
+</Explica>
+
+<Explica concepto="metricas-de-vanidad">
+
+## Las métricas de vanidad
+
+Las **métricas de vanidad** son números que crecen y quedan bien, pero no ayudan a decidir nada: los usuarios
+registrados desde el principio, las visitas, las descargas o los seguidores. Un total acumulado **solo puede
+subir**, aunque el negocio vaya mal.
+
+Frente a ellas, las **métricas útiles** miden lo que hacen los clientes y llevan a una decisión: la conversión de
+cada paso, los clientes **activos**, el abandono, el coste de captación. Suelen ser **por periodo** (este mes
+frente al anterior) o **por grupos** de clientes que empezaron a la vez, para ver si los que llegan ahora se
+comportan mejor que los de antes.
+
+Una pregunta sirve para distinguirlas: **¿qué haría distinto si este número cambiara?** Si la respuesta es
+"nada", es de vanidad.
+
+**Ejemplo.** La cuenta de Huerto Vecino en redes tiene 3000 seguidores. Queda bien, pero Sofía no decide nada con
+ese número. Lo que mira es cuántos huertos se alquilan cada mes y cuántos hortelanos **renuevan** al terminar la
+temporada: si renuevan pocos, el problema está en la experiencia, no en la captación.
+
+</Explica>
+
+## Para practicar
+
+- Un embudo tiene 5000 visitas, 400 registros y 60 compras. Calcula la conversión de cada paso y la total.
+- Con una conversión total del 2 %, ¿cuántas visitas hacen falta para conseguir 30 clientes?
+- Una empresa gasta 6000 € al mes en captar clientes y consigue 40. ¿Cuál es su coste de captación?
+- Un servicio cobra 25 € al mes, cada cliente le cuesta 5 € y el abandono es del 5 % al mes. Calcula el valor de
+  vida del cliente. Si el coste de captación es de 150 €, ¿es un negocio sano?
+- Di si estas métricas son útiles o de vanidad: descargas totales de una aplicación, porcentaje de usuarios que
+  vuelven la segunda semana, seguidores en redes, clientes que pagan este mes.

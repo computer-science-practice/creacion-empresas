@@ -1,0 +1,15 @@
+nombre: { es: "Canales de adquisición", en: "Acquisition channels" }
+tipo: definicion
+definicion:
+  es: 'Los caminos por los que un cliente nuevo conoce el producto y da el primer paso: orgánicos (contenido, buscadores, redes, boca a boca), de pago (anuncios), venta directa (comerciales, ferias) y alianzas (socios que ya llegan a los clientes). Se eligen según dónde está el cliente y cuánto deja; se prueban varios con poco dinero y se queda uno o dos.'
+  en: 'The paths by which a new customer learns about the product and takes the first step: organic (content, search engines, social media, word of mouth), paid (adverts), direct sales (salespeople, trade fairs) and partnerships (partners who already reach the customers). They are chosen by where the customer is and how much they bring in; several are tried with little money and one or two are kept.'
+ejemplo:
+  es: 'Las clínicas de Turnia preguntan a otros fisioterapeutas antes que buscar en Internet, así que un acuerdo con una asociación de fisioterapeutas, que envía un boletín a sus socios, puede llegar a más clínicas que los anuncios.'
+  en: "Turnia's clinics ask other physiotherapists rather than search online, so an agreement with a physiotherapists' association, which sends a newsletter to its members, may reach more clinics than adverts."
+alias: { es: ["canal de adquisición", "canales orgánicos", "canales de pago", "venta directa", "boca a boca"], en: ["acquisition channel", "organic channels", "paid channels", "direct sales", "word of mouth"] }
+relacionados: [canales, coste-de-captacion, prueba-de-marketing]
+errores:
+  - es: 'Estar un poco en todos los canales en lugar de probar y quedarse con los que funcionan.'
+    en: 'Being a little in every channel instead of testing and keeping the ones that work.'
+  - es: 'Elegir un canal caro, como un comercial que visita a cada cliente, para un producto que deja poco por cliente.'
+    en: 'Choosing an expensive channel, such as a salesperson visiting each customer, for a product that brings in little per customer.'

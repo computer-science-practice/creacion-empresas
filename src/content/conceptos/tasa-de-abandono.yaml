@@ -1,0 +1,15 @@
+nombre: { es: "Tasa de abandono", en: "Churn rate" }
+tipo: regla
+definicion:
+  es: 'La parte de los clientes que se da de baja en un periodo (churn): las bajas entre los clientes que había al principio. Con un abandono constante, un cliente dura de media uno entre el abandono.'
+  en: 'The share of customers who cancel in a period (churn): the cancellations divided by the customers there were at the start. With constant churn, a customer lasts on average one divided by the churn.'
+ejemplo:
+  es: 'Turnia empieza el mes con 250 clínicas y 10 se dan de baja: 10 / 250 = 4 % al mes. Cada clínica dura de media 1 / 0,04 = 25 meses.'
+  en: 'Turnia starts the month with 250 clinics and 10 cancel: 10 / 250 = 4% a month. Each clinic lasts on average 1 / 0,04 = 25 months.'
+alias: { es: ["abandono", "churn", "bajas", "duración media del cliente"], en: ["churn", "attrition", "cancellations", "average customer lifetime"] }
+relacionados: [valor-de-vida-del-cliente]
+errores:
+  - es: 'Dividir las bajas entre los clientes del final del periodo, o entre los nuevos, en lugar de entre los del principio.'
+    en: 'Dividing the cancellations by the customers at the end of the period, or by the new ones, instead of by those at the start.'
+  - es: 'Fijarse solo en la captación: con un abandono alto, el negocio no crece aunque lleguen clientes.'
+    en: 'Looking only at acquisition: with high churn, the business does not grow even though customers arrive.'

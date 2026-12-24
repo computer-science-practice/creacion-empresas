@@ -1,0 +1,15 @@
+nombre: { es: "Valor de vida del cliente", en: "Customer lifetime value" }
+tipo: regla
+definicion:
+  es: 'Lo que deja un cliente en todo el tiempo que sigue siéndolo (LTV): el margen al mes por cliente, lo que paga menos lo que cuesta atenderle, por los meses que dura.'
+  en: 'What a customer brings in over the whole time they remain one (LTV): the monthly margin per customer, what they pay minus what it costs to serve them, times the months they stay.'
+ejemplo:
+  es: 'Cada clínica paga 40 € al mes y cuesta 6 €: margen de 34 €. Con un abandono del 4 %, dura 25 meses: LTV = 34 · 25 = 850 €. Con el precio saldría 1000 €, de más.'
+  en: 'Each clinic pays €40 a month and costs €6: a margin of €34. With 4% churn, it stays 25 months: LTV = 34 · 25 = €850. Using the price would give €1000, too much.'
+alias: { es: ["LTV", "valor del cliente", "margen por cliente"], en: ["LTV", "CLV", "customer value", "margin per customer"] }
+relacionados: [tasa-de-abandono, coste-de-captacion, ltv-frente-a-cac]
+errores:
+  - es: 'Usar el precio en lugar del margen: el cliente parece valer más de lo que vale.'
+    en: 'Using the price instead of the margin: the customer seems worth more than they are.'
+  - es: 'Multiplicar por el abandono en lugar de por los meses que dura, que son uno entre el abandono.'
+    en: 'Multiplying by the churn instead of by the months the customer stays, which are one divided by the churn.'

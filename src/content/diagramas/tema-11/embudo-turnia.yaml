@@ -1,0 +1,7 @@
+tipo: embudo
+descripcion: "Embudo de Turnia en un mes: 4000 visitas a la web, 200 clínicas que empiezan la prueba gratis (el 5 %), 80 que la usan de verdad (el 40 %) y 20 que pagan (el 25 %).|Turnia's funnel in one month: 4000 visits to the website, 200 clinics that start the free trial (5%), 80 that actually use it (40%) and 20 that pay (25%)."
+etapas:
+  - { texto: "Visitas a la web|Website visits", valor: 4000 }
+  - { texto: "Empiezan la prueba|Start the trial", valor: 200 }
+  - { texto: "La usan de verdad|Actually use it", valor: 80 }
+  - { texto: "Pagan|Pay", valor: 20 }

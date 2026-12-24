@@ -1,0 +1,15 @@
+nombre: { es: "Tasa de conversión", en: "Conversion rate" }
+tipo: regla
+definicion:
+  es: 'La parte de los que llegan a un paso del embudo que pasa al siguiente: los que pasan entre los que llegan. La conversión total es el producto de las de cada paso, o los que llegan al final entre los que empezaron.'
+  en: 'The share of those who reach a step of the funnel who move on to the next: those who move on divided by those who arrive. The overall conversion is the product of the step conversions, or those who reach the end divided by those who started.'
+ejemplo:
+  es: 'De 4000 visitas, 200 empiezan la prueba (5 %), 80 la usan (40 %) y 20 pagan (25 %). Total: 0,05 · 0,40 · 0,25 = 0,005 = 20 / 4000, el 0,5 %. Para 50 clientes harían falta 50 / 0,005 = 10 000 visitas.'
+  en: 'Of 4000 visits, 200 start the trial (5%), 80 use it (40%) and 20 pay (25%). Overall: 0,05 · 0,40 · 0,25 = 0,005 = 20 / 4000, that is 0,5%. 50 customers would need 50 / 0,005 = 10 000 visits.'
+alias: { es: ["conversión", "conversión total", "porcentaje de conversión"], en: ["conversion", "overall conversion", "conversion percentage"] }
+relacionados: [embudo-de-conversion]
+errores:
+  - es: 'Sumar las conversiones de los pasos, o hacer su media, para la total: se multiplican.'
+    en: 'Adding the step conversions, or averaging them, for the overall one: they are multiplied.'
+  - es: 'Dividir entre los del principio del embudo en lugar de entre los que llegan a ese paso.'
+    en: 'Dividing by those at the top of the funnel instead of by those who reach that step.'

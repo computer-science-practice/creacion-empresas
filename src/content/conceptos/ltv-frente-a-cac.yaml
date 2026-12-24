@@ -1,0 +1,15 @@
+nombre: { es: "Valor de vida frente a coste de captación", en: "Lifetime value to acquisition cost" }
+tipo: regla
+definicion:
+  es: 'El cociente LTV / CAC dice cuántas veces deja un cliente lo que costó conseguirlo. Por debajo de 1, cada cliente hace perder dinero; alrededor de 3 o más se considera sano; muy por encima, puede que se gaste poco en crecer. El coste de captación entre el margen al mes dice cuántos meses se tarda en recuperarlo.'
+  en: 'The LTV / CAC ratio says how many times a customer brings in what it cost to win them. Below 1, each customer loses money; around 3 or more is considered healthy; far above, perhaps too little is spent on growth. The acquisition cost divided by the monthly margin says how many months it takes to recover it.'
+ejemplo:
+  es: 'En Turnia, 850 / 200 = 4,25: sano. Cada clínica tarda 200 / 34 ≈ 5,9 meses en devolver lo que costó.'
+  en: 'At Turnia, 850 / 200 = 4,25: healthy. Each clinic takes 200 / 34 ≈ 5,9 months to pay back what it cost.'
+alias: { es: ["LTV/CAC", "relación LTV CAC", "meses para recuperar el CAC", "recuperar el coste de captación"], en: ["LTV/CAC", "LTV to CAC ratio", "CAC payback", "payback period"] }
+relacionados: [valor-de-vida-del-cliente, coste-de-captacion]
+errores:
+  - es: 'Pensar que crecer arregla un cociente por debajo de 1: con cada cliente nuevo se pierde más.'
+    en: 'Thinking that growth fixes a ratio below 1: each new customer loses more.'
+  - es: 'Olvidar el tiempo de recuperación: aunque el cociente sea bueno, el dinero de la captación tarda meses en volver.'
+    en: 'Forgetting the payback time: even with a good ratio, the money spent on acquisition takes months to come back.'

@@ -1,0 +1,13 @@
+nombre: { es: "Métricas de vanidad", en: "Vanity metrics" }
+tipo: definicion
+definicion:
+  es: 'Números que crecen y quedan bien pero no ayudan a decidir, como los registrados desde el principio, las visitas, las descargas o los seguidores. Las métricas útiles miden lo que hacen los clientes, por periodo o por grupos que empezaron a la vez, y llevan a una decisión. Si nada cambiaría al cambiar el número, es de vanidad.'
+  en: 'Numbers that grow and look good but do not help decide, such as sign-ups since the start, visits, downloads or followers. Useful metrics measure what customers do, per period or by groups who started at the same time, and lead to a decision. If nothing would change when the number changes, it is a vanity metric.'
+ejemplo:
+  es: 'Los 3000 seguidores de Huerto Vecino no hacen decidir nada a Sofía; los huertos alquilados cada mes y los hortelanos que renuevan, sí.'
+  en: "Huerto Vecino's 3000 followers lead Sofía to no decision; the plots rented each month and the growers who renew do."
+alias: { es: ["métrica de vanidad", "métricas útiles", "métricas accionables", "clientes activos", "cohorte"], en: ["vanity metric", "useful metrics", "actionable metrics", "active customers", "cohort"] }
+relacionados: [traccion, tasa-de-conversion, tasa-de-abandono]
+errores:
+  - es: 'Mirar un total acumulado: solo puede subir, aunque el negocio vaya mal.'
+    en: 'Looking at a cumulative total: it can only go up, even when the business is doing badly.'

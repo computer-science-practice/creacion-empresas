@@ -1,0 +1,15 @@
+nombre: { es: "Coste de captación", en: "Customer acquisition cost" }
+tipo: regla
+definicion:
+  es: 'Lo que cuesta conseguir un cliente nuevo (CAC): todo el gasto dedicado a conseguir clientes en un periodo, entre los clientes nuevos de ese periodo. Calculado por canal, dice cuál sale más a cuenta.'
+  en: 'What it costs to win a new customer (CAC): all the spending devoted to winning customers in a period, divided by the new customers of that period. Calculated per channel, it shows which one pays off best.'
+ejemplo:
+  es: 'Turnia gasta en un mes 2500 € en anuncios y 1500 € en una feria, y consigue 20 clínicas: CAC = 4000 / 20 = 200 €.'
+  en: 'In one month Turnia spends €2500 on adverts and €1500 on a trade fair, and wins 20 clinics: CAC = 4000 / 20 = €200.'
+alias: { es: ["CAC", "coste de adquisición", "coste por cliente"], en: ["CAC", "acquisition cost", "cost per customer"] }
+relacionados: [valor-de-vida-del-cliente, ltv-frente-a-cac, canales-de-adquisicion]
+errores:
+  - es: 'Dejar fuera parte del gasto, como la feria o el sueldo del comercial: el coste sale más bajo de lo que es.'
+    en: "Leaving out part of the spending, such as the trade fair or the salesperson's salary: the cost comes out lower than it is."
+  - es: 'Dividir entre todos los clientes que hay, y no entre los nuevos del periodo.'
+    en: 'Dividing by all existing customers rather than by the new ones of the period.'
