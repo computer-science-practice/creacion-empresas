@@ -1,0 +1,15 @@
+/* Estilos propios de Creación de Empresas. */
+
+/* Paleta: el amarillo limón de su logo (tono 54). En modo claro, un dorado oscuro: el amarillo apenas se lee
+   sobre el blanco, y así el texto de acento tiene contraste (5,3:1). Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(52, 60%, 14%);
+	--sl-color-accent: hsl(54, 80%, 55%);
+	--sl-color-accent-high: hsl(54, 90%, 82%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(54, 80%, 93%);
+	--sl-color-accent: hsl(50, 90%, 26%);
+	--sl-color-accent-high: hsl(48, 85%, 18%);
+}
