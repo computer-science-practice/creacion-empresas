@@ -41,7 +41,7 @@ orden.
 
 ### Del problema a la solución
 
-4. Encontrar un problema
+4. [Encontrar un problema](temario/tema-4/) · [resumen](resumen/tema-4/)
 5. Entrevistar a clientes
 6. Clientes y competencia
 7. Idear la solución

@@ -1,0 +1,172 @@
+---
+title: 'Topic 4. Finding a problem'
+description: Where opportunities come from (trends, technologies and your own experience), why you start with the problem and not the idea, how a problem is assessed and who the early adopters are.
+sidebar:
+  label: '4. Finding a problem'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+This topic opens the second block of the subject, which goes from the problem to the solution. It is the first
+step of the [[desarrollo-de-clientes|customer development]] of topic 3: before thinking about the product, you
+have to find a problem worth solving. It seems obvious, but many people start the other way round: they have an
+idea they love and then look for someone it might suit.
+
+## Where opportunities come from
+
+<Explica concepto="fuentes-de-oportunidades">
+
+Opportunities rarely appear all at once. They come from looking closely at three places:
+
+- **Lasting changes**: in population, in habits, in laws. Each change creates new problems or makes the usual
+  ones matter more.
+- **New technologies**: what a few years ago was expensive or impossible and is cheap today. Mobile messaging,
+  online payments, artificial intelligence or cheap sensors have opened up thousands of businesses.
+- **Your own experience**: the problems you suffer or see closely in your work. Those who live them know
+  details nobody from outside knows.
+
+The best opportunities usually combine several. Turnia comes from all three: mobile messaging is almost free
+(technology), clinics have more and more older patients who forget appointments (population change), and Nerea
+sees it every week at her clinic (experience).
+
+A new technology is a source of opportunities **when it solves an existing problem better**. Starting from the
+technology ("what could we do with artificial intelligence?") usually ends in a product nobody needs. Business
+and Organisations covers other sources of [[organizaciones/idea-de-negocio|business ideas]], such as copying
+something that works in another country or buying a franchise.
+
+</Explica>
+
+<Explica concepto="tendencia">
+
+### Trends and fads
+
+A **trend** is a change that **lasts years** and affects many people. Some examples:
+
+| Type | Trend | Problem it creates |
+|---|---|---|
+| Population | Ageing | More people living alone and needing help at home |
+| Population | Depopulation of villages | Abandoned land and houses |
+| Habits | Remote work | Empty offices; people working alone at home |
+| Habits | Interest in local food | People who want to know where what they eat comes from |
+| Laws | Compulsory electronic invoicing | Small businesses that do not know how to do it |
+
+Huerto Vecino comes from two trends: villages are emptying and leaving land uncultivated, and more and more city
+people want to grow their own food.
+
+A **fad** looks like a trend, but rises and falls within months: a game, a dance, a type of drink. The risk is
+building a business on a fad: by the time the product is ready, the interest has gone. A trend, on the other
+hand, gives time to build, make mistakes and correct them.
+
+</Explica>
+
+## The problem first
+
+<Explica concepto="problema-antes-que-la-idea">
+
+The rule of this block is simple: **you start with a real problem of specific customers, not with a solution
+you like**.
+
+Compare two ways of starting:
+
+- "I want to build an appointment app with artificial intelligence." It starts with the solution. If clinics do
+  not want it, nothing is left.
+- "Small clinics lose hours to patients who do not warn them." It starts with the problem. If the first
+  solution does not work, another is tried: reminders, a waiting list, charging a deposit…
+
+Whoever falls in love with their idea tends to ignore the data saying it does not work. Whoever falls in love
+with the problem can change solutions, which is exactly what the [[construir-medir-aprender|build-measure-learn]]
+loop asks for.
+
+A common trap is describing the lack of your own solution as the problem: "the problem is that there is no app
+that reminds patients". That is the idea in disguise. The problem is what happens to the customer: "I lose four
+hours a week to patients who do not turn up".
+
+</Explica>
+
+<Explica concepto="valorar-un-problema">
+
+## Assessing a problem
+
+Not every problem is worth a business. Before solving one, it is assessed with four questions:
+
+| Question | What you look for | Turnia |
+|---|---|---|
+| **How much does it hurt?** | How much time, money or upset it costs | Each no-show is an unbilled hour |
+| **How often does it happen?** | Better every week than once a year | Several times a week |
+| **Would they pay to solve it?** | That the customer has the means and someone who decides | The clinic owner decides and pays |
+| **How do they solve it today?** | If they get by badly, there is room | They call by hand the day before, when they can |
+
+A problem that **hurts a lot, happens often, can be paid for and is solved badly today** is a good
+opportunity. One that bothers a little, once a year, people with no money, is not, however many people have it.
+
+### How much the problem costs
+
+Often the pain can be put into numbers: the time lost times what that time is worth.
+
+$$
+\text{cost of the problem} = \text{time lost} \cdot \text{value of that time}
+$$
+
+**Example.** One of Turnia's clinics loses **4 hours a week** to no-shows, and each physiotherapist hour is
+charged at **€35**:
+
+$$
+4 \cdot 35 = €140 \text{ a week} \qquad 140 \cdot 52 = €7280 \text{ a year}
+$$
+
+That is about $7280 : 12 \approx 607$ euros a month. If Turnia charges €40 a month and halves the no-shows, the
+clinic saves about €300 a month for €40: the price is easy to justify.
+
+Careful with periods: compare like with like. A month is not four weeks, but about 4,3 ($52 : 12$). Comparing
+€140 a week with €40 a month without converting them to the same period leads to mistakes.
+
+### Today's alternatives
+
+Nobody has a problem without doing anything: if it hurts, they get by somehow. Those ways are the
+**alternatives** the solution will compete with, even if they are not companies: calling by hand, a
+spreadsheet, doing nothing and accepting the loss. If today's alternative is free and works almost as well, it
+will be hard to charge.
+
+</Explica>
+
+<Explica concepto="primeros-clientes">
+
+## Early adopters
+
+The first to buy are not just any customers. A new product is incomplete, has bugs and nobody knows it: only
+someone who **badly needs** their problem solved buys it. They are recognised because they meet, one after
+another, these conditions:
+
+1. **They have the problem.**
+2. **They know they have it.** Some suffer it without realising; those would have to be convinced first.
+3. **They are looking for a solution**, although they have not found it yet.
+4. **They have already put together their own solution**, even a bad one: a spreadsheet, a manual process.
+5. **They have the means to pay**, or can get them.
+
+The more they meet, the better. Those who meet all five are the ideal **early adopters**: they buy before
+anyone else, forgive the flaws and give the best clues for improving.
+
+**Example.** Three clinics Nerea knows:
+
+- The first loses hours to no-shows, but has not worked it out and thinks it is normal. It meets 1, but not 2.
+- The second knows it loses money and wants to fix it, but has done nothing. It meets 1 to 3.
+- The third calls every patient the day before, records no-shows in a spreadsheet and has a budget. It meets
+  all five: it is the first one Turnia should approach.
+
+At the start it does not pay to go for all customers at once, nor for the largest: it pays to find the few who
+suffer the problem most.
+
+</Explica>
+
+## Practice
+
+- Choose a trend around you (in your neighbourhood, your faculty or your city). What problems does it create?
+  Is it a trend or a fad?
+- Rewrite as a problem this sentence: "the problem is that there is no app for sharing car journeys with
+  classmates".
+- A small shop spends 3 hours a week making invoices by hand, and values its hour at €20. How much does the
+  problem cost it a year? How much could it pay at most per month for a program that saved it that time?
+- For a shift management program for restaurants, describe a customer who meets all five early adopter
+  conditions and another who only meets the first.
+- Score from 1 to 5 the pain, frequency and ability to pay of two problems you know. Which would you choose?

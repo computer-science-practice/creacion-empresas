@@ -1,0 +1,16 @@
+nombre: { es: "Fuentes de oportunidades", en: "Sources of opportunities" }
+tipo: definicion
+definicion:
+  es: 'De dónde salen los problemas que vale la pena resolver: los cambios duraderos (tendencias de población, hábitos o leyes), las tecnologías nuevas que abaratan o hacen posible algo, y los problemas que uno sufre o ve de cerca en su trabajo.'
+  en: 'Where the problems worth solving come from: lasting changes (trends in population, habits or laws), new technologies that make something cheaper or possible, and problems you suffer or see closely in your work.'
+ejemplo:
+  es: 'Que la mensajería por móvil sea casi gratis (tecnología) y que las clínicas tengan cada vez más pacientes mayores (tendencia) abre la oportunidad de Turnia, que Nerea ve en su propia clínica (experiencia).'
+  en: 'Mobile messaging being almost free (technology) and clinics having more and more older patients (trend) open up Turnia''s opportunity, which Nerea sees in her own clinic (experience).'
+alias: { es: ["oportunidad", "oportunidad de negocio", "detectar oportunidades", "nuevas tecnologías", "cambio normativo"], en: ["opportunity", "business opportunity", "spotting opportunities", "new technologies", "regulatory change"] }
+relacionados:
+  - tendencia
+  - problema-antes-que-la-idea
+  - { id: organizaciones/idea-de-negocio, nombre: { es: "Idea de negocio", en: "Business idea" } }
+errores:
+  - es: 'Partir de una tecnología porque es nueva y buscarle después un uso: la tecnología es una fuente de oportunidades cuando resuelve mejor un problema que ya existía.'
+    en: 'Starting from a technology because it is new and looking for a use afterwards: technology is a source of opportunities when it solves an existing problem better.'

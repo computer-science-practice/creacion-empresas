@@ -1,0 +1,15 @@
+nombre: { es: "Primeros clientes", en: "Early adopters" }
+tipo: definicion
+definicion:
+  es: 'Los clientes que compran primero, cuando el producto aún está incompleto. Tienen el problema, saben que lo tienen, buscan una solución, se han apañado ya con una propia y tienen con qué pagar. Son pocos, pero dan las primeras ventas y las mejores pistas.'
+  en: 'The customers who buy first, while the product is still incomplete. They have the problem, know they have it, are looking for a solution, have already put together their own and have the means to pay. They are few, but they provide the first sales and the best clues.'
+ejemplo:
+  es: 'Una clínica que ya llama a mano a cada paciente el día antes y apunta las ausencias en una hoja de cálculo tiene el problema, lo sabe y lo combate: es un primer cliente ideal para Turnia.'
+  en: 'A clinic that already calls each patient by hand the day before and records no-shows in a spreadsheet has the problem, knows it and fights it: it is an ideal early adopter for Turnia.'
+alias: { es: ["early adopters", "adoptadores tempranos", "clientes visionarios", "primeros usuarios", "solución improvisada"], en: ["earlyvangelists", "first customers", "early users", "makeshift solution"] }
+relacionados: [valorar-un-problema]
+errores:
+  - es: 'Buscar primero a los clientes más grandes o a todos a la vez: al principio conviene encontrar a los pocos que sufren más el problema.'
+    en: 'Going first for the largest customers or for everyone at once: at the start it pays to find the few who suffer the problem most.'
+  - es: 'Contar como primer cliente a quien tiene el problema pero no lo sabe: hará falta convencerle de que lo tiene antes de venderle nada.'
+    en: 'Counting as an early adopter someone who has the problem but does not know it: they will have to be convinced they have it before being sold anything.'

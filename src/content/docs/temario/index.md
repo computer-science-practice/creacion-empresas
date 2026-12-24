@@ -16,7 +16,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 
 ## Del problema a la solución
 
-4. Encontrar un problema
+4. [Encontrar un problema](tema-4/)
 5. Entrevistar a clientes
 6. Clientes y competencia
 7. Idear la solución

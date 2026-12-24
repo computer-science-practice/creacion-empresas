@@ -41,7 +41,7 @@ order.
 
 ### From problem to solution
 
-4. Finding a problem
+4. [Finding a problem](temario/tema-4/) · [summary](resumen/tema-4/)
 5. Interviewing customers
 6. Customers and competitors
 7. Coming up with the solution

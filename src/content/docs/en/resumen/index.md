@@ -16,7 +16,7 @@ A condensed version of each topic, for revision.
 
 ## From problem to solution
 
-4. Finding a problem
+4. [Finding a problem](tema-4/)
 5. Interviewing customers
 6. Customers and competitors
 7. Coming up with the solution

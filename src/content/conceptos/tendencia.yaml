@@ -1,0 +1,13 @@
+nombre: { es: "Tendencia", en: "Trend" }
+tipo: definicion
+definicion:
+  es: 'Un cambio que dura años y afecta a mucha gente: en la población (envejecimiento, despoblación), en los hábitos (teletrabajo, comida local), en las leyes o en la tecnología. A diferencia de una moda, que sube y baja en meses, una tendencia da tiempo a construir un negocio.'
+  en: 'A change that lasts years and affects many people: in population (ageing, depopulation), in habits (remote work, local food), in laws or in technology. Unlike a fad, which rises and falls within months, a trend gives time to build a business.'
+ejemplo:
+  es: 'La despoblación de los pueblos y el interés por cultivar comida propia en la ciudad son tendencias de las que nace Huerto Vecino. Un baile que se hace viral un verano es una moda.'
+  en: 'The depopulation of villages and interest in growing your own food in the city are trends from which Huerto Vecino is born. A dance that goes viral one summer is a fad.'
+alias: { es: ["tendencias", "macrotendencia", "moda", "moda pasajera", "cambio demográfico"], en: ["trends", "megatrend", "fad", "demographic change"] }
+relacionados: [fuentes-de-oportunidades]
+errores:
+  - es: 'Confundir una moda con una tendencia: si el interés dura unos meses, el negocio no llega a crecer antes de que se acabe.'
+    en: 'Confusing a fad with a trend: if interest lasts a few months, the business does not get to grow before it ends.'

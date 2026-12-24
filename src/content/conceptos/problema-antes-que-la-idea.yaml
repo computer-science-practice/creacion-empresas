@@ -1,0 +1,13 @@
+nombre: { es: "El problema antes que la idea", en: "The problem before the idea" }
+tipo: regla
+definicion:
+  es: 'Se empieza por un problema real de unos clientes concretos, no por una solución que a uno le gusta. Quien se enamora de su idea busca después a quién le sirve; quien se enamora del problema puede cambiar de solución hasta dar con la que funciona.'
+  en: 'You start with a real problem of specific customers, not with a solution you like. Whoever falls in love with their idea then looks for someone it suits; whoever falls in love with the problem can change solutions until finding one that works.'
+ejemplo:
+  es: '"Quiero hacer una aplicación con inteligencia artificial" empieza por la solución. "Las clínicas pierden horas por pacientes que no avisan" empieza por el problema, y admite muchas soluciones.'
+  en: '"I want to build an app with artificial intelligence" starts with the solution. "Clinics lose hours to patients who do not warn them" starts with the problem, and admits many solutions.'
+alias: { es: ["enamorarse del problema", "solución en busca de problema", "empezar por el problema"], en: ["fall in love with the problem", "solution looking for a problem", "problem first"] }
+relacionados: [valorar-un-problema, fuentes-de-oportunidades]
+errores:
+  - es: 'Describir el problema como la falta de la propia solución ("no existe una aplicación que…"): eso es la idea disfrazada de problema.'
+    en: 'Describing the problem as the lack of your own solution ("there is no app that…"): that is the idea disguised as a problem.'

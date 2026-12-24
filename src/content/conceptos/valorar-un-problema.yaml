@@ -1,0 +1,16 @@
+nombre: { es: "Valorar un problema", en: "Assessing a problem" }
+tipo: metodo
+definicion:
+  es: 'Antes de resolver un problema se mira si vale la pena: cuánto duele (cuánto tiempo o dinero cuesta), con qué frecuencia pasa, si los clientes pagarían por resolverlo (y si tienen con qué) y cómo lo resuelven hoy. Un problema que duele mucho, pasa a menudo y hoy se resuelve mal es una buena oportunidad.'
+  en: 'Before solving a problem you check whether it is worth it: how much it hurts (how much time or money it costs), how often it happens, whether customers would pay to solve it (and have the means) and how they solve it today. A problem that hurts a lot, happens often and is solved badly today is a good opportunity.'
+formula: '$\text{coste del problema} = \text{tiempo perdido} \cdot \text{valor de ese tiempo}$, en el mismo periodo'
+ejemplo:
+  es: 'Una clínica pierde 4 horas a la semana por ausencias, y cada hora de un fisioterapeuta se cobra a 35 €: le cuestan 140 € a la semana, más de 600 € al mes. Pagar 40 € al mes por reducirlas tiene sentido.'
+  en: 'A clinic loses 4 hours a week to no-shows, and each physiotherapist hour is charged at €35: they cost it €140 a week, over €600 a month. Paying €40 a month to reduce them makes sense.'
+alias: { es: ["dolor del cliente", "frecuencia del problema", "disposición a pagar", "alternativas actuales", "coste del problema", "tamaño del problema"], en: ["customer pain", "problem frequency", "willingness to pay", "current alternatives", "cost of the problem", "pain point"] }
+relacionados: [problema-antes-que-la-idea, primeros-clientes]
+errores:
+  - es: 'Fiarse de que a la gente le parezca un problema: lo que cuenta es cuánto le cuesta y si hace algo por resolverlo.'
+    en: 'Relying on people thinking it is a problem: what counts is how much it costs them and whether they do anything to solve it.'
+  - es: 'Mezclar periodos al calcular el coste: comparar un coste semanal con un precio mensual.'
+    en: 'Mixing periods when calculating the cost: comparing a weekly cost with a monthly price.'
