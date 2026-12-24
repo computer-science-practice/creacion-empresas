@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diversidad-en-el-equipo
+enunciado:
+  es: En el emprendimiento, ¿qué es un referente?
+  en: In entrepreneurship, what is a role model?
+opciones:
+- texto:
+    es: Alguien parecido a uno que ya lo ha hecho y demuestra que se puede
+    en: Someone like oneself who has already done it and shows that it can be done
+  correcta: true
+  porque:
+    es: Por eso ayudan a que funden empresas quienes no lo ven a su alrededor.
+    en: That is why they help people who do not see it around them to found companies.
+- texto:
+    es: La empresa líder del sector, contra la que se compite
+    en: The leading company in the sector, which you compete against
+  porque:
+    es: Eso es un competidor.
+    en: That is a competitor.
+- texto:
+    es: Un inversor que pone dinero en las primeras fases de la empresa
+    en: An investor who puts money in at the company's earliest stages
+  porque:
+    es: Eso es un inversor, no un referente.
+    en: That is an investor, not a role model.
+- texto:
+    es: El socio que tiene más participaciones en la empresa
+    en: The partner who holds the most shares in the company
+  porque:
+    es: Tener más participaciones no lo convierte en referente.
+    en: Holding more shares does not make them a role model.
+pistas:
+- es: Piensa en por qué algunos grupos fundan menos empresas.
+  en: Think about why some groups found fewer companies.
+explicacion:
+  es: 'La falta de referentes es una de las causas de que algunos grupos funden menos: la [[diversidad-en-el-equipo|diversidad]]
+    empieza por ver que se puede.'
+  en: 'The lack of role models is one reason some groups found fewer companies: [[diversidad-en-el-equipo|diversity]]
+    starts with seeing that it can be done.'

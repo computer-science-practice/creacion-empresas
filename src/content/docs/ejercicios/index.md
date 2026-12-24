@@ -12,3 +12,4 @@ momento y explican por qué cada opción es correcta o no. Muchas tratan de un c
 ## Emprender
 
 1. [Emprender e innovar](tema-1/) · [examen](tema-1/examen/)
+2. [El equipo fundador](tema-2/) · [examen](tema-2/examen/)

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vesting
+enunciado:
+  es: En un vesting, ¿qué es el cliff?
+  en: In vesting, what is the cliff?
+opciones:
+- texto:
+    es: El último mes del vesting, cuando se consolida lo que falta
+    en: The last month of vesting, when what remains vests
+  porque:
+    es: El cliff está al principio, no al final.
+    en: The cliff is at the start, not the end.
+- texto:
+    es: El precio al que se compran las participaciones
+    en: The price at which the shares are bought
+  porque:
+    es: El precio lo fijan las cláusulas de salida.
+    en: The price is set by the departure clauses.
+- texto:
+    es: El periodo mínimo antes del cual no se consolida nada
+    en: The minimum period before which nothing vests
+  correcta: true
+  porque:
+    es: Si el socio se va antes, no conserva ninguna participación.
+    en: If the partner leaves before it, they keep no shares.
+- texto:
+    es: La multa que paga el socio que se va a la competencia
+    en: The fine paid by a partner who joins a competitor
+  porque:
+    es: Eso lo trataría la cláusula de no competencia.
+    en: That would be covered by the non-compete clause.
+pistas:
+- es: Está al principio del vesting.
+  en: It is at the start of vesting.
+explicacion:
+  es: En el [[vesting|vesting]], el cliff es el periodo mínimo (a menudo un año) antes del cual no se
+    consolida nada; al llegar, se consolida de golpe lo de ese periodo.
+  en: In [[vesting|vesting]], the cliff is the minimum period (often a year) before which nothing vests;
+    on reaching it, that period's part vests at once.

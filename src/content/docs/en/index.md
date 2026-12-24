@@ -36,7 +36,7 @@ order.
 ### Starting up
 
 1. [Entrepreneurship and innovation](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
-2. [The founding team](temario/tema-2/) · [summary](resumen/tema-2/)
+2. [The founding team](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. Working under uncertainty
 
 ### From problem to solution

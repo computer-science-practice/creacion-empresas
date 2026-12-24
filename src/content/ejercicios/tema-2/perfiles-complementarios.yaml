@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- equipo-fundador
+enunciado:
+  es: ¿Qué equipo fundador está mejor formado para una aplicación que vende a restaurantes?
+  en: Which founding team is best formed for an app sold to restaurants?
+opciones:
+- texto:
+    es: Tres amigos de la infancia con la misma formación en marketing
+    en: Three childhood friends with the same marketing background
+  porque:
+    es: Nadie sabe construir el producto, y piensan todos igual.
+    en: Nobody can build the product, and they all think alike.
+- texto:
+    es: Una programadora y un antiguo jefe de sala que conoce a muchos restaurantes
+    en: A programmer and a former head waiter who knows many restaurants
+  correcta: true
+  porque:
+    es: Uno construye el producto y el otro conoce a los clientes y sabe venderles.
+    en: One builds the product and the other knows the customers and how to sell to them.
+- texto:
+    es: Una sola persona que quiere hacerlo todo para no repartir la empresa
+    en: A single person who wants to do everything so as not to split the company
+  porque:
+    es: Una persona sola tiene que saber de todo y no tiene con quién discutir.
+    en: One person alone has to know everything and has nobody to discuss with.
+- texto:
+    es: Dos programadores que estudiaron juntos y se entienden muy bien
+    en: Two programmers who studied together and get on very well
+  porque:
+    es: Se entienden, pero nadie conoce a los clientes ni sabe venderles.
+    en: They get on, but nobody knows the customers or how to sell to them.
+pistas:
+- es: ¿Quién construye el producto y quién conoce a los clientes?
+  en: Who builds the product and who knows the customers?
+explicacion:
+  es: 'Un buen [[equipo-fundador|equipo fundador]] tiene perfiles que se complementan: construir, vender
+    y conocer el sector.'
+  en: 'A good [[equipo-fundador|founding team]] has complementary profiles: building, selling and knowing
+    the sector.'

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diversidad-en-el-equipo
+enunciado:
+  es: '¿Verdadero o falso? La diversidad del equipo fundador es solo una cuestión de imagen: no cambia
+    lo que la empresa construye.'
+  en: 'True or false? The founding team''s diversity is just a matter of image: it does not change what
+    the company builds.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Ve el mismo equipo los problemas de todos sus clientes?
+  en: Does the same team see the problems of all its customers?
+explicacion:
+  es: Falso. Un equipo diverso ve más problemas y más clientes posibles, y discute mejor las decisiones
+    ([[diversidad-en-el-equipo|diversidad en el equipo]]).
+  en: False. A diverse team sees more problems and more possible customers, and discusses decisions better
+    ([[diversidad-en-el-equipo|team diversity]]).

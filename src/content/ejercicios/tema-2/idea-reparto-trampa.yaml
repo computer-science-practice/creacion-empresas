@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reparto-de-participaciones
+- equipo-fundador
+enunciado:
+  es: Carlos tuvo la idea de una aplicación hace dos años y la explica muy bien, pero no sabe programar
+    ni vender y solo podrá dedicarle unas horas al mes. Propone quedarse el 60 % y dar el 20 % a cada
+    uno de los dos socios que la construirán y venderán a tiempo completo. ¿Qué es lo más sensato?
+  en: Carlos had the idea for an app two years ago and explains it very well, but he cannot program or
+    sell and will only be able to devote a few hours a month. He proposes keeping 60% and giving 20% to
+    each of the two partners who will build and sell it full time. What is most sensible?
+opciones:
+- texto:
+    es: 'Aceptarlo: sin su idea no habría empresa'
+    en: 'Accepting it: without his idea there would be no company'
+  porque:
+    es: Ideas hay muchas; lo difícil es hacerlas funcionar.
+    en: There are plenty of ideas; the hard part is making them work.
+- texto:
+    es: Darle el 60 % pero sin vesting para los demás
+    en: Giving him 60% but with no vesting for the others
+  porque:
+    es: 'El problema no se arregla así: él es quien menos aporta.'
+    en: 'That does not fix the problem: he is the one who contributes least.'
+- texto:
+    es: Repartir a partes iguales entre los tres, para no discutir
+    en: Splitting equally among the three, to avoid arguing
+  porque:
+    es: Con aportaciones tan distintas, el reparto igual acabará en conflicto.
+    en: With contributions so different, an equal split will end in conflict.
+- texto:
+    es: 'Que se quede una parte pequeña: aportará poco de lo que falta por hacer'
+    en: 'That he keeps a small part: he will contribute little of what remains to be done'
+  correcta: true
+  porque:
+    es: El valor está en el trabajo futuro.
+    en: The value lies in the future work.
+pistas:
+- es: ¿Dónde está el valor de una empresa que aún no ha empezado?
+  en: Where does the value of a company that has not started yet lie?
+explicacion:
+  es: En el [[reparto-de-participaciones|reparto de participaciones]], la idea cuenta poco; cuenta lo
+    que cada uno aportará. Además, este [[equipo-fundador|equipo]] necesita que quien más trabaje tenga
+    más.
+  en: In the [[reparto-de-participaciones|equity split]], the idea counts for little; what each one will
+    contribute counts. Besides, this [[equipo-fundador|team]] needs whoever works most to own most.

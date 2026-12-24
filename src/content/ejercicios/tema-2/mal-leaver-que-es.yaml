@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- buen-y-mal-leaver
+enunciado:
+  es: Un socio deja la empresa a los ocho meses para irse a un competidor. Según el pacto, ¿cómo se le
+    trata normalmente?
+  en: A partner leaves the company after eight months to join a competitor. Under the agreement, how is
+    he usually treated?
+opciones:
+- texto:
+    es: 'Como buen leaver: vende a precio de mercado'
+    en: 'As a good leaver: he sells at market price'
+  porque:
+    es: El buen leaver se va por causas aceptadas, no a la competencia.
+    en: A good leaver leaves for accepted reasons, not to a competitor.
+- texto:
+    es: Tiene derecho a arrastrar a los demás a vender
+    en: He has the right to drag the others into selling
+  porque:
+    es: El arrastre es para vender la empresa entera, y lo usa la mayoría.
+    en: Drag-along is for selling the whole company, and the majority uses it.
+- texto:
+    es: 'Como mal leaver: vende sus participaciones a un precio bajo'
+    en: 'As a bad leaver: he sells his shares at a low price'
+  correcta: true
+  porque:
+    es: Se va antes de tiempo y a la competencia.
+    en: He leaves early and to a competitor.
+- texto:
+    es: Conserva todas sus participaciones, porque son suyas
+    en: He keeps all his shares, because they are his
+  porque:
+    es: El pacto permite a los demás comprárselas.
+    en: The agreement lets the others buy them from him.
+pistas:
+- es: ¿Se va por una causa aceptada?
+  en: Is he leaving for an accepted reason?
+explicacion:
+  es: Irse antes de tiempo o a la competencia es un caso típico de mal leaver ([[buen-y-mal-leaver|buen
+    y mal leaver]]).
+  en: Leaving early or to a competitor is a typical bad leaver case ([[buen-y-mal-leaver|good and bad
+    leaver]]).

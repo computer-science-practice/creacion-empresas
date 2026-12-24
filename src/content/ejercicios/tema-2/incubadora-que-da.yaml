@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- incubadora
+enunciado:
+  es: ¿Qué ofrece normalmente una incubadora de empresas?
+  en: What does a business incubator usually offer?
+opciones:
+- texto:
+    es: Clientes garantizados para el primer año de vida
+    en: Guaranteed customers for the first year
+  porque:
+    es: Puede dar contactos, pero no garantiza clientes.
+    en: It may give contacts, but does not guarantee customers.
+- texto:
+    es: Un programa de tres meses que acaba ante inversores
+    en: A three-month programme that ends in front of investors
+  porque:
+    es: Eso describe una aceleradora.
+    en: That describes an accelerator.
+- texto:
+    es: Un préstamo a cambio de la mitad de la empresa
+    en: A loan in exchange for half of the company
+  porque:
+    es: No suele pedir participaciones, y menos la mitad.
+    en: It does not usually ask for shares, let alone half.
+- texto:
+    es: Espacio barato, formación y asesoría durante uno o varios años
+    en: Cheap space, training and advice for one or several years
+  correcta: true
+  porque:
+    es: Acompaña desde el principio y durante mucho tiempo.
+    en: It supports from the start and for a long time.
+pistas:
+- es: Piensa en un vivero de empresas de un ayuntamiento.
+  en: Think of a city council's business nursery.
+explicacion:
+  es: Una [[incubadora|incubadora]] acoge proyectos en sus primeras fases durante un tiempo largo, con
+    espacio, formación y asesoría, y no suele pedir participaciones.
+  en: An [[incubadora|incubator]] hosts projects in their earliest stages for a long time, with space,
+    training and advice, and does not usually ask for shares.

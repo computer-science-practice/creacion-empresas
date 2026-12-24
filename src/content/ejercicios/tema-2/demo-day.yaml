@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aceleradora
+enunciado:
+  es: ¿Con qué suele terminar un programa de aceleración?
+  en: How does an acceleration programme usually end?
+opciones:
+- texto:
+    es: Con la venta de la startup a la aceleradora
+    en: With the start-up being sold to the accelerator
+  porque:
+    es: La aceleradora se queda, como mucho, una pequeña parte.
+    en: The accelerator keeps, at most, a small part.
+- texto:
+    es: Con un día en que cada startup se presenta ante inversores
+    en: With a day on which each start-up pitches to investors
+  correcta: true
+  porque:
+    es: Es el día de demostración, o demo day.
+    en: It is the demo day.
+- texto:
+    es: Con la constitución de la sociedad ante notario
+    en: With the company being set up before a notary
+  porque:
+    es: Para entrar, la startup ya suele tener equipo y producto.
+    en: To join, the start-up usually already has a team and a product.
+- texto:
+    es: Con un examen sobre lo aprendido en los talleres
+    en: With an exam on what was learnt in the workshops
+  porque:
+    es: 'No hay examen: hay que enseñar avances.'
+    en: 'There is no exam: progress has to be shown.'
+pistas:
+- es: Lo que más busca una startup en una aceleradora son contactos. ¿De quién?
+  en: What a start-up seeks most in an accelerator are contacts. With whom?
+explicacion:
+  es: Una [[aceleradora|aceleradora]] es un programa intensivo de pocos meses que termina con un día de
+    demostración ante inversores.
+  en: An [[aceleradora|accelerator]] is an intensive programme lasting a few months that ends with a demo
+    day in front of investors.

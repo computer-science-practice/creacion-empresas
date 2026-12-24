@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vesting
+enunciado:
+  es: Un fundador tiene el 50 %, con cuatro años de vesting y un año de cliff. Se va a los 36 meses. ¿Cuántos
+    puntos de la empresa pueden recuperar la empresa o los demás socios?
+  en: A founder holds 50%, with four years of vesting and a one-year cliff. He leaves after 36 months.
+    How many points of the company can the company or the other partners recover?
+opciones:
+- texto:
+    es: 12,5 puntos
+    en: 12,5 points
+  correcta: true
+  porque:
+    es: Consolida 50 · 36/48 = 37,5; quedan 12,5 sin consolidar.
+    en: He vests 50 · 36/48 = 37,5; 12,5 remain unvested.
+- texto:
+    es: 50 puntos
+    en: 50 points
+  porque:
+    es: 'Ha pasado el cliff: no lo pierde todo.'
+    en: 'He has passed the cliff: he does not lose everything.'
+- texto:
+    es: 37,5 puntos
+    en: 37,5 points
+  porque:
+    es: Eso es lo que conserva él, no lo que se recupera.
+    en: That is what he keeps, not what is recovered.
+- texto:
+    es: 25 puntos
+    en: 25 points
+  porque:
+    es: Resta el año de cliff, pero ese año también se consolidó.
+    en: It subtracts the cliff year, but that year vested too.
+pistas:
+- es: Primero calcula lo que conserva.
+  en: First work out what he keeps.
+explicacion:
+  es: Con el [[vesting|vesting]] conserva 50 · 36/48 = 37,5 %, y los otros 12,5 puntos se pueden recuperar.
+  en: With [[vesting|vesting]] he keeps 50 · 36/48 = 37,5%, and the other 12,5 points can be recovered.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pacto-de-socios
+enunciado:
+  es: ¿Qué diferencia al pacto de socios de los estatutos de la sociedad?
+  en: What sets the shareholders' agreement apart from the company's articles?
+opciones:
+- texto:
+    es: El pacto solo se firma cuando los socios ya tienen un problema entre ellos
+    en: The agreement is only signed when the partners already have a problem
+  porque:
+    es: Se firma al empezar, cuando es fácil ponerse de acuerdo.
+    en: It is signed at the start, when agreeing is easy.
+- texto:
+    es: El pacto se inscribe en el Registro Mercantil y los estatutos no
+    en: The agreement is registered in the Companies Register and the articles are not
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Son lo mismo con dos nombres distintos, según el abogado que los redacte
+    en: They are the same thing with two names, depending on the lawyer who drafts them
+  porque:
+    es: Son documentos distintos que se completan.
+    en: They are different documents that complete each other.
+- texto:
+    es: El pacto es privado y solo obliga a quien lo firma; los estatutos son públicos y obligan a todos
+    en: The agreement is private and binds only those who sign it; the articles are public and bind everyone
+  correcta: true
+  porque:
+    es: Los estatutos se inscriben en el Registro Mercantil.
+    en: The articles are registered in the Companies Register.
+pistas:
+- es: ¿Cuál de los dos puede leer cualquiera?
+  en: Which of the two can anyone read?
+explicacion:
+  es: El [[pacto-de-socios|pacto de socios]] es un contrato privado que completa los estatutos y solo
+    obliga a los firmantes.
+  en: The [[pacto-de-socios|shareholders' agreement]] is a private contract that completes the articles
+    and binds only its signatories.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vesting
+enunciado:
+  es: En otra startup, el vesting es de tres años con seis meses de cliff. Una socia con el 36 % se va
+    a los 20 meses. ¿Cuánto conserva?
+  en: At another start-up, vesting is three years with a six-month cliff. A partner with 36% leaves after
+    20 months. How much does she keep?
+opciones:
+- texto:
+    es: 15 % de la empresa
+    en: 15% of the company
+  porque:
+    es: Usa cuatro años, el plazo habitual, pero aquí son tres.
+    en: It uses four years, the usual period, but here it is three.
+- texto:
+    es: 20 % de la empresa
+    en: 20% of the company
+  correcta: true
+  porque:
+    es: 'Es 36 · 20/36: el vesting dura 36 meses.'
+    en: 'It is 36 · 20/36: vesting lasts 36 months.'
+- texto:
+    es: 0 % de la empresa
+    en: 0% of the company
+  porque:
+    es: Ya ha pasado el cliff de seis meses.
+    en: She has already passed the six-month cliff.
+- texto:
+    es: 14 % de la empresa
+    en: 14% of the company
+  porque:
+    es: Resta el cliff, pero al cumplirlo se consolidaron esos meses.
+    en: It subtracts the cliff, but those months vested on reaching it.
+pistas:
+- es: 'Lee los plazos de este caso: no son los habituales.'
+  en: 'Read this cases periods: they are not the usual ones.'
+explicacion:
+  es: 'En el [[vesting|vesting]] cuentan los plazos pactados: 36 · 20/36 = 20 %.'
+  en: 'In [[vesting|vesting]] the agreed periods count: 36 · 20/36 = 20%.'

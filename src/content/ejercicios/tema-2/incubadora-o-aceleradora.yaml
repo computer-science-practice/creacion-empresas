@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- incubadora
+- aceleradora
+enunciado:
+  es: Dos proyectos buscan ayuda. El primero es una idea de dos estudiantes, sin producto. El segundo
+    tiene un prototipo, veinte clientes que pagan y quiere conocer inversores pronto. ¿Qué le conviene
+    más a cada uno, en ese orden?
+  en: Two projects seek help. The first is two students' idea, with no product. The second has a prototype,
+    twenty paying customers and wants to meet investors soon. What suits each one best, in that order?
+opciones:
+- texto:
+    es: Una aceleradora a los dos, porque es más rápida
+    en: An accelerator for both, because it is faster
+  porque:
+    es: El primero aún no tiene producto que acelerar.
+    en: The first has no product to accelerate yet.
+- texto:
+    es: Una incubadora al primero y una aceleradora al segundo
+    en: An incubator for the first and an accelerator for the second
+  correcta: true
+  porque:
+    es: La incubadora acoge desde la idea; la aceleradora pide producto y lleva a inversores.
+    en: An incubator hosts from the idea; an accelerator requires a product and leads to investors.
+- texto:
+    es: Una incubadora a los dos, porque no piden participaciones
+    en: An incubator for both, because they ask for no shares
+  porque:
+    es: El segundo busca inversores, que es lo que da una aceleradora.
+    en: The second seeks investors, which is what an accelerator provides.
+- texto:
+    es: Una aceleradora al primero y una incubadora al segundo
+    en: An accelerator for the first and an incubator for the second
+  porque:
+    es: 'Está al revés: la aceleradora pide equipo y producto.'
+    en: 'It is the other way round: an accelerator requires a team and a product.'
+pistas:
+- es: ¿Cuál de los dos tiene ya producto?
+  en: Which of the two already has a product?
+explicacion:
+  es: La [[incubadora|incubadora]] acompaña desde la idea, durante años; la [[aceleradora|aceleradora]],
+    unos meses, a quien ya tiene equipo y producto.
+  en: An [[incubadora|incubator]] supports from the idea, for years; an [[aceleradora|accelerator]], for
+    a few months, those who already have a team and a product.

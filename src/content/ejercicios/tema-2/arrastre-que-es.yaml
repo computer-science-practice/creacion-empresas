@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clausulas-de-arrastre-y-acompanamiento
+enunciado:
+  es: Una cláusula permite a los socios mayoritarios que aceptan vender toda la empresa obligar a los
+    demás a vender en las mismas condiciones. ¿Cuál es?
+  en: A clause lets majority partners who accept selling the whole company force the others to sell on
+    the same terms. Which is it?
+opciones:
+- texto:
+    es: Arrastre
+    en: Drag-along
+  correcta: true
+  porque:
+    es: Así un socio pequeño no bloquea la venta.
+    en: This way a small partner cannot block the sale.
+- texto:
+    es: Acompañamiento
+    en: Tag-along
+  porque:
+    es: El acompañamiento lo usa la minoría para vender también, no la mayoría para obligar.
+    en: Tag-along is used by the minority to sell too, not by the majority to force.
+- texto:
+    es: Adquisición preferente
+    en: Right of first refusal
+  porque:
+    es: Esa obliga a ofrecer primero las participaciones a los demás socios.
+    en: That requires shares to be offered to the other partners first.
+- texto:
+    es: No competencia
+    en: Non-compete
+  porque:
+    es: Esa prohíbe trabajar para la competencia.
+    en: That forbids working for competitors.
+pistas:
+- es: ¿Quién obliga a quién?
+  en: Who forces whom?
+explicacion:
+  es: 'Las [[clausulas-de-arrastre-y-acompanamiento|cláusulas de arrastre y acompañamiento]]: el arrastre
+    deja a la mayoría obligar a vender; el acompañamiento deja a la minoría vender también.'
+  en: '[[clausulas-de-arrastre-y-acompanamiento|Drag-along and tag-along clauses]]: drag-along lets the
+    majority force a sale; tag-along lets the minority sell too.'

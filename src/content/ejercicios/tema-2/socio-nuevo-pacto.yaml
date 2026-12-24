@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- pacto-de-socios
+enunciado:
+  es: Una startup tiene un pacto de socios firmado por los dos fundadores. Entra un tercer socio que no
+    lo firma. ¿Le obliga el pacto?
+  en: A start-up has a shareholders' agreement signed by its two founders. A third partner joins and does
+    not sign it. Does the agreement bind them?
+opciones:
+- texto:
+    es: 'Sí: el pacto obliga a todos los socios, presentes y futuros'
+    en: 'Yes: the agreement binds all partners, present and future'
+  porque:
+    es: Eso pasa con los estatutos, no con el pacto.
+    en: That happens with the articles, not the agreement.
+- texto:
+    es: 'No: el pacto solo obliga a quienes lo firman'
+    en: 'No: the agreement binds only those who sign it'
+  correcta: true
+  porque:
+    es: Es un contrato privado; por eso se pide a los nuevos que se adhieran.
+    en: It is a private contract; that is why new partners are asked to sign up.
+- texto:
+    es: No, y además el pacto deja de valer para los fundadores
+    en: No, and the agreement also stops applying to the founders
+  porque:
+    es: Sigue obligando a quienes lo firmaron.
+    en: It still binds those who signed it.
+- texto:
+    es: Sí, en cuanto se inscribe en el Registro Mercantil
+    en: Yes, as soon as it is registered in the Companies Register
+  porque:
+    es: 'El pacto no se inscribe: es privado.'
+    en: 'The agreement is not registered: it is private.'
+pistas:
+- es: ¿Qué tipo de documento es el pacto?
+  en: What kind of document is the agreement?
+explicacion:
+  es: 'El [[pacto-de-socios|pacto de socios]] es un contrato privado: solo obliga a sus firmantes. Los
+    estatutos, en cambio, obligan a todos.'
+  en: 'The [[pacto-de-socios|shareholders'' agreement]] is a private contract: it binds only its signatories.
+    The articles, by contrast, bind everyone.'

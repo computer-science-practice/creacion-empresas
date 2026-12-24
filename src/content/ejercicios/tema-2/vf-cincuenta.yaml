@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reparto-de-participaciones
+enunciado:
+  es: ¿Verdadero o falso? Con dos socios al 50 % y sin ninguna regla de desempate, ninguno de los dos
+    puede decidir solo.
+  en: True or false? With two partners at 50% and no tie-breaking rule, neither of them can decide alone.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué pasa si votan distinto?
+  en: What happens if they vote differently?
+explicacion:
+  es: Verdadero. Al 50 %, si no están de acuerdo, no hay mayoría. Por eso, si se reparte así, el [[reparto-de-participaciones|reparto]]
+    debe ir con una forma de desempatar.
+  en: True. At 50%, if they disagree, there is no majority. That is why, if the split is like that, the
+    [[reparto-de-participaciones|split]] needs a way to break ties.

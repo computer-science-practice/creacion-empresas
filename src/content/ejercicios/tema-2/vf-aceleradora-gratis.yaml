@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- aceleradora
+enunciado:
+  es: ¿Verdadero o falso? Las aceleradoras privadas nunca piden nada a cambio de su programa.
+  en: True or false? Private accelerators never ask for anything in exchange for their programme.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué se queda muchas veces una aceleradora?
+  en: What does an accelerator often keep?
+explicacion:
+  es: Falso. Muchas [[aceleradora|aceleradoras]] privadas se quedan una pequeña parte de la empresa a
+    cambio de mentores, ritmo, contactos y algo de dinero.
+  en: False. Many private [[aceleradora|accelerators]] keep a small part of the company in exchange for
+    mentors, pace, contacts and some money.

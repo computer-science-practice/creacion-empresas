@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reparto-de-participaciones
+enunciado:
+  es: ¿En qué conviene fijarse sobre todo al repartir las participaciones entre los socios fundadores?
+  en: What should you mainly look at when splitting shares among the founding partners?
+opciones:
+- texto:
+    es: En la edad de cada socio, que mide su experiencia
+    en: In each partner's age, which measures their experience
+  porque:
+    es: La edad no dice cuánto aportará cada uno.
+    en: Age does not say how much each one will contribute.
+- texto:
+    es: En lo que cada uno aportará de aquí en adelante
+    en: In what each one will contribute from now on
+  correcta: true
+  porque:
+    es: Dedicación, dinero, riesgo y conocimientos futuros.
+    en: Future time, money, risk and knowledge.
+- texto:
+    es: En quién tuvo la idea, que se queda la mayoría
+    en: In who had the idea, who keeps the majority
+  porque:
+    es: 'La idea vale poco: casi todo el valor está en el trabajo que falta.'
+    en: 'The idea is worth little: almost all the value lies in the work still to be done.'
+- texto:
+    es: En repartir siempre a partes iguales, para evitar discusiones
+    en: In always splitting equally, to avoid arguments
+  porque:
+    es: Si las aportaciones son distintas, el reparto igual acaba en conflicto.
+    en: If contributions differ, an equal split ends in conflict.
+pistas:
+- es: ¿Dónde está casi todo el valor de una empresa que empieza?
+  en: Where does almost all the value of a company that is starting lie?
+explicacion:
+  es: 'El [[reparto-de-participaciones|reparto de participaciones]] se hace según lo que cada socio aportará:
+    dedicación, dinero, riesgo y conocimientos.'
+  en: 'The [[reparto-de-participaciones|equity split]] is made according to what each partner will contribute:
+    time, money, risk and knowledge.'

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vesting
+- buen-y-mal-leaver
+enunciado:
+  es: Un socio con el 40 % y cuatro años de vesting (un año de cliff) se va a los 24 meses a un competidor.
+    El pacto dice que un mal leaver vende todas sus participaciones, también las consolidadas, a valor
+    nominal. ¿Qué es correcto?
+  en: A partner with 40% and four years of vesting (one-year cliff) leaves after 24 months for a competitor.
+    The agreement says a bad leaver sells all his shares, including vested ones, at nominal value. Which
+    is correct?
+opciones:
+- texto:
+    es: Conserva todo su 40 %, porque ya ha pasado el cliff
+    en: He keeps all his 40%, because he has passed the cliff
+  porque:
+    es: Pasar el cliff no protege de las cláusulas de salida.
+    en: Passing the cliff does not protect from the departure clauses.
+- texto:
+    es: Los demás pueden comprarle todo su 40 % a valor nominal
+    en: The others can buy all his 40% at nominal value
+  correcta: true
+  porque:
+    es: Es mal leaver, y el pacto incluye lo consolidado.
+    en: He is a bad leaver, and the agreement includes what has vested.
+- texto:
+    es: Conserva el 20 % consolidado y vende el otro 20 % a valor nominal
+    en: He keeps the vested 20% and sells the other 20% at nominal value
+  porque:
+    es: Sería así si el pacto no incluyera lo consolidado, pero lo incluye.
+    en: That would be so if the agreement did not include vested shares, but it does.
+- texto:
+    es: Vende su 40 % a precio de mercado, porque ha trabajado dos años
+    en: He sells his 40% at market price, because he has worked two years
+  porque:
+    es: El precio de mercado es para el buen leaver.
+    en: Market price is for good leavers.
+pistas:
+- es: Primero, ¿es buen o mal leaver? Después, ¿qué dice el pacto del mal leaver?
+  en: First, is he a good or bad leaver? Then, what does the agreement say about bad leavers?
+explicacion:
+  es: El [[vesting|vesting]] le habría dejado conservar 40 · 24/48 = 20 %, pero como mal leaver el pacto
+    permite comprarle también lo consolidado a valor nominal ([[buen-y-mal-leaver|buen y mal leaver]]).
+  en: '[[vesting|Vesting]] would have let him keep 40 · 24/48 = 20%, but as a bad leaver the agreement
+    allows his vested shares to be bought too, at nominal value ([[buen-y-mal-leaver|good and bad leaver]]).'

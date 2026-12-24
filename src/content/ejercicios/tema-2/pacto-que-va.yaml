@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pacto-de-socios
+enunciado:
+  es: ¿Cuál de estas cosas va normalmente en el pacto de socios y no en los estatutos?
+  en: Which of these usually goes in the shareholders' agreement rather than the articles?
+opciones:
+- texto:
+    es: El nombre de la sociedad y su domicilio social
+    en: The company's name and registered office
+  porque:
+    es: Eso tiene que estar en los estatutos, que son públicos.
+    en: That must be in the articles, which are public.
+- texto:
+    es: Que un socio no trabajará para la competencia y su vesting
+    en: That a partner will not work for competitors, and their vesting
+  correcta: true
+  porque:
+    es: Son acuerdos privados entre los socios.
+    en: They are private agreements among the partners.
+- texto:
+    es: El capital social con el que se constituye la sociedad
+    en: The share capital with which the company is set up
+  porque:
+    es: Es un dato de los estatutos.
+    en: It is a detail of the articles.
+- texto:
+    es: A qué se dedica la sociedad, su objeto social
+    en: What the company does, its corporate purpose
+  porque:
+    es: El objeto social se fija en los estatutos.
+    en: The corporate purpose is set in the articles.
+pistas:
+- es: ¿Qué no hace falta que sepa nadie fuera de la empresa?
+  en: What does nobody outside the company need to know?
+explicacion:
+  es: El [[pacto-de-socios|pacto de socios]] completa los estatutos con acuerdos privados, como la dedicación,
+    la no competencia o el vesting.
+  en: The [[pacto-de-socios|shareholders' agreement]] completes the articles with private agreements,
+    such as commitment, non-compete or vesting.

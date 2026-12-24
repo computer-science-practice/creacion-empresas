@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- incubadora
+- aceleradora
+enunciado:
+  es: 'Una startup con producto y primeros clientes recibe dos ofertas: un vivero municipal le alquila
+    una oficina barata durante dos años, sin pedir nada más; un programa de cuatro meses le da 25 000
+    €, mentores y una presentación ante inversores a cambio del 7 % de la empresa. ¿Qué afirmación es
+    correcta?'
+  en: 'A start-up with a product and its first customers receives two offers: a municipal business nursery
+    rents it a cheap office for two years, asking nothing else; a four-month programme gives it €25 000,
+    mentors and a pitch to investors in exchange for 7% of the company. Which statement is correct?'
+opciones:
+- texto:
+    es: La primera es una aceleradora, porque es pública
+    en: The first is an accelerator, because it is public
+  porque:
+    es: Ser pública no la hace aceleradora; muchas incubadoras son públicas.
+    en: Being public does not make it an accelerator; many incubators are public.
+- texto:
+    es: La segunda es mejor en cualquier caso, porque da dinero
+    en: The second is better in any case, because it gives money
+  porque:
+    es: Da dinero, pero a cambio del 7 %; depende de lo que necesite.
+    en: It gives money, but in exchange for 7%; it depends on what it needs.
+- texto:
+    es: Las dos son aceleradoras, porque las dos ayudan a crecer
+    en: Both are accelerators, because both help to grow
+  porque:
+    es: 'El vivero acompaña años y no pide participaciones: es una incubadora.'
+    en: 'The nursery supports for years and asks for no shares: it is an incubator.'
+- texto:
+    es: La primera es una incubadora y la segunda, una aceleradora
+    en: The first is an incubator and the second an accelerator
+  correcta: true
+  porque:
+    es: Cada una da cosas distintas a cambio de cosas distintas.
+    en: Each gives different things in exchange for different things.
+pistas:
+- es: Compara cuánto dura cada una y qué pide a cambio.
+  en: Compare how long each lasts and what it asks in return.
+explicacion:
+  es: Una [[incubadora|incubadora]] acompaña mucho tiempo y no suele pedir participaciones; una [[aceleradora|aceleradora]]
+    es un programa corto que a menudo se queda una parte de la empresa.
+  en: An [[incubadora|incubator]] supports for a long time and does not usually ask for shares; an [[aceleradora|accelerator]]
+    is a short programme that often keeps a part of the company.

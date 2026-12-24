@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- buen-y-mal-leaver
+enunciado:
+  es: Una socia tiene que dejar la empresa a los tres años por una enfermedad grave. El pacto distingue
+    entre buen y mal leaver. ¿Qué es lo normal?
+  en: A partner has to leave the company after three years because of a serious illness. The agreement
+    distinguishes good and bad leavers. What is usual?
+opciones:
+- texto:
+    es: Es mal leaver, porque se va antes de los cuatro años
+    en: She is a bad leaver, because she leaves before the four years
+  porque:
+    es: Lo que importa es por qué se va, no solo cuándo.
+    en: What matters is why she leaves, not just when.
+- texto:
+    es: Pierde todas sus participaciones sin cobrar nada
+    en: She loses all her shares without receiving anything
+  porque:
+    es: Ni siquiera al mal leaver se le quitan gratis.
+    en: Not even a bad leaver has them taken for free.
+- texto:
+    es: Depende de si los demás socios quieren que siga
+    en: It depends on whether the other partners want her to stay
+  porque:
+    es: Las causas se escriben antes, para no depender de eso.
+    en: The causes are written in advance, so as not to depend on that.
+- texto:
+    es: 'Es buen leaver: vende sus participaciones a precio de mercado'
+    en: 'She is a good leaver: she sells her shares at market price'
+  correcta: true
+  porque:
+    es: Se va por una causa que no depende de ella.
+    en: She leaves for a reason beyond her control.
+pistas:
+- es: ¿Depende de ella irse?
+  en: Is leaving up to her?
+explicacion:
+  es: 'Una enfermedad es un caso típico de buen leaver: vende a precio de mercado ([[buen-y-mal-leaver|buen
+    y mal leaver]]).'
+  en: 'Illness is a typical good leaver case: she sells at market price ([[buen-y-mal-leaver|good and
+    bad leaver]]).'

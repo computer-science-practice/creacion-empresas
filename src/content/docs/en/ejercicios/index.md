@@ -12,3 +12,4 @@ and explaining why each option is right or wrong. Many are about a short case or
 ## Starting up
 
 1. [Entrepreneurship and innovation](tema-1/) · [exam](tema-1/examen/)
+2. [The founding team](tema-2/) · [exam](tema-2/examen/)

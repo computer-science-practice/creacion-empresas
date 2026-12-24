@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vesting
+enunciado:
+  es: Un socio tiene el 24 %, con cuatro años de vesting y un año de cliff, consolidando mes a mes después.
+    Se va justo al cumplir 12 meses. ¿Cuánto conserva?
+  en: A partner holds 24%, with four years of vesting and a one-year cliff, vesting month by month after
+    it. He leaves exactly on completing 12 months. How much does he keep?
+opciones:
+- texto:
+    es: 25 % de la empresa
+    en: 25% of the company
+  porque:
+    es: Es una parte de toda la empresa, no de su 24 %.
+    en: That is a share of the whole company, not of his 24%.
+- texto:
+    es: 6 % de la empresa
+    en: 6% of the company
+  correcta: true
+  porque:
+    es: 'Al llegar al cliff se consolida de golpe la cuarta parte: 24 · 12/48.'
+    en: 'On reaching the cliff a quarter vests at once: 24 · 12/48.'
+- texto:
+    es: 0 % de la empresa
+    en: 0% of the company
+  porque:
+    es: 'Ya ha llegado al cliff: lo de ese año se consolida entero.'
+    en: 'He has reached the cliff: that years part vests in full.'
+- texto:
+    es: 0,5 % de la empresa
+    en: 0,5% of the company
+  porque:
+    es: Al llegar al cliff no se consolida solo un mes, sino el año entero.
+    en: On reaching the cliff, not just one month vests but the whole year.
+pistas:
+- es: ¿Qué se consolida al llegar al cliff?
+  en: What vests on reaching the cliff?
+explicacion:
+  es: 'Con el [[vesting|vesting]], al cumplir el cliff se consolida de golpe todo lo de ese periodo: 24
+    · 12/48 = 6 %.'
+  en: 'With [[vesting|vesting]], on completing the cliff everything for that period vests at once: 24
+    · 12/48 = 6%.'

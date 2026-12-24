@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- equipo-fundador
+enunciado:
+  es: Dos socios se llevan muy bien y se complementan. Uno quiere buscar inversores y crecer deprisa para
+    vender la empresa en cinco años; el otro quiere una empresa pequeña que le dé para vivir muchos años.
+    ¿Qué le falta a este equipo?
+  en: Two partners get on very well and complement each other. One wants to find investors and grow fast
+    to sell the company in five years; the other wants a small company that gives him a living for many
+    years. What does this team lack?
+opciones:
+- texto:
+    es: 'Un objetivo común: chocarán en cada decisión importante'
+    en: 'A common goal: they will clash on every important decision'
+  correcta: true
+  porque:
+    es: Quieren empresas distintas.
+    en: They want different companies.
+- texto:
+    es: 'Nada: discutir el objetivo es bueno para el equipo'
+    en: 'Nothing: arguing about the goal is good for the team'
+  porque:
+    es: Discutir decisiones ayuda; no compartir el objetivo, no.
+    en: Arguing about decisions helps; not sharing the goal does not.
+- texto:
+    es: Un pacto de socios, porque sin él no se puede crear la empresa
+    en: A shareholders' agreement, because without it the company cannot be created
+  porque:
+    es: El pacto es muy recomendable, pero la empresa se puede crear sin él.
+    en: The agreement is highly advisable, but the company can be created without it.
+- texto:
+    es: Perfiles complementarios, porque los dos piensan igual
+    en: Complementary profiles, because both think alike
+  porque:
+    es: El enunciado dice que se complementan.
+    en: The question says they complement each other.
+pistas:
+- es: ¿Quieren la misma empresa?
+  en: Do they want the same company?
+explicacion:
+  es: Un [[equipo-fundador|equipo fundador]] necesita perfiles complementarios, el mismo objetivo y tiempo.
+  en: A [[equipo-fundador|founding team]] needs complementary profiles, the same goal and time.

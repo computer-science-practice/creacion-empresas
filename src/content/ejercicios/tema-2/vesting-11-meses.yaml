@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- vesting
+enunciado:
+  es: Un socio tiene el 30 %, con cuatro años de vesting y un año de cliff. Se va a los 11 meses. ¿Cuánto
+    conserva?
+  en: A partner holds 30%, with four years of vesting and a one-year cliff. He leaves after 11 months.
+    How much does he keep?
+opciones:
+- texto:
+    es: 6,875 % de la empresa
+    en: 6,875% of the company
+  porque:
+    es: 'Olvida el cliff: antes de un año no se consolida nada.'
+    en: 'It forgets the cliff: nothing vests before a year.'
+- texto:
+    es: 30 % de la empresa
+    en: 30% of the company
+  porque:
+    es: Solo lo conserva todo tras los cuatro años.
+    en: He only keeps it all after the four years.
+- texto:
+    es: 7,5 % de la empresa
+    en: 7,5% of the company
+  porque:
+    es: Eso consolidaría si se fuera justo al cumplir el año.
+    en: That would vest if he left exactly on reaching the year.
+- texto:
+    es: 0 % de la empresa
+    en: 0% of the company
+  correcta: true
+  porque:
+    es: 'No ha llegado al cliff: no consolida nada.'
+    en: 'He has not reached the cliff: nothing vests.'
+pistas:
+- es: ¿Cuánto dura el cliff?
+  en: How long is the cliff?
+explicacion:
+  es: 'En el [[vesting|vesting]], antes del cliff no se consolida nada: a los 11 meses, con un año de
+    cliff, conserva el 0 %.'
+  en: 'In [[vesting|vesting]], nothing vests before the cliff: after 11 months, with a one-year cliff,
+    he keeps 0%.'

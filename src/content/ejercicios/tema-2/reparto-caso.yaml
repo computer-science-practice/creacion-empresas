@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- reparto-de-participaciones
+enunciado:
+  es: 'Tres socios: Ana tuvo la idea pero seguirá en su trabajo y ayudará los fines de semana; Bruno deja
+    su trabajo y programará a tiempo completo; Clara deja su trabajo y venderá a tiempo completo. ¿Qué
+    reparto encaja mejor con lo que aportará cada uno?'
+  en: 'Three partners: Ana had the idea but will stay in her job and help at weekends; Bruno leaves his
+    job and will program full time; Clara leaves her job and will sell full time. Which split best fits
+    what each will contribute?'
+opciones:
+- texto:
+    es: Ana 40 %, Bruno 40 % y Clara 20 %
+    en: Ana 40%, Bruno 40% and Clara 20%
+  porque:
+    es: Clara aporta tanto como Bruno, y Ana mucho menos.
+    en: Clara contributes as much as Bruno, and Ana much less.
+- texto:
+    es: Ana 10 %, Bruno 45 % y Clara 45 %
+    en: Ana 10%, Bruno 45% and Clara 45%
+  correcta: true
+  porque:
+    es: Bruno y Clara aportan dedicación completa y dejan un trabajo.
+    en: Bruno and Clara contribute full-time work and leave a job.
+- texto:
+    es: Un tercio para cada uno, porque son tres
+    en: A third each, because there are three of them
+  porque:
+    es: 'Las aportaciones son muy distintas: el reparto igual acabará en conflicto.'
+    en: 'The contributions are very different: an equal split will end in conflict.'
+- texto:
+    es: Ana 50 %, Bruno 25 % y Clara 25 %
+    en: Ana 50%, Bruno 25% and Clara 25%
+  porque:
+    es: Da la mitad por la idea, que es lo que menos vale.
+    en: It gives half for the idea, which is worth the least.
+pistas:
+- es: ¿Quién dejará su trabajo y quién trabajará a tiempo completo?
+  en: Who will leave their job and who will work full time?
+explicacion:
+  es: 'El [[reparto-de-participaciones|reparto de participaciones]] mira lo que cada socio aportará: dedicación,
+    dinero, riesgo y conocimientos. La idea cuenta poco.'
+  en: 'The [[reparto-de-participaciones|equity split]] looks at what each partner will contribute: time,
+    money, risk and knowledge. The idea counts for little.'

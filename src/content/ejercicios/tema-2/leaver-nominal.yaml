@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- buen-y-mal-leaver
+enunciado:
+  es: Lucía tiene el 20 % de una startup. Al crearla pagó 600 € por sus participaciones; hoy los inversores
+    valoran la empresa en 300 000 €. El pacto dice que un mal leaver vende a valor nominal y un buen leaver,
+    a precio de mercado. Lucía se va a la competencia. ¿Cuánto recibe?
+  en: Lucía holds 20% of a start-up. When it was created she paid €600 for her shares; today investors
+    value the company at €300 000. The agreement says a bad leaver sells at nominal value and a good leaver
+    at market price. Lucía joins a competitor. How much does she receive?
+opciones:
+- texto:
+    es: 0 €
+    en: €0
+  porque:
+    es: 'No pierde sus participaciones gratis: se las compran a valor nominal.'
+    en: 'She does not lose her shares for free: they are bought at nominal value.'
+- texto:
+    es: 60 000 €
+    en: €60 000
+  porque:
+    es: Eso sería el precio de mercado, el del buen leaver.
+    en: That would be the market price, the good leaver one.
+- texto:
+    es: 600 €
+    en: €600
+  correcta: true
+  porque:
+    es: 'Es mal leaver: vende a lo que pagó, su valor nominal.'
+    en: 'She is a bad leaver: she sells at what she paid, her nominal value.'
+- texto:
+    es: 300 000 €
+    en: €300 000
+  porque:
+    es: Es el valor de toda la empresa, no de su 20 %.
+    en: That is the value of the whole company, not of her 20%.
+pistas:
+- es: ¿Irse a la competencia es una causa aceptada?
+  en: Is joining a competitor an accepted reason?
+explicacion:
+  es: 'Irse a la competencia la convierte en mal leaver, que vende a valor nominal: 600 €. Como buen leaver
+    habría recibido 0,2 · 300 000 = 60 000 € ([[buen-y-mal-leaver|buen y mal leaver]]).'
+  en: 'Joining a competitor makes her a bad leaver, who sells at nominal value: €600. As a good leaver
+    she would have received 0,2 · 300 000 = €60 000 ([[buen-y-mal-leaver|good and bad leaver]]).'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equipo-fundador
+- reparto-de-participaciones
+enunciado:
+  es: Tres amigos crean una startup al 33 % cada uno. Al cabo de un año, solo uno trabaja en ella a tiempo
+    completo; los otros dos tienen otros trabajos y aparecen una vez al mes. No firmaron vesting. ¿Cuál
+    es el problema principal?
+  en: Three friends create a start-up at 33% each. After a year, only one works on it full time; the other
+    two have other jobs and turn up once a month. They signed no vesting. What is the main problem?
+opciones:
+- texto:
+    es: Que deberían haber creado una incubadora en lugar de una startup
+    en: That they should have created an incubator instead of a start-up
+  porque:
+    es: Una incubadora acompaña empresas, no es un tipo de empresa.
+    en: An incubator supports companies, it is not a type of company.
+- texto:
+    es: Que ninguno de los tres puede decidir solo, porque nadie tiene mayoría
+    en: That none of the three can decide alone, as nobody has a majority
+  porque:
+    es: Puede ser incómodo, pero no es lo más grave del caso.
+    en: It may be awkward, but it is not the most serious issue here.
+- texto:
+    es: Dos socios conservan dos tercios de la empresa sin aportar casi nada
+    en: Two partners keep two thirds of the company while contributing almost nothing
+  correcta: true
+  porque:
+    es: Sin vesting, sus participaciones no dependen de que trabajen.
+    en: Without vesting, their shares do not depend on their working.
+- texto:
+    es: Que tres socios son demasiados para una startup
+    en: That three partners are too many for a start-up
+  porque:
+    es: Tres socios es un número normal.
+    en: Three partners is a normal number.
+pistas:
+- es: ¿Qué pasaría si hubieran firmado un vesting?
+  en: What would have happened if they had signed vesting?
+explicacion:
+  es: El [[equipo-fundador|equipo]] necesita tiempo, y el [[reparto-de-participaciones|reparto]] debe
+    ir con vesting para que las participaciones sigan al trabajo.
+  en: The [[equipo-fundador|team]] needs time, and the [[reparto-de-participaciones|split]] must come
+    with vesting so that shares follow the work.

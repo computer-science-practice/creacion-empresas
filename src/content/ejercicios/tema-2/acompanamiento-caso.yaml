@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- clausulas-de-arrastre-y-acompanamiento
+enunciado:
+  es: Un fondo compra el 70 % de una empresa a sus dos socios mayoritarios. Pedro, con el 10 %, no quiere
+    quedarse con un dueño nuevo. ¿Qué cláusula le permite vender su parte al mismo precio?
+  en: A fund buys 70% of a company from its two majority partners. Pedro, with 10%, does not want to stay
+    with a new owner. Which clause lets him sell his stake at the same price?
+opciones:
+- texto:
+    es: La de buen leaver
+    en: Good leaver
+  porque:
+    es: Esa trata de los socios que dejan de trabajar en la empresa.
+    en: That is about partners who stop working at the company.
+- texto:
+    es: La de no competencia
+    en: Non-compete
+  porque:
+    es: Esa no trata de ventas.
+    en: That is not about sales.
+- texto:
+    es: La de arrastre
+    en: Drag-along
+  porque:
+    es: El arrastre lo usa la mayoría para obligar a vender, no la minoría para poder vender.
+    en: Drag-along is used by the majority to force a sale, not by the minority to be able to sell.
+- texto:
+    es: La de acompañamiento
+    en: Tag-along
+  correcta: true
+  porque:
+    es: Protege a la minoría cuando otros venden.
+    en: It protects the minority when others sell.
+pistas:
+- es: ¿Quiere obligar a otros o poder vender él?
+  en: Does he want to force others or be able to sell himself?
+explicacion:
+  es: Con el acompañamiento, la minoría puede vender junto a quien vende, al mismo precio ([[clausulas-de-arrastre-y-acompanamiento|arrastre
+    y acompañamiento]]).
+  en: With tag-along, the minority can sell alongside whoever sells, at the same price ([[clausulas-de-arrastre-y-acompanamiento|drag-along
+    and tag-along]]).

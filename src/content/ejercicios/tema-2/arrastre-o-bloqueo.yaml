@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clausulas-de-arrastre-y-acompanamiento
+enunciado:
+  es: Una empresa recibe una oferta por el 100 % de sus participaciones. Los socios con el 85 % quieren
+    vender; una socia con el 15 % se niega, y el comprador no quiere quedarse con menos del 100 %. El
+    pacto tiene arrastre a partir del 75 % y acompañamiento. ¿Qué pasa?
+  en: A company receives an offer for 100% of its shares. Partners holding 85% want to sell; a partner
+    with 15% refuses, and the buyer will not take less than 100%. The agreement has drag-along from 75%
+    and tag-along. What happens?
+opciones:
+- texto:
+    es: La mayoría puede obligarla a vender en las mismas condiciones, con el arrastre
+    en: The majority can force her to sell on the same terms, with drag-along
+  correcta: true
+  porque:
+    es: El 85 % supera el 75 % pactado.
+    en: 85% exceeds the agreed 75%.
+- texto:
+    es: Ella puede bloquear la venta con el acompañamiento
+    en: She can block the sale with tag-along
+  porque:
+    es: El acompañamiento sirve para vender también, no para bloquear.
+    en: Tag-along is for selling too, not for blocking.
+- texto:
+    es: No se puede vender, porque la socia no firma la oferta
+    en: The sale cannot happen, because the partner does not sign the offer
+  porque:
+    es: El arrastre existe justo para este caso.
+    en: Drag-along exists precisely for this case.
+- texto:
+    es: La mayoría puede obligarla, pero pagándole la mitad del precio
+    en: The majority can force her, but paying her half the price
+  porque:
+    es: El arrastre obliga a vender en las mismas condiciones que los demás.
+    en: Drag-along forces a sale on the same terms as the others.
+pistas:
+- es: ¿Qué porcentaje quiere vender y qué porcentaje pide la cláusula?
+  en: What percentage wants to sell and what percentage does the clause require?
+explicacion:
+  es: 'El arrastre protege a la mayoría: si suma lo pactado, obliga a los demás a vender en las mismas
+    condiciones ([[clausulas-de-arrastre-y-acompanamiento|arrastre y acompañamiento]]).'
+  en: 'Drag-along protects the majority: if it adds up to what was agreed, it forces the others to sell
+    on the same terms ([[clausulas-de-arrastre-y-acompanamiento|drag-along and tag-along]]).'

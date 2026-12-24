@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- vesting
+enunciado:
+  es: Dos socios se reparten la empresa al 50 % el primer día. ¿Qué problema evita el vesting?
+  en: Two partners split the company 50/50 on day one. What problem does vesting prevent?
+opciones:
+- texto:
+    es: Que la empresa tenga que pagar impuestos por las participaciones
+    en: That the company has to pay taxes on the shares
+  porque:
+    es: El vesting no trata de impuestos.
+    en: Vesting is not about taxes.
+- texto:
+    es: Que un comprador quiera solo la parte de uno de los dos socios
+    en: That a buyer wants only one of the two partners' stakes
+  porque:
+    es: Eso lo trata la cláusula de acompañamiento.
+    en: That is covered by the tag-along clause.
+- texto:
+    es: Que ninguno pueda decidir solo, al tener la mitad cada uno
+    en: That neither can decide alone, each having half
+  porque:
+    es: 'El vesting no desempata: eso se acuerda aparte.'
+    en: 'Vesting does not break ties: that is agreed separately.'
+- texto:
+    es: Que uno se vaya pronto y conserve la mitad de una empresa a la que no aporta
+    en: That one leaves early and keeps half of a company to which he contributes nothing
+  correcta: true
+  porque:
+    es: Si se va antes, solo conserva lo consolidado.
+    en: If he leaves early, he keeps only what has vested.
+pistas:
+- es: ¿Qué pasa con las participaciones de quien deja de trabajar en la empresa?
+  en: What happens to the shares of someone who stops working at the company?
+explicacion:
+  es: El [[vesting|vesting]] hace que las participaciones se consoliden mientras se trabaja en la empresa,
+    así que quien se va pronto conserva poco.
+  en: '[[vesting|Vesting]] makes shares vest while the partner works at the company, so whoever leaves
+    early keeps little.'

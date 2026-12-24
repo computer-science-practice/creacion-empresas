@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- diversidad-en-el-equipo
+enunciado:
+  es: Un equipo de tres estudiantes de veinte años diseña una aplicación para que las personas mayores
+    pidan cita en el médico. Ninguno ha hablado con una persona mayor sobre ello. ¿Qué riesgo corren?
+  en: A team of three twenty-year-old students designs an app for older people to book doctor's appointments.
+    None has talked to an older person about it. What risk do they run?
+opciones:
+- texto:
+    es: Que la aplicación sea demasiado barata para venderse
+    en: That the app is too cheap to sell
+  porque:
+    es: Nada en el caso habla del precio.
+    en: Nothing in the case is about price.
+- texto:
+    es: Ninguno, porque saben programar muy bien
+    en: None, because they program very well
+  porque:
+    es: Saber programar no les dice qué necesitan sus usuarios.
+    en: Knowing how to program does not tell them what their users need.
+- texto:
+    es: Construir algo pensando en cómo lo usarían ellos, no sus usuarios
+    en: Building something thinking of how they would use it, not their users
+  correcta: true
+  porque:
+    es: Un equipo que no se parece a sus clientes no ve sus problemas.
+    en: A team that does not resemble its customers does not see their problems.
+- texto:
+    es: Que se peleen por el reparto de la empresa
+    en: That they argue about the company split
+  porque:
+    es: Puede pasar, pero no es el riesgo que se ve en el caso.
+    en: It may happen, but it is not the risk shown in the case.
+pistas:
+- es: ¿Se parecen a las personas que usarán la aplicación?
+  en: Do they resemble the people who will use the app?
+explicacion:
+  es: La [[diversidad-en-el-equipo|diversidad en el equipo]] ayuda a ver los problemas de clientes distintos
+    de uno.
+  en: '[[diversidad-en-el-equipo|Team diversity]] helps to see the problems of customers unlike oneself.'

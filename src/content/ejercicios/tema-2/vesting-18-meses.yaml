@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- vesting
+enunciado:
+  es: Marta tiene el 40 % de su empresa, con cuatro años de vesting y un año de cliff, consolidando mes
+    a mes después del cliff. Se va a los 18 meses. ¿Cuánto conserva?
+  en: Marta holds 40% of her company, with four years of vesting and a one-year cliff, vesting month by
+    month after the cliff. She leaves after 18 months. How much does she keep?
+opciones:
+- texto:
+    es: 40 % de la empresa
+    en: 40% of the company
+  porque:
+    es: Solo lo conserva todo si se queda los cuatro años.
+    en: She only keeps it all if she stays the four years.
+- texto:
+    es: 37,5 % de la empresa
+    en: 37,5% of the company
+  porque:
+    es: Es la parte de toda la empresa, no de su 40 %.
+    en: That is a share of the whole company, not of her 40%.
+- texto:
+    es: 15 % de la empresa
+    en: 15% of the company
+  correcta: true
+  porque:
+    es: Es 40 · 18/48.
+    en: It is 40 · 18/48.
+- texto:
+    es: 5 % de la empresa
+    en: 5% of the company
+  porque:
+    es: Cuenta solo los meses después del cliff, pero al llegar al cliff ya se consolidó su año.
+    en: It counts only the months after the cliff, but on reaching the cliff her year had already vested.
+pistas:
+- es: ¿Ha pasado el cliff?
+  en: Has she passed the cliff?
+- es: Consolida la fracción de los 48 meses que ha trabajado.
+  en: She vests the fraction of the 48 months she has worked.
+explicacion:
+  es: Con el [[vesting|vesting]], consolidado = 40 · 18/48 = 15 %. Los otros 25 puntos se pueden recuperar.
+  en: With [[vesting|vesting]], vested = 40 · 18/48 = 15%. The other 25 points can be recovered.
