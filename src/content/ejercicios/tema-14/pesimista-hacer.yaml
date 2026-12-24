@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- escenarios
+enunciado:
+  es: En el escenario pesimista de una startup hace falta el doble de dinero que en el base. ¿Qué es lo
+    más sensato?
+  en: In a startup's pessimistic scenario, twice as much money is needed as in the base case. What is
+    most sensible?
+opciones:
+- texto:
+    es: Decidir antes qué se recortaría y en qué momento
+    en: Decide beforehand what would be cut and when
+  correcta: true
+  porque:
+    es: Con una señal concreta.
+    en: With a concrete trigger.
+- texto:
+    es: 'No hacer caso: el pesimista casi nunca pasa'
+    en: 'Ignore it: the pessimistic case almost never happens'
+  porque:
+    es: Por eso se mira.
+    en: That is why you look at it.
+- texto:
+    es: Pedir siempre el dinero del pesimista
+    en: Always ask for the pessimistic amount
+  porque:
+    es: No hace falta financiarse para lo peor.
+    en: You need not fund for the worst.
+- texto:
+    es: Quitar el pesimista del plan para que no asuste
+    en: Remove it from the plan so it does not scare anyone
+  porque:
+    es: El plan sirve para entender el negocio.
+    en: The plan is for understanding the business.
+pistas:
+- es: ¿Qué se haría si las ventas van peor?
+  en: What would you do if sales go worse?
+explicacion:
+  es: Con [[escenarios|escenarios]] no hace falta financiarse para lo peor, pero sí saber de antemano
+    qué se haría y cuándo.
+  en: With [[escenarios|scenarios]] you need not fund for the worst, but you should know in advance what
+    you would do and when.

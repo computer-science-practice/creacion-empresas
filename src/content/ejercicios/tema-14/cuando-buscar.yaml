@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- meses-de-autonomia
+enunciado:
+  es: Una startup tiene cuatro meses de autonomía. ¿Qué conviene hacer?
+  en: A startup has four months of runway. What should it do?
+opciones:
+- texto:
+    es: Gastar más en anuncios para crecer antes
+    en: Spend more on adverts to grow faster
+  porque:
+    es: Reduciría aún más los meses.
+    en: It would cut the months even further.
+- texto:
+    es: Esperar al último mes para buscarlo
+    en: Wait until the last month to look for it
+  porque:
+    es: Puede que no llegue a tiempo.
+    en: It may not arrive in time.
+- texto:
+    es: Nada, porque cuatro meses es mucho tiempo
+    en: Nothing, because four months is a long time
+  porque:
+    es: Está por debajo de seis.
+    en: It is below six.
+- texto:
+    es: Empezar ya a buscar dinero
+    en: Start looking for money now
+  correcta: true
+  porque:
+    es: Conseguirlo suele tardar varios meses.
+    en: Raising it usually takes several months.
+pistas:
+- es: ¿Cuánto se tarda en conseguir dinero?
+  en: How long does it take to raise money?
+explicacion:
+  es: 'Con menos de seis [[meses-de-autonomia|meses de autonomía]], conviene estar ya buscando dinero:
+    conseguirlo suele tardar varios meses.'
+  en: 'With less than six months of [[meses-de-autonomia|runway]], you should already be looking for money:
+    raising it usually takes several months.'

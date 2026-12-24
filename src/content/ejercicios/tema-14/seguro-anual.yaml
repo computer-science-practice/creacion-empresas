@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- beneficio-y-tesoreria
+enunciado:
+  es: Una empresa paga en enero el seguro de todo el año, 1200 €. ¿Cómo aparece en el beneficio y en la
+    caja?
+  en: A business pays the whole year's insurance in January, €1200. How does it appear in profit and in
+    cash?
+opciones:
+- texto:
+    es: 1200 € de gasto y de pago en enero
+    en: €1200 of expense and payment in January
+  porque:
+    es: El gasto es de todo el año.
+    en: The expense is for the whole year.
+- texto:
+    es: 100 € de gasto cada mes; 1200 € de pago en enero
+    en: €100 of expense each month; €1200 paid in January
+  correcta: true
+  porque:
+    es: El gasto se reparte; el pago, no.
+    en: The expense is spread; the payment is not.
+- texto:
+    es: 'No aparece: los seguros no son gastos'
+    en: 'It does not appear: insurance is not an expense'
+  porque:
+    es: Sí es un gasto.
+    en: It is an expense.
+- texto:
+    es: 100 € de gasto y de pago cada mes
+    en: €100 of expense and payment each month
+  porque:
+    es: Se paga todo en enero.
+    en: It is all paid in January.
+pistas:
+- es: ¿Cuándo sale el dinero y a qué meses corresponde?
+  en: When does the money go out, and which months does it belong to?
+explicacion:
+  es: 'Es un pago de golpe: el [[beneficio-y-tesoreria|beneficio]] lo reparte entre los meses, pero la
+    caja baja 1200 € en enero.'
+  en: 'It is a lump-sum payment: [[beneficio-y-tesoreria|profit]] spreads it over the months, but cash
+    falls €1200 in January.'

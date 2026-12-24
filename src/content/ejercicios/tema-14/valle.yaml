@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- necesidad-de-financiacion
+enunciado:
+  es: ¿Qué se llama a menudo el valle de la muerte?
+  en: What is often called the valley of death?
+opciones:
+- texto:
+    es: Las pérdidas del primer mes
+    en: The losses of the first month
+  porque:
+    es: Es todo el tramo bajo.
+    en: It is the whole low stretch.
+- texto:
+    es: El mes en que se pierden más clientes
+    en: The month when most customers are lost
+  porque:
+    es: Habla de la caja, no de clientes.
+    en: It is about cash, not customers.
+- texto:
+    es: Un mercado sin competidores
+    en: A market without competitors
+  porque:
+    es: No tiene que ver.
+    en: It has nothing to do with it.
+- texto:
+    es: El tramo más bajo de la caja
+    en: The lowest stretch of cash
+  correcta: true
+  porque:
+    es: Donde cierran las que se quedan sin dinero.
+    en: Where those that run out of money close.
+pistas:
+- es: Piensa en la curva en J.
+  en: Think of the J curve.
+explicacion:
+  es: La caja de una startup suele tener forma de J; su parte baja es el valle de la muerte, y su punto
+    más bajo da la [[necesidad-de-financiacion|necesidad de financiación]].
+  en: A startup's cash usually follows a J shape; its low part is the valley of death, and its lowest
+    point gives the [[necesidad-de-financiacion|funding need]].

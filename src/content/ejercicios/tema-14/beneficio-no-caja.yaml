@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- beneficio-y-tesoreria
+enunciado:
+  es: ¿Por qué una empresa con beneficios puede quedarse sin dinero?
+  en: Why can a profitable business run out of money?
+opciones:
+- texto:
+    es: Porque las ventas no siempre se cobran el mismo mes
+    en: Because sales are not always collected in the same month
+  correcta: true
+  porque:
+    es: El beneficio no es la caja.
+    en: Profit is not cash.
+- texto:
+    es: 'No puede: si hay beneficios, hay dinero'
+    en: 'It cannot: if there is profit, there is money'
+  porque:
+    es: Puede, si cobra tarde o paga de golpe.
+    en: It can, if it collects late or pays in a lump sum.
+- texto:
+    es: Porque los costes fijos no cuentan en el beneficio
+    en: Because fixed costs do not count in profit
+  porque:
+    es: Sí cuentan.
+    en: They do count.
+- texto:
+    es: Porque los beneficios se pagan todos en impuestos
+    en: Because all profits go in taxes
+  porque:
+    es: No es la razón.
+    en: That is not the reason.
+pistas:
+- es: ¿Cuándo entra el dinero de una venta?
+  en: When does the money from a sale come in?
+explicacion:
+  es: 'El [[beneficio-y-tesoreria|beneficio y la tesorería]] no van a la par: una venta puede cobrarse
+    meses después y un gasto pagarse de golpe.'
+  en: '[[beneficio-y-tesoreria|Profit and cash]] do not move together: a sale may be collected months
+    later and an expense paid in one go.'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- necesidad-de-financiacion
+enunciado:
+  es: El plan de tesorería de una empresa, empezando desde cero, llega a su punto más bajo en −45 000
+    €. Los socios ponen 20 000 € de sus ahorros. Sin contar ningún colchón, ¿cuánto dinero más necesitan
+    como mínimo?
+  en: A company's cash flow plan, starting from zero, reaches its lowest point at −€45 000. The partners
+    put in €20 000 of their savings. Without any cushion, how much more money do they need at least?
+opciones:
+- texto:
+    es: 20 000 €
+    en: €20 000
+  porque:
+    es: Es lo que ponen los socios.
+    en: That is what the partners put in.
+- texto:
+    es: 65 000 €
+    en: €65 000
+  porque:
+    es: Suma lo de los socios en lugar de restarlo.
+    en: It adds the partners' money instead of subtracting it.
+- texto:
+    es: 45 000 €
+    en: €45 000
+  porque:
+    es: Olvida lo que ponen los socios.
+    en: It forgets what the partners put in.
+- texto:
+    es: 25 000 €
+    en: €25 000
+  correcta: true
+  porque:
+    es: 45 000 − 20 000 = 25 000 €.
+    en: 45 000 − 20 000 = €25 000.
+pistas:
+- es: El punto más bajo menos lo que ya tienen.
+  en: The lowest point minus what they already have.
+explicacion:
+  es: 'La [[necesidad-de-financiacion|necesidad de financiación]] sale del punto más bajo de la caja:
+    45 000 − 20 000 = 25 000 €, y mejor con un colchón.'
+  en: 'The [[necesidad-de-financiacion|funding need]] comes from the lowest point of the cash: 45 000
+    − 20 000 = €25 000, and better with a cushion.'

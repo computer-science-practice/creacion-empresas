@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- necesidad-de-financiacion
+enunciado:
+  es: ¿Verdadero o falso? Cuando la caja de una startup empieza a subir, la empresa ya ha recuperado lo
+    que había perdido.
+  en: True or false? When a startup's cash starts to rise, the company has already recovered what it had
+    lost.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿En qué nivel está la caja cuando empieza a subir?
+  en: What level is cash at when it starts to rise?
+explicacion:
+  es: 'Falso. Cuando empieza a subir, la caja está en su punto más bajo: dejar de perder cada mes no es
+    haber recuperado lo perdido. Ver [[necesidad-de-financiacion|necesidad de financiación]].'
+  en: 'False. When it starts to rise, cash is at its lowest point: stopping losing money each month is
+    not having recovered what was lost. See [[necesidad-de-financiacion|funding need]].'

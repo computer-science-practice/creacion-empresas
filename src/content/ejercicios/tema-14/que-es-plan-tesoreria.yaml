@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-tesoreria
+enunciado:
+  es: ¿Qué prevé un plan de tesorería?
+  en: What does a cash flow plan forecast?
+opciones:
+- texto:
+    es: Lo que se cobra y paga cada mes, y la caja que queda
+    en: What is collected and paid each month, and the cash left
+  correcta: true
+  porque:
+    es: Para ver cuándo faltará dinero.
+    en: To see when money will run short.
+- texto:
+    es: Lo que vale la empresa para un inversor
+    en: What the company is worth to an investor
+  porque:
+    es: No habla de valor.
+    en: It does not deal with value.
+- texto:
+    es: Las unidades que hay que vender para no perder
+    en: The units that must be sold not to lose
+  porque:
+    es: Eso es el punto de equilibrio.
+    en: That is the break-even point.
+- texto:
+    es: Los ingresos y gastos de cada año
+    en: The revenue and expenses of each year
+  porque:
+    es: Eso es la cuenta de resultados.
+    en: That is the income statement.
+pistas:
+- es: Caja al final = caja al principio + cobros − pagos.
+  en: Closing cash = opening cash + receipts − payments.
+explicacion:
+  es: El [[plan-de-tesoreria|plan de tesorería]] prevé mes a mes cobros, pagos y la caja que queda, para
+    ver con tiempo cuándo faltará dinero.
+  en: The [[plan-de-tesoreria|cash flow plan]] forecasts receipts, payments and the cash left month by
+    month, to see in good time when money will run short.

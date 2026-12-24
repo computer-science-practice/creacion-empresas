@@ -33,3 +33,4 @@ momento y explican por qué cada opción es correcta o no. Muchas tratan de un c
 
 12. [Estimar la demanda](tema-12/) · [examen](tema-12/examen/)
 13. [Costes y punto de equilibrio](tema-13/) · [examen](tema-13/examen/)
+14. [Tesorería y plan económico-financiero](tema-14/) · [examen](tema-14/examen/)

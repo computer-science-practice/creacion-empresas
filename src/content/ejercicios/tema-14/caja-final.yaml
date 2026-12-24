@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-de-tesoreria
+enunciado:
+  es: Una floristería empieza el mes con 12 000 € en caja. Ese mes cobra 5000 € y paga 8000 €. ¿Cuánto
+    tiene al final del mes?
+  en: A florist starts the month with €12 000 in cash. That month it collects €5000 and pays €8000. How
+    much does it have at the end of the month?
+opciones:
+- texto:
+    es: 15 000 €
+    en: €15 000
+  porque:
+    es: Resta los cobros y suma los pagos.
+    en: It subtracts receipts and adds payments.
+- texto:
+    es: −3000 €
+    en: −€3000
+  porque:
+    es: Olvida la caja con la que empieza.
+    en: It forgets the opening cash.
+- texto:
+    es: 25 000 €
+    en: €25 000
+  porque:
+    es: Suma los pagos en lugar de restarlos.
+    en: It adds the payments instead of subtracting them.
+- texto:
+    es: 9000 €
+    en: €9000
+  correcta: true
+  porque:
+    es: 12 000 + 5000 − 8000 = 9000 €.
+    en: 12 000 + 5000 − 8000 = €9000.
+pistas:
+- es: Caja al principio + cobros − pagos.
+  en: Opening cash + receipts − payments.
+explicacion:
+  es: En el [[plan-de-tesoreria|plan de tesorería]], caja al final = 12 000 + 5000 − 8000 = 9000 €.
+  en: In the [[plan-de-tesoreria|cash flow plan]], closing cash = 12 000 + 5000 − 8000 = €9000.

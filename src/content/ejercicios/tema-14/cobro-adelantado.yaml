@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- beneficio-y-tesoreria
+enunciado:
+  es: Una clínica paga a Turnia el año entero por adelantado, 480 €, en enero. ¿Qué pasa en enero?
+  en: A clinic pays Turnia the whole year in advance, €480, in January. What happens in January?
+opciones:
+- texto:
+    es: Entran 480 € en caja, pero el ingreso es de 40 €
+    en: €480 comes into cash, but the revenue is €40
+  correcta: true
+  porque:
+    es: El ingreso se reparte entre los meses.
+    en: The revenue is spread over the months.
+- texto:
+    es: No entra nada hasta diciembre
+    en: Nothing comes in until December
+  porque:
+    es: Paga en enero.
+    en: It pays in January.
+- texto:
+    es: El ingreso y la caja son 480 € en enero
+    en: Revenue and cash are both €480 in January
+  porque:
+    es: El ingreso es de cada mes.
+    en: The revenue belongs to each month.
+- texto:
+    es: Entran 40 € en caja y el ingreso es de 480 €
+    en: €40 comes into cash and the revenue is €480
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: ¿Cuándo entra el dinero y a qué meses corresponde?
+  en: When does the money come in, and which months does it belong to?
+explicacion:
+  es: 'Es un cobro por adelantado: el [[beneficio-y-tesoreria|beneficio y la caja]] no van a la par.'
+  en: 'It is a payment in advance: [[beneficio-y-tesoreria|profit and cash]] do not move together.'

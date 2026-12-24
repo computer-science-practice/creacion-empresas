@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- beneficio-y-tesoreria
+enunciado:
+  es: Una empresa que vende a supermercados gana 3000 € al mes desde que empieza, pero los supermercados
+    le pagan a 90 días. ¿Qué le pasa los primeros meses?
+  en: A company selling to supermarkets makes €3000 a month from the start, but the supermarkets pay it
+    at 90 days. What happens in its first months?
+opciones:
+- texto:
+    es: Tiene que bajar los precios para cobrar antes
+    en: It must lower its prices to be paid sooner
+  porque:
+    es: No es lo que se deduce.
+    en: That does not follow.
+- texto:
+    es: Pierde dinero, aunque la cuenta diga lo contrario
+    en: It loses money, although the accounts say otherwise
+  porque:
+    es: Gana; lo que le falta es caja.
+    en: It is profitable; what it lacks is cash.
+- texto:
+    es: Necesita dinero para pagar hasta que cobre
+    en: It needs money to pay until it collects
+  correcta: true
+  porque:
+    es: Paga ya y cobra tres meses después.
+    en: It pays now and collects three months later.
+- texto:
+    es: 'Nada: si gana dinero, tiene caja'
+    en: 'Nothing: if it makes money, it has cash'
+  porque:
+    es: El beneficio no es la caja.
+    en: Profit is not cash.
+pistas:
+- es: ¿Cuándo paga y cuándo cobra?
+  en: When does it pay and when does it collect?
+explicacion:
+  es: 'Con cobros a 90 días, la empresa paga antes de cobrar: aunque gane dinero, necesita caja para esos
+    meses. El [[beneficio-y-tesoreria|beneficio no es la caja]].'
+  en: 'With 90-day receipts, the company pays before it collects: although profitable, it needs cash for
+    those months. [[beneficio-y-tesoreria|Profit is not cash]].'

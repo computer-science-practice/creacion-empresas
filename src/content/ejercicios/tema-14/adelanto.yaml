@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- beneficio-y-tesoreria
+enunciado:
+  es: Turnia ofrece pagar el año por adelantado, 480 €. En marzo, 20 clínicas nuevas eligen esa opción.
+    ¿Cuánto cobra Turnia de esas 20 clínicas en marzo?
+  en: Turnia offers paying the year in advance, €480. In March, 20 new clinics choose that option. How
+    much does Turnia collect from those 20 clinics in March?
+opciones:
+- texto:
+    es: 800 €
+    en: €800
+  porque:
+    es: Es el ingreso de marzo, no el cobro.
+    en: That is March's revenue, not the receipts.
+- texto:
+    es: 480 €
+    en: €480
+  porque:
+    es: Es lo de una sola clínica.
+    en: That is a single clinic.
+- texto:
+    es: 9600 €
+    en: €9600
+  correcta: true
+  porque:
+    es: 20 · 480 = 9600 €.
+    en: 20 · 480 = €9600.
+- texto:
+    es: 115 200 €
+    en: €115 200
+  porque:
+    es: Multiplica otra vez por los 12 meses.
+    en: It multiplies again by the 12 months.
+pistas:
+- es: ¿Qué entra en la cuenta en marzo?
+  en: What comes into the account in March?
+explicacion:
+  es: 'Es un cobro por adelantado: entran 9600 € en marzo, aunque el ingreso de marzo sea 20 · 40 = 800
+    €. El [[beneficio-y-tesoreria|beneficio no es la caja]].'
+  en: 'It is a payment in advance: €9600 comes in in March, although March''s revenue is 20 · 40 = €800.
+    [[beneficio-y-tesoreria|Profit is not cash]].'

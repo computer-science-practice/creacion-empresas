@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- consumo-de-caja
+- meses-de-autonomia
+enunciado:
+  es: Para saber cuántos meses aguanta una empresa, ¿qué consumo de caja se usa?
+  en: To know how many months a business can last, which burn rate is used?
+opciones:
+- texto:
+    es: El de un mes cualquiera del año pasado
+    en: Any month from last year
+  porque:
+    es: Interesa el de ahora.
+    en: What matters is the current one.
+- texto:
+    es: 'El neto: pagos menos cobros'
+    en: 'The net: payments minus receipts'
+  correcta: true
+  porque:
+    es: Lo que se cobra también cuenta.
+    en: What is collected also counts.
+- texto:
+    es: 'El bruto: todo lo que se paga'
+    en: 'The gross: everything paid'
+  porque:
+    es: Olvida lo que se cobra.
+    en: It forgets what is collected.
+- texto:
+    es: Los cobros del mes
+    en: The month's receipts
+  porque:
+    es: No es un consumo.
+    en: It is not a burn.
+pistas:
+- es: ¿Entra algo de dinero cada mes?
+  en: Does some money come in each month?
+explicacion:
+  es: 'Los [[meses-de-autonomia|meses de autonomía]] se calculan con el [[consumo-de-caja|consumo neto]]:
+    el bruto olvida lo que se cobra.'
+  en: 'The [[meses-de-autonomia|runway]] is calculated with the [[consumo-de-caja|net burn]]: the gross
+    one forgets what is collected.'

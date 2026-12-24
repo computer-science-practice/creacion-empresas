@@ -1,0 +1,155 @@
+tipo: test
+dificultad: media
+conceptos:
+- necesidad-de-financiacion
+- consumo-de-caja
+enunciado:
+  es: La gráfica muestra la caja prevista de una tienda de bicicletas eléctricas. ¿A partir de qué mes
+    deja de perder dinero cada mes?
+  en: The graph shows the forecast cash of an electric bike shop. From which month does it stop losing
+    money each month?
+figura:
+  grafica:
+    descripcion:
+      es: Caja de una tienda de bicicletas eléctricas al final de cada mes, de 0 a 12, empezando en 0.
+        Baja cada vez más despacio hasta −18 000 € en el mes 6, y después sube cada vez más deprisa hasta
+        volver a 0 en el mes 12.
+      en: Cash of an electric bike shop at the end of each month, from 0 to 12, starting at 0. It falls
+        more and more slowly to −€18 000 in month 6, then rises faster and faster back to 0 in month 12.
+    x:
+    - 0
+    - 12
+    y:
+    - -20000
+    - 4000
+    paso:
+    - 1
+    - 2000
+    marcas:
+    - 2
+    - 2
+    ancho: 440
+    ejes:
+    - es: meses
+      en: months
+    - es: € en caja
+      en: € in cash
+    segmentos:
+    - desde:
+      - 0
+      - 0
+      hasta:
+      - 1
+      - -5500
+      color: 1
+    - desde:
+      - 1
+      - -5500
+      hasta:
+      - 2
+      - -10000
+      color: 1
+    - desde:
+      - 2
+      - -10000
+      hasta:
+      - 3
+      - -13500
+      color: 1
+    - desde:
+      - 3
+      - -13500
+      hasta:
+      - 4
+      - -16000
+      color: 1
+    - desde:
+      - 4
+      - -16000
+      hasta:
+      - 5
+      - -17500
+      color: 1
+    - desde:
+      - 5
+      - -17500
+      hasta:
+      - 6
+      - -18000
+      color: 1
+    - desde:
+      - 6
+      - -18000
+      hasta:
+      - 7
+      - -17500
+      color: 1
+    - desde:
+      - 7
+      - -17500
+      hasta:
+      - 8
+      - -16000
+      color: 1
+    - desde:
+      - 8
+      - -16000
+      hasta:
+      - 9
+      - -13500
+      color: 1
+    - desde:
+      - 9
+      - -13500
+      hasta:
+      - 10
+      - -10000
+      color: 1
+    - desde:
+      - 10
+      - -10000
+      hasta:
+      - 11
+      - -5500
+      color: 1
+    - desde:
+      - 11
+      - -5500
+      hasta:
+      - 12
+      - 0
+      color: 1
+opciones:
+- texto:
+    es: Desde el mes 12, cuando vuelve a 0
+    en: From month 12, when it is back at 0
+  porque:
+    es: Ahí ya ha recuperado lo perdido.
+    en: By then it has recovered what was lost.
+- texto:
+    es: 'Nunca: la caja está en negativo todo el año'
+    en: 'Never: cash is negative all year'
+  porque:
+    es: En negativo no es lo mismo que perdiendo.
+    en: Negative is not the same as losing.
+- texto:
+    es: Desde el mes 1, porque la caja baja cada vez menos
+    en: From month 1, because cash falls less each time
+  porque:
+    es: Sigue perdiendo, aunque menos.
+    en: It keeps losing, though less.
+- texto:
+    es: Desde el mes 7, cuando la caja empieza a subir
+    en: From month 7, when cash starts to rise
+  correcta: true
+  porque:
+    es: Ese mes cobra más de lo que paga.
+    en: That month it collects more than it pays.
+pistas:
+- es: ¿Cuándo empieza a subir la línea?
+  en: When does the line start to rise?
+explicacion:
+  es: 'La caja baja mientras se paga más de lo que se cobra; desde el mes 7 sube. Dejar de perder no es
+    haber recuperado: eso no ocurre hasta el mes 12. Ver [[consumo-de-caja|consumo de caja]].'
+  en: 'Cash falls while more is paid than collected; from month 7 it rises. Stopping losing is not having
+    recovered: that does not happen until month 12. See [[consumo-de-caja|burn rate]].'

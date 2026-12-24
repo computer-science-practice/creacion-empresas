@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-de-tesoreria
+enunciado:
+  es: Turnia acaba el mes 6 con −22 156 € en caja. En el mes 7 tiene 102 clínicas, que pagan 40 € cada
+    una, y sus pagos son 10 200 € fijos más 6 € por clínica. ¿Cuánto tiene en caja al final del mes 7?
+  en: Turnia ends month 6 with −€22 156 in cash. In month 7 it has 102 clinics, each paying €40, and its
+    payments are €10 200 fixed plus €6 per clinic. How much cash does it have at the end of month 7?
+opciones:
+- texto:
+    es: −28 888 €
+    en: −€28 888
+  correcta: true
+  porque:
+    es: 'Cobra 102 · 40 = 4080 € y paga 10 200 + 612 = 10 812 €: −22 156 + 4080 − 10 812 = −28 888 €.'
+    en: 'It collects 102 · 40 = €4080 and pays 10 200 + 612 = €10 812: −22 156 + 4080 − 10 812 = −€28
+      888.'
+- texto:
+    es: −6732 €
+    en: −€6732
+  porque:
+    es: Es el saldo del mes, sin la caja de antes.
+    en: That is the month's balance, without the previous cash.
+- texto:
+    es: −28 276 €
+    en: −€28 276
+  porque:
+    es: Olvida el coste variable de las clínicas.
+    en: It forgets the clinics' variable cost.
+- texto:
+    es: −18 688 €
+    en: −€18 688
+  porque:
+    es: Olvida los costes fijos.
+    en: It forgets the fixed costs.
+pistas:
+- es: Caja al principio + cobros − pagos, con los pagos fijos y variables.
+  en: Opening cash + receipts − payments, with fixed and variable payments.
+explicacion:
+  es: En el [[plan-de-tesoreria|plan de tesorería]], caja al final = −22 156 + 4080 − 10 812 = −28 888
+    €.
+  en: In the [[plan-de-tesoreria|cash flow plan]], closing cash = −22 156 + 4080 − 10 812 = −€28 888.

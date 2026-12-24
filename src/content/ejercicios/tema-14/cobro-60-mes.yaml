@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- beneficio-y-tesoreria
+enunciado:
+  es: Un taller vende en abril unas piezas a una fábrica que paga a 60 días. ¿Cuándo entra el dinero en
+    caja?
+  en: A workshop sells some parts in April to a factory that pays at 60 days. When does the money come
+    into cash?
+opciones:
+- texto:
+    es: En junio
+    en: In June
+  correcta: true
+  porque:
+    es: Dos meses después.
+    en: Two months later.
+- texto:
+    es: En abril, cuando se vende
+    en: In April, when it is sold
+  porque:
+    es: Es cuando cuenta en el beneficio.
+    en: That is when it counts in profit.
+- texto:
+    es: En diciembre, al cerrar el año
+    en: In December, when the year closes
+  porque:
+    es: Paga a los 60 días.
+    en: It pays after 60 days.
+- texto:
+    es: En mayo
+    en: In May
+  porque:
+    es: Son 60 días, no 30.
+    en: It is 60 days, not 30.
+pistas:
+- es: 60 días son unos dos meses.
+  en: 60 days is about two months.
+explicacion:
+  es: 'La venta cuenta en abril, pero se cobra en junio: el [[beneficio-y-tesoreria|beneficio y la caja]]
+    no van a la par.'
+  en: 'The sale counts in April, but it is collected in June: [[beneficio-y-tesoreria|profit and cash]]
+    do not move together.'

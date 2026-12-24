@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- consumo-de-caja
+enunciado:
+  es: Una aplicación paga 13 500 € al mes y cobra 6000 €. ¿Cuál es su consumo neto de caja?
+  en: An app pays €13 500 a month and collects €6000. What is its net burn?
+opciones:
+- texto:
+    es: 6000 € al mes
+    en: €6000 a month
+  porque:
+    es: Son los cobros.
+    en: Those are the receipts.
+- texto:
+    es: 13 500 € al mes
+    en: €13 500 a month
+  porque:
+    es: Es el consumo bruto.
+    en: That is the gross burn.
+- texto:
+    es: 7500 € al mes
+    en: €7500 a month
+  correcta: true
+  porque:
+    es: 13 500 − 6000 = 7500 €.
+    en: 13 500 − 6000 = €7500.
+- texto:
+    es: 19 500 € al mes
+    en: €19 500 a month
+  porque:
+    es: Suma lo que cobra.
+    en: It adds what it collects.
+pistas:
+- es: Pagos menos cobros.
+  en: Payments minus receipts.
+explicacion:
+  es: 'El [[consumo-de-caja|consumo neto]] es lo que se paga menos lo que se cobra: 13 500 − 6000 = 7500
+    € al mes.'
+  en: 'The [[consumo-de-caja|net burn]] is what is paid minus what is collected: 13 500 − 6000 = €7500
+    a month.'

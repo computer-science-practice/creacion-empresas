@@ -1,0 +1,154 @@
+tipo: test
+dificultad: media
+conceptos:
+- necesidad-de-financiacion
+enunciado:
+  es: La gráfica muestra la caja prevista de una tienda de bicicletas eléctricas, empezando desde cero.
+    ¿Cuánto dinero necesita como mínimo, sin colchón?
+  en: The graph shows the forecast cash of an electric bike shop, starting from zero. How much money does
+    it need at least, without a cushion?
+figura:
+  grafica:
+    descripcion:
+      es: Caja de una tienda de bicicletas eléctricas al final de cada mes, de 0 a 12, empezando en 0.
+        Baja cada vez más despacio hasta −18 000 € en el mes 6, y después sube cada vez más deprisa hasta
+        volver a 0 en el mes 12.
+      en: Cash of an electric bike shop at the end of each month, from 0 to 12, starting at 0. It falls
+        more and more slowly to −€18 000 in month 6, then rises faster and faster back to 0 in month 12.
+    x:
+    - 0
+    - 12
+    y:
+    - -20000
+    - 4000
+    paso:
+    - 1
+    - 2000
+    marcas:
+    - 2
+    - 2
+    ancho: 440
+    ejes:
+    - es: meses
+      en: months
+    - es: € en caja
+      en: € in cash
+    segmentos:
+    - desde:
+      - 0
+      - 0
+      hasta:
+      - 1
+      - -5500
+      color: 1
+    - desde:
+      - 1
+      - -5500
+      hasta:
+      - 2
+      - -10000
+      color: 1
+    - desde:
+      - 2
+      - -10000
+      hasta:
+      - 3
+      - -13500
+      color: 1
+    - desde:
+      - 3
+      - -13500
+      hasta:
+      - 4
+      - -16000
+      color: 1
+    - desde:
+      - 4
+      - -16000
+      hasta:
+      - 5
+      - -17500
+      color: 1
+    - desde:
+      - 5
+      - -17500
+      hasta:
+      - 6
+      - -18000
+      color: 1
+    - desde:
+      - 6
+      - -18000
+      hasta:
+      - 7
+      - -17500
+      color: 1
+    - desde:
+      - 7
+      - -17500
+      hasta:
+      - 8
+      - -16000
+      color: 1
+    - desde:
+      - 8
+      - -16000
+      hasta:
+      - 9
+      - -13500
+      color: 1
+    - desde:
+      - 9
+      - -13500
+      hasta:
+      - 10
+      - -10000
+      color: 1
+    - desde:
+      - 10
+      - -10000
+      hasta:
+      - 11
+      - -5500
+      color: 1
+    - desde:
+      - 11
+      - -5500
+      hasta:
+      - 12
+      - 0
+      color: 1
+opciones:
+- texto:
+    es: 10 000 €
+    en: €10 000
+  porque:
+    es: Es la caja del mes 10, no la más baja.
+    en: That is month 10s cash, not the lowest.
+- texto:
+    es: 18 000 €
+    en: €18 000
+  correcta: true
+  porque:
+    es: El punto más bajo es −18 000 €, en el mes 6.
+    en: The lowest point is −€18 000, in month 6.
+- texto:
+    es: 0 €
+    en: €0
+  porque:
+    es: Es la caja al final del mes 12.
+    en: That is the cash at the end of month 12.
+- texto:
+    es: 5500 €
+    en: €5500
+  porque:
+    es: Es lo que pierde el primer mes.
+    en: That is what it loses in the first month.
+pistas:
+- es: ¿Dónde está el punto más bajo?
+  en: Where is the lowest point?
+explicacion:
+  es: 'La [[necesidad-de-financiacion|necesidad de financiación]] es el punto más bajo de la caja: −18
+    000 € en el mes 6.'
+  en: 'The [[necesidad-de-financiacion|funding need]] is the lowest point of the cash: −€18 000 in month
+    6.'

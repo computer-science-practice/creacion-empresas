@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- meses-de-autonomia
+- consumo-de-caja
+enunciado:
+  es: Turnia calcula sus meses de autonomía con el consumo de este mes, pero cada mes llegan clínicas
+    nuevas y pierde menos. ¿Qué pasa con la cuenta?
+  en: Turnia calculates its runway with this month's burn, but new clinics arrive each month and it loses
+    less. What happens to the calculation?
+opciones:
+- texto:
+    es: No se puede calcular si el consumo cambia
+    en: It cannot be calculated if the burn changes
+  porque:
+    es: Se puede; es una alarma.
+    en: It can; it is an alarm.
+- texto:
+    es: 'Se queda larga: aguantará menos'
+    en: 'It comes out long: it will last less'
+  porque:
+    es: El consumo baja, no sube.
+    en: The burn falls, not rises.
+- texto:
+    es: 'Se queda corta: aguantará algo más'
+    en: 'It comes out short: it will last a little longer'
+  correcta: true
+  porque:
+    es: El consumo irá bajando.
+    en: The burn will keep falling.
+- texto:
+    es: Es exacta, porque la caja es la de hoy
+    en: It is exact, because the cash is today's
+  porque:
+    es: El consumo de los meses que vienen cambia.
+    en: The burn in coming months changes.
+pistas:
+- es: ¿El consumo de los próximos meses será mayor o menor?
+  en: Will the burn in the coming months be higher or lower?
+explicacion:
+  es: Si el [[consumo-de-caja|consumo]] baja con las ventas, la cuenta de los [[meses-de-autonomia|meses
+    de autonomía]] con el de hoy se queda corta, pero sirve de alarma.
+  en: If the [[consumo-de-caja|burn]] falls as sales grow, the [[meses-de-autonomia|runway]] calculated
+    with today's burn comes out short, but it works as an alarm.

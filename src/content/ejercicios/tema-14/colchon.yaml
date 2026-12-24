@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- necesidad-de-financiacion
+enunciado:
+  es: La caja prevista de una empresa, desde cero, llega a −60 000 €. Los socios ponen 15 000 € y quieren
+    pedir lo que falta más un colchón del 20 % de esa cantidad. ¿Cuánto piden?
+  en: A company's forecast cash, from zero, reaches −€60 000. The partners put in €15 000 and want to
+    ask for what is missing plus a 20% cushion on that amount. How much do they ask for?
+opciones:
+- texto:
+    es: 45 000 €
+    en: €45 000
+  porque:
+    es: Olvida el colchón.
+    en: It forgets the cushion.
+- texto:
+    es: 54 000 €
+    en: €54 000
+  correcta: true
+  porque:
+    es: 60 000 − 15 000 = 45 000, y 45 000 · 1,20 = 54 000 €.
+    en: 60 000 − 15 000 = 45 000, and 45 000 · 1,20 = €54 000.
+- texto:
+    es: 57 000 €
+    en: €57 000
+  porque:
+    es: Calcula el colchón sobre todo el punto más bajo.
+    en: It calculates the cushion on the whole lowest point.
+- texto:
+    es: 72 000 €
+    en: €72 000
+  porque:
+    es: Olvida lo que ponen los socios.
+    en: It forgets what the partners put in.
+pistas:
+- es: Primero lo que falta; después, el colchón.
+  en: First what is missing; then the cushion.
+explicacion:
+  es: La [[necesidad-de-financiacion|necesidad de financiación]] es lo que falta hasta el punto más bajo,
+    45 000 €, y con el colchón, 54 000 €.
+  en: The [[necesidad-de-financiacion|funding need]] is what is missing to the lowest point, €45 000,
+    and with the cushion, €54 000.

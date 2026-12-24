@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- beneficio-y-tesoreria
+enunciado:
+  es: ¿Verdadero o falso? Si la cuenta de resultados de un año da beneficios, la caja no habrá estado
+    en negativo ningún mes de ese año.
+  en: True or false? If a year's income statement shows a profit, cash will not have been negative in
+    any month of that year.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Coinciden los cobros y pagos con los ingresos y gastos de cada mes?
+  en: Do receipts and payments match each month's revenue and expenses?
+explicacion:
+  es: Falso. El beneficio es del año entero; la caja puede quedarse en negativo algún mes por cobros tardíos
+    o pagos de golpe. El [[beneficio-y-tesoreria|beneficio no es la caja]].
+  en: False. Profit is for the whole year; cash can go negative in some month because of late receipts
+    or lump-sum payments. [[beneficio-y-tesoreria|Profit is not cash]].

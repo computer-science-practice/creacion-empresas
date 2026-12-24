@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- meses-de-autonomia
+- consumo-de-caja
+enunciado:
+  es: La misma aplicación, que paga 13 500 € al mes y cobra 6000 €, tiene 45 000 € en caja. ¿Cuántos meses
+    de autonomía tiene?
+  en: The same app, which pays €13 500 a month and collects €6000, has €45 000 in cash. How many months
+    of runway does it have?
+opciones:
+- texto:
+    es: 7,5 meses
+    en: 7,5 months
+  porque:
+    es: Divide entre los cobros.
+    en: It divides by the receipts.
+- texto:
+    es: 2,3 meses
+    en: 2,3 months
+  porque:
+    es: Suma pagos y cobros.
+    en: It adds payments and receipts.
+- texto:
+    es: 6 meses
+    en: 6 months
+  correcta: true
+  porque:
+    es: 45 000 / (13 500 − 6000) = 45 000 / 7500 = 6.
+    en: 45 000 / (13 500 − 6000) = 45 000 / 7500 = 6.
+- texto:
+    es: 3,3 meses
+    en: 3,3 months
+  porque:
+    es: Usa el consumo bruto.
+    en: It uses the gross burn.
+pistas:
+- es: Caja entre consumo neto.
+  en: Cash divided by net burn.
+explicacion:
+  es: Los [[meses-de-autonomia|meses de autonomía]] son caja / consumo neto = 45 000 / 7500 = 6 meses.
+  en: The [[meses-de-autonomia|runway]] is cash / net burn = 45 000 / 7500 = 6 months.

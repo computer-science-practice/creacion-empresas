@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- consumo-de-caja
+enunciado:
+  es: ¿Qué es el consumo de caja (burn rate)?
+  en: What is the burn rate?
+opciones:
+- texto:
+    es: Los meses que aguanta con su dinero
+    en: The months it lasts with its money
+  porque:
+    es: Eso son los meses de autonomía.
+    en: That is the runway.
+- texto:
+    es: Lo que gasta en conseguir cada cliente
+    en: What it spends to win each customer
+  porque:
+    es: Eso es el coste de captación.
+    en: That is the acquisition cost.
+- texto:
+    es: El dinero que tiene en la cuenta
+    en: The money it has in the account
+  porque:
+    es: Eso es la caja.
+    en: That is the cash.
+- texto:
+    es: El dinero que la empresa pierde cada mes
+    en: The money the company loses each month
+  correcta: true
+  porque:
+    es: 'Neto: pagos menos cobros.'
+    en: 'Net: payments minus receipts.'
+pistas:
+- es: Quemar caja es gastarla.
+  en: Burning cash is spending it.
+explicacion:
+  es: El [[consumo-de-caja|consumo de caja]] es lo que se pierde al mes; el neto, pagos menos cobros.
+  en: The [[consumo-de-caja|burn rate]] is what is lost each month; the net burn, payments minus receipts.

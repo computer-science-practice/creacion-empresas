@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escenarios
+- necesidad-de-financiacion
+enunciado:
+  es: En el escenario base, el punto más bajo de la caja de una startup es −90 000 €; en el pesimista,
+    −140 000 €. Puede conseguir unos 100 000 €. ¿Qué es lo más sensato?
+  en: In the base scenario, a startup's lowest cash point is −€90 000; in the pessimistic one, −€140 000.
+    It can raise about €100 000. What is most sensible?
+opciones:
+- texto:
+    es: Hacer como si el pesimista no existiera
+    en: Act as if the pessimistic case did not exist
+  porque:
+    es: Hay que saber qué se haría.
+    en: You must know what you would do.
+- texto:
+    es: No empezar hasta tener los 140 000 €
+    en: Not start until it has €140 000
+  porque:
+    es: No hace falta financiarse para lo peor.
+    en: You need not fund for the worst.
+- texto:
+    es: Conseguir 90 000 €, justo el punto más bajo
+    en: Raise €90 000, exactly the lowest point
+  porque:
+    es: Sin colchón, cualquier fallo la hunde.
+    en: With no cushion, any slip sinks it.
+- texto:
+    es: Conseguir los 100 000 € y fijar cuándo recortaría
+    en: Raise the €100 000 and set when it would cut back
+  correcta: true
+  porque:
+    es: Cubre el base con colchón y prevé el pesimista.
+    en: It covers the base with a cushion and plans for the pessimistic case.
+pistas:
+- es: ¿Qué cubre cada cantidad?
+  en: What does each amount cover?
+explicacion:
+  es: Con [[escenarios|escenarios]], se financia el base con un colchón y se decide antes qué se haría
+    si va peor; la [[necesidad-de-financiacion|necesidad de financiación]] lleva colchón.
+  en: With [[escenarios|scenarios]], the base case is funded with a cushion and you decide beforehand
+    what you would do if it goes worse; the [[necesidad-de-financiacion|funding need]] includes a cushion.

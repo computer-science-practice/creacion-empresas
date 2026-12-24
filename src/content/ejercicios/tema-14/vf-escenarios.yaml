@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escenarios
+enunciado:
+  es: ¿Verdadero o falso? Conviene hacer el plan de tesorería con un escenario pesimista, además del que
+    se espera.
+  en: True or false? It is wise to make the cash flow plan with a pessimistic scenario as well as the
+    expected one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Se va a cumplir la previsión tal cual?
+  en: Will the forecast come true exactly?
+explicacion:
+  es: 'Verdadero. La previsión es una hipótesis: con [[escenarios|escenarios]] se ve cuánto dinero haría
+    falta si va peor, y qué se haría.'
+  en: 'True. The forecast is a hypothesis: with [[escenarios|scenarios]] you see how much money would
+    be needed if it goes worse, and what you would do.'

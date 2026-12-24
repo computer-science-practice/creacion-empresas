@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- meses-de-autonomia
+enunciado:
+  es: ¿Qué son los meses de autonomía (runway)?
+  en: What is the runway?
+opciones:
+- texto:
+    es: Los meses que tarda en llegar un préstamo
+    en: The months a loan takes to arrive
+  porque:
+    es: No es eso.
+    en: That is not it.
+- texto:
+    es: Los meses hasta el punto de equilibrio
+    en: The months until break-even
+  porque:
+    es: Puede acabarse el dinero antes.
+    en: Money may run out before.
+- texto:
+    es: Los meses que se aguanta con la caja que hay
+    en: The months you last with the cash you have
+  correcta: true
+  porque:
+    es: Caja entre consumo neto.
+    en: Cash divided by net burn.
+- texto:
+    es: Los meses que dura de media un cliente
+    en: The months a customer stays on average
+  porque:
+    es: Eso sale del abandono.
+    en: That comes from churn.
+pistas:
+- es: ¿Hasta cuándo llega el dinero?
+  en: How long does the money last?
+explicacion:
+  es: Los [[meses-de-autonomia|meses de autonomía]] son caja / consumo neto al mes.
+  en: The [[meses-de-autonomia|runway]] is cash / net monthly burn.

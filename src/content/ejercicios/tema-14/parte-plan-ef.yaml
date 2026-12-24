@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escenarios
+- plan-de-tesoreria
+enunciado:
+  es: ¿Qué no forma parte de un plan económico-financiero?
+  en: What is not part of a financial plan?
+opciones:
+- texto:
+    es: Las respuestas de las entrevistas de problema
+    en: The answers from problem interviews
+  correcta: true
+  porque:
+    es: Son anteriores; el plan son números.
+    en: They come before; the plan is numbers.
+- texto:
+    es: La financiación que hace falta
+    en: The funding needed
+  porque:
+    es: Sí forma parte.
+    en: It is part of it.
+- texto:
+    es: La previsión de ventas
+    en: The sales forecast
+  porque:
+    es: Es la base del plan.
+    en: It is the basis of the plan.
+- texto:
+    es: El plan de tesorería en varios escenarios
+    en: The cash flow plan in several scenarios
+  porque:
+    es: Sí forma parte.
+    en: It is part of it.
+pistas:
+- es: El plan traduce el negocio a números.
+  en: The plan translates the business into numbers.
+explicacion:
+  es: El plan económico-financiero reúne previsión de ventas, costes, cuenta de resultados, [[plan-de-tesoreria|plan
+    de tesorería]] en varios [[escenarios|escenarios]] y financiación.
+  en: The financial plan brings together the sales forecast, costs, income statement, [[plan-de-tesoreria|cash
+    flow plan]] in several [[escenarios|scenarios]] and funding.

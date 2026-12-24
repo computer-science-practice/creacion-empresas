@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- beneficio-y-tesoreria
+- plan-de-tesoreria
+enunciado:
+  es: Un estudio de diseño empieza enero con 6000 € en caja y paga 5000 € cada mes. En enero factura 8000
+    € a una empresa que paga a 60 días, y no tiene más ventas. ¿Cuánto tiene en caja al final de febrero?
+  en: A design studio starts January with €6000 in cash and pays €5000 each month. In January it invoices
+    €8000 to a company that pays at 60 days, and it has no other sales. How much cash does it have at
+    the end of February?
+opciones:
+- texto:
+    es: 9000 €
+    en: €9000
+  porque:
+    es: Cuenta el cobro y un solo mes de pagos.
+    en: It counts the payment and only one month of payments.
+- texto:
+    es: 4000 €
+    en: €4000
+  porque:
+    es: Cuenta el cobro en enero, pero llega en marzo.
+    en: It counts the payment in January, but it arrives in March.
+- texto:
+    es: −4000 €
+    en: −€4000
+  correcta: true
+  porque:
+    es: 'No cobra nada hasta marzo: 6000 − 5000 − 5000 = −4000 €.'
+    en: 'It collects nothing until March: 6000 − 5000 − 5000 = −€4000.'
+- texto:
+    es: 1000 €
+    en: €1000
+  porque:
+    es: Se queda en enero.
+    en: It stops at January.
+pistas:
+- es: ¿En qué mes entran los 8000 €?
+  en: In which month does the €8000 come in?
+explicacion:
+  es: 'La venta cuenta en el beneficio de enero, pero el dinero llega en marzo: el [[beneficio-y-tesoreria|beneficio
+    no es la caja]], y en febrero le faltan 4000 €.'
+  en: 'The sale counts in January''s profit, but the money arrives in March: [[beneficio-y-tesoreria|profit
+    is not cash]], and in February it is €4000 short.'

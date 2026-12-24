@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- meses-de-autonomia
+- consumo-de-caja
+enunciado:
+  es: Una academia en línea paga cada mes 4000 € de sueldos, 1000 € de alquiler y 500 € de otros gastos,
+    y cobra 2000 €. Tiene 21 000 € en caja. ¿Cuántos meses de autonomía tiene?
+  en: An online school pays €4000 in salaries, €1000 in rent and €500 in other costs each month, and collects
+    €2000. It has €21 000 in cash. How many months of runway does it have?
+opciones:
+- texto:
+    es: 3,8 meses
+    en: 3,8 months
+  porque:
+    es: Usa el consumo bruto.
+    en: It uses the gross burn.
+- texto:
+    es: 2,8 meses
+    en: 2,8 months
+  porque:
+    es: Suma los cobros a los pagos.
+    en: It adds receipts to payments.
+- texto:
+    es: 5,2 meses
+    en: 5,2 months
+  porque:
+    es: Solo cuenta los sueldos.
+    en: It only counts the salaries.
+- texto:
+    es: 6 meses
+    en: 6 months
+  correcta: true
+  porque:
+    es: 'Paga 5500 €, cobra 2000 €: consumo neto de 3500 €. 21 000 / 3500 = 6.'
+    en: 'It pays €5500, collects €2000: net burn of €3500. 21 000 / 3500 = 6.'
+pistas:
+- es: 'Primero el consumo neto: todos los pagos menos los cobros.'
+  en: 'First the net burn: all payments minus receipts.'
+explicacion:
+  es: El [[consumo-de-caja|consumo neto]] es 5500 − 2000 = 3500 €, y los [[meses-de-autonomia|meses de
+    autonomía]], 21 000 / 3500 = 6.
+  en: The [[consumo-de-caja|net burn]] is 5500 − 2000 = €3500, and the [[meses-de-autonomia|runway]],
+    21 000 / 3500 = 6 months.

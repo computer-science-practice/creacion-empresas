@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- beneficio-y-tesoreria
+enunciado:
+  es: Una startup compra en enero tres ordenadores por 4500 € que usará cuatro años. ¿Qué pasa con la
+    caja y con el gasto?
+  en: A startup buys three computers in January for €4500 that it will use for four years. What happens
+    to cash and to expenses?
+opciones:
+- texto:
+    es: La caja baja 4500 € en enero; el gasto se reparte
+    en: Cash falls €4500 in January; the expense is spread
+  correcta: true
+  porque:
+    es: Entre los años en que se usan.
+    en: Over the years they are used.
+- texto:
+    es: El gasto de enero es 4500 € y no hay más
+    en: January's expense is €4500 and no more
+  porque:
+    es: El gasto es de los cuatro años.
+    en: The expense belongs to the four years.
+- texto:
+    es: Ni la caja ni el gasto cambian
+    en: Neither cash nor expenses change
+  porque:
+    es: Cambian los dos.
+    en: Both change.
+- texto:
+    es: La caja baja poco a poco durante cuatro años
+    en: Cash falls little by little over four years
+  porque:
+    es: Se pagan en enero.
+    en: They are paid in January.
+pistas:
+- es: ¿Cuándo se paga y cuándo se usa?
+  en: When is it paid for and when is it used?
+explicacion:
+  es: 'Es una compra que dura: la caja baja de golpe y el gasto se reparte. El [[beneficio-y-tesoreria|beneficio
+    y la caja]] no van a la par.'
+  en: 'It is a purchase that lasts: cash falls at once and the expense is spread. [[beneficio-y-tesoreria|Profit
+    and cash]] do not move together.'
