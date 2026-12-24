@@ -1,0 +1,15 @@
+nombre: { es: "Formas de cobrar", en: "Revenue models" }
+tipo: definicion
+definicion:
+  es: 'Las formas habituales de cobrar: venta (un pago único), suscripción (una cuota periódica), pago por uso, comisión (un porcentaje de cada operación entre otros), publicidad (pagan los anunciantes) y licencia (pagar por usar algo de otro). Los ingresos pueden ser puntuales o recurrentes, y se pueden combinar.'
+  en: 'The usual ways of charging: sale (a one-off payment), subscription (a periodic fee), pay-per-use, commission (a percentage of each transaction between others), advertising (advertisers pay) and licensing (paying to use something of someone else''s). Revenue can be one-off or recurring, and forms can be combined.'
+ejemplo:
+  es: 'Turnia cobra una suscripción de 40 € al mes; Huerto Vecino, una comisión de cada alquiler; un periódico digital gratuito vive de la publicidad.'
+  en: 'Turnia charges a subscription of €40 a month; Huerto Vecino, a commission on each rental; a free online newspaper lives on advertising.'
+alias: { es: ["modelos de ingresos", "venta", "suscripción", "pago por uso", "comisión", "publicidad", "licencia", "ingresos recurrentes", "ingresos puntuales"], en: ["ways of charging", "sale", "subscription", "pay-per-use", "commission", "advertising", "licensing", "recurring revenue", "one-off revenue"] }
+relacionados: [fuentes-de-ingresos, freemium, plataforma-multilateral]
+errores:
+  - es: 'Creer que la suscripción asegura los ingresos: el cliente puede darse de baja cada mes, y hay que seguir dándole motivos.'
+    en: 'Believing a subscription guarantees revenue: the customer can cancel every month, and must keep being given reasons to stay.'
+  - es: 'Confundir comisión con pago por uso: la comisión es un porcentaje de una operación entre otros; el pago por uso, según lo que usa el propio cliente.'
+    en: 'Confusing commission with pay-per-use: commission is a percentage of a transaction between others; pay-per-use depends on what the customer uses.'

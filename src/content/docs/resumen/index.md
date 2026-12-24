@@ -25,7 +25,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## El modelo de negocio
 
 9. [El modelo de negocio](tema-9/)
-10. Ingresos y precio
+10. [Ingresos y precio](tema-10/)
 11. Marketing, ventas y tracción
 
 ## Los números

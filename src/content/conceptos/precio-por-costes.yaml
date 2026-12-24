@@ -1,0 +1,15 @@
+nombre: { es: "Precio por costes", en: "Cost-based pricing" }
+tipo: regla
+definicion:
+  es: 'Fijar el precio sumando un margen al coste de cada unidad. Con el margen sobre el coste, precio = coste · (1 + m); con el margen sobre el precio, precio = coste / (1 − m). Asegura no vender por debajo del coste, pero no mira lo que el cliente está dispuesto a pagar.'
+  en: 'Setting the price by adding a margin to the cost of each unit. With the margin on cost, price = cost · (1 + m); with the margin on price, price = cost / (1 − m). It ensures you never sell below cost, but ignores what the customer is willing to pay.'
+ejemplo:
+  es: 'Una mesa cuesta 200 € y se quiere un margen del 25 %. Sobre el coste: 200 · 1,25 = 250 €. Sobre el precio: 200 / 0,75 ≈ 266,67 €.'
+  en: 'A table costs €200 and a 25% margin is wanted. On cost: 200 · 1,25 = €250. On price: 200 / 0,75 ≈ €266,67.'
+alias: { es: ["coste más margen", "margen sobre el coste", "margen sobre el precio", "precio de coste"], en: ["cost-plus pricing", "margin on cost", "margin on price", "markup"] }
+relacionados: [precio-por-valor, precio-por-competencia]
+errores:
+  - es: 'Confundir el margen sobre el coste con el margen sobre el precio: con un 25 %, el primero da 250 € y el segundo 266,67 € para un coste de 200 €.'
+    en: 'Confusing the margin on cost with the margin on price: at 25%, the first gives €250 and the second €266,67 for a cost of €200.'
+  - es: 'Usarlo solo en un software, donde cada cliente nuevo cuesta casi nada: el precio saldría ridículo.'
+    en: 'Using it alone for software, where each new customer costs almost nothing: the price would be absurdly low.'

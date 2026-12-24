@@ -1,0 +1,15 @@
+nombre: { es: "Plataforma multilateral", en: "Multi-sided platform" }
+tipo: definicion
+definicion:
+  es: 'Un negocio que une a dos o más tipos de cliente que se necesitan, como compradores y vendedores. Vale más cuantos más haya de cada lado. Uno de los lados suele no pagar, para atraerlo, y al empezar hay que resolver el problema del huevo y la gallina: nadie entra si no está el otro.'
+  en: 'A business that connects two or more types of customer who need each other, such as buyers and sellers. It is worth more the more there are on each side. One side usually pays nothing, to attract it, and at the start the chicken-and-egg problem must be solved: nobody joins unless the other side is there.'
+ejemplo:
+  es: 'Huerto Vecino cobra el 20 % de los 25 € al mes de cada huerto: con 120 huertos, 120 · 25 · 0,20 = 600 € al mes. Los propietarios no pagan, y Sofía empezó por ellos.'
+  en: 'Huerto Vecino charges 20% of the €25 a month for each plot: with 120 plots, 120 · 25 · 0,20 = €600 a month. Owners pay nothing, and Sofía started with them.'
+alias: { es: ["plataforma", "mercado de dos lados", "huevo y la gallina", "efecto red", "lado subvencionado"], en: ["platform", "two-sided market", "chicken and egg", "network effect", "subsidised side"] }
+relacionados: [modelos-de-ingresos, fuentes-de-ingresos, segmentacion-de-clientes]
+errores:
+  - es: 'Intentar atraer a los dos lados a la vez desde cero: se suele empezar por uno, a veces gratis o a mano.'
+    en: 'Trying to attract both sides at once from scratch: you usually start with one, sometimes free or by hand.'
+  - es: 'Calcular la comisión sobre el número de operaciones sin multiplicar por el importe de cada una.'
+    en: 'Calculating the commission on the number of transactions without multiplying by the amount of each one.'

@@ -1,0 +1,190 @@
+---
+title: 'Topic 10. Revenue and pricing'
+description: The ways of charging (sale, subscription, pay-per-use, commission, advertising, licensing), freemium, platforms with several types of customer and the three ways of setting the price, by cost, by competition and by value.
+sidebar:
+  label: '10. Revenue and pricing'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+In the canvas of topic 9, the [[fuentes-de-ingresos|revenue streams]] block said who pays. This topic tackles
+the two remaining questions: **in what form** you charge and **how much**. Both are decided together, and both
+are, once again, hypotheses to be tested with customers.
+
+## Ways of charging
+
+<Explica concepto="modelos-de-ingresos">
+
+The most common ways of charging are these:
+
+| Form | How it is charged | Example |
+|---|---|---|
+| **Sale** | A one-off payment for the product | A bicycle, a program bought once |
+| **Subscription** | A periodic fee while it is used | Turnia, €40 a month per clinic |
+| **Pay-per-use** | According to how much it is used | A rental scooter, per minute |
+| **Commission** | A percentage of each transaction between others | Huerto Vecino, on each plot rental |
+| **Advertising** | The user does not pay; advertisers pay to reach them | A free online newspaper |
+| **Licensing** | A payment to use something of someone else's: a brand, a patent, a program | A manufacturer paying to use a design |
+
+The most important difference is between **one-off** and **recurring** revenue. A sale is charged once and you
+have to sell again; a subscription is charged every month while the customer stays, which makes revenue more
+**predictable**. In exchange, the customer can cancel at any time, and you have to keep giving them reasons to
+stay.
+
+A business can **combine** several forms: a sale of the device and a subscription for the service, or a
+subscription with an extra pay-per-use charge beyond a certain limit.
+
+</Explica>
+
+<Explica concepto="freemium">
+
+### Freemium
+
+**Freemium** (from *free* and *premium*) offers a **free basic version** and a **paid full version**. The free
+version attracts many users without them having to decide anything; a small share moves to the paid one. It is
+common for only a small percentage of users to pay, often fewer than one in ten.
+
+For it to work:
+
+- The free version must be **genuinely useful**, or nobody will stay to try it.
+- And leave **clear reasons to pay**: more capacity, more features, professional use.
+- Free users **cost money**: servers, support. What some pay must cover the cost of all.
+
+**Example.** A notes app has 10 000 users and 3% pay €5 a month:
+
+$$
+10\,000 \cdot 0{,}03 = 300 \text{ paying users} \qquad 300 \cdot 5 = 1500 \text{ € a month}
+$$
+
+If the 9700 free users cost it €0,20 a month each, that is €1940 a month: it loses money even though it has many
+users.
+
+</Explica>
+
+<Explica concepto="plataforma-multilateral">
+
+### Platforms with several types of customer
+
+A **multi-sided platform** connects two or more types of customer who **need each other**: buyers and sellers,
+drivers and passengers, owners and growers. Its value lies in having many on each side: the more growers there
+are, the more interesting it is for owners, and vice versa.
+
+This has two consequences:
+
+- **One of the sides usually pays nothing**, or little, to attract it: the one that is hardest to win or the one
+  that most attracts the other.
+- **The chicken-and-egg problem**: at the start, neither side wants to join unless the other is there. You
+  usually start with one side, sometimes giving it the service free or working by hand, until the other has a
+  reason to come.
+
+**Example.** Huerto Vecino charges a **commission** of 20% on the €25 a month each grower pays: €5 a month per
+plot. Owners pay nothing, and receive the other €20. With 120 plots rented:
+
+$$
+120 \cdot 25 \cdot 0{,}20 = 600 \text{ € a month}
+$$
+
+Sofía started with the owners, because without land there was nothing to offer.
+
+</Explica>
+
+## Setting the price
+
+There are three ways of thinking about price. They are not mutually exclusive: the normal thing is to use all
+three at once.
+
+<Explica concepto="precio-por-costes">
+
+### By cost
+
+**Cost-based pricing** adds a margin to the cost of each unit. There are two ways of doing it, and they do not
+give the same result:
+
+- **Margin on cost**: the margin is a percentage of the cost.
+
+$$
+\text{price} = \text{cost} \cdot (1 + m)
+$$
+
+- **Margin on price**: the margin is a percentage of the selling price.
+
+$$
+\text{price} = \frac{\text{cost}}{1 - m}
+$$
+
+**Example.** A workshop makes tables that cost it €200 each and wants a 25% margin. On cost:
+$200 \cdot 1{,}25 = 250$ €. On price: $200 : 0{,}75 \approx 266{,}67$ €, and then the margin, €66,67, is 25% of the
+price.
+
+It is the simplest way, and it ensures you never sell below cost. But it ignores what the customer is willing to
+pay: it may leave the price far below what it would be worth or far above what is accepted. In software,
+moreover, each new customer costs almost nothing, and cost-based pricing says hardly anything.
+
+</Explica>
+
+<Explica concepto="precio-por-competencia">
+
+### By competition
+
+**Competition-based pricing** uses what competitors charge as a reference: the price is set **above** if you
+clearly offer more, **the same** if you offer something similar or **below** to enter the market.
+
+It is useful because the customer compares: what others charge is what they have in mind. But it has two risks:
+
+- Cutting the price to compete can lead to a **price war** in which everyone loses, and a startup with little
+  money holds out less than a large company.
+- You have to compare with the customer's **real alternative**. If the clinic calls by hand, the comparison is not
+  with another program but with the receptionist's time.
+
+</Explica>
+
+<Explica concepto="precio-por-valor">
+
+### By value
+
+**Value-based pricing** sets the price according to what the product **is worth to the customer**: how much it
+saves or earns them. That value is the **ceiling**: nobody pays more than they gain from the product. Cost is the
+**floor**: below it, the business loses. The price goes between the two, far enough below the ceiling for the
+customer to come out clearly ahead.
+
+**Example.** In topic 4, each clinic lost about €607 a month to no-shows, and Turnia halved them: it saves the
+clinic about €300 a month. Each clinic costs Turnia about €6 a month in messages and servers.
+
+| | Per month |
+|---|---|
+| Ceiling: what the clinic saves | About €300 |
+| Turnia's price | €40 |
+| Floor: what each clinic costs | About €6 |
+
+At €40, the clinic gains about €260 a month: it is easy to sell. Turnia could charge more, and that is something
+it can test.
+
+It is the approach that usually leaves the most money, and the one that requires knowing the customer best. For a
+startup it is the recommended one: **value as the ceiling, cost as the floor and competition as a reference** for
+what the customer expects.
+
+</Explica>
+
+### Testing the price
+
+The price is another [[hipotesis-de-negocio|hypothesis]]. It is tested with what has already been covered:
+
+- In the [[entrevista-de-solucion|solution interview]], by stating a specific price and watching the reaction.
+- With a pre-sale, one of the [[tipos-de-pmv|types of MVP]]: if they pay, the price does not scare them.
+- With two landing pages identical except for the price, shown to similar groups: you compare how many people
+  take the step on each.
+
+Lowering a price is easy; raising it, hard. That is why it pays to start **somewhat higher** than you think and
+offer discounts to the first customers, rather than start low and have to raise it.
+
+## Practice
+
+- Classify these ways of charging: a gym with a monthly fee, a taxi app that keeps 15% of each ride, a video game
+  bought once, a free social network.
+- An app has 50 000 users and 2% pay €4 a month. How much does it take in? If each user costs it €0,05 a month,
+  does it make money?
+- A shop buys T-shirts at €8 and wants a 40% margin. Calculate the price with the margin on cost and on price.
+- A program saves each restaurant about 10 hours of work a month, at €12 an hour. What is the ceiling of the
+  value-based price?
+- A platform connects private tutors and families. Which side would you charge? Which would you start with?

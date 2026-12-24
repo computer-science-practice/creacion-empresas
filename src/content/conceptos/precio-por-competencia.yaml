@@ -1,0 +1,13 @@
+nombre: { es: "Precio por la competencia", en: "Competition-based pricing" }
+tipo: regla
+definicion:
+  es: 'Fijar el precio tomando como referencia lo que cobran los competidores: por encima si se ofrece claramente más, igual si es parecido, por debajo para entrar. Sirve porque el cliente compara, pero puede llevar a una guerra de precios, y hay que comparar con la alternativa real del cliente.'
+  en: 'Setting the price using what competitors charge as a reference: above if you clearly offer more, the same if similar, below to enter the market. It works because the customer compares, but it can lead to a price war, and you must compare with the customer''s real alternative.'
+ejemplo:
+  es: 'Si los programas de citas para clínicas cuestan entre 60 y 90 € al mes, Turnia, que hace menos cosas pero las que más importan, cobra 40 € para entrar.'
+  en: 'If appointment programs for clinics cost between €60 and €90 a month, Turnia, which does less but what matters most, charges €40 to enter.'
+alias: { es: ["precio de la competencia", "precio de referencia", "guerra de precios", "precio de entrada"], en: ["competitor pricing", "reference price", "price war", "penetration price"] }
+relacionados: [precio-por-costes, precio-por-valor, tipos-de-competidores]
+errores:
+  - es: 'Bajar el precio sin límite para ganar a la competencia: una startup aguanta una guerra de precios peor que una empresa grande.'
+    en: 'Cutting the price without limit to beat competitors: a startup withstands a price war worse than a large company.'

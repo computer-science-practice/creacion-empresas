@@ -1,0 +1,188 @@
+---
+title: 'Tema 10. Ingresos y precio'
+description: Las formas de cobrar (venta, suscripción, pago por uso, comisión, publicidad, licencia), el freemium, las plataformas con varios tipos de cliente y las tres formas de fijar el precio, por los costes, por la competencia y por el valor.
+sidebar:
+  label: '10. Ingresos y precio'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+En el lienzo del tema 9, el bloque de las [[fuentes-de-ingresos|fuentes de ingresos]] decía quién paga. Este
+tema entra en las dos preguntas que quedan: **de qué forma** se cobra y **cuánto**. Las dos se deciden a
+la vez, y las dos son, de nuevo, hipótesis que hay que comprobar con clientes.
+
+## Las formas de cobrar
+
+<Explica concepto="modelos-de-ingresos">
+
+Las formas más habituales de cobrar son estas:
+
+| Forma | Cómo se cobra | Ejemplo |
+|---|---|---|
+| **Venta** | Un pago único por el producto | Una bicicleta, un programa que se compra una vez |
+| **Suscripción** | Una cuota periódica mientras se usa | Turnia, 40 € al mes por clínica |
+| **Pago por uso** | Según cuánto se usa | Un patinete de alquiler, por minuto |
+| **Comisión** | Un porcentaje de cada operación entre otros | Huerto Vecino, de cada alquiler de un huerto |
+| **Publicidad** | El usuario no paga; pagan los anunciantes por llegar a él | Un periódico digital gratuito |
+| **Licencia** | Un pago por usar algo de otro: una marca, una patente, un programa | Un fabricante que paga por usar un diseño |
+
+La diferencia más importante es entre ingresos **puntuales** y **recurrentes**. Una venta se cobra una vez y hay
+que volver a vender; una suscripción se cobra cada mes mientras el cliente siga, lo que hace los ingresos más
+**previsibles**. A cambio, el cliente puede darse de baja en cualquier momento, y hay que seguir dándole motivos
+para quedarse.
+
+Una empresa puede **combinar** varias formas: una venta del aparato y una suscripción para el servicio, o una
+suscripción con un pago extra por uso cuando se pasa de cierto límite.
+
+</Explica>
+
+<Explica concepto="freemium">
+
+### El *freemium*
+
+El ***freemium*** (de *free*, gratis, y *premium*) ofrece una versión **básica gratis** y una **completa de
+pago**. La versión gratis atrae a muchos usuarios sin que tengan que decidir nada; una parte pequeña pasa a la de
+pago. Es habitual que pague solo un pequeño porcentaje de los usuarios, a menudo menos de uno de cada diez.
+
+Para que funcione:
+
+- La versión gratis tiene que **servir de verdad**, o nadie se quedará a probarla.
+- Y dejar **motivos claros para pagar**: más capacidad, más funciones, uso profesional.
+- Los usuarios gratis **cuestan**: servidores, atención. Lo que pagan unos tiene que cubrir lo de todos.
+
+**Ejemplo.** Una aplicación de notas tiene 10 000 usuarios y el 3 % paga 5 € al mes:
+
+$$
+10\,000 \cdot 0{,}03 = 300 \text{ usuarios de pago} \qquad 300 \cdot 5 = 1500 \text{ € al mes}
+$$
+
+Si los 9700 usuarios gratis le cuestan 0,20 € al mes cada uno, son 1940 € al mes: pierde dinero aunque tenga
+muchos usuarios.
+
+</Explica>
+
+<Explica concepto="plataforma-multilateral">
+
+### Plataformas con varios tipos de cliente
+
+Una **plataforma multilateral** une a dos o más tipos de cliente que **se necesitan**: compradores y vendedores,
+conductores y pasajeros, propietarios y hortelanos. Su valor está en que haya muchos de cada lado: cuantos más
+hortelanos haya, más interesa a los propietarios, y al revés.
+
+Esto tiene dos consecuencias:
+
+- **Uno de los lados suele no pagar**, o pagar poco, para atraerlo: el que más cuesta conseguir o el que más
+  atrae al otro.
+- **El problema del huevo y la gallina**: al empezar, ningún lado quiere entrar si no está el otro. Se suele
+  empezar por un lado, a veces dándoselo gratis o trabajando a mano, hasta que el otro tiene motivos para venir.
+
+**Ejemplo.** Huerto Vecino cobra una **comisión** del 20 % sobre los 25 € al mes que paga cada hortelano: 5 € al
+mes por huerto. Los propietarios no pagan, y reciben los otros 20 €. Con 120 huertos alquilados:
+
+$$
+120 \cdot 25 \cdot 0{,}20 = 600 \text{ € al mes}
+$$
+
+Sofía empezó por los propietarios, porque sin terrenos no había nada que ofrecer.
+
+</Explica>
+
+## Fijar el precio
+
+Hay tres formas de pensar el precio. No se excluyen: lo normal es usar las tres a la vez.
+
+<Explica concepto="precio-por-costes">
+
+### Por los costes
+
+El **precio por costes** suma un margen al coste de cada unidad. Hay dos formas de hacerlo, y no dan lo mismo:
+
+- **Margen sobre el coste**: el margen es un porcentaje del coste.
+
+$$
+\text{precio} = \text{coste} \cdot (1 + m)
+$$
+
+- **Margen sobre el precio**: el margen es un porcentaje del precio de venta.
+
+$$
+\text{precio} = \frac{\text{coste}}{1 - m}
+$$
+
+**Ejemplo.** Un taller hace mesas que le cuestan 200 € cada una y quiere un margen del 25 %. Sobre el coste:
+$200 \cdot 1{,}25 = 250$ €. Sobre el precio: $200 : 0{,}75 \approx 266{,}67$ €, y entonces el margen, 66,67 €, es
+el 25 % del precio.
+
+Es la forma más sencilla, y asegura no vender por debajo de lo que cuesta. Pero no mira lo que el cliente está
+dispuesto a pagar: puede dejar el precio muy por debajo de lo que valdría o muy por encima de lo que se acepta. En
+el software, además, el coste de cada cliente nuevo es casi nulo, y el precio por costes apenas dice nada.
+
+</Explica>
+
+<Explica concepto="precio-por-competencia">
+
+### Por la competencia
+
+El **precio por la competencia** toma como referencia lo que cobran los competidores: se pone **por encima** si
+se ofrece claramente más, **igual** si se ofrece algo parecido o **por debajo** para entrar en el mercado.
+
+Sirve porque el cliente compara: lo que cobran los demás es lo que él tiene en la cabeza. Pero tiene dos riesgos:
+
+- Bajar el precio para competir puede llevar a una **guerra de precios** en la que pierden todos, y una
+  *startup* con poco dinero aguanta menos que una empresa grande.
+- Hay que comparar con la **alternativa real** del cliente. Si la clínica llama a mano, la comparación no es con
+  otro programa, sino con el tiempo de la recepcionista.
+
+</Explica>
+
+<Explica concepto="precio-por-valor">
+
+### Por el valor
+
+El **precio por el valor** se fija según lo que el producto **vale para el cliente**: cuánto le ahorra o cuánto
+le hace ganar. Ese valor es el **techo**: nadie paga más de lo que gana con el producto. El coste es el **suelo**:
+por debajo, la empresa pierde. El precio va entre los dos, lo bastante por debajo del techo para que el cliente
+salga ganando claramente.
+
+**Ejemplo.** En el tema 4, cada clínica perdía unos 607 € al mes por ausencias, y Turnia las reducía a la mitad:
+le ahorra unos 300 € al mes. A cada clínica, Turnia le cuesta unos 6 € al mes en mensajes y servidores.
+
+| | Al mes |
+|---|---|
+| Techo: lo que ahorra la clínica | Unos 300 € |
+| Precio de Turnia | 40 € |
+| Suelo: lo que cuesta cada clínica | Unos 6 € |
+
+Con 40 €, la clínica gana unos 260 € al mes: es fácil de vender. Turnia podría cobrar más, y es algo que puede
+probar.
+
+Es la forma que más dinero suele dejar, y la que obliga a conocer mejor al cliente. Para una *startup* es la
+recomendable: **el valor como techo, el coste como suelo y la competencia como referencia** de lo que el cliente
+espera.
+
+</Explica>
+
+### Probar el precio
+
+El precio es otra [[hipotesis-de-negocio|hipótesis]]. Se pone a prueba con lo que ya se ha visto:
+
+- En la [[entrevista-de-solucion|entrevista de solución]], diciendo un precio concreto y observando la reacción.
+- Con una preventa, uno de los [[tipos-de-pmv|tipos de PMV]]: si pagan, el precio no les asusta.
+- Con dos páginas de aterrizaje iguales salvo en el precio, enseñadas a grupos parecidos: se compara cuánta gente
+  da el paso en cada una.
+
+Bajar un precio es fácil; subirlo, difícil. Por eso conviene empezar **algo más alto** de lo que se cree y
+ofrecer descuentos a los primeros clientes, antes que empezar bajo y tener que subirlo.
+
+## Para practicar
+
+- Clasifica estas formas de cobrar: un gimnasio con cuota mensual, una aplicación de taxis que se queda un 15 %
+  de cada viaje, un videojuego que se compra una vez, una red social gratuita.
+- Una aplicación tiene 50 000 usuarios y el 2 % paga 4 € al mes. ¿Cuánto ingresa? Si cada usuario le cuesta
+  0,05 € al mes, ¿gana dinero?
+- Una tienda compra camisetas a 8 € y quiere un margen del 40 %. Calcula el precio con el margen sobre el coste
+  y sobre el precio.
+- Un programa ahorra a cada restaurante unas 10 horas de trabajo al mes, a 12 € la hora. ¿Cuál es el techo del
+  precio por el valor?
+- Una plataforma une a profesores particulares y familias. ¿A qué lado cobrarías? ¿Por cuál empezarías?

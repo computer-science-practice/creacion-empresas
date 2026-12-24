@@ -1,0 +1,15 @@
+nombre: { es: "Precio por el valor", en: "Value-based pricing" }
+tipo: regla
+definicion:
+  es: 'Fijar el precio según lo que el producto vale para el cliente: cuánto le ahorra o le hace ganar. Ese valor es el techo; el coste, el suelo, y el precio va entre los dos, lo bastante por debajo del techo para que el cliente gane claramente. Es la forma recomendable para una startup, con la competencia como referencia.'
+  en: 'Setting the price according to what the product is worth to the customer: how much it saves or earns them. That value is the ceiling; cost, the floor, and the price goes between the two, far enough below the ceiling for the customer to clearly gain. It is the recommended approach for a startup, with competition as a reference.'
+ejemplo:
+  es: 'Turnia ahorra a cada clínica unos 300 € al mes (techo) y le cuesta unos 6 € (suelo). Con 40 €, la clínica gana unos 260 € al mes.'
+  en: 'Turnia saves each clinic about €300 a month (ceiling) and costs it about €6 (floor). At €40, the clinic gains about €260 a month.'
+alias: { es: ["precio según el valor", "valor para el cliente", "techo del precio", "suelo del precio", "disposición a pagar"], en: ["value pricing", "customer value", "price ceiling", "price floor", "willingness to pay"] }
+relacionados: [precio-por-costes, precio-por-competencia, valorar-un-problema]
+errores:
+  - es: 'Poner el precio igual al valor para el cliente: si no gana nada, no tiene motivo para comprar.'
+    en: 'Setting the price equal to the value for the customer: if they gain nothing, they have no reason to buy.'
+  - es: 'Calcular el valor con lo que el producto hace en lugar de con lo que ahorra o hace ganar al cliente.'
+    en: 'Calculating value from what the product does instead of what it saves or earns the customer.'

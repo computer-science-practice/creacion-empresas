@@ -1,0 +1,15 @@
+nombre: { es: "Freemium", en: "Freemium" }
+tipo: definicion
+definicion:
+  es: 'Una versión básica gratis y una completa de pago. La gratis atrae a muchos usuarios y una parte pequeña, a menudo menos de uno de cada diez, pasa a pagar. La gratis tiene que servir de verdad y dejar motivos para pagar, y lo que pagan unos tiene que cubrir lo que cuestan todos.'
+  en: 'A free basic version and a paid full version. The free one attracts many users and a small share, often fewer than one in ten, starts paying. The free version must be genuinely useful and leave reasons to pay, and what some pay must cover what everyone costs.'
+ejemplo:
+  es: 'Una aplicación de notas con 10 000 usuarios, de los que el 3 % paga 5 € al mes, ingresa 300 · 5 = 1500 € al mes. Si cada usuario gratis le cuesta 0,20 €, los 9700 gratis cuestan 1940 €: pierde dinero.'
+  en: 'A notes app with 10 000 users, 3% of whom pay €5 a month, takes in 300 · 5 = €1500 a month. If each free user costs it €0,20, the 9700 free ones cost €1940: it loses money.'
+alias: { es: ["versión gratuita", "versión premium", "usuarios de pago", "conversión a pago"], en: ["free version", "premium version", "paying users", "conversion to paid"] }
+relacionados: [modelos-de-ingresos]
+errores:
+  - es: 'Olvidar que los usuarios gratis cuestan: muchos usuarios no significan beneficios.'
+    en: 'Forgetting that free users cost money: many users do not mean profit.'
+  - es: 'Calcular los ingresos con todos los usuarios: solo paga el porcentaje que pasa a la versión de pago.'
+    en: 'Calculating revenue with all users: only the share that moves to the paid version pays.'
