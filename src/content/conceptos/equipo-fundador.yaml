@@ -1,0 +1,15 @@
+nombre: { es: "Equipo fundador", en: "Founding team" }
+tipo: definicion
+definicion:
+  es: 'Las personas que crean la empresa y la dirigen al principio. Funciona mejor si sus perfiles se complementan (quien construye el producto, quien lo vende y quien conoce a los clientes), si comparten el objetivo y si pueden dedicarle el tiempo que pide.'
+  en: 'The people who create the company and run it at the start. It works best if their profiles complement each other (whoever builds the product, whoever sells it and whoever knows the customers), if they share the goal and if they can devote the time it needs.'
+ejemplo:
+  es: 'Una fisioterapeuta que conoce el problema y a las clínicas, y un programador que construye el producto, forman un equipo complementario. Dos programadores que no conocen a ningún cliente, no tanto.'
+  en: 'A physiotherapist who knows the problem and the clinics, and a programmer who builds the product, make a complementary team. Two programmers who know no customers, less so.'
+alias: { es: ["fundadores", "socios fundadores", "cofundador", "cofundadora", "perfiles complementarios"], en: ["founders", "co-founder", "cofounder", "complementary profiles"] }
+relacionados: [diversidad-en-el-equipo, reparto-de-participaciones, pacto-de-socios]
+errores:
+  - es: 'Elegir socios solo porque son amigos o porque se parecen a uno: lo que más se echa en falta suele ser lo que nadie del equipo sabe hacer.'
+    en: 'Choosing partners just because they are friends or similar to you: what is missed most is usually what nobody on the team knows how to do.'
+  - es: 'Pensar que el equipo importa menos que la idea: los inversores suelen fijarse antes en el equipo, porque la idea cambiará por el camino.'
+    en: 'Thinking the team matters less than the idea: investors usually look at the team first, because the idea will change along the way.'

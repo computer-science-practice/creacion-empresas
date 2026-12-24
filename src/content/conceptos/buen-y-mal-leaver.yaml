@@ -1,0 +1,13 @@
+nombre: { es: "Buen y mal leaver", en: "Good and bad leaver" }
+tipo: regla
+definicion:
+  es: 'Cláusulas del pacto de socios que distinguen por qué se va un socio. El buen leaver se va por causas que no dependen de él o que se aceptan (enfermedad, despido sin culpa) y vende sus participaciones a buen precio; el mal leaver se va por su cuenta antes de tiempo o incumple el pacto, y vende a un precio bajo, a veces también las consolidadas.'
+  en: 'Shareholders'' agreement clauses that distinguish why a partner leaves. A good leaver leaves for reasons beyond their control or that are accepted (illness, dismissal without fault) and sells their shares at a good price; a bad leaver leaves early of their own accord or breaches the agreement, and sells at a low price, sometimes including vested shares.'
+ejemplo:
+  es: 'Si Ilyas deja Turnia a los dos años para irse a la competencia, es mal leaver: los demás pueden comprarle sus participaciones por su valor nominal. Si tiene que dejarlo por una enfermedad, es buen leaver y las vende a precio de mercado.'
+  en: 'If Ilyas leaves Turnia after two years to join a competitor, he is a bad leaver: the others can buy his shares at their nominal value. If he has to leave because of illness, he is a good leaver and sells them at market price.'
+alias: { es: ["good leaver", "bad leaver", "salida de un socio", "socio que se va"], en: ["good leaver clause", "bad leaver clause", "founder departure"] }
+relacionados: [pacto-de-socios, vesting]
+errores:
+  - es: 'Pensar que depende de si el socio cae bien: las causas de buen y mal leaver se escriben en el pacto antes de que pase nada.'
+    en: 'Thinking it depends on whether the partner is liked: the good and bad leaver causes are written into the agreement before anything happens.'

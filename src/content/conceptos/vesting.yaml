@@ -1,0 +1,16 @@
+nombre: { es: "Vesting", en: "Vesting" }
+tipo: regla
+definicion:
+  es: 'Las participaciones de cada socio se consolidan poco a poco, mientras sigue trabajando en la empresa. Si se va antes, solo conserva las consolidadas. Lo habitual es repartirlo en cuatro años, con un periodo mínimo (el cliff, muchas veces de un año) antes del cual no se consolida nada.'
+  en: 'Each partner''s shares vest gradually while they keep working at the company. If they leave earlier, they keep only the vested ones. It is usually spread over four years, with a minimum period (the cliff, often one year) before which nothing vests.'
+formula: '$\text{consolidado} = \text{participación} \cdot \dfrac{\text{meses trabajados}}{\text{meses del vesting}}$ (cero antes del cliff)'
+ejemplo:
+  es: 'Con el 40 %, cuatro años de vesting y un año de cliff: si se va a los diez meses, no conserva nada; a los dieciocho, conserva $40 \cdot \dfrac{18}{48} = 15$ %, y los otros $25$ puntos vuelven a la empresa o a los demás socios.'
+  en: 'With 40%, four years of vesting and a one-year cliff: if they leave after ten months, they keep nothing; after eighteen, they keep $40 \cdot \dfrac{18}{48} = 15$%, and the other $25$ points go back to the company or the other partners.'
+alias: { es: ["consolidación de participaciones", "cliff", "periodo de consolidación", "reverse vesting", "vesting inverso"], en: ["cliff", "vesting schedule", "reverse vesting", "share vesting"] }
+relacionados: [reparto-de-participaciones, pacto-de-socios, buen-y-mal-leaver]
+errores:
+  - es: 'Pensar que al pasar el cliff solo se consolida el mes siguiente: al llegar al cliff se consolida de golpe todo lo de ese periodo (con un año de cliff en cuatro años, la cuarta parte).'
+    en: 'Thinking that passing the cliff vests only the next month: on reaching the cliff, everything for that period vests at once (with a one-year cliff over four years, a quarter).'
+  - es: 'Calcular sobre la empresa entera en vez de sobre la participación del socio: se consolida una parte de lo suyo, no de todo.'
+    en: 'Calculating on the whole company instead of on the partner''s stake: a part of their stake vests, not of everything.'

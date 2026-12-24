@@ -1,0 +1,252 @@
+---
+title: 'Tema 2. El equipo fundador'
+description: Cómo se forma un equipo fundador, la diversidad y los referentes, cómo se reparten las participaciones, el vesting, el pacto de socios y sus cláusulas, y las incubadoras y aceleradoras.
+sidebar:
+  label: '2. El equipo fundador'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Una [[startup|*startup*]] cambia de idea muchas veces en sus primeros meses; el equipo, en cambio, suele
+ser el mismo. Por eso muchos inversores dicen que apuestan antes por el equipo que por la idea. Y por eso
+una de las causas más habituales de cierre no es el producto ni el mercado, sino que los socios se pelean.
+Este tema trata de cómo formar el equipo, cómo repartir la empresa entre los socios y cómo dejar escrito,
+desde el principio, qué pasa cuando algo cambia.
+
+## Formar el equipo
+
+<Explica concepto="equipo-fundador">
+
+El **equipo fundador** son las personas que crean la empresa y la dirigen al principio. Lo normal es que
+sean dos o tres: una sola persona tiene que saber hacerlo todo, y con muchas cuesta decidir.
+
+Un buen equipo fundador tiene tres cosas:
+
+- **Perfiles que se complementan.** En una empresa de tecnología hacen falta, por lo menos, alguien que
+  construya el producto y alguien que lo venda y hable con los clientes. Ayuda mucho que alguien conozca
+  bien el sector desde dentro.
+- **El mismo objetivo.** Si una socia quiere crecer deprisa con inversores y otro quiere una empresa
+  pequeña que le dé para vivir, chocarán en cada decisión.
+- **Tiempo.** Una *startup* pide dedicación casi completa. Un socio que solo puede dedicarle los fines de
+  semana aporta mucho menos, y hay que decirlo al repartir.
+
+Turnia tiene un equipo complementario: Nerea conoce el problema, habla el idioma de las clínicas y sabe a
+quién llamar; Ilyas sabe construir el programa. Les falta alguien que sepa vender a muchas clínicas a la
+vez, y lo saben.
+
+Un error frecuente es elegir socios solo porque son amigos o porque se parecen a uno. Dos programadores que
+no conocen a ningún cliente se entienden muy bien, pero tienen el mismo punto ciego.
+
+</Explica>
+
+<Explica concepto="diversidad-en-el-equipo">
+
+### Diversidad y referentes
+
+Un equipo con personas de distinto género, edad, origen, formación y experiencia ve **más problemas** y
+**más clientes posibles**, y discute mejor las decisiones, porque nadie da por supuesto lo mismo.
+
+**Ejemplo.** Tres programadores jóvenes diseñan una aplicación de citas pensando en cómo la usarían ellos.
+Nerea, que lleva veinte años en una clínica, les recuerda que muchos pacientes tienen más de setenta años,
+no instalan aplicaciones y prefieren un mensaje de texto. Sin ella, Turnia habría construido algo que la
+mitad de los pacientes no usaría.
+
+Las mujeres, las personas mayores o las que vienen de familias sin empresas fundan menos *startups*. Una de
+las causas es la falta de **referentes**: personas parecidas a uno que ya lo han hecho y que demuestran que
+se puede. Por eso tienen valor los programas de mentores y que se cuenten historias variadas de quienes
+emprenden. En Empresas y Organizaciones se ve un problema relacionado, el
+[[organizaciones/techo-de-cristal|techo de cristal]].
+
+</Explica>
+
+## Repartir la empresa
+
+<Explica concepto="reparto-de-participaciones">
+
+Al crear una [[organizaciones/sociedad-limitada|sociedad limitada]], su capital se divide en
+**participaciones**. Tener participaciones da derecho a votar en las decisiones de los socios y a una parte
+del valor de la empresa si se vende o reparte beneficios. El **reparto de participaciones** dice cuánto
+tiene cada socio, y se apunta en la **tabla de participaciones** (en inglés, *cap table*), que se irá
+actualizando cuando entren inversores (tema 15).
+
+Repartir es una de las conversaciones más difíciles del principio, y por eso muchos equipos la evitan
+repartiendo a partes iguales. Es mejor pensar en lo que **cada uno aportará de aquí en adelante**:
+
+- **Dedicación**: a tiempo completo o a tiempo parcial, y durante cuánto tiempo.
+- **Dinero**: quién pone ahorros y cuántos.
+- **Riesgo**: quién deja un trabajo estable.
+- **Conocimientos y contactos** que la empresa necesita y no encontraría fácilmente.
+
+Tener la idea cuenta poco: casi todo el valor de una empresa está en el trabajo que todavía falta por hacer.
+
+**Ejemplo.** Ilyas dejará su trabajo y programará a tiempo completo desde el primer día. Nerea seguirá un
+año en su clínica a media jornada y aporta 10 000 € de sus ahorros. Acuerdan el **55 %** para Ilyas y el
+**45 %** para Nerea. No hay una fórmula exacta; lo importante es que los dos entiendan por qué y lo
+consideren justo.
+
+Con dos socios al **50 %**, ninguno puede decidir solo. Si se reparte así, hay que acordar cómo se desempata:
+un tercero de confianza, o que cada uno decida en su área.
+
+</Explica>
+
+<Explica concepto="vesting">
+
+### El *vesting*
+
+¿Qué pasa si, a los seis meses, Nerea decide volver a su clínica a tiempo completo? Seguiría teniendo el
+45 % de una empresa a la que ya no aporta nada, e Ilyas trabajaría casi gratis para ella. El ***vesting***
+lo evita: las participaciones de cada socio se **consolidan poco a poco** mientras sigue trabajando en la
+empresa, y si se va antes, solo conserva las consolidadas.
+
+Lo habitual:
+
+- Se reparte en **cuatro años** (48 meses), y cada mes se consolida una parte igual.
+- Hay un **periodo mínimo**, el ***cliff***, a menudo de **un año**: si el socio se va antes, no conserva
+  nada. Al llegar al *cliff* se consolida **de golpe** todo lo de ese periodo, y después se sigue mes a mes.
+
+$$
+\text{consolidado} = \text{participación} \cdot \frac{\text{meses trabajados}}{\text{meses del vesting}}
+\qquad (\text{cero antes del cliff})
+$$
+
+**Ejemplo.** Nerea tiene el 45 %, con cuatro años de *vesting* y un año de *cliff*.
+
+| Se va a los… | Consolida | Por qué |
+|---|---:|---|
+| 8 meses | 0 % | No ha llegado al *cliff* |
+| 12 meses | 11,25 % | $45 \cdot \frac{12}{48}$: la cuarta parte, de golpe |
+| 32 meses | 30 % | $45 \cdot \frac{32}{48}$ |
+| 48 meses o más | 45 % | Todo consolidado |
+
+Si se va a los 32 meses, conserva el 30 %, y los otros 15 puntos se pueden recuperar para la empresa o para
+los demás socios. Ojo: el cálculo se hace sobre **su** participación, no sobre la empresa entera.
+
+En España, el socio recibe todas sus participaciones el primer día, porque así se constituye la sociedad. El
+*vesting* se escribe en el pacto de socios como un derecho de los demás (o de la empresa) a **comprarle**
+las no consolidadas, a un precio bajo, si se va antes de tiempo. Por eso a veces se llama ***vesting*
+inverso**.
+
+</Explica>
+
+## El pacto de socios
+
+<Explica concepto="pacto-de-socios">
+
+Los **estatutos** de la sociedad son públicos: se inscriben en el Registro Mercantil y obligan a todos los
+socios, presentes y futuros. El **pacto de socios** es un contrato **privado** entre ellos que completa los
+estatutos con lo que no se quiere hacer público o lo que la ley no prevé. Solo obliga a quienes lo firman:
+por eso, cuando entra un socio nuevo, se le pide que se adhiera.
+
+Lo normal es que trate de:
+
+| Tema | Ejemplo de cláusula |
+|---|---|
+| Dedicación y permanencia | Ilyas trabajará a tiempo completo al menos cuatro años |
+| No competencia | Ninguno trabajará para otra empresa de citas mientras sea socio y dos años después |
+| Decisiones | Endeudarse más de 50 000 € necesita el acuerdo de los dos |
+| *Vesting* | Cuatro años, con uno de *cliff* |
+| Salida de un socio | A quién y a qué precio vende sus participaciones |
+| Venta de participaciones | Antes de vender a un tercero, hay que ofrecerlas a los demás socios (adquisición preferente) |
+| Venta de la empresa | Arrastre y acompañamiento |
+
+El pacto se firma **al empezar**, cuando todos se llevan bien y es fácil ponerse de acuerdo. Escribirlo
+cuando ya hay un problema es mucho más difícil, y se hace con abogados.
+
+</Explica>
+
+<Explica concepto="clausulas-de-arrastre-y-acompanamiento">
+
+### Arrastre y acompañamiento
+
+Dos cláusulas sirven para cuando alguien quiere comprar la empresa:
+
+- **Arrastre** (en inglés, *drag-along*): si los socios que suman la mayoría pactada aceptan vender toda la
+  empresa, pueden **obligar** a los demás a vender también, en las mismas condiciones. Protege a la mayoría:
+  muchos compradores solo quieren el 100 %, y así un socio pequeño no puede bloquear la venta.
+- **Acompañamiento** (*tag-along*): si un socio vende su parte, los minoritarios pueden **exigir** vender la
+  suya al mismo precio. Protege a la minoría: que no la dejen dentro con un dueño nuevo que no ha elegido.
+
+**Ejemplo.** Imagina que, unos años después, Turnia tiene tres socios: Ilyas (50 %), Nerea (40 %) y Carla,
+que entró más tarde (10 %).
+Una empresa grande ofrece comprar el 100 %. Ilyas y Nerea quieren vender, y Carla no: con una cláusula de
+arrastre al 75 %, los dos primeros, que suman el 90 %, la obligan a vender al mismo precio. Si, en cambio, el
+comprador solo quisiera la parte de Ilyas, Carla y Nerea podrían usar el acompañamiento para vender también
+la suya.
+
+</Explica>
+
+<Explica concepto="buen-y-mal-leaver">
+
+### Buen y mal *leaver*
+
+No todas las salidas son iguales. El pacto distingue **por qué** se va un socio:
+
+- **Buen *leaver*** (*good leaver*): se va por causas que no dependen de él o que se aceptan, como una
+  enfermedad o un despido sin culpa. Vende sus participaciones a **precio de mercado**.
+- **Mal *leaver*** (*bad leaver*): se va por su cuenta antes de tiempo, se va a la competencia o incumple
+  el pacto. Los demás pueden comprarle sus participaciones a un **precio bajo**, a menudo su valor nominal (lo
+  que se pagó al crear la sociedad), y a veces también las ya consolidadas.
+
+Las causas de cada caso se escriben en el pacto **antes de que pase nada**, para que la decisión no dependa de
+si el socio cae bien. Junto con el *vesting*, estas cláusulas hacen que quedarse y cumplir compense.
+
+</Explica>
+
+## Ayuda para empezar
+
+Un equipo no tiene por qué empezar solo. Hay organizaciones que acompañan a las empresas nuevas, y las dos
+más conocidas se suelen confundir.
+
+<Explica concepto="incubadora">
+
+### Incubadoras
+
+Una **incubadora** (también **vivero de empresas**) acoge proyectos en sus primeras fases, a veces cuando
+todavía son solo una idea, durante un tiempo **largo**: de uno a varios años. Ofrece:
+
+- Espacio de trabajo barato.
+- Formación y asesoría (cómo constituir la sociedad, cuentas, impuestos).
+- Contactos con otras empresas y con posibles clientes.
+
+Muchas son de ayuntamientos, comunidades autónomas, cámaras de comercio o universidades, y **no piden
+participaciones** a cambio: su fin es que se creen empresas en la zona.
+
+</Explica>
+
+<Explica concepto="aceleradora">
+
+### Aceleradoras
+
+Una **aceleradora** es un **programa intensivo de pocos meses** (de tres a seis, normalmente) para
+*startups* que ya tienen equipo y un producto, aunque sea muy básico. Las empresas entran **por grupos**,
+en convocatorias, y reciben mentores, talleres, algo de dinero y, sobre todo, ritmo: cada semana hay que
+enseñar avances. El programa termina con un **día de demostración** (*demo day*), en el que cada una se
+presenta ante inversores.
+
+A cambio, muchas aceleradoras privadas se quedan con **una pequeña parte de la empresa**.
+
+**Ejemplo.** Turnia, ya con diez clínicas que pagan, entra en una aceleradora de cuatro meses que le da
+30 000 € y mentores a cambio del 6 % de la empresa.
+
+| | Incubadora | Aceleradora |
+|---|---|---|
+| Cuándo | Desde la idea | Con equipo y producto |
+| Cuánto dura | Uno o varios años | De tres a seis meses |
+| Qué da, sobre todo | Espacio y asesoría | Mentores, ritmo, contactos con inversores y algo de dinero |
+| A cambio | Normalmente nada, o un alquiler bajo | A menudo, una parte de la empresa |
+| Cómo se entra | Cuando hay sitio | Por convocatorias, en grupo |
+
+</Explica>
+
+## Para practicar
+
+- Piensa en un producto que te gustaría crear. ¿Qué perfiles harían falta en el equipo? ¿Cuál te falta a ti?
+- Tres socios: uno pondrá 20 000 € y trabajará a media jornada; otro dejará su trabajo; el tercero tuvo la
+  idea y trabajará a tiempo completo. Propón un reparto y explica por qué.
+- Con un 30 %, cuatro años de *vesting* y un año de *cliff*, ¿cuánto conserva un socio que se va a los
+  11 meses? ¿Y a los 40?
+- ¿Qué cláusula del pacto protege a un socio con el 5 % si los demás venden su parte a un fondo? ¿Y cuál
+  protege a los demás si ese socio se niega a vender cuando hay una oferta por toda la empresa?
+- Una *startup* con un prototipo y dos clientes, ¿le conviene más una incubadora o una aceleradora? ¿Y una
+  que solo tiene la idea?

@@ -1,0 +1,13 @@
+nombre: { es: "Cláusulas de arrastre y acompañamiento", en: "Drag-along and tag-along clauses" }
+tipo: regla
+definicion:
+  es: 'Dos cláusulas del pacto de socios para cuando alguien quiere comprar la empresa. Arrastre: si los socios mayoritarios aceptan vender, pueden obligar a los demás a vender en las mismas condiciones. Acompañamiento: si un socio vende su parte, los minoritarios pueden exigir vender la suya al mismo precio.'
+  en: 'Two shareholders'' agreement clauses for when someone wants to buy the company. Drag-along: if the majority partners accept a sale, they can force the others to sell on the same terms. Tag-along: if a partner sells their stake, minority partners can demand to sell theirs at the same price.'
+ejemplo:
+  es: 'Una empresa grande ofrece comprar el 100 % de Turnia. Con arrastre, los socios que suman la mayoría pactada obligan a vender al que no quiere. Con acompañamiento, si alguien compra solo la parte de Ilyas, Nerea puede vender también la suya al mismo precio.'
+  en: 'A large company offers to buy 100% of Turnia. With drag-along, the partners who make up the agreed majority force the one who does not want to sell. With tag-along, if someone buys only Ilyas''s stake, Nerea can also sell hers at the same price.'
+alias: { es: ["arrastre", "acompañamiento", "drag along", "tag along", "derecho de arrastre", "derecho de acompañamiento"], en: ["drag-along", "tag-along", "drag along right", "tag along right"] }
+relacionados: [pacto-de-socios]
+errores:
+  - es: 'Confundir quién tiene cada derecho: el arrastre protege a la mayoría (que no un socio pequeño bloquee la venta); el acompañamiento protege a la minoría (que no la dejen dentro con un dueño nuevo).'
+    en: 'Confusing who holds each right: drag-along protects the majority (so a small partner cannot block the sale); tag-along protects the minority (so they are not left inside with a new owner).'

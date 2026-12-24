@@ -11,7 +11,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Emprender
 
 1. [Emprender e innovar](tema-1/)
-2. El equipo fundador
+2. [El equipo fundador](tema-2/)
 3. Trabajar con incertidumbre
 
 ## Del problema a la solución

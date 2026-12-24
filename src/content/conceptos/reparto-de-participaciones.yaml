@@ -1,0 +1,17 @@
+nombre: { es: "Reparto de participaciones", en: "Equity split" }
+tipo: metodo
+definicion:
+  es: 'Cómo se dividen entre los socios las participaciones de la empresa, que dan derecho a votar y a una parte del valor. Se reparten según lo que cada uno aportará de aquí en adelante (dedicación, dinero, riesgo, conocimientos), no solo por haber tenido la idea. Se apunta en la tabla de participaciones, que dice cuánto tiene cada uno.'
+  en: 'How the company''s shares, which give the right to vote and to a part of its value, are divided among the partners. They are split according to what each one will contribute from now on (time, money, risk, knowledge), not just for having had the idea. It is recorded in the cap table, which says how much each one owns.'
+ejemplo:
+  es: 'Ilyas dejará su trabajo para programar a tiempo completo; Nerea seguirá un año en su clínica a media jornada. Acuerdan el 55 % para él y el 45 % para ella.'
+  en: 'Ilyas will leave his job to program full time; Nerea will stay at her clinic part time for a year. They agree on 55% for him and 45% for her.'
+alias: { es: ["reparto del capital", "reparto de acciones", "tabla de participaciones", "tabla de capitalización", "participaciones sociales", "porcentaje de la empresa"], en: ["cap table", "capitalisation table", "share split", "founder equity", "ownership"] }
+relacionados: [equipo-fundador, vesting, pacto-de-socios]
+errores:
+  - es: 'Repartir a partes iguales sin pensarlo, para evitar la conversación: si uno va a dedicar el doble que otro, el reparto igual acaba en conflicto.'
+    en: 'Splitting equally without thinking, to avoid the conversation: if one will devote twice as much as another, the equal split ends in conflict.'
+  - es: 'Dar mucho por la idea: casi todo el valor está en el trabajo que falta por hacer.'
+    en: 'Giving a lot for the idea: almost all the value lies in the work still to be done.'
+  - es: 'Con dos socios al 50 %, no prever cómo se desempata: ninguno puede decidir solo.'
+    en: 'With two partners at 50%, not providing a way to break ties: neither can decide alone.'

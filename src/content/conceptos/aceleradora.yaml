@@ -1,0 +1,13 @@
+nombre: { es: "Aceleradora", en: "Accelerator" }
+tipo: definicion
+definicion:
+  es: 'Programa intensivo de pocos meses para startups que ya tienen equipo y producto. Entran por grupos (convocatorias), reciben mentores, formación y algo de dinero, a menudo a cambio de una pequeña parte de la empresa, y acaban presentándose ante inversores en un día de demostración.'
+  en: 'An intensive programme lasting a few months for start-ups that already have a team and a product. They join in groups (cohorts), receive mentors, training and some money, often in exchange for a small part of the company, and end by pitching to investors on a demo day.'
+ejemplo:
+  es: 'Turnia, ya con diez clínicas que pagan, entra en una aceleradora de cuatro meses que le da 30 000 € y mentores a cambio del 6 % de la empresa.'
+  en: 'Turnia, already with ten paying clinics, joins a four-month accelerator that gives it €30 000 and mentors in exchange for 6% of the company.'
+alias: { es: ["aceleradora de startups", "programa de aceleración", "aceleración", "día de demostración", "demo day"], en: ["start-up accelerator", "acceleration programme", "demo day", "cohort"] }
+relacionados: [incubadora, startup]
+errores:
+  - es: 'Pensar que el dinero es lo principal: lo que más aporta una buena aceleradora son los mentores, el ritmo y los contactos con inversores.'
+    en: 'Thinking the money is the main thing: what a good accelerator contributes most are the mentors, the pace and the contacts with investors.'

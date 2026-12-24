@@ -1,0 +1,15 @@
+nombre: { es: "Diversidad en el equipo", en: "Team diversity" }
+tipo: definicion
+definicion:
+  es: 'Que el equipo reúna personas de distinto género, edad, origen, formación y experiencia. Un equipo diverso ve más problemas y más clientes posibles, y discute mejor las decisiones. Las mujeres y otros grupos fundan menos empresas, en parte por falta de referentes, personas parecidas a uno que ya lo han hecho.'
+  en: 'Having a team that brings together people of different gender, age, background, training and experience. A diverse team sees more problems and more possible customers, and discusses decisions better. Women and other groups found fewer companies, partly for lack of role models, people like oneself who have already done it.'
+ejemplo:
+  es: 'Un equipo de tres programadores jóvenes diseña una aplicación de citas pensando en sí mismos; una fisioterapeuta de cincuenta años en el equipo recuerda que muchos pacientes mayores no usan aplicaciones y prefieren un mensaje.'
+  en: 'A team of three young programmers designs an appointment app with themselves in mind; a fifty-year-old physiotherapist on the team points out that many older patients do not use apps and prefer a text message.'
+alias: { es: ["diversidad", "referentes", "modelos a seguir", "mujeres emprendedoras", "brecha de género en el emprendimiento"], en: ["diversity", "role models", "women founders", "gender gap in entrepreneurship"] }
+relacionados:
+  - equipo-fundador
+  - { id: organizaciones/techo-de-cristal, nombre: { es: "Techo de cristal", en: "Glass ceiling" } }
+errores:
+  - es: 'Pensar que la diversidad es solo una cuestión de imagen: un equipo que se parece a sus clientes entiende mejor sus problemas.'
+    en: 'Thinking diversity is just a matter of image: a team that resembles its customers understands their problems better.'

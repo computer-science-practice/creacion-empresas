@@ -1,0 +1,248 @@
+---
+title: 'Topic 2. The founding team'
+description: How a founding team is formed, diversity and role models, how shares are split, vesting, the shareholders' agreement and its clauses, and incubators and accelerators.
+sidebar:
+  label: '2. The founding team'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A [[startup|*start-up*]] changes its idea many times in its first months; the team, on the other hand, is
+usually the same. That is why many investors say they bet on the team before the idea. And that is why one
+of the most common reasons for closing is neither the product nor the market, but the partners falling out.
+This topic is about how to form the team, how to split the company among the partners and how to put in
+writing, from the start, what happens when something changes.
+
+## Forming the team
+
+<Explica concepto="equipo-fundador">
+
+The **founding team** are the people who create the company and run it at the start. They are usually two
+or three: one person alone has to know how to do everything, and with many it is hard to decide.
+
+A good founding team has three things:
+
+- **Complementary profiles.** A technology company needs, at least, someone to build the product and
+  someone to sell it and talk to customers. It helps a lot if someone knows the sector well from the inside.
+- **The same goal.** If one partner wants to grow fast with investors and another wants a small company that
+  gives them a living, they will clash on every decision.
+- **Time.** A *start-up* demands almost full-time commitment. A partner who can only give it weekends
+  contributes much less, and that has to be said when splitting.
+
+Turnia has a complementary team: Nerea knows the problem, speaks the clinics' language and knows whom to
+call; Ilyas knows how to build the program. They lack someone who knows how to sell to many clinics at once,
+and they know it.
+
+A common mistake is choosing partners just because they are friends or similar to you. Two programmers who
+know no customers get on very well, but they share the same blind spot.
+
+</Explica>
+
+<Explica concepto="diversidad-en-el-equipo">
+
+### Diversity and role models
+
+A team with people of different gender, age, background, training and experience sees **more problems** and
+**more possible customers**, and discusses decisions better, because nobody takes the same things for
+granted.
+
+**Example.** Three young programmers design an appointment app thinking of how they would use it. Nerea, who
+has spent twenty years at a clinic, reminds them that many patients are over seventy, do not install apps
+and prefer a text message. Without her, Turnia would have built something half the patients would not use.
+
+Women, older people or people from families without businesses found fewer *start-ups*. One of the causes
+is the lack of **role models**: people like oneself who have already done it and show that it can be done.
+That is why mentoring programmes and telling varied stories of those who start up are valuable. Business and
+Organisations covers a related problem, the [[organizaciones/techo-de-cristal|glass ceiling]].
+
+</Explica>
+
+## Splitting the company
+
+<Explica concepto="reparto-de-participaciones">
+
+When a [[organizaciones/sociedad-limitada|private limited company]] is created, its capital is divided
+into **shares** (in a Spanish *sociedad limitada*, *participaciones*). Holding shares gives the right to vote
+on the partners' decisions and to a part of the company's value if it is sold or distributes profits. The
+**equity split** says how much each partner owns, and it is recorded in the **cap table**, which will be
+updated when investors come in (topic 15).
+
+Splitting is one of the hardest conversations at the start, which is why many teams avoid it by splitting
+equally. It is better to think about what **each one will contribute from now on**:
+
+- **Time**: full time or part time, and for how long.
+- **Money**: who puts in savings and how much.
+- **Risk**: who leaves a stable job.
+- **Knowledge and contacts** that the company needs and would not easily find.
+
+Having the idea counts for little: almost all of a company's value lies in the work still to be done.
+
+**Example.** Ilyas will leave his job and program full time from day one. Nerea will stay at her clinic part
+time for a year and puts in €10 000 of her savings. They agree on **55%** for Ilyas and **45%** for Nerea.
+There is no exact formula; what matters is that both understand why and consider it fair.
+
+With two partners at **50%**, neither can decide alone. If the split is like that, they must agree on how to
+break ties: a trusted third party, or each one deciding in their own area.
+
+</Explica>
+
+<Explica concepto="vesting">
+
+### *Vesting*
+
+What happens if, after six months, Nerea decides to go back to her clinic full time? She would still own
+45% of a company to which she no longer contributes anything, and Ilyas would be working almost for free for
+her. ***Vesting*** prevents this: each partner's shares **vest gradually** while they keep working at the
+company, and if they leave earlier, they keep only the vested ones.
+
+The usual terms:
+
+- It is spread over **four years** (48 months), and an equal part vests each month.
+- There is a **minimum period**, the ***cliff***, often **one year**: if the partner leaves before it, they
+  keep nothing. On reaching the *cliff*, everything for that period vests **at once**, and then it continues
+  month by month.
+
+$$
+\text{vested} = \text{stake} \cdot \frac{\text{months worked}}{\text{vesting months}}
+\qquad (\text{zero before the cliff})
+$$
+
+**Example.** Nerea holds 45%, with four years of *vesting* and a one-year *cliff*.
+
+| She leaves after… | Vested | Why |
+|---|---:|---|
+| 8 months | 0% | She has not reached the *cliff* |
+| 12 months | 11,25% | $45 \cdot \frac{12}{48}$: a quarter, at once |
+| 32 months | 30% | $45 \cdot \frac{32}{48}$ |
+| 48 months or more | 45% | All vested |
+
+If she leaves after 32 months, she keeps 30%, and the other 15 points can be recovered for the company or the
+other partners. Careful: the calculation is done on **her** stake, not on the whole company.
+
+In Spain, the partner receives all their shares on day one, because that is how the company is set up.
+*Vesting* is written into the shareholders' agreement as a right of the others (or of the company) to **buy**
+the unvested shares from them, at a low price, if they leave early. That is why it is sometimes called
+**reverse *vesting***.
+
+</Explica>
+
+## The shareholders' agreement
+
+<Explica concepto="pacto-de-socios">
+
+The company's **articles** are public: they are registered in the Companies Register (*Registro Mercantil*)
+and bind all partners, present and future. The **shareholders' agreement** is a **private** contract among
+them that completes the articles with what they do not want to make public or what the law does not cover.
+It binds only those who sign it: that is why, when a new partner joins, they are asked to sign up to it.
+
+It usually covers:
+
+| Topic | Example clause |
+|---|---|
+| Commitment and lock-in | Ilyas will work full time for at least four years |
+| Non-compete | Neither will work for another appointment company while a partner and for two years after |
+| Decisions | Borrowing more than €50 000 needs both partners' agreement |
+| *Vesting* | Four years, with a one-year *cliff* |
+| A partner leaving | To whom and at what price they sell their shares |
+| Selling shares | Before selling to an outsider, they must be offered to the other partners (right of first refusal) |
+| Selling the company | Drag-along and tag-along |
+
+The agreement is signed **at the start**, when everyone gets on and agreeing is easy. Writing it once there
+is already a problem is much harder, and is done with lawyers.
+
+</Explica>
+
+<Explica concepto="clausulas-de-arrastre-y-acompanamiento">
+
+### Drag-along and tag-along
+
+Two clauses are for when someone wants to buy the company:
+
+- **Drag-along**: if the partners who make up the agreed majority accept selling the whole company, they can
+  **force** the others to sell too, on the same terms. It protects the majority: many buyers only want 100%,
+  and this way a small partner cannot block the sale.
+- **Tag-along**: if a partner sells their stake, the minority partners can **demand** to sell theirs at the
+  same price. It protects the minority: so they are not left inside with a new owner they did not choose.
+
+**Example.** Imagine that, a few years later, Turnia has three partners: Ilyas (50%), Nerea (40%) and Carla,
+who joined later (10%). A large company offers to buy 100%. Ilyas and Nerea want to sell, and Carla does not:
+with a drag-along clause at 75%, the first two, who add up to 90%, force her to sell at the same price. If,
+instead, the buyer only wanted Ilyas's stake, Carla and Nerea could use tag-along to sell theirs too.
+
+</Explica>
+
+<Explica concepto="buen-y-mal-leaver">
+
+### Good and bad *leaver*
+
+Not all departures are the same. The agreement distinguishes **why** a partner leaves:
+
+- **Good *leaver***: they leave for reasons beyond their control or that are accepted, such as illness or
+  dismissal without fault. They sell their shares at **market price**.
+- **Bad *leaver***: they leave early of their own accord, join a competitor or breach the agreement. The
+  others can buy their shares at a **low price**, often their nominal value (what was paid when the company
+  was created), and sometimes also the shares already vested.
+
+The causes for each case are written into the agreement **before anything happens**, so that the decision
+does not depend on whether the partner is liked. Together with *vesting*, these clauses make staying and
+complying worthwhile.
+
+</Explica>
+
+## Help to get started
+
+A team does not have to start alone. There are organisations that support new companies, and the two
+best-known are often confused.
+
+<Explica concepto="incubadora">
+
+### Incubators
+
+An **incubator** (in Spain, also *vivero de empresas*, business nursery) hosts projects in their earliest
+stages, sometimes when they are still just an idea, for a **long** time: one to several years. It offers:
+
+- Cheap workspace.
+- Training and advice (how to set up the company, accounts, taxes).
+- Contacts with other companies and possible customers.
+
+Many are run by city councils, regional governments, chambers of commerce or universities, and **ask for no
+shares** in return: their purpose is for companies to be created in the area.
+
+</Explica>
+
+<Explica concepto="aceleradora">
+
+### Accelerators
+
+An **accelerator** is an **intensive programme lasting a few months** (three to six, usually) for
+*start-ups* that already have a team and a product, even a very basic one. Companies join **in groups**,
+through calls, and receive mentors, workshops, some money and, above all, pace: every week they must show
+progress. The programme ends with a **demo day**, on which each one pitches to investors.
+
+In exchange, many private accelerators take **a small part of the company**.
+
+**Example.** Turnia, already with ten paying clinics, joins a four-month accelerator that gives it €30 000
+and mentors in exchange for 6% of the company.
+
+| | Incubator | Accelerator |
+|---|---|---|
+| When | From the idea | With a team and a product |
+| How long | One or several years | Three to six months |
+| What it gives, above all | Space and advice | Mentors, pace, contacts with investors and some money |
+| In exchange | Usually nothing, or low rent | Often, a part of the company |
+| How to join | When there is room | Through calls, in groups |
+
+</Explica>
+
+## Practice
+
+- Think of a product you would like to create. What profiles would the team need? Which one do you lack?
+- Three partners: one will put in €20 000 and work part time; another will leave their job; the third had the
+  idea and will work full time. Propose a split and explain why.
+- With 30%, four years of *vesting* and a one-year *cliff*, how much does a partner who leaves after
+  11 months keep? And after 40?
+- Which agreement clause protects a partner with 5% if the others sell their stakes to a fund? And which
+  protects the others if that partner refuses to sell when there is an offer for the whole company?
+- Does a *start-up* with a prototype and two customers need an incubator or an accelerator more? And one that
+  only has the idea?

@@ -11,7 +11,7 @@ A full explanation of each topic in the subject. Topics are published one at a t
 ## Starting up
 
 1. [Entrepreneurship and innovation](tema-1/)
-2. The founding team
+2. [The founding team](tema-2/)
 3. Working under uncertainty
 
 ## From problem to solution

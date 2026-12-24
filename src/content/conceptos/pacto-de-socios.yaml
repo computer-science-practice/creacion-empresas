@@ -1,0 +1,19 @@
+nombre: { es: "Pacto de socios", en: "Shareholders' agreement" }
+tipo: definicion
+definicion:
+  es: 'Contrato privado entre los socios que completa los estatutos de la sociedad: cómo se decide, cuánto se dedica cada uno, qué pasa si alguien se va o si se vende la empresa. Los estatutos son públicos y obligan a todos; el pacto es privado y solo obliga a quienes lo firman.'
+  en: 'A private contract among the partners that completes the company''s articles: how decisions are made, how much each one devotes, what happens if someone leaves or if the company is sold. The articles are public and bind everyone; the agreement is private and binds only those who sign it.'
+ejemplo:
+  es: 'Nerea e Ilyas firman un pacto con su dedicación, un vesting de cuatro años, que no trabajarán para la competencia y qué pasa con las participaciones de quien se vaya.'
+  en: 'Nerea and Ilyas sign an agreement setting out their commitment, four-year vesting, that they will not work for competitors and what happens to the shares of whoever leaves.'
+alias: { es: ["acuerdo de socios", "pacto parasocial", "pacto de accionistas", "cláusula de no competencia", "cláusula de permanencia", "derecho de adquisición preferente"], en: ["shareholder agreement", "founders' agreement", "non-compete clause", "right of first refusal"] }
+relacionados:
+  - vesting
+  - clausulas-de-arrastre-y-acompanamiento
+  - buen-y-mal-leaver
+  - { id: organizaciones/sociedad-limitada, nombre: { es: "Sociedad limitada", en: "Private limited company" } }
+errores:
+  - es: 'Dejarlo para cuando haya problemas: se firma al empezar, cuando todos se llevan bien y es fácil ponerse de acuerdo.'
+    en: 'Leaving it until there are problems: it is signed at the start, when everyone gets on and agreeing is easy.'
+  - es: 'Pensar que obliga a todos los socios, también a los que no lo firmaron: solo obliga a los firmantes; por eso cada socio nuevo se adhiere a él.'
+    en: 'Thinking it binds all partners, including those who did not sign: it binds only the signatories; that is why each new partner signs up to it.'

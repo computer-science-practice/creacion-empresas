@@ -1,0 +1,13 @@
+nombre: { es: "Incubadora", en: "Incubator" }
+tipo: definicion
+definicion:
+  es: 'Organización que acoge proyectos en sus primeras fases durante un tiempo largo (de uno a varios años): ofrece espacio de trabajo barato, formación, asesoría y contactos. Muchas son públicas o de universidades y no piden participaciones a cambio.'
+  en: 'An organisation that hosts projects in their earliest stages for a long time (one to several years): it offers cheap workspace, training, advice and contacts. Many are public or run by universities and ask for no shares in return.'
+ejemplo:
+  es: 'El vivero de empresas del ayuntamiento alquila a Turnia una oficina por poco dinero durante dos años y le ofrece una asesoría mensual.'
+  en: 'The city council''s business incubator rents Turnia an office for little money for two years and offers it monthly advice.'
+alias: { es: ["vivero de empresas", "incubadora de empresas", "incubación"], en: ["business incubator", "incubation"] }
+relacionados: [aceleradora, startup]
+errores:
+  - es: 'Confundirla con una aceleradora: la incubadora acompaña más tiempo y antes, y no suele pedir participaciones; la aceleradora es un programa corto e intenso a cambio de una parte de la empresa.'
+    en: 'Confusing it with an accelerator: the incubator supports for longer and earlier, and does not usually ask for shares; the accelerator is a short, intense programme in exchange for a part of the company.'
