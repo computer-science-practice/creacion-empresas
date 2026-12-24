@@ -1,0 +1,15 @@
+nombre: { es: "Modelo de negocio", en: "Business model" }
+tipo: definicion
+definicion:
+  es: 'Cómo una empresa crea valor (qué problema resuelve y a quién), cómo lo entrega (cómo llega al cliente) y cómo captura una parte (cómo cobra y cuánto le cuesta darlo). El mismo producto admite modelos distintos, así que el modelo también se diseña y se prueba.'
+  en: 'How a business creates value (what problem it solves and for whom), how it delivers it (how it reaches the customer) and how it captures part of it (how it charges and what delivering it costs). The same product allows different models, so the model is also designed and tested.'
+ejemplo:
+  es: 'Turnia podría cobrar a cada clínica una cuota fija al mes, cobrar por cada hueco que llena o ser gratis para las clínicas y cobrar a una aseguradora. El programa es el mismo; el negocio, no.'
+  en: 'Turnia could charge each clinic a fixed monthly fee, charge for each slot it fills or be free for clinics and charge an insurer. The program is the same; the business is not.'
+alias: { es: ["modelo de empresa", "crear valor", "entregar valor", "capturar valor", "cómo gana dinero"], en: ["create value", "deliver value", "capture value", "how it makes money"] }
+relacionados: [lienzo-del-modelo-de-negocio, { id: organizaciones/plan-de-negocio, nombre: { es: "Plan de negocio", en: "Business plan" } }]
+errores:
+  - es: 'Confundirlo con el plan de negocio: el plan es un documento largo que se escribe cuando el modelo ya está claro.'
+    en: 'Confusing it with the business plan: the plan is a long document written when the model is already clear.'
+  - es: 'Pensar que el modelo es el producto: dos empresas con el mismo producto pueden tener modelos muy distintos.'
+    en: 'Thinking the model is the product: two businesses with the same product can have very different models.'

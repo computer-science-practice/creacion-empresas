@@ -49,7 +49,7 @@ orden.
 
 ### El modelo de negocio
 
-9. El modelo de negocio
+9. [El modelo de negocio](temario/tema-9/) · [resumen](resumen/tema-9/)
 10. Ingresos y precio
 11. Marketing, ventas y tracción
 

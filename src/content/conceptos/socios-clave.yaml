@@ -1,0 +1,13 @@
+nombre: { es: "Socios clave", en: "Key partners" }
+tipo: definicion
+definicion:
+  es: 'Bloque del lienzo con las empresas u organizaciones de fuera de las que depende el modelo: proveedores y alianzas. Una empresa se asocia para ahorrar (otro lo hace más barato a gran escala), para reducir el riesgo o para conseguir recursos o actividades que no tiene.'
+  en: 'The canvas block with the outside businesses or organisations the model depends on: suppliers and alliances. A business partners up to save money (someone else does it more cheaply at scale), to reduce risk or to obtain resources or activities it lacks.'
+ejemplo:
+  es: 'Turnia no envía los mensajes ella misma: lo hace un proveedor especializado. Los colegios de fisioterapeutas también son socios, porque la recomiendan a sus miembros.'
+  en: 'Turnia does not send the messages itself: a specialist provider does. The physiotherapists'' associations are also partners, because they recommend it to their members.'
+alias: { es: ["socios", "proveedores clave", "alianzas", "red de socios"], en: ["partners", "key suppliers", "alliances", "partner network"] }
+relacionados: [lienzo-del-modelo-de-negocio, recursos-clave]
+errores:
+  - es: 'Confundirlos con los socios de la empresa (sus dueños): aquí son otras empresas u organizaciones de las que depende el modelo.'
+    en: 'Confusing them with the company''s partners (its owners): here they are other businesses or organisations the model depends on.'

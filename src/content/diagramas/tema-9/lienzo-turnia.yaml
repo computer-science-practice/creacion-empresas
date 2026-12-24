@@ -1,0 +1,13 @@
+tipo: lienzo
+descripcion: "Lienzo del modelo de negocio de Turnia. Segmento: clínicas de 2 a 5 profesionales. Propuesta de valor: llena los huecos de la agenda con avisos y lista de espera, sin llamar a nadie. Canales: grupos de dueños de clínicas, ferias del sector y venta por internet. Relaciones: un mes de prueba gratis, ayuda por chat y autoservicio. Ingresos: suscripción de 40 € al mes por clínica. Recursos clave: el programa y sus datos, Ilyas, que programa, y Nerea, que conoce el sector. Actividades clave: desarrollar el programa y atender a las clínicas. Socios clave: el proveedor que envía los mensajes y los colegios de fisioterapeutas. Costes: sueldos de los fundadores, servidores y cada mensaje enviado.|Business model canvas of Turnia. Segment: clinics of 2 to 5 professionals. Value proposition: fills the empty slots in the diary with reminders and a waiting list, without calling anyone. Channels: clinic owners' groups, trade fairs and online sales. Relationships: a free one-month trial, chat support and self-service. Revenue: a subscription of €40 a month per clinic. Key resources: the program and its data, Ilyas, who programs, and Nerea, who knows the sector. Key activities: developing the program and supporting clinics. Key partners: the provider that sends the messages and the physiotherapists' professional associations. Costs: the founders' salaries, servers and each message sent."
+bloques:
+  socios: ["Proveedor que envía los mensajes|Provider that sends the messages", "Colegios de fisioterapeutas|Physiotherapists' associations"]
+  actividades: ["Desarrollar el programa|Developing the program", "Atender a las clínicas|Supporting clinics"]
+  recursos: ["El programa y sus datos|The program and its data", "Ilyas (programa) y Nerea (conoce el sector)|Ilyas (programs) and Nerea (knows the sector)"]
+  propuesta: ["Llena los huecos de la agenda|Fills the empty slots in the diary", "Avisos y lista de espera sin llamar a nadie|Reminders and a waiting list without calling anyone"]
+  relaciones: ["Un mes de prueba gratis|A free one-month trial", "Ayuda por chat|Chat support", "Autoservicio|Self-service"]
+  canales: ["Grupos de dueños de clínicas|Clinic owners' groups", "Ferias del sector|Trade fairs", "Venta por internet|Online sales"]
+  segmentos: ["Clínicas de 2 a 5 profesionales|Clinics of 2 to 5 professionals"]
+  costes: ["Sueldos de los fundadores|Founders' salaries", "Servidores|Servers", "Cada mensaje enviado|Each message sent"]
+  ingresos: ["Suscripción de 40 € al mes por clínica|Subscription of €40 a month per clinic"]
+resaltados: [segmentos, propuesta]

@@ -1,0 +1,15 @@
+nombre: { es: "Lean Canvas", en: "Lean Canvas" }
+tipo: metodo
+definicion:
+  es: 'Adaptación del lienzo del modelo de negocio para startups, que cambia cuatro bloques: socios por problema, actividades por solución, recursos por métricas clave y relaciones por ventaja injusta. La propuesta de valor pasa a ser una propuesta única de valor, y se añaden las alternativas de hoy y los primeros clientes.'
+  en: 'An adaptation of the Business Model Canvas for startups, which changes four blocks: partners for problem, activities for solution, resources for key metrics and relationships for unfair advantage. The value proposition becomes a unique value proposition, and today''s alternatives and early adopters are added.'
+ejemplo:
+  es: 'En el Lean Canvas de Huerto Vecino, el problema son los terrenos sin cultivar y la falta de huertos en la ciudad; las métricas clave, los huertos alquilados y los hortelanos que renuevan.'
+  en: 'In Huerto Vecino''s Lean Canvas, the problem is uncultivated land and the lack of plots in the city; the key metrics, plots rented and growers who renew.'
+alias: { es: ["lienzo lean", "problema", "solución", "métricas clave", "propuesta única de valor", "alternativas existentes"], en: ["lean canvas", "problem", "solution", "key metrics", "unique value proposition", "existing alternatives"] }
+relacionados: [lienzo-del-modelo-de-negocio, ventaja-injusta]
+errores:
+  - es: 'Pensar que sustituye al lienzo en cualquier empresa: está pensado para startups, que aún no saben si el problema existe.'
+    en: 'Thinking it replaces the canvas in any business: it is designed for startups, which do not yet know whether the problem exists.'
+  - es: 'Llenar la solución con todas las funciones soñadas: van las tres o cuatro que resuelven el problema.'
+    en: 'Filling the solution with every dreamt-of feature: only the three or four that solve the problem go there.'

@@ -1,0 +1,13 @@
+nombre: { es: "Relaciones con clientes", en: "Customer relationships" }
+tipo: definicion
+definicion:
+  es: 'Bloque del lienzo que dice qué trato tiene la empresa con cada segmento: asistencia personal, autoservicio, automatizada o en comunidad. Sirve para conseguir clientes, conservarlos y venderles más, y cuesta dinero: una persona atendiendo es cara; el autoservicio, barato.'
+  en: 'The canvas block that says what kind of contact the company has with each segment: personal assistance, self-service, automated or community. It serves to win customers, keep them and sell them more, and it costs money: a person attending is expensive; self-service, cheap.'
+ejemplo:
+  es: 'Turnia combina el autoservicio, porque cada clínica se configura el programa sola, con ayuda por chat para quien la necesite.'
+  en: 'Turnia combines self-service, because each clinic sets up the program itself, with chat support for those who need it.'
+alias: { es: ["relación con el cliente", "asistencia personal", "autoservicio", "relación automatizada", "comunidad de clientes"], en: ["customer relationship", "personal assistance", "self-service", "automated relationship", "customer community"] }
+relacionados: [lienzo-del-modelo-de-negocio, canales]
+errores:
+  - es: 'Confundirlas con los canales: el canal es por dónde llega el producto; la relación, qué trato se tiene con el cliente.'
+    en: 'Confusing them with channels: the channel is how the product arrives; the relationship, what contact you have with the customer.'

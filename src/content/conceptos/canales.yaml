@@ -1,0 +1,13 @@
+nombre: { es: "Canales", en: "Channels" }
+tipo: definicion
+definicion:
+  es: 'Bloque del lienzo que dice cómo llega la propuesta de valor al cliente en cada paso: conocer el producto, evaluarlo, comprarlo, recibirlo y la atención después de la compra. Pueden ser propios o de socios, directos o indirectos.'
+  en: 'The canvas block that says how the value proposition reaches the customer at each step: learning about the product, evaluating it, buying it, receiving it and support after the purchase. They can be owned or partners'', direct or indirect.'
+ejemplo:
+  es: 'Las clínicas conocen Turnia en los grupos de dueños y en las ferias del sector, la evalúan con un mes de prueba y la compran y reciben por internet.'
+  en: 'Clinics hear about Turnia in owners'' groups and at trade fairs, evaluate it with a one-month trial and buy and receive it online.'
+alias: { es: ["canales de distribución", "fases del canal", "canal propio", "canal de socios", "canal directo", "canal indirecto"], en: ["distribution channels", "channel phases", "owned channel", "partner channel", "direct channel", "indirect channel"] }
+relacionados: [lienzo-del-modelo-de-negocio, relaciones-con-clientes]
+errores:
+  - es: 'Pensar solo en dónde se compra: el canal cubre también cómo se entera el cliente, cómo lo evalúa y cómo se le atiende después.'
+    en: 'Thinking only about where people buy: the channel also covers how the customer finds out, how they evaluate it and how they are supported afterwards.'

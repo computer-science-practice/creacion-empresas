@@ -24,7 +24,7 @@ A full explanation of each topic in the subject. Topics are published one at a t
 
 ## The business model
 
-9. The business model
+9. [The business model](tema-9/)
 10. Revenue and pricing
 11. Marketing, sales and traction
 

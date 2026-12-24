@@ -1,0 +1,13 @@
+nombre: { es: "Fuentes de ingresos", en: "Revenue streams" }
+tipo: definicion
+definicion:
+  es: 'Bloque del lienzo que dice cómo entra el dinero de cada segmento: cuánto paga, por qué y de qué forma (una venta, una cuota, una comisión, un pago por uso). La pregunta clave es por qué está dispuesto a pagar. Un segmento puede no pagar y aun así ser imprescindible.'
+  en: 'The canvas block that says how money comes in from each segment: how much it pays, why and in what form (a sale, a fee, a commission, a pay-per-use). The key question is why it is willing to pay. A segment may pay nothing and still be essential.'
+ejemplo:
+  es: 'Turnia cobra 40 € al mes por clínica, porque le ahorra mucho más en citas perdidas. En Huerto Vecino los propietarios no pagan, pero sin ellos no hay huertos.'
+  en: 'Turnia charges €40 a month per clinic, because it saves the clinic much more in missed appointments. In Huerto Vecino owners pay nothing, but without them there are no plots.'
+alias: { es: ["ingresos", "flujos de ingresos", "quién paga", "por qué paga"], en: ["revenue", "income streams", "who pays", "why they pay"] }
+relacionados: [lienzo-del-modelo-de-negocio, estructura-de-costes]
+errores:
+  - es: 'Creer que todos los segmentos tienen que pagar: en una plataforma, uno puede ser gratis para atraer al otro.'
+    en: 'Believing every segment must pay: on a platform, one can be free to attract the other.'

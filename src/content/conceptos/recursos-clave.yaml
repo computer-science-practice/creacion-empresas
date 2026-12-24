@@ -1,0 +1,13 @@
+nombre: { es: "Recursos clave", en: "Key resources" }
+tipo: definicion
+definicion:
+  es: 'Bloque del lienzo con lo que la empresa necesita tener para que el modelo funcione: físicos (locales, máquinas), intelectuales (marcas, patentes, programas, datos), humanos (las personas y lo que saben) y financieros (dinero, crédito).'
+  en: 'The canvas block with what the business needs to have for the model to work: physical (premises, machines), intellectual (brands, patents, programs, data), human (people and their know-how) and financial (money, credit).'
+ejemplo:
+  es: 'Los recursos clave de Turnia son intelectuales y humanos: el programa, los datos de citas que acumula, Ilyas, que programa, y Nerea, que conoce el sector.'
+  en: 'Turnia''s key resources are intellectual and human: the program, the appointment data it accumulates, Ilyas, who programs, and Nerea, who knows the sector.'
+alias: { es: ["recursos", "recursos físicos", "recursos intelectuales", "recursos humanos", "recursos financieros"], en: ["resources", "physical resources", "intellectual resources", "human resources", "financial resources"] }
+relacionados: [lienzo-del-modelo-de-negocio, actividades-clave]
+errores:
+  - es: 'Confundirlos con las actividades: los recursos son lo que se tiene; las actividades, lo que se hace con ellos.'
+    en: 'Confusing them with activities: resources are what you have; activities, what you do with them.'

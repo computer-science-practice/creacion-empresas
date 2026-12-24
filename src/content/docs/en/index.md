@@ -49,7 +49,7 @@ order.
 
 ### The business model
 
-9. The business model
+9. [The business model](temario/tema-9/) · [summary](resumen/tema-9/)
 10. Revenue and pricing
 11. Marketing, sales and traction
 

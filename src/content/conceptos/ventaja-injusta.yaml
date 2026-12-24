@@ -1,0 +1,15 @@
+nombre: { es: "Ventaja injusta", en: "Unfair advantage" }
+tipo: definicion
+definicion:
+  es: 'Bloque del Lean Canvas con algo que la empresa tiene y no se puede copiar ni comprar fácilmente: información que nadie más tiene, una comunidad fiel, un equipo con experiencia rara, acuerdos exclusivos. Un mejor producto, un precio más bajo o haber llegado primero no lo son.'
+  en: 'The Lean Canvas block with something the business has that cannot easily be copied or bought: information nobody else has, a loyal community, a team with rare experience, exclusive agreements. A better product, a lower price or being first are not.'
+ejemplo:
+  es: 'La de Huerto Vecino es la red de contactos de Sofía en los pueblos: conoce a los alcaldes y a los propietarios, y un competidor tardaría años en conseguirla.'
+  en: 'Huerto Vecino''s is Sofía''s network of contacts in the villages: she knows the mayors and the owners, and a competitor would take years to build it.'
+alias: { es: ["ventaja competitiva difícil de copiar", "lo que no se puede copiar", "foso"], en: ["hard-to-copy advantage", "what cannot be copied", "moat"] }
+relacionados: [lean-canvas]
+errores:
+  - es: 'Poner "mejor producto" o "más barato": cualquiera con dinero puede hacer un producto parecido o bajar el precio.'
+    en: 'Writing "better product" or "cheaper": anyone with money can make a similar product or lower the price.'
+  - es: 'Inventarse una para no dejar el bloque vacío: al principio muchas startups no tienen, y es mejor reconocerlo.'
+    en: 'Inventing one so as not to leave the block empty: at the start many startups have none, and it is better to admit it.'

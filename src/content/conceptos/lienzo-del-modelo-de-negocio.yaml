@@ -1,0 +1,15 @@
+nombre: { es: "Lienzo del modelo de negocio", en: "Business Model Canvas" }
+tipo: metodo
+definicion:
+  es: 'Resumen del modelo de negocio en nueve bloques en una sola página. A la derecha, el cliente: segmentos, propuesta de valor, canales, relaciones e ingresos. A la izquierda, la empresa: recursos, actividades y socios. Abajo, los costes. Se rellena de derecha a izquierda, con notas cortas y concretas.'
+  en: 'A summary of the business model in nine blocks on a single page. On the right, the customer: segments, value proposition, channels, relationships and revenue. On the left, the company: resources, activities and partners. At the bottom, costs. It is filled in from right to left, with short, specific notes.'
+ejemplo:
+  es: 'El lienzo de Turnia: clínicas de 2 a 5 profesionales; llena los huecos de la agenda; ferias y grupos de dueños; prueba gratis y chat; 40 € al mes; el programa y los fundadores; desarrollar y atender; el proveedor de mensajes; sueldos, servidores y mensajes.'
+  en: 'Turnia''s canvas: clinics of 2 to 5 professionals; fills the empty slots; trade fairs and owners'' groups; free trial and chat; €40 a month; the program and the founders; developing and supporting; the message provider; salaries, servers and messages.'
+alias: { es: ["Business Model Canvas", "lienzo de negocio", "lienzo", "canvas", "nueve bloques", "bloques del lienzo"], en: ["business model canvas", "canvas", "nine blocks", "canvas blocks"] }
+relacionados: [modelo-de-negocio, lean-canvas, hipotesis-de-negocio]
+errores:
+  - es: 'Escribir notas vagas ("clínicas", "suscripción"): cada nota tiene que ser concreta, como "clínicas de 2 a 5 profesionales" o "40 € al mes".'
+    en: 'Writing vague notes ("clinics", "subscription"): each note must be specific, such as "clinics of 2 to 5 professionals" or "€40 a month".'
+  - es: 'Rellenarlo una vez y darlo por terminado: cada nota es una hipótesis, y el lienzo cambia con cada experimento.'
+    en: 'Filling it in once and considering it finished: each note is a hypothesis, and the canvas changes with each experiment.'

@@ -1,0 +1,236 @@
+---
+title: 'Tema 9. El modelo de negocio'
+description: Qué es un modelo de negocio, el lienzo del modelo de negocio y sus nueve bloques, el Lean Canvas y la ventaja injusta, y cómo se pone a prueba un modelo bloque a bloque.
+sidebar:
+  label: '9. El modelo de negocio'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Hasta aquí se tienen piezas sueltas: un segmento de clientes (tema 6), una propuesta de valor (tema 7) y un
+primer producto para probarla (tema 8). Falta ver **cómo encajan** para que la empresa gane dinero: cómo llega
+el producto al cliente, quién paga y cuánto, qué hace falta para darlo y cuánto cuesta. Eso es el modelo de
+negocio, y este tema enseña a dibujarlo en una sola página.
+
+## El modelo de negocio
+
+<Explica concepto="modelo-de-negocio">
+
+Un **modelo de negocio** describe cómo una empresa **crea** valor (qué problema resuelve y a quién), cómo lo
+**entrega** (cómo llega al cliente) y cómo **captura** una parte de ese valor (cómo cobra por él y cuánto le
+cuesta darlo).
+
+El mismo producto admite modelos distintos. Turnia podría cobrar a cada clínica una cuota fija al mes, cobrar
+una pequeña cantidad por cada hueco que llena, o ser gratis para las clínicas y cobrar a otro (una aseguradora
+que quiere menos citas perdidas). El programa es el mismo; el negocio, no. Por eso el modelo también se
+**diseña y se prueba**, igual que el producto.
+
+No hay que confundirlo con el [[organizaciones/plan-de-negocio|plan de negocio]], que se estudia en Empresas
+y Organizaciones: un documento largo que se escribe cuando el modelo ya está claro, para pedir dinero o
+planificar. El modelo de negocio de una *startup* cambia cada pocas semanas, y por eso se dibuja en algo que
+se pueda cambiar deprisa: un lienzo.
+
+</Explica>
+
+## El lienzo del modelo de negocio
+
+<Explica concepto="lienzo-del-modelo-de-negocio">
+
+El **lienzo del modelo de negocio** (en inglés, *Business Model Canvas*) resume el modelo en **nueve bloques**
+en una sola página. Tiene tres zonas:
+
+- **A la derecha, el cliente**: a quién se sirve, qué se le ofrece, cómo se llega a él, qué relación se tiene y
+  qué paga.
+- **A la izquierda, la empresa**: qué recursos, qué actividades y qué socios hacen falta para darlo.
+- **Abajo, el dinero**: los costes, que salen de la izquierda, y los ingresos, que salen de la derecha.
+
+Este es el lienzo de Turnia, con los dos bloques de los que se partió resaltados:
+
+<Diagrama nombre="tema-9/lienzo-turnia" />
+
+Se suele rellenar de derecha a izquierda, empezando por el cliente: **segmentos**, **propuesta de valor**,
+canales, relaciones e ingresos; después, recursos, actividades y socios, y por último, los costes. Los dos
+primeros ya se vieron: los [[segmentacion-de-clientes|segmentos de clientes]] en el tema 6 y la
+[[propuesta-de-valor|propuesta de valor]] en el tema 7. Los demás bloques se explican a continuación.
+
+Cada nota del lienzo es **corta** (unas palabras) y **concreta**: "clínicas de 2 a 5 profesionales", no
+"clínicas"; "40 € al mes", no "suscripción". Si una nota no cabe en unas palabras, todavía no está clara.
+
+</Explica>
+
+### Los bloques del cliente
+
+<Explica concepto="canales">
+
+Los **canales** son cómo llega la propuesta de valor al cliente, en cada paso de su compra:
+
+1. **Conocer**: cómo se entera de que el producto existe.
+2. **Evaluar**: cómo decide si le sirve.
+3. **Comprar**: dónde y cómo paga.
+4. **Recibir**: cómo le llega el producto o el servicio.
+5. **Después de la compra**: cómo se le atiende si tiene un problema.
+
+Pueden ser **propios** (una web, un equipo de ventas) o **de socios** (una tienda, una plataforma de otro), y
+**directos** o **indirectos**. Para Turnia, las clínicas lo conocen en los grupos de dueños y en las ferias del
+sector, lo evalúan con el mes de prueba y lo compran y reciben por internet.
+
+</Explica>
+
+<Explica concepto="relaciones-con-clientes">
+
+Las **relaciones con clientes** describen qué trato tiene la empresa con cada segmento. Algunos tipos:
+
+- **Asistencia personal**: una persona atiende al cliente (por teléfono, por chat, en persona).
+- **Autoservicio**: el cliente se las arregla solo, con lo que la empresa le da.
+- **Automatizada**: el propio producto atiende al cliente (avisos, recomendaciones).
+- **Comunidad**: los clientes se ayudan entre sí, en un foro o un grupo.
+
+La relación sirve para **conseguir** clientes, **conservarlos** y **venderles más**, y cuesta dinero: una
+persona al teléfono es cara; el autoservicio, barato. Turnia combina el autoservicio con ayuda por chat para
+quien la necesite.
+
+</Explica>
+
+<Explica concepto="fuentes-de-ingresos">
+
+Las **fuentes de ingresos** dicen **cómo entra el dinero** de cada segmento: cuánto paga, por qué y cómo. Un
+mismo cliente puede pagar de varias formas: una venta, una cuota periódica, una comisión, un pago por uso…
+Cada forma, y cómo se fija su precio, se estudia en el tema 10.
+
+La pregunta clave del bloque es **por qué está dispuesto a pagar** cada segmento. Turnia cobra 40 € al mes a
+cada clínica porque le ahorra mucho más en citas perdidas (tema 4).
+
+Un segmento puede no pagar nada y aun así ser importante: en Huerto Vecino, los propietarios no pagan, pero sin
+ellos no hay huertos que alquilar.
+
+</Explica>
+
+### Los bloques de la empresa
+
+<Explica concepto="recursos-clave">
+
+Los **recursos clave** son lo que la empresa necesita **tener** para que el modelo funcione. Se agrupan en
+cuatro tipos:
+
+| Tipo | Ejemplos |
+|---|---|
+| **Físicos** | Locales, máquinas, vehículos, servidores |
+| **Intelectuales** | Marcas, patentes, programas, datos de clientes |
+| **Humanos** | Las personas y lo que saben hacer |
+| **Financieros** | Dinero en caja, líneas de crédito |
+
+En una *startup* de software, los recursos clave casi siempre son **intelectuales y humanos**: el programa y
+quien sabe hacerlo y venderlo. En Turnia, el programa, los datos de citas que va acumulando, Ilyas y Nerea.
+
+</Explica>
+
+<Explica concepto="actividades-clave">
+
+Las **actividades clave** son lo que la empresa tiene que **hacer** bien para que el modelo funcione. Suelen
+ser de uno de estos tipos:
+
+- **Producir**: fabricar o crear el producto (programar, cocinar, diseñar).
+- **Resolver problemas**: dar soluciones a cada cliente (una consultora, un taller).
+- **Mantener una plataforma**: que funcione el sitio donde se encuentran otros (Huerto Vecino, que une a
+  propietarios y hortelanos).
+
+No es una lista de todo lo que se hace, sino de lo que, si se hace mal, **hunde el modelo**. Para Turnia,
+desarrollar el programa y atender a las clínicas; llevar la contabilidad también se hace, pero no es clave.
+
+</Explica>
+
+<Explica concepto="socios-clave">
+
+Los **socios clave** son las empresas u organizaciones de fuera de las que depende el modelo: proveedores,
+alianzas con otras empresas, incluso con competidores. Una empresa se asocia por tres razones:
+
+- **Ahorrar**: otro lo hace más barato porque lo hace a gran escala (los servidores, el envío de mensajes).
+- **Reducir el riesgo**: compartirlo con otro (dos empresas que desarrollan algo juntas).
+- **Conseguir recursos o actividades** que no tiene: un canal, un permiso, una tecnología.
+
+Turnia no envía los mensajes ella misma: lo hace un proveedor especializado. Y los colegios de fisioterapeutas
+son socios porque recomiendan Turnia a sus miembros.
+
+</Explica>
+
+<Explica concepto="estructura-de-costes">
+
+La **estructura de costes** recoge los **costes más importantes** del modelo, que salen sobre todo de los
+recursos, las actividades y los socios. Ayuda a ver qué modelo es:
+
+- **Guiado por los costes**: todo se diseña para gastar lo mínimo (una aerolínea de bajo coste).
+- **Guiado por el valor**: importa más lo que se ofrece que lo que cuesta (un hotel de lujo).
+
+También conviene distinguir los costes que no cambian con las ventas (los sueldos, el local) de los que crecen
+con cada venta (cada mensaje que envía Turnia). Esa distinción, entre costes fijos y variables, es la base del
+tema 13.
+
+</Explica>
+
+## El Lean Canvas
+
+<Explica concepto="lean-canvas">
+
+El ***Lean Canvas*** es una adaptación del lienzo para *startups*. Una empresa que ya funciona conoce a sus
+clientes y se preocupa por sus socios y sus recursos; una *startup* aún no sabe si tiene un problema que
+resolver. Por eso el *Lean Canvas* cambia cuatro bloques, cada uno por otro en el mismo sitio:
+
+| Lienzo del modelo de negocio | *Lean Canvas* | Por qué |
+|---|---|---|
+| Socios clave | **Problema** | Lo más arriesgado es que el problema no exista |
+| Actividades clave | **Solución** | Las tres o cuatro funciones que lo resuelven |
+| Recursos clave | **Métricas clave** | Los pocos números que dicen si va bien |
+| Relaciones con clientes | **Ventaja injusta** | Lo que impide que otro lo copie |
+
+La propuesta de valor pasa a ser la **propuesta única de valor**: una frase que dice qué hace distinto al
+producto. Además, junto al problema se apuntan las **alternativas** que usa hoy el cliente, y junto a los
+segmentos, los [[primeros-clientes|primeros clientes]].
+
+Este es el *Lean Canvas* de Huerto Vecino, con el problema y la ventaja injusta resaltados:
+
+<Diagrama nombre="tema-9/lean-huerto-vecino" />
+
+</Explica>
+
+<Explica concepto="ventaja-injusta">
+
+### La ventaja injusta
+
+La **ventaja injusta** es algo que la empresa tiene y que **no se puede copiar ni comprar fácilmente**:
+información que nadie más tiene, una comunidad de clientes fieles, un equipo con una experiencia rara, la
+recomendación de personas influyentes en el sector, unos acuerdos exclusivos.
+
+No son ventajas injustas "tenemos mejor producto", "somos más baratos" o "fuimos los primeros": cualquiera con
+dinero puede hacer un producto parecido o bajar el precio. La de Huerto Vecino es la red de contactos de Sofía en
+los pueblos: conoce a los alcaldes y a los propietarios, y un competidor tardaría años en conseguirla.
+
+Al principio, muchas *startups* no tienen ninguna, y es mejor dejar el bloque vacío que llenarlo con algo que no
+lo es.
+
+</Explica>
+
+## Probar el modelo
+
+Cada nota del lienzo es una [[hipotesis-de-negocio|hipótesis]]: que las clínicas conocen Turnia en las ferias,
+que pagan 40 € al mes, que el proveedor de mensajes cobra lo previsto. El lienzo sirve para **verlas todas a la
+vez** y elegir cuál comprobar primero:
+
+1. Se rellena deprisa, en una hora, con lo que se cree hoy.
+2. Se marcan las notas **más arriesgadas**: las que hunden el modelo si son falsas.
+3. Se diseña un [[experimento|experimento]] para cada una, empezando por la más arriesgada.
+4. Con lo aprendido, se cambia el lienzo y se guarda **con fecha**, para ver cómo ha cambiado el modelo.
+
+Si una nota importante resulta falsa, quizá haya que [[pivotar|pivotar]]: cambiar un bloque (otro segmento,
+otra forma de cobrar) sin tirar el resto.
+
+## Para practicar
+
+- Dibuja el lienzo del modelo de negocio de un gimnasio de barrio. ¿Qué bloques son los más arriesgados?
+- Una plataforma de clases particulares une a profesores y alumnos. ¿Qué segmentos tiene? ¿Quién paga?
+- ¿En qué bloque va cada cosa: "anuncios en redes", "los programadores", "una cuota de 10 € al mes", "la
+  empresa que nos aloja la web"?
+- ¿Es una ventaja injusta "nuestra aplicación es más fácil de usar"? ¿Y "tenemos acuerdos exclusivos con los
+  tres hospitales de la ciudad"?
+- Pasa el lienzo de Turnia a un *Lean Canvas*. ¿Qué pondrías en "problema" y en "métricas clave"?

@@ -1,0 +1,14 @@
+tipo: lienzo
+variante: lean
+descripcion: "Lean Canvas de Huerto Vecino. Problema: terrenos sin cultivar en los pueblos y falta de huertos en la ciudad; hoy, los huertos del ayuntamiento tienen lista de espera. Segmentos: propietarios de terrenos y familias con niños de la ciudad; los primeros clientes, las familias de los colegios. Propuesta única de valor: tu huerto a menos de una hora de la ciudad. Solución: una plataforma que une a propietarios y hortelanos, con un contrato tipo. Canales: colegios y redes sociales locales. Ingresos: una comisión sobre los 25 € al mes de cada huerto. Costes: seguro, anuncios y la plataforma web. Métricas clave: huertos alquilados y hortelanos que renuevan. Ventaja injusta: la red de contactos de Sofía en los pueblos.|Lean Canvas of Huerto Vecino. Problem: uncultivated land in the villages and a lack of plots in the city; today, the council's allotments have a waiting list. Segments: landowners and city families with children; the early adopters, families at the schools. Unique value proposition: your plot less than an hour from the city. Solution: a platform that connects owners and growers, with a standard contract. Channels: schools and local social networks. Revenue: a commission on the €25 a month for each plot. Costs: insurance, adverts and the web platform. Key metrics: plots rented and growers who renew. Unfair advantage: Sofía's network of contacts in the villages."
+bloques:
+  problema: ["Terrenos sin cultivar en los pueblos|Uncultivated land in the villages", "Faltan huertos en la ciudad|Not enough plots in the city", "Hoy: huertos del ayuntamiento, con lista de espera|Today: council allotments, with a waiting list"]
+  solucion: ["Plataforma que une propietarios y hortelanos|Platform connecting owners and growers", "Contrato tipo|Standard contract"]
+  metricas: ["Huertos alquilados|Plots rented", "Hortelanos que renuevan|Growers who renew"]
+  propuesta: ["Tu huerto a menos de una hora de la ciudad|Your plot less than an hour from the city"]
+  ventaja: ["La red de Sofía en los pueblos|Sofía's network in the villages"]
+  canales: ["Colegios|Schools", "Redes sociales locales|Local social networks"]
+  segmentos: ["Propietarios de terrenos|Landowners", "Familias con niños de la ciudad|City families with children", "Primeros: familias de los colegios|First: families at the schools"]
+  costes: ["Seguro|Insurance", "Anuncios|Adverts", "Plataforma web|Web platform"]
+  ingresos: ["Comisión sobre los 25 € al mes de cada huerto|Commission on the €25 a month for each plot"]
+resaltados: [problema, ventaja]

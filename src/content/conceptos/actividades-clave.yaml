@@ -1,0 +1,13 @@
+nombre: { es: "Actividades clave", en: "Key activities" }
+tipo: definicion
+definicion:
+  es: 'Bloque del lienzo con lo que la empresa tiene que hacer bien para que el modelo funcione: producir, resolver problemas a cada cliente o mantener una plataforma. No es todo lo que se hace, sino lo que, si se hace mal, hunde el modelo.'
+  en: 'The canvas block with what the business must do well for the model to work: producing, solving each customer''s problems or maintaining a platform. It is not everything that is done, but what, if done badly, sinks the model.'
+ejemplo:
+  es: 'Para Turnia, desarrollar el programa y atender a las clínicas. Llevar la contabilidad también se hace, pero no es clave.'
+  en: 'For Turnia, developing the program and supporting clinics. Bookkeeping is also done, but it is not key.'
+alias: { es: ["actividades", "producir", "resolver problemas", "mantener una plataforma"], en: ["activities", "production", "problem solving", "platform maintenance"] }
+relacionados: [lienzo-del-modelo-de-negocio, recursos-clave]
+errores:
+  - es: 'Apuntar todas las tareas de la empresa: solo van las que, si fallan, hunden el modelo.'
+    en: 'Listing every task in the business: only those that, if they fail, sink the model go there.'

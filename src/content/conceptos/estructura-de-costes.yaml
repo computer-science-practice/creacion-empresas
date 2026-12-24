@@ -1,0 +1,13 @@
+nombre: { es: "Estructura de costes", en: "Cost structure" }
+tipo: definicion
+definicion:
+  es: 'Bloque del lienzo con los costes más importantes del modelo, que salen sobre todo de los recursos, las actividades y los socios. Un modelo puede estar guiado por los costes (gastar lo mínimo) o por el valor (importa más lo que se ofrece). Conviene distinguir los costes que no cambian con las ventas de los que crecen con cada una.'
+  en: 'The canvas block with the model''s most important costs, which come mainly from resources, activities and partners. A model can be cost-driven (spend the minimum) or value-driven (what is offered matters more). It is worth distinguishing costs that do not change with sales from those that grow with each one.'
+ejemplo:
+  es: 'Los costes de Turnia son los sueldos de los fundadores y los servidores, que no cambian con las ventas, y cada mensaje enviado, que crece con cada cita.'
+  en: 'Turnia''s costs are the founders'' salaries and servers, which do not change with sales, and each message sent, which grows with every appointment.'
+alias: { es: ["costes", "guiado por los costes", "guiado por el valor", "costes del modelo"], en: ["costs", "cost-driven", "value-driven", "model costs"] }
+relacionados: [lienzo-del-modelo-de-negocio, fuentes-de-ingresos]
+errores:
+  - es: 'Apuntar solo los costes de arrancar: el bloque recoge lo que cuesta mantener el modelo funcionando.'
+    en: 'Listing only start-up costs: the block covers what it costs to keep the model running.'
