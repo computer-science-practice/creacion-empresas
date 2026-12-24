@@ -1,0 +1,200 @@
+---
+title: 'Tema 14. Tesorería y plan económico-financiero'
+description: Por qué el beneficio no es la caja, el plan de tesorería mes a mes, el consumo de caja y los meses de autonomía, la travesía hasta que el negocio se paga solo y cuánto dinero hace falta, los escenarios y el plan económico-financiero.
+sidebar:
+  label: '14. Tesorería y plan económico-financiero'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Con la previsión de ventas del tema 12 y los costes del tema 13, Turnia sabe que pierde dinero hasta tener
+300 clínicas. La pregunta de este tema es la que más *startups* hace cerrar: **¿hay dinero para llegar hasta
+ahí?** Una empresa puede tener un buen producto, clientes y un futuro con beneficios, y cerrar porque un mes no
+puede pagar los sueldos.
+
+<Explica concepto="beneficio-y-tesoreria">
+
+## El beneficio no es la caja
+
+El **beneficio** compara los ingresos y los gastos de un periodo; la **tesorería** (o caja) es el dinero que hay de
+verdad en la cuenta. No van a la par, porque una venta no siempre se **cobra** el mismo mes, ni un gasto se
+**paga** el mismo mes:
+
+- **Clientes que pagan tarde.** Una empresa que vende a otras empresas puede cobrar a 60 días: la venta de enero
+  cuenta en el beneficio de enero, pero el dinero llega en marzo.
+- **Pagos de golpe.** Un seguro de 1200 € al año es un gasto de 100 € al mes, pero se paga entero en enero.
+- **Cobros por adelantado.** Si una clínica paga el año entero de Turnia por adelantado, entran 480 € el primer
+  mes, aunque el ingreso sea de 40 € cada mes.
+- **Compras que duran.** Un ordenador de 1500 € se paga el día que se compra, aunque se use varios años.
+
+Por eso una empresa con beneficios puede quedarse sin dinero, y una con pérdidas puede tener caja durante un
+tiempo. Lo que se mira para no cerrar es la caja.
+
+</Explica>
+
+<Explica concepto="plan-de-tesoreria">
+
+## El plan de tesorería
+
+El **plan de tesorería** prevé, mes a mes, lo que se va a **cobrar** y a **pagar**, y cuánto dinero quedará en la
+cuenta al final de cada mes:
+
+$$
+\text{caja al final del mes} = \text{caja al principio} + \text{cobros} - \text{pagos}
+$$
+
+Es lo que en Empresas y Organizaciones se llama [[organizaciones/presupuesto-de-tesoreria|presupuesto de
+tesorería]]. Sirve para ver **con tiempo** cuándo va a faltar dinero, y buscarlo antes.
+
+**Ejemplo.** Nerea e Ilyas empiezan con 30 000 € de sus ahorros. Las clínicas pagan cada mes, así que los cobros
+son los ingresos del tema 12; los pagos, los 10 200 € fijos más 6 € por clínica (tema 13):
+
+| Mes | Clínicas | Cobros | Pagos | Saldo del mes | Caja al final |
+|---|---|---|---|---|---|
+| | | | | | 30 000 € |
+| 1 | 10 | 400 € | 10 260 € | −9860 € | 20 140 € |
+| 2 | 22 | 880 € | 10 332 € | −9452 € | 10 688 € |
+| 3 | 35 | 1400 € | 10 410 € | −9010 € | 1678 € |
+| 4 | 50 | 2000 € | 10 500 € | −8500 € | −6822 € |
+| 5 | 66 | 2640 € | 10 596 € | −7956 € | −14 778 € |
+| 6 | 83 | 3320 € | 10 698 € | −7378 € | −22 156 € |
+
+En el mes 4 la caja se queda en negativo: con solo sus ahorros, Turnia no puede pagar ese mes. Lo saben ahora,
+y no en el mes 4.
+
+</Explica>
+
+<Explica concepto="consumo-de-caja">
+
+## El consumo de caja
+
+El **consumo de caja** (en inglés, *burn rate*) es el dinero que la empresa pierde cada mes. Se da de dos formas:
+
+- **Bruto**: todo lo que se paga en el mes. En el mes 1 de Turnia, 10 260 €.
+- **Neto**: lo que se paga menos lo que se cobra. En el mes 1, $10\,260 - 400 = 9860$ €.
+
+El que se usa para saber cuánto se aguanta es el **neto**. El bruto dice cuánto cuesta la empresa aunque no
+venda nada.
+
+</Explica>
+
+<Explica concepto="meses-de-autonomia">
+
+## Los meses de autonomía
+
+Los **meses de autonomía** (en inglés, *runway*, la pista que le queda a un avión para despegar) son los que la
+empresa aguanta con la caja que tiene:
+
+$$
+\text{meses de autonomía} = \frac{\text{caja}}{\text{consumo neto al mes}}
+$$
+
+**Ejemplo.** Al empezar, Turnia tiene $30\,000 : 9860 \approx 3$ meses. Es lo que se ve en la tabla: en el mes 4 ya
+no llega.
+
+Si el consumo baja a medida que llegan clientes, como en Turnia, la cuenta con el consumo de hoy se queda **corta**
+y da algo menos de lo que se aguantará de verdad. Aun así, es una buena alarma: por debajo de **seis meses**,
+conviene estar ya buscando dinero, porque conseguirlo suele tardar varios meses.
+
+</Explica>
+
+<Explica concepto="necesidad-de-financiacion">
+
+## La travesía y cuánto dinero hace falta
+
+Al principio, una *startup* gasta más de lo que cobra, y la caja baja. A medida que llegan clientes, baja cada
+vez más despacio, hasta que un mes se cobra más de lo que se paga y empieza a subir. Ese camino es la
+**travesía**: la caja de Turnia, siguiendo la previsión, mes a mes:
+
+<Grafica
+  descripcion="Caja de Turnia al final de cada mes, de 0 a 24 meses, empezando con 30 000 €. Baja deprisa al principio, pasa por debajo de cero en el mes 4 y sigue bajando cada vez más despacio hasta el punto más bajo, −63 874 €, en el mes 19. Desde ahí empieza a subir."
+  x={[0, 24]} y={[-80000, 40000]} paso={[2, 10000]} marcas={[2, 2]} ejes={['meses', '€ en caja']}
+  segmentos={[
+    { desde: [0, 30000], hasta: [1, 20140], color: 1 },
+    { desde: [1, 20140], hasta: [2, 10688], color: 1 },
+    { desde: [2, 10688], hasta: [3, 1678], color: 1 },
+    { desde: [3, 1678], hasta: [4, -6822], color: 1 },
+    { desde: [4, -6822], hasta: [5, -14778], color: 1 },
+    { desde: [5, -14778], hasta: [6, -22156], color: 1 },
+    { desde: [6, -22156], hasta: [7, -28888], color: 1 },
+    { desde: [7, -28888], hasta: [8, -34940], color: 1 },
+    { desde: [8, -34940], hasta: [9, -40346], color: 1 },
+    { desde: [9, -40346], hasta: [10, -45140], color: 1 },
+    { desde: [10, -45140], hasta: [11, -49322], color: 1 },
+    { desde: [11, -49322], hasta: [12, -52926], color: 1 },
+    { desde: [12, -52926], hasta: [13, -55986], color: 1 },
+    { desde: [13, -55986], hasta: [14, -58502], color: 1 },
+    { desde: [14, -58502], hasta: [15, -60508], color: 1 },
+    { desde: [15, -60508], hasta: [16, -62038], color: 1 },
+    { desde: [16, -62038], hasta: [17, -63092], color: 1 },
+    { desde: [17, -63092], hasta: [18, -63704], color: 1 },
+    { desde: [18, -63704], hasta: [19, -63874], color: 1 },
+    { desde: [19, -63874], hasta: [20, -63636], color: 1 },
+    { desde: [20, -63636], hasta: [21, -62990], color: 1 },
+    { desde: [21, -62990], hasta: [22, -61970], color: 1 },
+    { desde: [22, -61970], hasta: [23, -60576], color: 1 },
+    { desde: [23, -60576], hasta: [24, -58842], color: 1 },
+  ]}
+  puntos={[{ x: 19, y: -63874, etiqueta: 'Punto más bajo', lado: 's', color: 1 }]}
+/>
+
+Su forma recuerda a una **J**, y a la parte baja se la llama a menudo el **valle de la muerte**: es donde
+cierran las empresas que se quedan sin dinero antes de llegar al final.
+
+El **punto más bajo** de la caja dice **cuánto dinero hace falta**. Turnia llega a −63 874 € en el mes 19: con sus
+30 000 €, le faltan unos 64 000 €. Y como la previsión puede fallar, conviene pedir algo **más**, un colchón. Nerea
+e Ilyas deciden buscar 80 000 €; cómo conseguirlos es el tema 15.
+
+Fíjate en que la caja empieza a subir en el mes 20, pero **sigue en negativo** muchos meses: dejar de perder dinero
+cada mes no es haber recuperado lo perdido.
+
+</Explica>
+
+<Explica concepto="escenarios">
+
+## Los escenarios
+
+La previsión es una hipótesis, y la caja depende de ella. Por eso el plan se hace con varios **escenarios**:
+
+- **Base**: lo que se espera.
+- **Pesimista**: las ventas van peor; por ejemplo, llegan un 30 % menos de clientes.
+- **Optimista**: van mejor; por ejemplo, un 30 % más.
+
+**Ejemplo.** Con los mismos costes, el punto más bajo de la caja de Turnia, empezando desde cero, sería:
+
+| Escenario | Clínicas nuevas | Punto más bajo | Mes |
+|---|---|---|---|
+| Pesimista | Un 30 % menos | Unos −141 000 € | 32 |
+| Base | Las previstas | Unos −94 000 € | 19 |
+| Optimista | Un 30 % más | Unos −72 000 € | 14 |
+
+En el pesimista hace falta **mucho más** dinero, y durante **mucho más** tiempo. No hace falta financiarse para lo
+peor, pero sí saber **qué se haría**: recortar anuncios, retrasar una contratación o buscar más dinero antes.
+Conviene decidir de antemano en qué momento se haría, por ejemplo "si en el mes 6 tenemos menos de 60 clínicas".
+
+</Explica>
+
+## El plan económico-financiero
+
+El [[organizaciones/plan-economico-financiero|plan económico-financiero]] reúne todos estos números, normalmente
+para tres años, el primero mes a mes:
+
+- La **previsión de ventas** (tema 12).
+- Los **costes** y el **punto de equilibrio** (tema 13).
+- La **cuenta de resultados** prevista: ingresos menos gastos de cada año, para ver cuándo llegan los beneficios.
+- El **plan de tesorería** y el **punto más bajo** de la caja, en varios escenarios.
+- La **financiación**: cuánto dinero hace falta, cuándo y de dónde saldrá (tema 15).
+
+Más que acertar, el plan sirve para **entender el negocio**: qué número pesa más (el abandono, el coste de
+captación, el precio) y qué pasa si falla. Y se revisa cada mes con lo que pasa de verdad.
+
+## Para practicar
+
+- Una empresa tiene 45 000 € en caja, cobra 6000 € al mes y paga 13 500 €. ¿Cuál es su consumo neto? ¿Cuántos meses
+  de autonomía tiene?
+- Un estudio de diseño factura 8000 € en enero a una empresa que paga a 60 días. ¿En qué mes entra el dinero? ¿Y si
+  sus pagos de enero y febrero son de 5000 € al mes y empieza con 6000 € en caja?
+- Continúa el plan de tesorería de Turnia con los meses 7 y 8: 102 y 122 clínicas.
+- Explica por qué una empresa con beneficios puede quedarse sin dinero. Pon un ejemplo.

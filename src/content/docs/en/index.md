@@ -57,5 +57,5 @@ order.
 
 12. [Estimating demand](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
 13. [Costs and the break-even point](temario/tema-13/) · [summary](resumen/tema-13/) · [exercises](ejercicios/tema-13/) · [exam](ejercicios/tema-13/examen/)
-14. Cash flow and the financial plan
+14. [Cash flow and the financial plan](temario/tema-14/) · [summary](resumen/tema-14/)
 15. Funding the company

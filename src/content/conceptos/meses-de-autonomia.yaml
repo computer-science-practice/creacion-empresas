@@ -1,0 +1,15 @@
+nombre: { es: "Meses de autonomía", en: "Runway" }
+tipo: regla
+definicion:
+  es: 'Los meses que la empresa aguanta con la caja que tiene (runway): caja / consumo neto al mes. Si el consumo baja con las ventas, la cuenta se queda corta. Por debajo de seis meses conviene estar ya buscando dinero, porque conseguirlo tarda.'
+  en: 'The months the company can last with the cash it has: cash / net monthly burn. If the burn falls as sales grow, the calculation comes out short. Below six months, it is best to be already looking for money, because raising it takes time.'
+ejemplo:
+  es: 'Turnia empieza con 30 000 € y un consumo neto de 9860 €: 30 000 / 9860 ≈ 3 meses.'
+  en: 'Turnia starts with €30 000 and a net burn of €9860: 30 000 / 9860 ≈ 3 months.'
+alias: { es: ["runway", "autonomía", "meses que se aguanta", "pista"], en: ["cash runway", "months of runway", "months left"] }
+relacionados: [consumo-de-caja, necesidad-de-financiacion]
+errores:
+  - es: 'Dividir la caja entre lo que se cobra, o entre lo que se paga, en lugar de entre la diferencia.'
+    en: 'Dividing the cash by what is collected, or by what is paid, instead of by the difference.'
+  - es: 'Esperar a quedarse sin caja para buscar dinero: conseguirlo suele tardar varios meses.'
+    en: 'Waiting until cash runs out to look for money: raising it usually takes several months.'

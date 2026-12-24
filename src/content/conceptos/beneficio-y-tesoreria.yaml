@@ -1,0 +1,15 @@
+nombre: { es: "Beneficio y tesorería", en: "Profit and cash" }
+tipo: definicion
+definicion:
+  es: 'El beneficio compara los ingresos y los gastos de un periodo; la tesorería, o caja, es el dinero que hay de verdad en la cuenta. No van a la par porque las ventas no siempre se cobran ni los gastos se pagan el mismo mes: clientes que pagan tarde, pagos de golpe, cobros por adelantado, compras que duran años. Para no cerrar se mira la caja.'
+  en: 'Profit compares the revenue and expenses of a period; cash is the money really in the account. They do not move together because sales are not always collected, nor expenses paid, in the same month: customers who pay late, lump-sum payments, payments in advance, purchases that last for years. To avoid closing, you watch the cash.'
+ejemplo:
+  es: 'Un estudio que factura 8000 € en enero a una empresa que paga a 60 días cuenta la venta en el beneficio de enero, pero el dinero no llega hasta marzo.'
+  en: 'A studio that invoices €8000 in January to a company that pays at 60 days counts the sale in January''s profit, but the money does not arrive until March.'
+alias: { es: ["tesorería", "caja", "cobros y pagos", "cobrar a 60 días", "liquidez"], en: ["cash", "cash position", "receipts and payments", "60-day payment terms", "liquidity"] }
+relacionados: [plan-de-tesoreria, { id: organizaciones/flujo-de-caja, nombre: { es: "Flujo de caja", en: "Cash flow" } }]
+errores:
+  - es: 'Pensar que una empresa con beneficios no puede quedarse sin dinero.'
+    en: 'Thinking that a profitable business cannot run out of money.'
+  - es: 'Contar una venta en la caja del mes en que se hace, aunque se cobre más tarde.'
+    en: 'Counting a sale in the cash of the month it is made, even though it is collected later.'

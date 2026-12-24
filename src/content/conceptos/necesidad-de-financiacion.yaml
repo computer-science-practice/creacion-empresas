@@ -1,0 +1,15 @@
+nombre: { es: "Necesidad de financiación", en: "Funding need" }
+tipo: regla
+definicion:
+  es: 'Cuánto dinero hace falta para atravesar el tiempo en que se gasta más de lo que se cobra: el punto más bajo de la caja prevista, más un colchón por si la previsión falla. La caja suele tener forma de J, y a su parte baja se la llama el valle de la muerte. Dejar de perder cada mes no es haber recuperado lo perdido.'
+  en: 'How much money is needed to get through the period when more is spent than collected: the lowest point of the forecast cash, plus a cushion in case the forecast fails. Cash usually follows a J shape, and its low part is often called the valley of death. Stopping losing money each month is not the same as having recovered what was lost.'
+ejemplo:
+  es: 'La caja de Turnia, que empieza con 30 000 €, llega a −63 874 € en el mes 19: le faltan unos 64 000 €. Con un colchón, buscan 80 000 €.'
+  en: 'Turnia''s cash, starting at €30 000, reaches −€63 874 in month 19: it is about €64 000 short. With a cushion, they look for €80 000.'
+alias: { es: ["punto más bajo de la caja", "valle de la muerte", "curva en J", "travesía", "colchón"], en: ["lowest cash point", "valley of death", "J curve", "cash cushion", "funding requirement"] }
+relacionados: [plan-de-tesoreria, escenarios, meses-de-autonomia]
+errores:
+  - es: 'Pedir justo lo que dice el punto más bajo, sin colchón.'
+    en: 'Asking for exactly what the lowest point says, with no cushion.'
+  - es: 'Tomar como necesidad la pérdida de un solo mes en lugar del punto más bajo de la caja acumulada.'
+    en: 'Taking a single month''s loss as the need instead of the lowest point of cumulative cash.'

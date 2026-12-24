@@ -1,0 +1,13 @@
+nombre: { es: "Escenarios", en: "Scenarios" }
+tipo: metodo
+definicion:
+  es: 'Hacer el plan con varias previsiones: la base, una pesimista y una optimista, por ejemplo con un 30 % menos y un 30 % más de clientes. En el pesimista hace falta más dinero y durante más tiempo; no hace falta financiarse para lo peor, pero sí saber de antemano qué se haría y en qué momento.'
+  en: 'Making the plan with several forecasts: the base case, a pessimistic one and an optimistic one, for example with 30% fewer and 30% more customers. In the pessimistic one more money is needed for longer; you need not fund for the worst, but you should know in advance what you would do and when.'
+ejemplo:
+  es: 'El punto más bajo de la caja de Turnia, desde cero: unos −141 000 € en el pesimista (mes 32), −94 000 € en el base (mes 19) y −72 000 € en el optimista (mes 14).'
+  en: "The lowest point of Turnia's cash, from zero: about −€141 000 in the pessimistic case (month 32), −€94 000 in the base case (month 19) and −€72 000 in the optimistic one (month 14)."
+alias: { es: ["escenario pesimista", "escenario base", "escenario optimista", "análisis de escenarios"], en: ["pessimistic scenario", "base case", "optimistic scenario", "scenario analysis"] }
+relacionados: [necesidad-de-financiacion, prevision-de-ventas]
+errores:
+  - es: 'Hacer solo el escenario base, como si la previsión fuera a cumplirse.'
+    en: 'Making only the base case, as if the forecast were bound to come true.'

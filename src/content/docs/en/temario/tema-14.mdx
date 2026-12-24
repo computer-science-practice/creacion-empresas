@@ -1,0 +1,204 @@
+---
+title: 'Topic 14. Cash flow and the financial plan'
+description: Why profit is not cash, the month-by-month cash flow plan, the burn rate and the runway, the stretch until the business pays for itself and how much money is needed, scenarios and the financial plan.
+sidebar:
+  label: '14. Cash flow and the financial plan'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+With the sales forecast from topic 12 and the costs from topic 13, Turnia knows it loses money until it has 300
+clinics. This topic's question is the one that closes more startups than any other: **is there enough money to
+get there?** A company can have a good product, customers and a profitable future, and still close because one
+month it cannot pay the salaries.
+
+<Explica concepto="beneficio-y-tesoreria">
+
+## Profit is not cash
+
+**Profit** compares the revenue and expenses of a period; **cash** is the money really in the account. They do
+not move together, because a sale is not always **collected** in the same month, nor is an expense **paid** in
+the same month:
+
+- **Customers who pay late.** A company selling to other companies may be paid at 60 days: January's sale counts
+  in January's profit, but the money arrives in March.
+- **Lump-sum payments.** Insurance of €1200 a year is an expense of €100 a month, but it is paid in full in
+  January.
+- **Payments in advance.** If a clinic pays a whole year of Turnia in advance, €480 comes in in the first month,
+  although the revenue is €40 each month.
+- **Purchases that last.** A €1500 computer is paid for the day it is bought, although it is used for several
+  years.
+
+That is why a profitable company can run out of money, and a loss-making one can have cash for a while. What you
+watch to avoid closing is the cash.
+
+</Explica>
+
+<Explica concepto="plan-de-tesoreria">
+
+## The cash flow plan
+
+The **cash flow plan** forecasts, month by month, what will be **collected** and **paid**, and how much money
+will be left in the account at the end of each month:
+
+$$
+\text{cash at the end of the month} = \text{cash at the start} + \text{receipts} - \text{payments}
+$$
+
+In Business and Organisations this is called the [[organizaciones/presupuesto-de-tesoreria|cash budget]]. It
+shows **in good time** when money will run short, so that it can be found beforehand.
+
+**Example.** Nerea and Ilyas start with €30 000 of their savings. The clinics pay every month, so the receipts
+are the revenue from topic 12; the payments, the €10 200 of fixed costs plus €6 per clinic (topic 13):
+
+| Month | Clinics | Receipts | Payments | Month's balance | Cash at the end |
+|---|---|---|---|---|---|
+| | | | | | €30 000 |
+| 1 | 10 | €400 | €10 260 | −€9860 | €20 140 |
+| 2 | 22 | €880 | €10 332 | −€9452 | €10 688 |
+| 3 | 35 | €1400 | €10 410 | −€9010 | €1678 |
+| 4 | 50 | €2000 | €10 500 | −€8500 | −€6822 |
+| 5 | 66 | €2640 | €10 596 | −€7956 | −€14 778 |
+| 6 | 83 | €3320 | €10 698 | −€7378 | −€22 156 |
+
+In month 4 cash goes negative: with only their savings, Turnia cannot pay that month. They know it now, not in
+month 4.
+
+</Explica>
+
+<Explica concepto="consumo-de-caja">
+
+## The burn rate
+
+The **burn rate** is the money the company loses each month. It is given in two ways:
+
+- **Gross**: everything paid in the month. In Turnia's month 1, €10 260.
+- **Net**: what is paid minus what is collected. In month 1, $10\,260 - 400 = 9860$ €.
+
+The one used to know how long you can last is the **net** burn. The gross burn says how much the company costs
+even if it sells nothing.
+
+</Explica>
+
+<Explica concepto="meses-de-autonomia">
+
+## The runway
+
+The **runway** (the strip a plane has left to take off) is the number of months the company can last with the
+cash it has:
+
+$$
+\text{runway} = \frac{\text{cash}}{\text{net monthly burn}}
+$$
+
+**Example.** At the start, Turnia has $30\,000 : 9860 \approx 3$ months. That is what the table shows: by month 4
+it no longer makes it.
+
+If the burn falls as customers arrive, as at Turnia, the calculation with today's burn comes out **short** and
+gives a little less than it will really last. Even so, it is a good alarm: below **six months**, you should
+already be looking for money, because raising it usually takes several months.
+
+</Explica>
+
+<Explica concepto="necesidad-de-financiacion">
+
+## The stretch and how much money is needed
+
+At first, a startup spends more than it collects, and cash falls. As customers arrive, it falls more and more
+slowly, until one month more is collected than paid and it starts to rise. That path is the **stretch** to get
+through: Turnia's cash, following the forecast, month by month:
+
+<Grafica
+  descripcion="Turnia's cash at the end of each month, from 0 to 24 months, starting with €30 000. It falls quickly at first, drops below zero in month 4 and keeps falling more and more slowly to its lowest point, −€63 874, in month 19. From there it starts to rise."
+  x={[0, 24]} y={[-80000, 40000]} paso={[2, 10000]} marcas={[2, 2]} ejes={['months', '€ in cash']}
+  segmentos={[
+    { desde: [0, 30000], hasta: [1, 20140], color: 1 },
+    { desde: [1, 20140], hasta: [2, 10688], color: 1 },
+    { desde: [2, 10688], hasta: [3, 1678], color: 1 },
+    { desde: [3, 1678], hasta: [4, -6822], color: 1 },
+    { desde: [4, -6822], hasta: [5, -14778], color: 1 },
+    { desde: [5, -14778], hasta: [6, -22156], color: 1 },
+    { desde: [6, -22156], hasta: [7, -28888], color: 1 },
+    { desde: [7, -28888], hasta: [8, -34940], color: 1 },
+    { desde: [8, -34940], hasta: [9, -40346], color: 1 },
+    { desde: [9, -40346], hasta: [10, -45140], color: 1 },
+    { desde: [10, -45140], hasta: [11, -49322], color: 1 },
+    { desde: [11, -49322], hasta: [12, -52926], color: 1 },
+    { desde: [12, -52926], hasta: [13, -55986], color: 1 },
+    { desde: [13, -55986], hasta: [14, -58502], color: 1 },
+    { desde: [14, -58502], hasta: [15, -60508], color: 1 },
+    { desde: [15, -60508], hasta: [16, -62038], color: 1 },
+    { desde: [16, -62038], hasta: [17, -63092], color: 1 },
+    { desde: [17, -63092], hasta: [18, -63704], color: 1 },
+    { desde: [18, -63704], hasta: [19, -63874], color: 1 },
+    { desde: [19, -63874], hasta: [20, -63636], color: 1 },
+    { desde: [20, -63636], hasta: [21, -62990], color: 1 },
+    { desde: [21, -62990], hasta: [22, -61970], color: 1 },
+    { desde: [22, -61970], hasta: [23, -60576], color: 1 },
+    { desde: [23, -60576], hasta: [24, -58842], color: 1 },
+  ]}
+  puntos={[{ x: 19, y: -63874, etiqueta: 'Lowest point', lado: 's', color: 1 }]}
+/>
+
+Its shape is like a **J**, and its low part is often called the **valley of death**: it is where companies that
+run out of money before reaching the end close down.
+
+The **lowest point** of the cash says **how much money is needed**. Turnia reaches −€63 874 in month 19: with its
+€30 000, it is about €64 000 short. And since the forecast may be wrong, it is wise to ask for a little **more**,
+a cushion. Nerea and Ilyas decide to look for €80 000; how to raise it is topic 15.
+
+Notice that cash starts to rise in month 20, but **stays negative** for many months: stopping losing money each
+month is not the same as having recovered what was lost.
+
+</Explica>
+
+<Explica concepto="escenarios">
+
+## Scenarios
+
+The forecast is a hypothesis, and cash depends on it. That is why the plan is made with several **scenarios**:
+
+- **Base**: what is expected.
+- **Pessimistic**: sales go worse; for example, 30% fewer customers arrive.
+- **Optimistic**: they go better; for example, 30% more.
+
+**Example.** With the same costs, the lowest point of Turnia's cash, starting from zero, would be:
+
+| Scenario | New clinics | Lowest point | Month |
+|---|---|---|---|
+| Pessimistic | 30% fewer | About −€141 000 | 32 |
+| Base | As forecast | About −€94 000 | 19 |
+| Optimistic | 30% more | About −€72 000 | 14 |
+
+In the pessimistic case **much more** money is needed, for **much longer**. You do not have to raise money for
+the worst case, but you should know **what you would do**: cut advertising, delay a hire or look for more money
+earlier. It is best to decide in advance at what point you would do it, for example "if we have fewer than 60
+clinics in month 6".
+
+</Explica>
+
+## The financial plan
+
+The [[organizaciones/plan-economico-financiero|financial plan]] brings all these numbers together, usually for
+three years, the first month by month:
+
+- The **sales forecast** (topic 12).
+- The **costs** and the **break-even point** (topic 13).
+- The forecast **income statement**: revenue minus expenses for each year, to see when profits arrive.
+- The **cash flow plan** and the **lowest point** of the cash, in several scenarios.
+- The **funding**: how much money is needed, when and where it will come from (topic 15).
+
+More than getting it right, the plan helps you **understand the business**: which number matters most (churn,
+acquisition cost, price) and what happens if it fails. And it is reviewed every month against what really
+happens.
+
+## Practice
+
+- A company has €45 000 in cash, collects €6000 a month and pays €13 500. What is its net burn? How many months of
+  runway does it have?
+- A design studio invoices €8000 in January to a company that pays at 60 days. In what month does the money come
+  in? And if its payments in January and February are €5000 a month and it starts with €6000 in cash?
+- Continue Turnia's cash flow plan for months 7 and 8: 102 and 122 clinics.
+- Explain why a profitable company can run out of money. Give an example.

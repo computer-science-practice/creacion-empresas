@@ -1,0 +1,15 @@
+nombre: { es: "Plan de tesorería", en: "Cash flow plan" }
+tipo: metodo
+definicion:
+  es: 'La previsión, mes a mes, de lo que se va a cobrar y pagar y del dinero que quedará: caja al final del mes = caja al principio + cobros − pagos. Sirve para ver con tiempo cuándo faltará dinero y buscarlo antes.'
+  en: 'The month-by-month forecast of what will be collected and paid and of the money that will be left: cash at the end of the month = cash at the start + receipts − payments. It shows in good time when money will run short, so it can be found beforehand.'
+ejemplo:
+  es: 'Turnia empieza con 30 000 €. En el mes 1 cobra 400 € y paga 10 260 €: acaba con 20 140 €. En el mes 4 la caja pasa a −6822 €: con solo sus ahorros no llega.'
+  en: 'Turnia starts with €30 000. In month 1 it collects €400 and pays €10 260: it ends with €20 140. In month 4 cash goes to −€6822: with only its savings it does not make it.'
+alias: { es: ["presupuesto de tesorería", "previsión de tesorería", "caja al final del mes", "saldo del mes"], en: ["cash budget", "cash forecast", "closing cash", "monthly balance"] }
+relacionados: [beneficio-y-tesoreria, consumo-de-caja, necesidad-de-financiacion, { id: organizaciones/presupuesto-de-tesoreria, nombre: { es: "Presupuesto de tesorería", en: "Cash budget" } }]
+errores:
+  - es: 'Poner los ingresos y gastos del mes en lugar de los cobros y pagos.'
+    en: 'Entering the month''s revenue and expenses instead of its receipts and payments.'
+  - es: 'Olvidar sumar la caja con la que se empieza el mes.'
+    en: 'Forgetting to add the cash at the start of the month.'

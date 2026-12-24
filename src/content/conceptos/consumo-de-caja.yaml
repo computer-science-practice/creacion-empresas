@@ -1,0 +1,13 @@
+nombre: { es: "Consumo de caja", en: "Burn rate" }
+tipo: regla
+definicion:
+  es: 'El dinero que la empresa pierde cada mes (burn rate). El bruto es todo lo que paga en el mes; el neto, lo que paga menos lo que cobra. Para saber cuánto se aguanta se usa el neto.'
+  en: 'The money the company loses each month. The gross burn is everything it pays in the month; the net burn, what it pays minus what it collects. To know how long it can last, the net burn is used.'
+ejemplo:
+  es: 'En el mes 1, Turnia paga 10 260 € (consumo bruto) y cobra 400 €: el consumo neto es 10 260 − 400 = 9860 €.'
+  en: 'In month 1, Turnia pays €10 260 (gross burn) and collects €400: the net burn is 10 260 − 400 = €9860.'
+alias: { es: ["burn rate", "consumo bruto", "consumo neto", "quemar caja"], en: ["burn", "gross burn", "net burn", "cash burn"] }
+relacionados: [meses-de-autonomia, plan-de-tesoreria]
+errores:
+  - es: 'Usar el consumo bruto para calcular los meses de autonomía: olvida lo que se cobra.'
+    en: 'Using the gross burn to calculate the runway: it forgets what is collected.'
