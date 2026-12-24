@@ -1,0 +1,36 @@
+---
+title: Summary
+description: Entrepreneurship summaries for revision.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A condensed version of each topic, for revision.
+
+## Starting up
+
+1. Entrepreneurship and innovation
+2. The founding team
+3. Working under uncertainty
+
+## From problem to solution
+
+4. Finding a problem
+5. Interviewing customers
+6. Customers and competitors
+7. Coming up with the solution
+8. Minimum viable product and prototypes
+
+## The business model
+
+9. The business model
+10. Revenue and pricing
+11. Marketing, sales and traction
+
+## The numbers
+
+12. Estimating demand
+13. Costs and the break-even point
+14. Cash flow and the financial plan
+15. Funding the company

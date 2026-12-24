@@ -1,0 +1,36 @@
+---
+title: Temario
+description: Temario de Creación de Empresas, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura. Los temas se publican uno a uno.
+
+## Emprender
+
+1. Emprender e innovar
+2. El equipo fundador
+3. Trabajar con incertidumbre
+
+## Del problema a la solución
+
+4. Encontrar un problema
+5. Entrevistar a clientes
+6. Clientes y competencia
+7. Idear la solución
+8. Producto mínimo viable y prototipos
+
+## El modelo de negocio
+
+9. El modelo de negocio
+10. Ingresos y precio
+11. Marketing, ventas y tracción
+
+## Los números
+
+12. Estimar la demanda
+13. Costes y punto de equilibrio
+14. Tesorería y plan económico-financiero
+15. Financiar la empresa

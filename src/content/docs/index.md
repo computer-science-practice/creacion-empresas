@@ -1,0 +1,59 @@
+---
+title: Creación de Empresas
+description: Material de refuerzo para aprender a crear una empresa innovadora (emprender con incertidumbre, validar el problema y la solución con clientes, el modelo de negocio, la demanda, los costes, la tesorería y la financiación), para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+La mayoría de las empresas nuevas no fracasan porque su producto esté mal hecho, sino porque nadie lo
+necesitaba o porque se quedaron sin dinero antes de venderlo. Esta asignatura enseña a evitarlo: cómo se
+encuentra un problema que valga la pena, cómo se comprueba con clientes de verdad antes de construir nada,
+cómo se diseña un modelo de negocio y cómo se hacen las cuentas para saber si la empresa aguanta hasta
+que empieza a ganar dinero.
+
+Lo básico de la empresa (las formas jurídicas, los trámites, la estrategia o el análisis de inversiones)
+se explica en [Empresas y Organizaciones](https://computer-science-practice.github.io/organizaciones/), y
+aquí se enlaza cuando hace falta.
+
+Según la universidad, esta materia tiene otros nombres, como "Emprendimiento", "Iniciativa Emprendedora" o
+"Creación de Empresas y Planes de Negocio". El contenido también puede variar: compáralo con la guía
+docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con ejemplos propios.
+- **Conceptos**: una ficha por definición, método o herramienta. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
+
+Los temas se publican uno a uno. Cada uno se apoya en los anteriores, así que lo mejor es seguir el
+orden.
+
+## Los temas
+
+### Emprender
+
+1. Emprender e innovar
+2. El equipo fundador
+3. Trabajar con incertidumbre
+
+### Del problema a la solución
+
+4. Encontrar un problema
+5. Entrevistar a clientes
+6. Clientes y competencia
+7. Idear la solución
+8. Producto mínimo viable y prototipos
+
+### El modelo de negocio
+
+9. El modelo de negocio
+10. Ingresos y precio
+11. Marketing, ventas y tracción
+
+### Los números
+
+12. Estimar la demanda
+13. Costes y punto de equilibrio
+14. Tesorería y plan económico-financiero
+15. Financiar la empresa

@@ -1,0 +1,59 @@
+---
+title: Entrepreneurship
+description: Study material for learning how to create an innovative company (starting up under uncertainty, validating the problem and the solution with customers, the business model, demand, costs, cash flow and funding), for Computer Science degree students.
+tableOfContents: false
+---
+
+Most new companies do not fail because their product is badly made, but because nobody needed it or
+because they ran out of money before selling it. This subject teaches how to avoid that: how to find a
+problem worth solving, how to check it with real customers before building anything, how to design a
+business model and how to do the numbers to know whether the company will last until it starts making
+money.
+
+The basics of business (legal forms, paperwork, strategy or investment appraisal) are explained in
+[Business and Organisations](https://computer-science-practice.github.io/organizaciones/en/), and linked
+from here when needed.
+
+Depending on the university, this subject has other names, such as "Emprendimiento", "Iniciativa
+Emprendedora" or "Creación de Empresas y Planes de Negocio" in Spanish. The content may also vary: compare
+it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with original examples.
+- **Concepts**: one card per definition, method or tool. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
+Topics are published one at a time. Each one builds on the previous ones, so it is best to follow the
+order.
+
+## The topics
+
+### Starting up
+
+1. Entrepreneurship and innovation
+2. The founding team
+3. Working under uncertainty
+
+### From problem to solution
+
+4. Finding a problem
+5. Interviewing customers
+6. Customers and competitors
+7. Coming up with the solution
+8. Minimum viable product and prototypes
+
+### The business model
+
+9. The business model
+10. Revenue and pricing
+11. Marketing, sales and traction
+
+### The numbers
+
+12. Estimating demand
+13. Costs and the break-even point
+14. Cash flow and the financial plan
+15. Funding the company
