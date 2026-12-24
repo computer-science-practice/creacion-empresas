@@ -1,0 +1,212 @@
+---
+title: 'Tema 3. Trabajar con incertidumbre'
+description: Las hipótesis de negocio y cómo se ponen a prueba con experimentos, el desarrollo de clientes, el ciclo construir-medir-aprender, cuándo pivotar y los encajes problema-solución y producto-mercado.
+sidebar:
+  label: '3. Trabajar con incertidumbre'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Una [[pyme|pyme]] que abre una panadería sabe más o menos cuánto pan venderá. Una [[startup|*startup*]] no
+sabe casi nada: ni si su cliente existe, ni cuánto pagará, ni cómo llegar a él. Durante años, la forma de
+empezar fue escribir un [[organizaciones/plan-de-negocio|plan de negocio]] de cinco años y ejecutarlo. Con tanta incertidumbre, ese plan es una
+lista de suposiciones, y muchas empresas descubrían que eran falsas cuando ya se habían gastado el dinero.
+
+Este tema presenta la forma de trabajar que se usa hoy, y que siguen los temas siguientes: tratar cada
+suposición como una hipótesis, comprobarla con experimentos baratos y cambiar de rumbo pronto si hace falta.
+Se apoya en dos ideas conocidas, el **desarrollo de clientes** y el método ***lean startup***.
+
+## Hipótesis y experimentos
+
+<Explica concepto="hipotesis-de-negocio">
+
+Una **hipótesis de negocio** es algo que se cree cierto sobre el negocio y que todavía no se ha comprobado.
+Todo plan está lleno de ellas, aunque no se digan. Las de Turnia, por ejemplo:
+
+1. Las clínicas pequeñas pierden muchas horas por pacientes que no avisan.
+2. Un recordatorio por mensaje reduce esas ausencias.
+3. Las clínicas pagarían unos 40 € al mes por ello.
+4. Se puede llegar a ellas a través de los colegios de fisioterapeutas.
+
+Hay dos grandes grupos. Las **hipótesis de valor** dicen que el producto resuelve algo que el cliente quiere
+(la 1, la 2 y la 3). Las **hipótesis de crecimiento** dicen cómo se llegará a muchos clientes (la 4).
+
+Para que sirva, una hipótesis tiene que poder **resultar falsa**, y para eso tiene que ser concreta: quién,
+qué y cuánto. "Las clínicas necesitan modernizarse" no se puede desmentir: cualquier resultado encaja. "Las
+clínicas de fisioterapia con dos a cinco profesionales pierden al menos tres horas a la semana por pacientes
+que no avisan" sí.
+
+No hay tiempo para comprobarlas todas a la vez. Se empieza por las **más arriesgadas**: las que, si son
+falsas, hunden el negocio, y de las que menos se sabe. Para Turnia, la 1 y la 3: si las clínicas no pierden
+tiempo, o no pagan, lo demás da igual.
+
+</Explica>
+
+<Explica concepto="experimento">
+
+### Cómo se diseña un experimento
+
+Un **experimento** es una prueba rápida y barata que pone a prueba una hipótesis. Se diseña **antes** de
+hacerlo, contestando cuatro preguntas:
+
+| Pregunta | Huerto Vecino |
+|---|---|
+| ¿Qué hipótesis comprueba? | Hay gente en la ciudad dispuesta a pagar 25 € al mes por un huerto |
+| ¿Qué se mide? | Cuántas personas dejan una reserva con sus datos, sabiendo el precio |
+| ¿Qué resultado es un éxito? | Al menos 50 reservas |
+| ¿En cuánto tiempo? | Dos semanas de anuncios en redes, con 200 € |
+
+El **criterio de éxito** se fija antes de ver los datos. Si se fija después, cualquier resultado parece
+bueno: "40 reservas no está mal para empezar". Fijado antes, 40 es un fracaso, y obliga a preguntarse por qué.
+
+Un buen experimento mide lo que la gente **hace**, no lo que dice. Que alguien conteste en una encuesta "sí,
+pagaría" cuesta poco; dejar sus datos para reservar un huerto sabiendo el precio cuesta más, y pagar una
+señal, más todavía. Cuanto más le cuesta al cliente, más fiable es el resultado.
+
+**Ejemplo.** El anuncio de Huerto Vecino llega a 6000 personas, 300 entran en la página y 72 dejan una
+reserva. Como 72 es más que 50, la hipótesis se mantiene por ahora. No está demostrada para siempre: es el
+mejor conocimiento que se tiene, y el siguiente experimento la pondrá a prueba con más exigencia (por
+ejemplo, pidiendo una señal de 10 €).
+
+</Explica>
+
+## El desarrollo de clientes
+
+<Explica concepto="desarrollo-de-clientes">
+
+El **desarrollo de clientes** es un método para buscar el modelo de negocio: en lugar de planificarlo desde
+la oficina, se sale a hablar con clientes y se comprueba cada hipótesis con ellos. Tiene cuatro pasos:
+
+1. **Descubrimiento de clientes**: averiguar quién tiene el problema y cómo de grave es, hablando con ellos.
+   Se empieza por el problema, no por el producto (temas 4 y 5).
+2. **Validación de clientes**: comprobar que algunos clientes **compran** de verdad, sin regalos ni descuentos
+   especiales, y que se puede repetir la venta.
+3. **Creación de clientes**: con un modelo que funciona, crear demanda para llegar a muchos (tema 11).
+4. **Construcción de la empresa**: solo ahora se contrata, se organizan los departamentos y se pasa de
+   buscar el modelo a ejecutarlo.
+
+Los dos primeros pasos son la **búsqueda**, y los dos últimos, la **ejecución**. Si la validación falla, se
+vuelve al descubrimiento. El error más caro es saltar a los pasos 3 y 4 (contratar comerciales, gastar en
+publicidad, abrir oficinas) antes de validar: se acelera algo que todavía no funciona.
+
+**Ejemplo.** Nerea e Ilyas no contratarán a ningún comercial hasta que diez clínicas les paguen sin
+descuentos. Hasta entonces, venden ellos mismos: así oyen cada objeción.
+
+</Explica>
+
+## Construir, medir y aprender
+
+<Explica concepto="construir-medir-aprender">
+
+El método ***lean startup*** resume la forma de avanzar en un ciclo de tres pasos:
+
+1. **Construir** lo mínimo que permita probar una hipótesis.
+2. **Medir** qué hacen los clientes con ello.
+3. **Aprender** si la hipótesis era cierta, y decidir el siguiente paso.
+
+Y se vuelve a empezar. Lo que mide el avance de una *startup* no son las líneas de código ni las horas de
+trabajo, sino el **aprendizaje validado**: lo que se ha comprobado con datos sobre los clientes. Como el
+dinero se acaba, gana quien completa el ciclo **más deprisa**.
+
+El ciclo se recorre en un orden, pero se **piensa al revés**: primero qué hay que aprender, después qué hay
+que medir para saberlo y, por último, qué es lo mínimo que hay que construir para medirlo. Si se empieza por
+construir, se acaba construyendo de más.
+
+**Ejemplo.** Turnia quiere saber si una lista de espera llena los huecos que dejan las cancelaciones. En lugar
+de programarla, Ilyas escribe a mano por mensaje, durante un mes, a los pacientes en espera de dos clínicas
+cada vez que alguien cancela (construir). Cuenta cuántos huecos se llenan (medir): 27 de 45, seis de cada
+diez. Aprende que la lista de espera funciona y que merece la pena programarla (aprender). Le ha costado un
+mes de mensajes, no tres meses de programación.
+
+</Explica>
+
+<Explica concepto="pivotar">
+
+### Pivotar o perseverar
+
+Después de cada ciclo hay tres decisiones posibles:
+
+- **Perseverar**: la hipótesis se confirma y se sigue por el mismo camino.
+- **Pivotar**: los datos dicen que algo importante no funciona, y se **cambia una parte de la estrategia**
+  conservando lo aprendido.
+- **Abandonar**: no queda ninguna hipótesis razonable que probar, o se acaba el dinero.
+
+Un pivote no es empezar de cero con otra idea: es cambiar **una** pieza y mantener las demás. Los tipos más
+habituales:
+
+| Pivote | Qué cambia | Ejemplo |
+|---|---|---|
+| De segmento de clientes | A quién se vende | Las clínicas no pagan, pero los fisioterapeutas que trabajan solos sí |
+| De problema | Qué problema se resuelve | El problema de las clínicas no son las ausencias, sino cobrar a las aseguradoras |
+| De función | Una parte pasa a ser todo el producto, o el producto pasa a ser una parte de otro mayor | Los usuarios solo usan la lista de espera: se convierte en el producto |
+| De canal | Cómo se llega al cliente | Vender a través de los distribuidores de material de fisioterapia |
+| De modelo de ingresos | Cómo se cobra | De una cuota fija a una comisión por cada hueco llenado |
+
+Hay que pivotar a tiempo, pero no a cada mal dato. Si se cambia de rumbo antes de que el experimento termine,
+se cambian tantas cosas a la vez que no se sabe qué ha fallado.
+
+</Explica>
+
+## Los dos encajes
+
+La búsqueda del modelo tiene dos hitos que dicen si se va por buen camino.
+
+<Explica concepto="encaje-problema-solucion">
+
+### Encaje problema-solución
+
+Se alcanza el **encaje problema-solución** cuando se ha comprobado que **un grupo de clientes tiene un problema
+que le importa de verdad** y que **la solución propuesta lo resuelve a sus ojos**. Se comprueba hablando con
+clientes y enseñándoles la solución (una maqueta, un prototipo), antes de construirla entera.
+
+**Ejemplo.** Nerea e Ilyas hablan con 30 clínicas: 24 pierden varias horas a la semana por las ausencias y
+han probado a llamar el día antes, sin mucho éxito. Al enseñarles una maqueta de Turnia, 18 piden probarla.
+Hay encaje problema-solución.
+
+Todavía no saben si las clínicas pagarán, si lo usarán cada día ni si lo recomendarán. Eso es el segundo
+encaje.
+
+</Explica>
+
+<Explica concepto="encaje-producto-mercado">
+
+### Encaje producto-mercado
+
+Se alcanza el **encaje producto-mercado** cuando el producto satisface tan bien a un mercado con suficientes
+clientes que estos **lo compran, lo siguen usando y lo recomiendan**. No hay un número exacto que lo
+demuestre, pero sí señales:
+
+- Los clientes **no se van**: después de unos meses, la mayoría sigue usándolo.
+- Llegan clientes **sin que se les busque**, recomendados por otros.
+- Los clientes se quejan cuando el producto falla: lo necesitan.
+- En la **prueba del 40 %**, se pregunta a los usuarios "¿cómo te sentirías si ya no pudieras usar el
+  producto?". Si al menos el 40 % contesta "muy decepcionado", es una buena señal.
+
+**Ejemplo.** Un año después, el 90 % de las clínicas de Turnia sigue pagando, la mitad de las nuevas llegan
+recomendadas y, de 50 clínicas encuestadas, 23 estarían muy decepcionadas sin Turnia: el 46 %. Las señales
+apuntan al encaje.
+
+Antes de este encaje, gastar mucho en captar clientes es llenar un cubo agujereado: entran, pero se van. Por
+eso, en el desarrollo de clientes, crecer viene después de validar.
+
+| | Encaje problema-solución | Encaje producto-mercado |
+|---|---|---|
+| Qué se comprueba | El problema importa y la solución lo resuelve | Los clientes compran, se quedan y recomiendan |
+| Cómo | Entrevistas, maquetas, prototipos | Ventas, uso, recomendaciones, la prueba del 40 % |
+| Cuándo | Antes de construir el producto entero | Con el producto en el mercado |
+
+</Explica>
+
+## Para practicar
+
+- Escribe tres hipótesis de un negocio que conozcas. ¿Cuál es la más arriesgada? ¿Cómo la escribirías para que
+  se pudiera desmentir?
+- Diseña un experimento para comprobar si los estudiantes de tu facultad pagarían 5 € al mes por unos apuntes
+  revisados: qué mides, qué resultado sería un éxito y en cuánto tiempo.
+- Un experimento tenía como criterio de éxito que el 10 % de los visitantes se apuntara. Se apuntan 45 de 600.
+  ¿Se cumple? ¿Qué harías?
+- Una aplicación de recetas descubre que casi todos sus usuarios la usan solo para hacer la lista de la
+  compra. ¿Qué tipo de pivote podría hacer?
+- De 80 usuarios encuestados, 28 estarían muy decepcionados si el producto desapareciera. ¿Qué indica la
+  prueba del 40 %?

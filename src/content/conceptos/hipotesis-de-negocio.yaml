@@ -1,0 +1,15 @@
+nombre: { es: "Hipótesis de negocio", en: "Business hypothesis" }
+tipo: definicion
+definicion:
+  es: 'Algo que se cree cierto sobre el negocio y que todavía no se ha comprobado: quién tiene el problema, cuánto pagaría, cómo se llegará a esos clientes. Se escribe de forma que se pueda comprobar si es falsa, y se empieza por las más arriesgadas: las que, si fallan, hunden el negocio.'
+  en: 'Something believed true about the business that has not yet been checked: who has the problem, how much they would pay, how those customers will be reached. It is written so that it can be shown to be false, and the riskiest ones are tackled first: those that, if wrong, sink the business.'
+ejemplo:
+  es: '"Las clínicas de fisioterapia con dos a cinco profesionales pierden al menos tres horas a la semana por pacientes que no avisan" se puede comprobar. "Las clínicas necesitan modernizarse" no.'
+  en: '"Physiotherapy clinics with two to five professionals lose at least three hours a week to patients who do not warn them" can be checked. "Clinics need to modernise" cannot.'
+alias: { es: ["hipótesis", "supuesto", "suposición", "hipótesis de valor", "hipótesis de crecimiento", "supuestos más arriesgados"], en: ["hypothesis", "assumption", "value hypothesis", "growth hypothesis", "riskiest assumption", "leap-of-faith assumption"] }
+relacionados: [experimento, construir-medir-aprender]
+errores:
+  - es: 'Escribir hipótesis tan vagas que ningún resultado puede desmentirlas: si nada puede salir mal, no se aprende nada.'
+    en: 'Writing hypotheses so vague that no result can disprove them: if nothing can go wrong, nothing is learnt.'
+  - es: 'Empezar por las hipótesis fáciles de comprobar en vez de por las más arriesgadas.'
+    en: 'Starting with the hypotheses that are easy to check instead of the riskiest ones.'

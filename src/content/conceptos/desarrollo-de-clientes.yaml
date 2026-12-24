@@ -1,0 +1,13 @@
+nombre: { es: "Desarrollo de clientes", en: "Customer development" }
+tipo: metodo
+definicion:
+  es: 'Método para buscar el modelo de negocio saliendo a hablar con clientes en vez de planificar desde la oficina. Tiene cuatro pasos: descubrir a los clientes y su problema, validar que compran, crear demanda para llegar a muchos y, solo entonces, construir la empresa para crecer.'
+  en: 'A method for searching for the business model by going out to talk to customers instead of planning from the office. It has four steps: discovering customers and their problem, validating that they buy, creating demand to reach many and, only then, building the company to grow.'
+ejemplo:
+  es: 'Turnia no contrata comerciales ni abre oficina hasta que diez clínicas le pagan sin descuentos: antes, Nerea e Ilyas venden ellos mismos.'
+  en: 'Turnia hires no salespeople and opens no office until ten clinics pay it without discounts: before that, Nerea and Ilyas sell themselves.'
+alias: { es: ["descubrimiento de clientes", "validación de clientes", "creación de clientes", "salir del edificio", "customer development"], en: ["customer discovery", "customer validation", "customer creation", "get out of the building"] }
+relacionados: [hipotesis-de-negocio, encaje-problema-solucion, encaje-producto-mercado]
+errores:
+  - es: 'Saltar a crecer (contratar, gastar en publicidad) antes de validar que los clientes compran: se acelera algo que todavía no funciona.'
+    en: 'Jumping to growth (hiring, spending on advertising) before validating that customers buy: something that does not work yet gets accelerated.'

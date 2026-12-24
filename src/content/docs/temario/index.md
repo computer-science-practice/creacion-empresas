@@ -12,7 +12,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 
 1. [Emprender e innovar](tema-1/)
 2. [El equipo fundador](tema-2/)
-3. Trabajar con incertidumbre
+3. [Trabajar con incertidumbre](tema-3/)
 
 ## Del problema a la solución
 

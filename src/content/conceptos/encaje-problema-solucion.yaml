@@ -1,0 +1,13 @@
+nombre: { es: "Encaje problema-solución", en: "Problem-solution fit" }
+tipo: definicion
+definicion:
+  es: 'Se alcanza cuando se ha comprobado que un grupo de clientes tiene un problema que le importa de verdad y que la solución propuesta lo resuelve a sus ojos. Se comprueba hablando con clientes y enseñándoles la solución, antes de construirla entera.'
+  en: 'It is reached when it has been checked that a group of customers has a problem that really matters to them and that the proposed solution solves it in their eyes. It is checked by talking to customers and showing them the solution, before building it in full.'
+ejemplo:
+  es: 'Nerea e Ilyas hablan con treinta clínicas: veinticuatro pierden horas por las ausencias, y al enseñarles una maqueta, dieciocho piden probarla.'
+  en: 'Nerea and Ilyas talk to thirty clinics: twenty-four lose hours to no-shows, and when shown a mock-up, eighteen ask to try it.'
+alias: { es: ["problem-solution fit", "encaje del problema", "validar el problema"], en: ["problem solution fit", "validate the problem"] }
+relacionados: [encaje-producto-mercado, desarrollo-de-clientes]
+errores:
+  - es: 'Confundirlo con el encaje producto-mercado: que los clientes digan que la solución les sirve no demuestra que vayan a comprarla y seguir usándola.'
+    en: 'Confusing it with product-market fit: customers saying the solution helps them does not prove they will buy it and keep using it.'

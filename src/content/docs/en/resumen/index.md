@@ -12,7 +12,7 @@ A condensed version of each topic, for revision.
 
 1. [Entrepreneurship and innovation](tema-1/)
 2. [The founding team](tema-2/)
-3. Working under uncertainty
+3. [Working under uncertainty](tema-3/)
 
 ## From problem to solution
 

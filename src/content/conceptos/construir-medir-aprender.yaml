@@ -1,0 +1,15 @@
+nombre: { es: "Construir-medir-aprender", en: "Build-measure-learn" }
+tipo: metodo
+definicion:
+  es: 'Ciclo con el que una startup avanza: construye lo mínimo para probar una hipótesis, mide qué hacen los clientes y aprende si era cierta, para decidir el siguiente paso. Lo que cuenta es el aprendizaje validado, comprobado con datos, y gana quien completa el ciclo más deprisa.'
+  en: 'The loop through which a start-up moves forward: it builds the minimum to test a hypothesis, measures what customers do and learns whether it was true, to decide the next step. What counts is validated learning, checked with data, and whoever completes the loop fastest wins.'
+ejemplo:
+  es: 'Turnia no programa la lista de espera entera: Ilyas avisa a mano por mensaje a los pacientes en espera de dos clínicas durante un mes (construir), cuenta cuántos huecos se llenan (medir) y ve que se llenan seis de cada diez (aprender).'
+  en: 'Turnia does not program the whole waiting list: Ilyas texts waiting patients at two clinics by hand for a month (build), counts how many slots are filled (measure) and sees that six in ten are filled (learn).'
+alias: { es: ["ciclo construir medir aprender", "aprendizaje validado", "lean startup", "método lean startup", "iterar"], en: ["build measure learn loop", "validated learning", "lean startup", "iterate"] }
+relacionados: [hipotesis-de-negocio, experimento, pivotar]
+errores:
+  - es: 'Empezar por construir: se piensa al revés, primero qué hay que aprender, después qué medir y, por último, lo mínimo que hay que construir para medirlo.'
+    en: 'Starting by building: you plan backwards, first what must be learnt, then what to measure and, last, the minimum that must be built to measure it.'
+  - es: 'Contar como aprendizaje haber construido mucho: si no se ha comprobado ninguna hipótesis, no se ha aprendido nada.'
+    en: 'Counting having built a lot as learning: if no hypothesis has been tested, nothing has been learnt.'

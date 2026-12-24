@@ -1,0 +1,15 @@
+nombre: { es: "Encaje producto-mercado", en: "Product-market fit" }
+tipo: definicion
+definicion:
+  es: 'Se alcanza cuando el producto satisface tan bien a un mercado con suficientes clientes que estos lo compran, lo siguen usando y lo recomiendan. Señales: los clientes no se van, llegan otros sin que se les busque y, en la prueba del 40 %, al menos el 40 % de los usuarios dice que le decepcionaría mucho dejar de tenerlo.'
+  en: 'It is reached when the product satisfies a market with enough customers so well that they buy it, keep using it and recommend it. Signs: customers do not leave, others arrive without being sought and, in the 40% test, at least 40 in 100 users say they would be very disappointed to lose it.'
+ejemplo:
+  es: 'Un año después, el 90 % de las clínicas de Turnia sigue pagando, la mitad de las nuevas llegan recomendadas por otras y el 46 % dice que le decepcionaría mucho perderla.'
+  en: 'A year later, 90% of Turnia''s clinics are still paying, half of the new ones arrive recommended by others and 46% say they would be very disappointed to lose it.'
+alias: { es: ["product-market fit", "ajuste producto-mercado", "prueba del 40 %", "prueba de Sean Ellis", "muy decepcionado"], en: ["product market fit", "PMF", "40% test", "Sean Ellis test", "very disappointed"] }
+relacionados: [encaje-problema-solucion, desarrollo-de-clientes]
+errores:
+  - es: 'Creer que se tiene por haber conseguido muchos usuarios con publicidad: si se van al poco tiempo, no hay encaje.'
+    en: 'Believing you have it because you got many users through advertising: if they leave soon after, there is no fit.'
+  - es: 'Crecer (contratar, gastar mucho en captar clientes) antes de alcanzarlo: se gasta en llenar un cubo agujereado.'
+    en: 'Growing (hiring, spending heavily on acquiring customers) before reaching it: money is spent filling a leaky bucket.'

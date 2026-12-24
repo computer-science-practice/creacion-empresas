@@ -1,0 +1,15 @@
+nombre: { es: "Experimento", en: "Experiment" }
+tipo: metodo
+definicion:
+  es: 'Prueba rápida y barata que pone a prueba una hipótesis. Se diseña antes de hacerla: qué hipótesis comprueba, qué se va a medir, qué resultado contará como éxito y en cuánto tiempo. El criterio de éxito se fija antes, para no interpretar el resultado a conveniencia.'
+  en: 'A quick, cheap test of a hypothesis. It is designed before running it: which hypothesis it tests, what will be measured, what result will count as success and in how long. The success criterion is set beforehand, so the result is not interpreted to suit oneself.'
+ejemplo:
+  es: 'Hipótesis: hay gente en la ciudad dispuesta a pagar por un huerto. Experimento: un anuncio de dos semanas que lleva a un formulario de reserva con precio. Éxito: al menos 50 reservas.'
+  en: 'Hypothesis: there are people in the city willing to pay for a plot. Experiment: a two-week ad leading to a booking form with a price. Success: at least 50 bookings.'
+alias: { es: ["prueba", "criterio de éxito", "métrica", "validar una hipótesis", "test"], en: ["test", "success criterion", "metric", "validate a hypothesis"] }
+relacionados: [hipotesis-de-negocio, construir-medir-aprender]
+errores:
+  - es: 'Fijar el criterio de éxito después de ver los datos: cualquier resultado acaba pareciendo un éxito.'
+    en: 'Setting the success criterion after seeing the data: any result ends up looking like a success.'
+  - es: 'Medir lo que dice la gente en vez de lo que hace: que alguien diga que pagaría no es lo mismo que pagar.'
+    en: 'Measuring what people say instead of what they do: someone saying they would pay is not the same as paying.'

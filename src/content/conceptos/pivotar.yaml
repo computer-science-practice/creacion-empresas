@@ -1,0 +1,15 @@
+nombre: { es: "Pivotar", en: "Pivot" }
+tipo: definicion
+definicion:
+  es: 'Cambiar una parte importante de la estrategia (el cliente, el problema, el producto, el canal o la forma de cobrar) porque los datos dicen que la actual no funciona, conservando lo aprendido. Las otras decisiones posibles son perseverar, si la hipótesis se confirma, o abandonar.'
+  en: 'Changing an important part of the strategy (the customer, the problem, the product, the channel or the way of charging) because the data say the current one does not work, while keeping what has been learnt. The other possible decisions are to persevere, if the hypothesis is confirmed, or to give up.'
+ejemplo:
+  es: 'Si las clínicas no pagan por Turnia pero los fisioterapeutas que trabajan solos sí, cambiar de cliente es un pivote de segmento. Si los usuarios solo usan la lista de espera, convertirla en el producto entero es un pivote de función.'
+  en: 'If clinics do not pay for Turnia but physiotherapists who work alone do, changing customer is a segment pivot. If users only use the waiting list, turning it into the whole product is a feature pivot.'
+alias: { es: ["pivote", "pivotaje", "perseverar", "cambio de rumbo", "pivote de segmento", "pivote de función"], en: ["pivoting", "persevere", "change of direction", "customer segment pivot", "zoom-in pivot"] }
+relacionados: [construir-medir-aprender, experimento]
+errores:
+  - es: 'Llamar pivote a empezar de cero con otra idea sin relación: pivotar es cambiar una parte y conservar lo aprendido.'
+    en: 'Calling starting from scratch with an unrelated idea a pivot: pivoting is changing one part and keeping what was learnt.'
+  - es: 'Pivotar a cada mal dato, sin esperar a que el experimento termine: se cambia tanto que no se aprende nada.'
+    en: 'Pivoting at every bad data point, without waiting for the experiment to finish: so much changes that nothing is learnt.'

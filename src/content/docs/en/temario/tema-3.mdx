@@ -1,0 +1,208 @@
+---
+title: 'Topic 3. Working under uncertainty'
+description: Business hypotheses and how to test them with experiments, customer development, the build-measure-learn loop, when to pivot, and problem-solution and product-market fit.
+sidebar:
+  label: '3. Working under uncertainty'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+An [[pyme|SME]] opening a bakery knows roughly how much bread it will sell. A [[startup|*start-up*]] knows
+almost nothing: not whether its customer exists, nor how much they will pay, nor how to reach them. For
+years, the way to start was to write a five-year [[organizaciones/plan-de-negocio|business plan]] and execute
+it. With so much uncertainty, that plan is a list of assumptions, and many companies found out they were false
+when the money had already been spent.
+
+This topic presents the way of working used today, which the following topics follow: treating each
+assumption as a hypothesis, checking it with cheap experiments and changing direction early if needed. It
+draws on two well-known ideas, **customer development** and the ***lean startup*** method.
+
+## Hypotheses and experiments
+
+<Explica concepto="hipotesis-de-negocio">
+
+A **business hypothesis** is something believed true about the business that has not yet been checked. Every
+plan is full of them, even if they are not stated. Turnia's, for example:
+
+1. Small clinics lose many hours to patients who do not warn them.
+2. A text-message reminder reduces those no-shows.
+3. Clinics would pay about €40 a month for it.
+4. They can be reached through the physiotherapists' professional associations.
+
+There are two broad groups. **Value hypotheses** say the product solves something the customer wants (1, 2
+and 3). **Growth hypotheses** say how many customers will be reached (4).
+
+To be useful, a hypothesis must be able to **turn out false**, and for that it must be concrete: who, what and
+how much. "Clinics need to modernise" cannot be disproved: any result fits. "Physiotherapy clinics with two
+to five professionals lose at least three hours a week to patients who do not warn them" can.
+
+There is no time to check them all at once. You start with the **riskiest**: those that, if false, sink the
+business, and about which least is known. For Turnia, 1 and 3: if clinics do not lose time, or do not pay,
+the rest does not matter.
+
+</Explica>
+
+<Explica concepto="experimento">
+
+### How an experiment is designed
+
+An **experiment** is a quick, cheap test of a hypothesis. It is designed **before** running it, by answering
+four questions:
+
+| Question | Huerto Vecino |
+|---|---|
+| Which hypothesis does it test? | There are people in the city willing to pay €25 a month for a plot |
+| What is measured? | How many people leave a booking with their details, knowing the price |
+| What result is a success? | At least 50 bookings |
+| In how long? | Two weeks of social media ads, with €200 |
+
+The **success criterion** is set before seeing the data. If it is set afterwards, any result looks good:
+"40 bookings is not bad for a start". Set beforehand, 40 is a failure, and forces you to ask why.
+
+A good experiment measures what people **do**, not what they say. Answering "yes, I would pay" in a survey
+costs little; leaving your details to book a plot knowing the price costs more, and paying a deposit, more
+still. The more it costs the customer, the more reliable the result.
+
+**Example.** Huerto Vecino's ad reaches 6000 people, 300 visit the page and 72 leave a booking. As 72 is more
+than 50, the hypothesis stands for now. It is not proven for ever: it is the best knowledge available, and
+the next experiment will test it more demandingly (for example, asking for a €10 deposit).
+
+</Explica>
+
+## Customer development
+
+<Explica concepto="desarrollo-de-clientes">
+
+**Customer development** is a method for searching for the business model: instead of planning it from the
+office, you go out to talk to customers and check each hypothesis with them. It has four steps:
+
+1. **Customer discovery**: finding out who has the problem and how serious it is, by talking to them. You
+   start with the problem, not the product (topics 4 and 5).
+2. **Customer validation**: checking that some customers really **buy**, without gifts or special discounts,
+   and that the sale can be repeated.
+3. **Customer creation**: with a model that works, creating demand to reach many (topic 11).
+4. **Company building**: only now do you hire, organise departments and move from searching for the model to
+   executing it.
+
+The first two steps are the **search**, and the last two, the **execution**. If validation fails, you go back
+to discovery. The most expensive mistake is jumping to steps 3 and 4 (hiring salespeople, spending on
+advertising, opening offices) before validating: something that does not work yet gets accelerated.
+
+**Example.** Nerea and Ilyas will hire no salesperson until ten clinics pay them without discounts. Until then,
+they sell themselves: that way they hear every objection.
+
+</Explica>
+
+## Build, measure and learn
+
+<Explica concepto="construir-medir-aprender">
+
+The ***lean startup*** method sums up the way forward in a three-step loop:
+
+1. **Build** the minimum that lets you test a hypothesis.
+2. **Measure** what customers do with it.
+3. **Learn** whether the hypothesis was true, and decide the next step.
+
+And start again. What measures a *start-up*'s progress is not lines of code or hours worked, but **validated
+learning**: what has been checked with data about customers. As money runs out, whoever completes the loop
+**fastest** wins.
+
+The loop is travelled in one order, but **planned backwards**: first what must be learnt, then what must be
+measured to know it and, last, the minimum that must be built to measure it. If you start by building, you
+end up building too much.
+
+**Example.** Turnia wants to know whether a waiting list fills the slots left by cancellations. Instead of
+programming it, Ilyas texts the waiting patients at two clinics by hand for a month, every time someone
+cancels (build). He counts how many slots are filled (measure): 27 out of 45, six in ten. He learns that the
+waiting list works and is worth programming (learn). It has cost him a month of messages, not three months of
+programming.
+
+</Explica>
+
+<Explica concepto="pivotar">
+
+### Pivot or persevere
+
+After each loop there are three possible decisions:
+
+- **Persevere**: the hypothesis is confirmed and you carry on the same way.
+- **Pivot**: the data say something important does not work, and you **change one part of the strategy**
+  while keeping what has been learnt.
+- **Give up**: there is no reasonable hypothesis left to test, or the money runs out.
+
+A pivot is not starting from scratch with another idea: it is changing **one** piece and keeping the others.
+The most common types:
+
+| Pivot | What changes | Example |
+|---|---|---|
+| Customer segment | Whom you sell to | Clinics do not pay, but physiotherapists who work alone do |
+| Problem | Which problem is solved | The clinics' problem is not no-shows but billing insurers |
+| Feature | One part becomes the whole product, or the product becomes part of a larger one | Users only use the waiting list: it becomes the product |
+| Channel | How the customer is reached | Selling through physiotherapy equipment distributors |
+| Revenue model | How you charge | From a flat fee to a commission on each filled slot |
+
+You must pivot in time, but not at every bad data point. If you change direction before the experiment is
+over, so many things change at once that you do not know what failed.
+
+</Explica>
+
+## The two fits
+
+The search for the model has two milestones that say whether you are on the right track.
+
+<Explica concepto="encaje-problema-solucion">
+
+### Problem-solution fit
+
+**Problem-solution fit** is reached when it has been checked that **a group of customers has a problem that
+really matters to them** and that **the proposed solution solves it in their eyes**. It is checked by talking
+to customers and showing them the solution (a mock-up, a prototype), before building it in full.
+
+**Example.** Nerea and Ilyas talk to 30 clinics: 24 lose several hours a week to no-shows and have tried
+calling the day before, without much success. When shown a mock-up of Turnia, 18 ask to try it. There is
+problem-solution fit.
+
+They still do not know whether clinics will pay, use it every day or recommend it. That is the second fit.
+
+</Explica>
+
+<Explica concepto="encaje-producto-mercado">
+
+### Product-market fit
+
+**Product-market fit** is reached when the product satisfies a market with enough customers so well that they
+**buy it, keep using it and recommend it**. No exact number proves it, but there are signs:
+
+- Customers **do not leave**: after a few months, most are still using it.
+- Customers arrive **without being sought**, recommended by others.
+- Customers complain when the product fails: they need it.
+- In the **40% test**, users are asked "how would you feel if you could no longer use the product?". If at
+  least 40% answer "very disappointed", it is a good sign.
+
+**Example.** A year later, 90% of Turnia's clinics are still paying, half of the new ones arrive recommended
+and, of 50 clinics surveyed, 23 would be very disappointed without Turnia: 46%. The signs point to fit.
+
+Before this fit, spending heavily on acquiring customers is filling a leaky bucket: they come in, but they
+leave. That is why, in customer development, growing comes after validating.
+
+| | Problem-solution fit | Product-market fit |
+|---|---|---|
+| What is checked | The problem matters and the solution solves it | Customers buy, stay and recommend |
+| How | Interviews, mock-ups, prototypes | Sales, usage, recommendations, the 40% test |
+| When | Before building the whole product | With the product on the market |
+
+</Explica>
+
+## Practice
+
+- Write three hypotheses for a business you know. Which is the riskiest? How would you write it so that it
+  could be disproved?
+- Design an experiment to check whether students at your faculty would pay €5 a month for reviewed notes:
+  what you measure, what result would be a success and in how long.
+- An experiment's success criterion was that 10% of visitors sign up. 45 out of 600 sign up. Is it met? What
+  would you do?
+- A recipe app finds that almost all its users only use it to make shopping lists. What type of pivot could it
+  make?
+- Of 80 users surveyed, 28 would be very disappointed if the product disappeared. What does the 40% test
+  indicate?
