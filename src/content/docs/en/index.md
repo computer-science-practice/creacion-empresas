@@ -33,7 +33,7 @@ order.
 
 ### Starting up
 
-1. Entrepreneurship and innovation
+1. [Entrepreneurship and innovation](temario/tema-1/) · [summary](resumen/tema-1/)
 2. The founding team
 3. Working under uncertainty
 

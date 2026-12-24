@@ -1,0 +1,15 @@
+nombre: { es: "Pyme", en: "SME" }
+tipo: definicion
+definicion:
+  es: 'Pequeña o mediana empresa: en la Unión Europea, la que tiene menos de 250 personas en plantilla y no pasa de 50 millones de euros de facturación anual (o de 43 millones de balance). La mayoría ofrece productos o servicios conocidos y crece poco a poco.'
+  en: 'Small or medium-sized enterprise: in the European Union, one with fewer than 250 staff and no more than 50 million euros of annual turnover (or 43 million on its balance sheet). Most offer well-known products or services and grow gradually.'
+ejemplo:
+  es: 'Una clínica de fisioterapia con seis personas, un taller de bicicletas o una consultora informática de 40 personas son pymes.'
+  en: 'A physiotherapy clinic with six people, a bicycle repair shop or an IT consultancy with 40 people are SMEs.'
+alias: { es: ["pequeña empresa", "mediana empresa", "microempresa", "pequeña y mediana empresa"], en: ["small business", "small and medium-sized enterprise", "micro-enterprise"] }
+relacionados:
+  - startup
+  - { id: organizaciones/clasificacion-de-empresas, nombre: { es: "Clasificación de empresas", en: "Classification of businesses" } }
+errores:
+  - es: 'Pensar que pyme y startup se excluyen por el tamaño: casi todas las startups son pymes por tamaño; lo que cambia es que buscan un modelo escalable en lugar de ejecutar uno conocido.'
+    en: 'Thinking SME and start-up are exclusive because of size: almost all start-ups are SMEs by size; what changes is that they search for a scalable model instead of executing a known one.'

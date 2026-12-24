@@ -1,0 +1,15 @@
+nombre: { es: "Tipos de innovación", en: "Types of innovation" }
+tipo: definicion
+definicion:
+  es: 'Según qué cambia: de producto (un bien o un servicio nuevo o mejorado), de proceso (una forma nueva de producir, entregar u organizar el trabajo) o de modelo de negocio (una forma nueva de crear valor y de cobrar por él).'
+  en: 'By what changes: product innovation (a new or improved good or service), process innovation (a new way of producing, delivering or organising work) or business model innovation (a new way of creating value and charging for it).'
+ejemplo:
+  es: 'Una aplicación de citas es una innovación de producto para quien la vende y una de proceso para la clínica que la usa. Pasar de vender licencias a cobrar una cuota mensual es una innovación de modelo de negocio.'
+  en: 'An appointment app is a product innovation for the company that sells it and a process innovation for the clinic that uses it. Moving from selling licences to charging a monthly fee is a business model innovation.'
+alias: { es: ["innovación de producto", "innovación de proceso", "innovación de modelo de negocio", "innovación en el modelo de negocio"], en: ["product innovation", "process innovation", "business model innovation"] }
+relacionados: [innovacion, innovacion-incremental-y-disruptiva]
+errores:
+  - es: 'Clasificar una innovación sin preguntar para quién: lo que una empresa vende como producto nuevo es, para la que lo compra y lo usa por dentro, una innovación de proceso.'
+    en: 'Classifying an innovation without asking for whom: what one company sells as a new product is, for the company that buys it and uses it internally, a process innovation.'
+  - es: 'Pensar que una innovación de modelo de negocio necesita un producto nuevo: puede vender lo mismo, pero cobrarlo o hacerlo llegar de otra manera.'
+    en: 'Thinking a business model innovation needs a new product: it can sell the same thing, but charge for it or deliver it differently.'

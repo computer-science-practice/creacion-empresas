@@ -1,0 +1,17 @@
+nombre: { es: "Emprendimiento social", en: "Social entrepreneurship" }
+tipo: definicion
+definicion:
+  es: 'Emprender para resolver un problema social o ambiental, que es el fin del proyecto. Los ingresos son el medio para conseguirlo y para que dure, y los beneficios se reinvierten sobre todo en esa misión.'
+  en: 'Starting up to solve a social or environmental problem, which is the purpose of the project. Revenue is the means to achieve it and to make it last, and profits are reinvested mainly in that mission.'
+ejemplo:
+  es: 'Una plataforma une a dueños de terrenos sin cultivar con vecinos que quieren un huerto: cobra una comisión, pero nace para recuperar suelo abandonado y acercar la comida a la ciudad.'
+  en: 'A platform connects owners of uncultivated land with neighbours who want a vegetable plot: it charges a commission, but it was born to bring abandoned land back into use and bring food closer to the city.'
+alias: { es: ["empresa social", "emprendedor social", "impacto social", "empresa de impacto"], en: ["social enterprise", "social entrepreneur", "impact business"] }
+relacionados:
+  - emprender
+  - { id: organizaciones/responsabilidad-social, nombre: { es: "Responsabilidad social", en: "Social responsibility" } }
+errores:
+  - es: 'Confundirlo con una ONG: una empresa social vende y busca ingresos propios; no vive solo de donaciones.'
+    en: 'Confusing it with an NGO: a social enterprise sells and seeks its own revenue; it does not live on donations alone.'
+  - es: 'Confundirlo con la responsabilidad social: esta trata de cómo cualquier empresa gestiona sus efectos; en el emprendimiento social, el problema social es la razón de ser del negocio.'
+    en: 'Confusing it with social responsibility: that is about how any company manages its effects; in social entrepreneurship, the social problem is the reason the business exists.'

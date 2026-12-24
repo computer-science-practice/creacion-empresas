@@ -1,0 +1,19 @@
+nombre: { es: "Emprender", en: "Entrepreneurship" }
+tipo: definicion
+definicion:
+  es: 'Poner en marcha un proyecto nuevo que crea valor para otras personas, asumiendo el riesgo de que salga mal y con recursos que al principio no se tienen. Se puede emprender creando una empresa, dentro de una que ya existe o para resolver un problema social.'
+  en: 'Getting a new project going that creates value for other people, taking the risk that it fails and with resources that are not available at the start. It can be done by creating a company, within an existing one or to solve a social problem.'
+ejemplo:
+  es: 'Una fisioterapeuta y un programador dejan sus trabajos para crear una aplicación de citas para clínicas: emprenden por cuenta propia.'
+  en: 'A physiotherapist and a programmer leave their jobs to create an appointment app for clinics: they start up on their own account.'
+alias: { es: ["emprendimiento", "emprendedor", "emprendedora", "por cuenta propia", "autoempleo"], en: ["entrepreneur", "starting up", "self-employment", "founder"] }
+relacionados:
+  - intraemprendimiento
+  - emprendimiento-social
+  - startup
+  - { id: organizaciones/persona-emprendedora, nombre: { es: "Persona emprendedora", en: "Entrepreneur" } }
+errores:
+  - es: 'Pensar que emprender es solo crear una empresa: también emprende quien lanza un producto nuevo dentro de su empresa.'
+    en: 'Thinking that entrepreneurship only means creating a company: someone who launches a new product within their company is also an entrepreneur.'
+  - es: 'Confundir emprender con tener una idea: la idea no crea valor hasta que alguien la pone en marcha y llega a quien la necesita.'
+    en: 'Confusing entrepreneurship with having an idea: the idea creates no value until someone gets it going and it reaches those who need it.'

@@ -10,7 +10,7 @@ A condensed version of each topic, for revision.
 
 ## Starting up
 
-1. Entrepreneurship and innovation
+1. [Entrepreneurship and innovation](tema-1/)
 2. The founding team
 3. Working under uncertainty
 

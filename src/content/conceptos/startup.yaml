@@ -1,0 +1,19 @@
+nombre: { es: "Startup", en: "Start-up" }
+tipo: definicion
+definicion:
+  es: 'Empresa joven que todavía busca un modelo de negocio que se pueda repetir y hacer crecer mucho, casi siempre con un producto innovador y tecnológico. Trabaja con mucha incertidumbre y suele financiarse con inversores que aceptan el riesgo a cambio de crecer deprisa.'
+  en: 'A young company still searching for a business model that can be repeated and grown a lot, almost always with an innovative, technological product. It works under great uncertainty and is usually funded by investors who accept the risk in exchange for fast growth.'
+ejemplo:
+  es: 'Una aplicación de citas para clínicas que aún no sabe si cobrará a las clínicas o a los pacientes, ni cuál de los dos la quiere más, es una startup. Una gestoría nueva del barrio, que ofrece un servicio conocido, no lo es.'
+  en: 'An appointment app for clinics that does not yet know whether it will charge the clinics or the patients, or which of them wants it more, is a start-up. A new local accountancy office, offering a well-known service, is not.'
+alias: { es: ["empresa emergente", "start-up", "empresa de nueva creación"], en: ["startup", "emerging company", "new venture"] }
+relacionados:
+  - pyme
+  - escalabilidad
+  - innovacion
+  - { id: organizaciones/persona-emprendedora, nombre: { es: "Persona emprendedora", en: "Entrepreneur" } }
+errores:
+  - es: 'Llamar startup a cualquier empresa nueva: lo que la distingue es que busca un modelo de negocio escalable, no su edad ni su tamaño.'
+    en: 'Calling any new company a start-up: what sets it apart is that it is searching for a scalable business model, not its age or size.'
+  - es: 'Pensar que una startup es una versión pequeña de una gran empresa: la gran empresa ejecuta un modelo que ya conoce; la startup todavía lo está buscando.'
+    en: 'Thinking a start-up is a small version of a large company: the large company executes a model it already knows; the start-up is still searching for one.'

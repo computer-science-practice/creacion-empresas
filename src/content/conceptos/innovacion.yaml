@@ -1,0 +1,15 @@
+nombre: { es: "Innovación", en: "Innovation" }
+tipo: definicion
+definicion:
+  es: 'Algo nuevo o mejorado de forma notable (un producto, una manera de trabajar, una manera de hacer negocio) que llega a usarse y aporta valor. Un invento que nadie usa todavía no es una innovación.'
+  en: 'Something new or significantly improved (a product, a way of working, a way of doing business) that actually gets used and adds value. An invention that nobody uses is not yet an innovation.'
+ejemplo:
+  es: 'Un algoritmo que predice qué pacientes faltarán a su cita es un invento mientras está en un artículo; pasa a ser una innovación cuando las clínicas lo usan y llenan los huecos.'
+  en: 'An algorithm that predicts which patients will miss their appointment is an invention while it sits in a paper; it becomes an innovation when clinics use it and fill the gaps.'
+alias: { es: ["innovar", "invención", "invento", "novedad"], en: ["innovate", "invention", "novelty"] }
+relacionados: [tipos-de-innovacion, innovacion-incremental-y-disruptiva, startup]
+errores:
+  - es: 'Confundir innovación con invención: inventar es crear algo nuevo; innovar es llevarlo al uso.'
+    en: 'Confusing innovation with invention: inventing is creating something new; innovating is bringing it into use.'
+  - es: 'Pensar que solo innova la tecnología: cambiar la forma de cobrar o de repartir también es innovar.'
+    en: 'Thinking only technology innovates: changing the way of charging or delivering is innovation too.'

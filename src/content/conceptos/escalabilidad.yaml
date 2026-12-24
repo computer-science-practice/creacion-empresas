@@ -1,0 +1,13 @@
+nombre: { es: "Escalabilidad", en: "Scalability" }
+tipo: definicion
+definicion:
+  es: 'Un negocio es escalable si puede multiplicar sus ingresos sin que sus costes crezcan en la misma proporción. Suele pasar cuando servir a un cliente más cuesta muy poco, como en el software.'
+  en: 'A business is scalable if it can multiply its revenue without its costs growing in the same proportion. This usually happens when serving one more customer costs very little, as with software.'
+ejemplo:
+  es: 'Una aplicación que pasa de 100 a 1000 clínicas multiplica por diez sus ingresos con unos pocos servidores más. Una clínica que quiere atender diez veces más pacientes necesita diez veces más fisioterapeutas: no escala.'
+  en: 'An app that goes from 100 to 1000 clinics multiplies its revenue by ten with a few more servers. A clinic that wants to treat ten times more patients needs ten times more physiotherapists: it does not scale.'
+alias: { es: ["escalable", "modelo escalable", "escalar", "crecimiento escalable"], en: ["scalable", "scale up", "scalable business model"] }
+relacionados: [startup, pyme]
+errores:
+  - es: 'Confundir escalar con crecer: una empresa crece si vende más, pero solo escala si sus costes crecen mucho menos que sus ventas.'
+    en: 'Confusing scaling with growing: a company grows if it sells more, but it only scales if its costs grow much less than its sales.'

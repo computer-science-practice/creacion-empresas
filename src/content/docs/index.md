@@ -33,7 +33,7 @@ orden.
 
 ### Emprender
 
-1. Emprender e innovar
+1. [Emprender e innovar](temario/tema-1/) · [resumen](resumen/tema-1/)
 2. El equipo fundador
 3. Trabajar con incertidumbre
 

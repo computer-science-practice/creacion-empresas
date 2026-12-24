@@ -10,7 +10,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Emprender
 
-1. Emprender e innovar
+1. [Emprender e innovar](tema-1/)
 2. El equipo fundador
 3. Trabajar con incertidumbre
 

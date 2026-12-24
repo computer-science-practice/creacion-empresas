@@ -1,0 +1,13 @@
+nombre: { es: "Intraemprendimiento", en: "Intrapreneurship" }
+tipo: definicion
+definicion:
+  es: 'Emprender dentro de una organización que ya existe: una persona o un equipo propone un producto, un servicio o un negocio nuevo y lo dirige con los medios de la empresa, que asume buena parte del riesgo.'
+  en: 'Entrepreneurship within an existing organisation: a person or a team proposes a new product, service or business and leads it with the company''s means, while the company takes much of the risk.'
+ejemplo:
+  es: 'Un equipo de una empresa de software de contabilidad propone una aplicación de gastos para autónomos y la empresa le da seis meses y presupuesto para probarla.'
+  en: 'A team at an accounting software company proposes an expenses app for the self-employed, and the company gives it six months and a budget to try it.'
+alias: { es: ["intraemprendedor", "intraemprendedora", "emprendimiento corporativo", "emprender dentro de una empresa"], en: ["intrapreneur", "corporate entrepreneurship", "corporate venturing"] }
+relacionados: [emprender, startup]
+errores:
+  - es: 'Pensar que el intraemprendedor no arriesga nada: el dinero es de la empresa, pero se juega su tiempo y su reputación dentro de ella.'
+    en: 'Thinking the intrapreneur risks nothing: the money is the company''s, but they stake their time and reputation within it.'

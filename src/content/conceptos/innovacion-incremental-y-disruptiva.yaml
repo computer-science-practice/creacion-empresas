@@ -1,0 +1,15 @@
+nombre: { es: "Innovación incremental y disruptiva", en: "Incremental and disruptive innovation" }
+tipo: definicion
+definicion:
+  es: 'Según cómo cambia el mercado: la incremental mejora un poco lo que ya hay para los clientes de siempre; la disruptiva empieza más sencilla o más barata, para clientes a los que nadie atendía, y mejora hasta desplazar a los líderes.'
+  en: 'By how the market changes: incremental innovation improves what already exists a little for the usual customers; disruptive innovation starts simpler or cheaper, for customers nobody served, and improves until it displaces the leaders.'
+ejemplo:
+  es: 'Añadir recordatorios por mensaje a un programa de citas es incremental. Una agenda gratuita en el móvil, pensada para fisioterapeutas que trabajan solos y no pagaban ningún programa, que con los años acaba quitando clientes a los grandes programas de clínicas, es disruptiva.'
+  en: 'Adding text-message reminders to an appointment program is incremental. A free phone diary for physiotherapists who work alone and paid for no program, which over the years ends up taking customers from the big clinic programs, is disruptive.'
+alias: { es: ["innovación incremental", "innovación disruptiva", "disrupción", "innovación radical"], en: ["incremental innovation", "disruptive innovation", "disruption", "radical innovation"] }
+relacionados: [innovacion, tipos-de-innovacion]
+errores:
+  - es: 'Llamar disruptiva a cualquier tecnología muy avanzada: un gran salto técnico es una innovación radical; la disruptiva se define por el mercado al que entra (por abajo o donde no había clientes), no por lo avanzada que sea.'
+    en: 'Calling any very advanced technology disruptive: a big technical leap is a radical innovation; disruptive innovation is defined by the market it enters (from below or where there were no customers), not by how advanced it is.'
+  - es: 'Pensar que la incremental no vale nada: la mayoría de las innovaciones son incrementales, y muchas empresas viven de ellas.'
+    en: 'Thinking incremental innovation is worthless: most innovations are incremental, and many companies live on them.'
