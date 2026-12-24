@@ -43,7 +43,7 @@ orden.
 
 4. [Encontrar un problema](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. [Entrevistar a clientes](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
-6. Clientes y competencia
+6. [Clientes y competencia](temario/tema-6/) · [resumen](resumen/tema-6/)
 7. Idear la solución
 8. Producto mínimo viable y prototipos
 

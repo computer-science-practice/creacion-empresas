@@ -1,0 +1,17 @@
+nombre: { es: "Mapa de posicionamiento", en: "Positioning map" }
+tipo: metodo
+definicion:
+  es: 'Un plano con dos ejes, cada uno un atributo que el cliente valora, en el que se colocan los competidores para ver cómo se reparte el mercado y si queda un hueco. Los ejes salen de las entrevistas y miden cosas distintas, y un hueco hay que comprobarlo con clientes antes de darlo por bueno.'
+  en: 'A plane with two axes, each an attribute the customer values, on which competitors are placed to see how the market is divided and whether a gap remains. The axes come from the interviews and measure different things, and a gap must be checked with customers before it is accepted.'
+ejemplo:
+  es: 'Con los ejes especialización y precio, el calendario genérico queda barato y poco especializado, y los programas de gestión y de citas que hay, especializados y caros. El hueco, especializado y barato, es el que busca Turnia.'
+  en: 'With specialisation and price as axes, the generic calendar is cheap and not very specialised, and the existing management and appointment programs, specialised and expensive. The gap, specialised and cheap, is the one Turnia is after.'
+alias: { es: ["mapa perceptual", "posicionamiento", "hueco en el mercado", "ejes del mapa"], en: ["perceptual map", "positioning", "gap in the market", "map axes"] }
+relacionados: [tipos-de-competidores, hipotesis-de-negocio]
+errores:
+  - es: 'Elegir como ejes lo que la empresa hace bien en vez de lo que el cliente valora: el mapa saldrá favorable, pero no dirá nada.'
+    en: 'Choosing as axes what the company is good at instead of what the customer values: the map will look favourable but will say nothing.'
+  - es: 'Dar por hecho que un hueco es una oportunidad: puede estar vacío porque nadie lo quiere o porque no se puede dar a ese precio.'
+    en: 'Assuming a gap is an opportunity: it may be empty because nobody wants it or because it cannot be delivered at that price.'
+  - es: 'Usar dos ejes que miden casi lo mismo, como precio y coste para el cliente: los competidores quedan en una diagonal.'
+    en: 'Using two axes that measure almost the same thing, such as price and cost to the customer: the competitors end up on a diagonal.'

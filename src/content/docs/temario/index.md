@@ -18,7 +18,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 
 4. [Encontrar un problema](tema-4/)
 5. [Entrevistar a clientes](tema-5/)
-6. Clientes y competencia
+6. [Clientes y competencia](tema-6/)
 7. Idear la solución
 8. Producto mínimo viable y prototipos
 

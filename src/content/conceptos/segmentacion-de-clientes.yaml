@@ -1,0 +1,15 @@
+nombre: { es: "Segmentación de clientes", en: "Customer segmentation" }
+tipo: metodo
+definicion:
+  es: 'Dividir a los posibles clientes en grupos, los segmentos, que tienen el mismo problema, lo valoran parecido, compran de la misma forma y se alcanzan por los mismos canales. A personas se segmenta por datos demográficos, comportamiento y necesidades; a empresas, por sector, tamaño, lugar y forma de comprar.'
+  en: 'Dividing potential customers into groups, the segments, that have the same problem, value it similarly, buy in the same way and are reached through the same channels. People are segmented by demographics, behaviour and needs; businesses, by sector, size, location and way of buying.'
+ejemplo:
+  es: 'Para Turnia, "clínicas" es demasiado amplio. Hay al menos tres segmentos: clínicas de dos a cinco profesionales, fisioterapeutas que trabajan solos y hospitales, que compran con concursos largos.'
+  en: 'For Turnia, "clinics" is too broad. There are at least three segments: clinics of two to five professionals, physiotherapists who work alone and hospitals, which buy through long tenders.'
+alias: { es: ["segmentar", "segmento", "segmento de clientes", "criterios de segmentación", "segmentación demográfica"], en: ["segment", "customer segment", "segmentation criteria", "demographic segmentation"] }
+relacionados: [segmento-de-entrada, cliente-tipo, { id: organizaciones/marketing, nombre: { es: "Marketing", en: "Marketing" } }]
+errores:
+  - es: 'Definir el segmento como "todo el mundo" o "cualquiera que tenga móvil": no se puede encontrar ni hablar a un grupo así.'
+    en: 'Defining the segment as "everyone" or "anyone with a phone": such a group cannot be found or spoken to.'
+  - es: 'Agrupar por un dato que no cambia cómo compran (el color favorito, el signo del zodiaco): un segmento sirve si sus miembros tienen el mismo problema.'
+    en: 'Grouping by a fact that does not change how they buy (favourite colour, star sign): a segment is useful if its members share the problem.'

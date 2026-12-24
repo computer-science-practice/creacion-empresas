@@ -1,0 +1,15 @@
+nombre: { es: "Cliente B2B", en: "B2B customer" }
+tipo: definicion
+definicion:
+  es: 'Una empresa que compra a otra (B2B, frente a B2C, que es vender a personas). En la compra intervienen varios papeles: el usuario, que lo usa; quien decide; el comprador, que paga y negocia, y los influenciadores, cuya opinión pesa. Por eso las ventas son más lentas y de importes más altos.'
+  en: 'A business that buys from another (B2B, as opposed to B2C, which is selling to people). Several roles take part in the purchase: the user, who uses it; the decision-maker; the buyer, who pays and negotiates, and the influencers, whose opinion carries weight. That is why sales are slower and for larger amounts.'
+ejemplo:
+  es: 'En una clínica, Turnia la usa la recepcionista, decide la dueña, la paga el socio que lleva las cuentas y opinan los fisioterapeutas. Si la recepcionista la encuentra complicada, la dueña no la comprará.'
+  en: 'In a clinic, Turnia is used by the receptionist, the owner decides, the partner who keeps the accounts pays and the physiotherapists give their opinion. If the receptionist finds it complicated, the owner will not buy it.'
+alias: { es: ["B2B", "B2C", "venta a empresas", "venta a consumidores", "usuario", "quien decide", "decisor", "comprador", "influenciador", "prescriptor", "papeles en la compra"], en: ["B2B", "B2C", "selling to businesses", "selling to consumers", "user", "decision-maker", "buyer", "influencer", "buying roles"] }
+relacionados: [segmentacion-de-clientes, cliente-tipo]
+errores:
+  - es: 'Entrevistar solo al usuario: quien decide y quien paga pueden querer cosas muy distintas, y sin ellos no hay venta.'
+    en: 'Interviewing only the user: the decision-maker and the buyer may want very different things, and without them there is no sale.'
+  - es: 'Pensar que el comprador es quien decide: a menudo solo gestiona el pago de lo que otro ha elegido.'
+    en: 'Thinking the buyer is the one who decides: often they only handle payment for what someone else has chosen.'

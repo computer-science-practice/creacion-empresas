@@ -1,0 +1,15 @@
+nombre: { es: "Segmento de entrada", en: "Beachhead segment" }
+tipo: regla
+definicion:
+  es: 'El primer segmento al que se dirige una startup, para ser en él la mejor opción antes de pasar a los vecinos. Conviene que sufra el problema más que los demás, que se alcance con poco dinero, que sea pequeño pero suficiente y que sus miembros se recomienden entre sí.'
+  en: 'The first segment a startup targets, to become the best option there before moving on to neighbouring ones. It should suffer the problem more than the others, be reachable with little money, be small but sufficient and have members who recommend each other.'
+ejemplo:
+  es: 'Huerto Vecino empieza por los pueblos a menos de una hora de una sola ciudad y por las familias con niños de esa ciudad: son quienes más preguntan, se les encuentra en los colegios y se lo cuentan unos a otros.'
+  en: 'Huerto Vecino starts with the villages less than an hour from a single city and with that city''s families with children: they ask the most, can be found at schools and tell each other.'
+alias: { es: ["primer segmento", "nicho", "segmento inicial", "por dónde empezar", "cabeza de playa"], en: ["first segment", "niche", "initial segment", "where to start", "beachhead"] }
+relacionados: [segmentacion-de-clientes, primeros-clientes]
+errores:
+  - es: 'Ir a por todos los segmentos a la vez para crecer antes: con pocos recursos, no se llega a ser la mejor opción para ninguno.'
+    en: 'Going for every segment at once to grow faster: with few resources, you never become the best option for any of them.'
+  - es: 'Elegir el segmento más grande en lugar del que más sufre el problema: ahí cuesta más vender y se aprende más despacio.'
+    en: 'Choosing the largest segment rather than the one that suffers the problem most: selling there is harder and you learn more slowly.'

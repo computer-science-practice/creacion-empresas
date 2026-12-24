@@ -1,0 +1,191 @@
+---
+title: 'Tema 6. Clientes y competencia'
+description: Cómo se divide a los clientes en segmentos, con qué segmento se empieza, quién interviene en una compra entre empresas, el cliente tipo, los competidores directos, indirectos y sustitutivos y el mapa de posicionamiento.
+sidebar:
+  label: '6. Clientes y competencia'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Con las entrevistas del tema 5 se sabe que el problema existe. Ahora hay que precisar **quién lo tiene**,
+porque "todo el mundo" no es un cliente: no se le puede encontrar, ni hablarle, ni venderle. Y hay que mirar
+**con quién se compite**, porque el cliente ya resuelve el problema de alguna forma, aunque sea mal. Este tema
+trata de las dos cosas: a quién se vende y frente a quién.
+
+## Segmentar a los clientes
+
+<Explica concepto="segmentacion-de-clientes">
+
+**Segmentar** es dividir a los posibles clientes en grupos, los **segmentos**, cuyos miembros se parecen en lo
+que importa para vender: tienen el mismo problema, lo valoran parecido, compran de la misma forma y se les
+llega por los mismos canales.
+
+Los criterios más habituales dependen de a quién se vende:
+
+| Se vende a… | Criterios |
+|---|---|
+| Personas | Demográficos (edad, lugar, ingresos), comportamiento (qué hacen, con qué frecuencia), necesidades y motivos |
+| Empresas | Sector, tamaño, lugar, cómo compran (quién decide, con qué presupuesto) |
+
+Un segmento está bien definido si se puede **reconocer** a sus miembros (se sabe si alguien está dentro o
+fuera), se les puede **alcanzar**, comparten el **problema** y son **suficientes** para sostener el negocio.
+
+**Ejemplo.** Para Turnia, "clínicas" es demasiado amplio. En las entrevistas aparecen al menos tres segmentos:
+clínicas de dos a cinco profesionales (pierden dinero con las ausencias y no tienen quien llame a los
+pacientes), fisioterapeutas que trabajan solos (el mismo problema, pero menos dinero y menos tiempo para
+probar cosas) y hospitales (tienen sus propios programas y compran con concursos largos).
+
+Una empresa puede tener **más de un segmento a la vez** cuando sirve a dos tipos de cliente que se necesitan.
+Huerto Vecino tiene dos: los propietarios de terrenos sin cultivar y la gente de ciudad que quiere un huerto.
+Sin unos, los otros no tienen nada que buscar.
+
+</Explica>
+
+<Explica concepto="segmento-de-entrada">
+
+### Por dónde empezar
+
+Una *startup* no puede atender a todos los segmentos a la vez: no tiene gente ni dinero. Elige uno, el
+**segmento de entrada**, y se concentra en él hasta ser la mejor opción para esos clientes. Después pasa a
+los segmentos vecinos.
+
+Un buen segmento de entrada:
+
+- **Sufre el problema más que los demás**: ahí están los [[primeros-clientes|primeros clientes]].
+- **Se puede alcanzar** con poco dinero.
+- **Es pequeño**, pero lo bastante para aprender y tener las primeras ventas.
+- **Sus miembros se conocen** y se recomiendan entre sí: cada cliente trae al siguiente.
+
+**Ejemplo.** Huerto Vecino empieza por los pueblos a menos de una hora de una sola ciudad, y por las familias
+con niños de esa ciudad: son los que más preguntan en las entrevistas, se les encuentra en los colegios y se
+lo cuentan unos a otros. Otras ciudades vendrán después.
+
+Elegir un segmento no es renunciar a los demás para siempre; es decidir **el orden**.
+
+</Explica>
+
+## Vender a personas o a empresas
+
+<Explica concepto="cliente-b2b">
+
+Se suele distinguir entre vender a personas, **B2C** (del inglés *business to consumer*), y vender a otras
+empresas, **B2B** (*business to business*). La diferencia importante es que, en una empresa, el cliente no es
+una sola persona. En la compra intervienen varios papeles:
+
+| Papel | Qué hace |
+|---|---|
+| **Usuario** | Usa el producto cada día |
+| **Quien decide** | Dice sí o no a la compra |
+| **Comprador** | Paga o gestiona el pago, y negocia el precio |
+| **Influenciador** | No decide, pero su opinión pesa: un técnico, un asesor, un colega de confianza |
+
+A veces una misma persona tiene varios papeles; otras, son cuatro personas distintas que quieren cosas
+diferentes. Por eso las ventas B2B suelen ser **más lentas**, con importes **más altos** y más de una
+reunión.
+
+**Ejemplo.** En una clínica, Turnia la usa la recepcionista (usuaria), decide la dueña (quien decide), la paga
+el socio que lleva las cuentas (comprador) y opinan los fisioterapeutas, que verán sus agendas en ella
+(influenciadores). Si la recepcionista la encuentra complicada, la dueña no comprará, aunque el precio le
+parezca bien.
+
+En B2C también puede pasar: un niño usa un juego que pagan sus padres. Pero en B2B es lo normal, y hay que
+entrevistar a cada papel, no solo a quien usa el producto.
+
+</Explica>
+
+## El cliente tipo
+
+<Explica concepto="cliente-tipo">
+
+El **cliente tipo** (en inglés, *buyer persona*) es la descripción de una persona concreta que representa al
+segmento: cómo se llama, a qué se dedica, qué problema tiene, cómo lo resuelve hoy, qué valora y dónde se la
+encuentra. Sirve para que todo el equipo piense en el mismo cliente al diseñar, al escribir un anuncio o al
+decidir un precio.
+
+**Ejemplo.** "Marta, 41 años, dueña de una clínica de fisioterapia con tres profesionales. Cada semana le
+fallan seis u ocho pacientes sin avisar. Su recepcionista los llama a mano el día antes, cuando tiene tiempo.
+Ha probado los avisos del calendario del móvil, pero no le sirven para toda la clínica. Valora no perder
+tiempo y no pagar por funciones que no usa. Se informa en un grupo de dueños de clínicas de su ciudad."
+
+Tres reglas:
+
+- Se construye con **lo que se ha oído en las entrevistas**, no con lo que se imagina.
+- Es **una persona concreta**, no una media ("de 25 a 55 años, con o sin clínica") que no se parece a nadie.
+- En B2B suele hacer falta **uno por papel**: Marta decide, pero la recepcionista es la usuaria.
+
+</Explica>
+
+## La competencia
+
+<Explica concepto="tipos-de-competidores">
+
+Casi nunca es verdad que "no hay competencia". El cliente que tiene el problema ya hace algo con él, y eso
+con lo que lo resuelve hoy es la competencia. Se distinguen tres tipos:
+
+| Tipo | Qué ofrece | Para Turnia | Para Huerto Vecino |
+|---|---|---|---|
+| **Directos** | Una solución parecida para el mismo cliente | Otro programa de citas para clínicas | Otra plataforma que alquila huertos |
+| **Indirectos** | Otro tipo de producto que resuelve el mismo problema | Un programa de gestión de clínicas que incluye agenda; el calendario genérico del móvil | Los huertos urbanos del ayuntamiento |
+| **Sustitutivos** | Una forma distinta de cubrir la necesidad, a menudo sin comprar nada parecido | Que la recepcionista llame a mano; no hacer nada | Plantar en el balcón; comprar verdura en un mercado de productores |
+
+Los sustitutivos se olvidan con facilidad y son, muchas veces, los más difíciles de vencer: **no hacer nada**
+o seguir con una hoja de cálculo no cuesta dinero ni esfuerzo de cambio. Si el producto no mejora mucho lo que
+el cliente ya hace, se quedará como está.
+
+Para comparar, se hace una **tabla**: los competidores en las filas y, en las columnas, lo que el cliente
+valora (precio, facilidad, lo que resuelve). El análisis de todo el sector, con los nuevos competidores, los
+proveedores y los clientes, es el de las
+[[organizaciones/cinco-fuerzas-de-porter|cinco fuerzas de Porter]], que se estudia en Empresas y
+Organizaciones.
+
+</Explica>
+
+<Explica concepto="mapa-de-posicionamiento">
+
+## El mapa de posicionamiento
+
+Un **mapa de posicionamiento** coloca a los competidores en un plano con dos ejes, cada uno un atributo que
+**el cliente valora**. Sirve para ver de un vistazo cómo se reparte el mercado y si queda algún **hueco**: una
+combinación que los clientes quieren y nadie ofrece.
+
+**Ejemplo.** En las entrevistas, las clínicas pequeñas piden dos cosas: que el programa esté pensado para
+clínicas (no un calendario cualquiera) y que sea barato. Con esos dos ejes:
+
+<Grafica
+  descripcion="Mapa de posicionamiento con la especialización en el eje horizontal y el precio en el vertical. El calendario genérico está abajo a la izquierda: barato y poco especializado. El programa de gestión, arriba a la derecha: caro y muy especializado. Otro programa de citas está algo por debajo de él. Turnia ocupa el hueco de abajo a la derecha: especializado y barato."
+  x={[0, 10]} y={[0, 10]} paso={[5, 5]} numeros={false} ejes={['especialización', 'precio']}
+  puntos={[
+    { x: 2, y: 1.5, etiqueta: 'Calendario genérico', lado: 'e' },
+    { x: 8.5, y: 8.8, etiqueta: 'Programa de gestión', lado: 'o' },
+    { x: 7, y: 6.5, etiqueta: 'Otro programa de citas', lado: 'o' },
+    { x: 8, y: 2.5, etiqueta: 'Turnia', lado: 'o', color: 1 },
+  ]}
+/>
+
+Lo barato no está pensado para clínicas, y lo pensado para clínicas es caro: abajo a la derecha hay un hueco,
+y ahí quiere estar Turnia.
+
+Para que el mapa sirva:
+
+- **Los ejes salen de las entrevistas**: lo que el cliente valora, no lo que la empresa hace bien.
+- **Los dos ejes miden cosas distintas.** "Precio" y "coste para el cliente" son casi lo mismo, y el mapa
+  quedaría en una diagonal.
+- **Un hueco no es una oportunidad por sí mismo.** Puede que esté vacío porque nadie lo quiere, o porque no se
+  puede dar a ese precio. Hay que comprobarlo con clientes, como cualquier otra
+  [[hipotesis-de-negocio|hipótesis]].
+
+</Explica>
+
+## Para practicar
+
+- Divide en segmentos a los posibles clientes de una aplicación para organizar los turnos de los voluntarios
+  de una ONG. ¿Con cuál empezarías y por qué?
+- En una academia de idiomas que compra un programa para poner deberes, ¿quién es el usuario, quién decide,
+  quién paga y quién influye?
+- Escribe el cliente tipo de un servicio de comidas para personas mayores que viven solas.
+- Clasifica los competidores de una aplicación para compartir coche al trabajo: otra aplicación igual, el
+  autobús de empresa, ir en el coche propio, una aplicación de taxis.
+- Elige dos ejes y dibuja el mapa de posicionamiento de las formas de aprender a tocar la guitarra: academia,
+  profesor particular, vídeos gratis, curso en línea de pago. ¿Ves algún hueco?

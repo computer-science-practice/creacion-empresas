@@ -1,0 +1,15 @@
+nombre: { es: "Cliente tipo", en: "Buyer persona" }
+tipo: definicion
+definicion:
+  es: 'La descripción de una persona concreta que representa a un segmento: quién es, qué problema tiene, cómo lo resuelve hoy, qué valora y dónde se la encuentra. Se construye con lo oído en las entrevistas, no con lo que se imagina, y en B2B suele hacer falta uno por papel.'
+  en: 'The description of a specific person who represents a segment: who they are, what problem they have, how they solve it today, what they value and where to find them. It is built from what was heard in the interviews, not from imagination, and in B2B one per role is usually needed.'
+ejemplo:
+  es: '"Marta, 41 años, dueña de una clínica con tres profesionales. Le fallan seis u ocho pacientes a la semana; su recepcionista los llama a mano cuando puede. No quiere pagar por funciones que no usa. Se informa en un grupo de dueños de clínicas de su ciudad."'
+  en: '"Marta, 41, owner of a clinic with three professionals. Six to eight patients a week fail to turn up; her receptionist calls them by hand when she can. She does not want to pay for features she does not use. She keeps informed through a group of clinic owners in her city."'
+alias: { es: ["buyer persona", "persona", "perfil de cliente", "cliente ideal", "arquetipo de cliente"], en: ["persona", "customer profile", "ideal customer", "customer archetype"] }
+relacionados: [segmentacion-de-clientes, cliente-b2b, entrevista-de-problema]
+errores:
+  - es: 'Describir una media que no se parece a nadie ("de 25 a 55 años, con o sin hijos"): el cliente tipo es una persona concreta.'
+    en: 'Describing an average that resembles nobody ("aged 25 to 55, with or without children"): the buyer persona is a specific person.'
+  - es: 'Inventarlo en una tarde sin haber entrevistado a nadie: entonces describe lo que el equipo imagina, no al cliente.'
+    en: 'Making it up in an afternoon without having interviewed anyone: then it describes what the team imagines, not the customer.'

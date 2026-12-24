@@ -1,0 +1,15 @@
+nombre: { es: "Tipos de competidores", en: "Types of competitors" }
+tipo: definicion
+definicion:
+  es: 'Los directos ofrecen una solución parecida al mismo cliente; los indirectos, otro tipo de producto que resuelve el mismo problema; los sustitutivos, una forma distinta de cubrir la necesidad, a menudo sin comprar nada parecido, incluido no hacer nada. Casi nunca es verdad que no haya competencia.'
+  en: 'Direct competitors offer a similar solution to the same customer; indirect ones, another kind of product that solves the same problem; substitutes, a different way of meeting the need, often without buying anything similar, including doing nothing. It is almost never true that there is no competition.'
+ejemplo:
+  es: 'Para Huerto Vecino, otra plataforma que alquila huertos es un competidor directo; los huertos urbanos del ayuntamiento, uno indirecto, y plantar en el balcón o comprar verdura en un mercado de productores, sustitutivos.'
+  en: 'For Huerto Vecino, another platform that rents out plots is a direct competitor; the council''s urban allotments, an indirect one, and planting on the balcony or buying vegetables at a farmers'' market, substitutes.'
+alias: { es: ["competencia", "competidores directos", "competidores indirectos", "sustitutivos", "productos sustitutivos", "no hacer nada", "tabla de competidores"], en: ["competition", "direct competitors", "indirect competitors", "substitutes", "substitute products", "doing nothing", "competitor table"] }
+relacionados: [mapa-de-posicionamiento, { id: organizaciones/cinco-fuerzas-de-porter, nombre: { es: "Cinco fuerzas de Porter", en: "Porter's five forces" } }]
+errores:
+  - es: 'Decir que no hay competencia porque nadie vende lo mismo: el cliente ya resuelve el problema de alguna forma, y esa forma compite.'
+    en: 'Saying there is no competition because nobody sells the same thing: the customer already solves the problem somehow, and that way competes.'
+  - es: 'Olvidar los sustitutivos: seguir con una hoja de cálculo o no hacer nada no cuesta dinero ni esfuerzo, y suele ganar si la mejora no es grande.'
+    en: 'Forgetting substitutes: carrying on with a spreadsheet or doing nothing costs no money or effort, and usually wins if the improvement is not large.'
