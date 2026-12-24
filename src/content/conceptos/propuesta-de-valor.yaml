@@ -1,0 +1,15 @@
+nombre: { es: "Propuesta de valor", en: "Value proposition" }
+tipo: definicion
+definicion:
+  es: 'Por qué un cliente debería elegir el producto y no lo que usa hoy: qué problema le quita y qué le da. Se escribe para un segmento concreto, habla de beneficios y no de técnica, se compara con la alternativa real del cliente y es una hipótesis que hay que comprobar.'
+  en: 'Why a customer should choose the product rather than what they use today: what problem it takes away and what it gives them. It is written for a specific segment, talks about benefits and not technology, is compared with the customer''s real alternative and is a hypothesis to be tested.'
+ejemplo:
+  es: '"Para las clínicas de dos a cinco profesionales que pierden dinero con los pacientes que no vienen, Turnia es un programa de citas que llena los huecos vacíos. A diferencia de llamar a mano, avisa y ofrece el hueco a la lista de espera sin que nadie haga nada."'
+  en: '"For clinics of two to five professionals that lose money on patients who do not turn up, Turnia is an appointment program that fills empty slots. Unlike calling by hand, it reminds patients and offers the slot to the waiting list without anyone doing anything."'
+alias: { es: ["valor para el cliente", "plantilla de la propuesta de valor", "beneficio principal", "por qué elegirnos"], en: ["customer value", "value proposition template", "main benefit", "why choose us"] }
+relacionados: [lienzo-de-propuesta-de-valor, segmentacion-de-clientes, tipos-de-competidores]
+errores:
+  - es: 'Escribir una lista de funciones o de tecnología ("usa inteligencia artificial en la nube"): al cliente le importa lo que gana.'
+    en: 'Writing a list of features or technology ("uses AI in the cloud"): the customer cares about what they gain.'
+  - es: 'Compararse con un competidor directo y olvidar la alternativa real del cliente, que muchas veces es seguir como está.'
+    en: 'Comparing yourself with a direct competitor and forgetting the customer''s real alternative, which is often to carry on as they are.'

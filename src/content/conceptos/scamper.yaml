@@ -1,0 +1,15 @@
+nombre: { es: "SCAMPER", en: "SCAMPER" }
+tipo: metodo
+definicion:
+  es: 'Lista de siete preguntas para transformar algo que ya existe, una por letra: sustituir, combinar, adaptar (una idea de otro sector), modificar (más grande, más pequeño, distinto), poner otros usos, eliminar y reordenar o invertir.'
+  en: 'A list of seven questions for transforming something that already exists, one per letter: substitute, combine, adapt (an idea from another sector), modify (bigger, smaller, different), put to other uses, eliminate and rearrange or reverse.'
+ejemplo:
+  es: 'Para Huerto Vecino: combinar el huerto con cursos de cultivo, modificar el tamaño (parcelas de 10 m² para quien empieza), eliminar las herramientas (las pone el propietario) y poner otros usos (actividad para colegios).'
+  en: 'For Huerto Vecino: combine the plot with growing courses, modify the size (10 m² plots for beginners), eliminate the tools (the owner provides them) and put to other uses (an activity for schools).'
+alias: { es: ["método SCAMPER", "sustituir", "combinar", "adaptar", "modificar", "poner otros usos", "eliminar", "reordenar"], en: ["SCAMPER method", "substitute", "combine", "adapt", "modify", "put to other uses", "eliminate", "rearrange", "reverse"] }
+relacionados: [pensamiento-lateral, lluvia-de-ideas]
+errores:
+  - es: 'Esperar que las siete preguntas den siete buenas ideas: se trata de mirar desde siete lados y quedarse con lo que sorprenda.'
+    en: 'Expecting the seven questions to give seven good ideas: the point is to look from seven sides and keep whatever surprises.'
+  - es: 'Usarlo sin partir de nada: SCAMPER transforma algo que ya existe, como la forma en que se resuelve hoy el problema.'
+    en: 'Using it without a starting point: SCAMPER transforms something that already exists, such as the way the problem is solved today.'

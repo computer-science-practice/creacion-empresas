@@ -1,0 +1,15 @@
+nombre: { es: "Lienzo de propuesta de valor", en: "Value proposition canvas" }
+tipo: metodo
+definicion:
+  es: 'Herramienta con dos partes enfrentadas: el perfil del cliente (trabajos, frustraciones y alegrías), que se rellena primero con lo oído en las entrevistas, y el mapa de valor (productos y servicios, aliviadores y creadores de alegrías). Hay encaje cuando el mapa responde a lo que más le importa al cliente.'
+  en: 'A tool with two facing parts: the customer profile (jobs, pains and gains), filled in first with what was heard in the interviews, and the value map (products and services, pain relievers and gain creators). There is fit when the map answers what matters most to the customer.'
+ejemplo:
+  es: 'Frustración de una clínica: los huecos vacíos y llamar a mano. Aliviador de Turnia: avisos automáticos y el hueco se ofrece solo a la lista de espera. Alegría: agenda llena; creador: llenarla sin llamar a nadie.'
+  en: 'A clinic''s pain: empty slots and calling by hand. Turnia''s pain reliever: automatic reminders and the slot offered to the waiting list on its own. Gain: a full diary; creator: filling it without calling anyone.'
+alias: { es: ["value proposition canvas", "perfil del cliente", "mapa de valor", "trabajos del cliente", "frustraciones", "alegrías", "aliviadores", "creadores de alegrías", "encaje"], en: ["customer profile", "value map", "customer jobs", "pains", "gains", "pain relievers", "gain creators", "fit"] }
+relacionados: [propuesta-de-valor, encaje-problema-solucion]
+errores:
+  - es: 'Empezar por el mapa de valor: se describe lo que se quiere hacer y después se buscan frustraciones que lo justifiquen.'
+    en: 'Starting with the value map: you describe what you want to build and then look for pains to justify it.'
+  - es: 'Llenar el mapa de valor con funciones que no responden a ninguna frustración ni alegría del perfil.'
+    en: 'Filling the value map with features that answer no pain or gain in the profile.'

@@ -1,0 +1,15 @@
+nombre: { es: "Pensamiento lateral", en: "Lateral thinking" }
+tipo: metodo
+definicion:
+  es: 'Buscar ideas saliendo del camino obvio, cambiando de punto de partida. Técnicas: cuestionar los supuestos, invertir el problema (preguntar cómo empeorarlo y darle la vuelta a cada respuesta), provocar con algo absurdo a propósito y relacionar el problema con un estímulo al azar.'
+  en: 'Looking for ideas by leaving the obvious path, changing the starting point. Techniques: questioning assumptions, reversing the problem (asking how to make it worse and turning each answer round), provoking with something deliberately absurd and relating the problem to a random stimulus.'
+ejemplo:
+  es: '"¿Cómo conseguiríamos que faltaran más pacientes?" Dando citas a meses vista y poniendo difícil cancelar. Al revés: citas cercanas y cancelar fácil, para ofrecer el hueco a otro.'
+  en: '"How would we get more patients to miss appointments?" By giving appointments months ahead and making cancelling hard. The other way round: appointments soon and easy cancelling, so the slot can be offered to someone else.'
+alias: { es: ["cuestionar supuestos", "inversión del problema", "invertir el problema", "provocación", "estímulo al azar", "palabra al azar"], en: ["questioning assumptions", "problem reversal", "reverse the problem", "provocation", "random stimulus", "random word"] }
+relacionados: [pensamiento-divergente-y-convergente, scamper]
+errores:
+  - es: 'Tomar la provocación al pie de la letra: "los pacientes cobran por venir" no es la solución, sino un punto de partida (premiar la asistencia).'
+    en: 'Taking the provocation literally: "patients get paid to come" is not the solution but a starting point (rewarding attendance).'
+  - es: 'Dar por buena una idea por ser original: también se cierra con criterios, como cualquier otra.'
+    en: 'Accepting an idea because it is original: it is also narrowed down with criteria, like any other.'

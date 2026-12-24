@@ -19,7 +19,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 4. [Encontrar un problema](tema-4/)
 5. [Entrevistar a clientes](tema-5/)
 6. [Clientes y competencia](tema-6/)
-7. Idear la solución
+7. [Idear la solución](tema-7/)
 8. Producto mínimo viable y prototipos
 
 ## El modelo de negocio

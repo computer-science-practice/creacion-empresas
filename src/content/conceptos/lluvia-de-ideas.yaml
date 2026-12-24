@@ -1,0 +1,15 @@
+nombre: { es: "Lluvia de ideas", en: "Brainstorming" }
+tipo: metodo
+definicion:
+  es: 'Técnica para generar ideas en grupo sobre una pregunta concreta y en un tiempo fijo, con cuatro reglas: no se critica, cantidad antes que calidad, las ideas locas valen y se construye sobre las de los demás. Funciona mejor si cada uno apunta antes sus ideas en silencio.'
+  en: 'A technique for generating ideas as a group on a specific question in a fixed time, with four rules: no criticism, quantity before quality, wild ideas are welcome and you build on others'' ideas. It works better if everyone first writes down their ideas in silence.'
+ejemplo:
+  es: 'A la pregunta "¿cómo conseguimos que ningún hueco de la agenda se quede vacío?", el equipo de Turnia apunta en veinte minutos treinta ideas: recordatorios, una señal, una lista de espera, premiar a quien nunca falta…'
+  en: 'To the question "how do we make sure no slot in the diary stays empty?", the Turnia team writes down thirty ideas in twenty minutes: reminders, a deposit, a waiting list, rewarding those who never miss…'
+alias: { es: ["brainstorming", "tormenta de ideas", "reglas de la lluvia de ideas", "sí, y además"], en: ["brainstorm", "brainstorming rules", "yes, and"] }
+relacionados: [pensamiento-divergente-y-convergente]
+errores:
+  - es: 'Hacer una pregunta sobre la solución ("¿cómo hacemos la aplicación?") en lugar de sobre el problema: cierra las ideas antes de empezar.'
+    en: 'Asking a question about the solution ("how do we build the app?") instead of the problem: it closes off ideas before starting.'
+  - es: 'Empezar en voz alta sin un rato en silencio: se imponen las primeras ideas y las de quien más habla.'
+    en: 'Starting out loud without a moment of silence: the first ideas and those of whoever talks most take over.'

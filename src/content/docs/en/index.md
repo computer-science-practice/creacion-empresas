@@ -44,7 +44,7 @@ order.
 4. [Finding a problem](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
 5. [Interviewing customers](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
 6. [Customers and competition](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
-7. Coming up with the solution
+7. [Coming up with the solution](temario/tema-7/) · [summary](resumen/tema-7/)
 8. Minimum viable product and prototypes
 
 ### The business model

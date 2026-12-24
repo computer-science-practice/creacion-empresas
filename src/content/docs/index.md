@@ -44,7 +44,7 @@ orden.
 4. [Encontrar un problema](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. [Entrevistar a clientes](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
 6. [Clientes y competencia](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
-7. Idear la solución
+7. [Idear la solución](temario/tema-7/) · [resumen](resumen/tema-7/)
 8. Producto mínimo viable y prototipos
 
 ### El modelo de negocio

@@ -1,0 +1,15 @@
+nombre: { es: "Pensamiento divergente y convergente", en: "Divergent and convergent thinking" }
+tipo: regla
+definicion:
+  es: 'Las dos fases de la creatividad, que se hacen por separado: la divergente abre, generando muchas ideas sin juzgarlas; la convergente cierra, comparándolas con unos criterios decididos antes (si resuelven el problema, si se pueden hacer, si son distintas) y eligiendo unas pocas.'
+  en: 'The two phases of creativity, carried out separately: divergent thinking opens up, generating many ideas without judging them; convergent thinking closes down, comparing them against criteria decided beforehand (whether they solve the problem, whether they can be done, whether they are different) and choosing a few.'
+ejemplo:
+  es: 'Nerea e Ilyas apuntan treinta ideas para evitar huecos vacíos sin discutir ninguna (abrir). Al día siguiente las puntúan de 1 a 5 en tres criterios y se quedan con dos (cerrar).'
+  en: 'Nerea and Ilyas write down thirty ideas for avoiding empty slots without discussing any (opening). The next day they score them from 1 to 5 on three criteria and keep two (closing).'
+alias: { es: ["pensamiento divergente", "pensamiento convergente", "abrir y cerrar", "divergir", "converger", "criterios para elegir ideas", "creatividad"], en: ["divergent thinking", "convergent thinking", "open and close", "diverge", "converge", "criteria for choosing ideas", "creativity"] }
+relacionados: [lluvia-de-ideas, pensamiento-lateral]
+errores:
+  - es: 'Juzgar las ideas mientras se generan: las raras se descartan antes de decirlas, y suelen ser las que llevan a algo nuevo.'
+    en: 'Judging ideas while generating them: the odd ones are dropped before being said, and they are often the ones that lead to something new.'
+  - es: 'Abrir sin cerrar nunca: una lista de cien ideas sin criterios para elegir no lleva a ninguna decisión.'
+    en: 'Opening without ever closing: a list of a hundred ideas with no criteria for choosing leads to no decision.'
