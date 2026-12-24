@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- producto-minimo-viable
+enunciado:
+  es: Un equipo quiere crear una aplicación completa para organizar viajes (vuelos, hoteles, actividades
+    y gastos compartidos). ¿Cuál es el mejor PMV?
+  en: A team wants to create a complete app for organising trips (flights, hotels, activities and shared
+    expenses). Which is the best MVP?
+opciones:
+- texto:
+    es: Las cuatro partes a la vez, cada una a medias
+    en: All four parts at once, each half done
+  porque:
+    es: No es mínimo ni enseña qué parte importa.
+    en: It is not minimal and does not show which part matters.
+- texto:
+    es: La aplicación entera, pero con un diseño sencillo
+    en: The whole app, but with a simple design
+  porque:
+    es: Sigue siendo el producto completo.
+    en: It is still the full product.
+- texto:
+    es: Solo la pantalla de inicio, sin ninguna función
+    en: Only the home screen, with no function
+  porque:
+    es: 'No sirve para nada: no es viable.'
+    en: 'It is useless: it is not viable.'
+- texto:
+    es: Solo la cuenta de gastos compartidos, si es lo que más duele
+    en: Only the shared expenses account, if that hurts most
+  correcta: true
+  porque:
+    es: Hace bien una sola cosa y ya sirve.
+    en: It does one thing well and is already useful.
+pistas:
+- es: Un patinete, no una rueda.
+  en: A scooter, not a wheel.
+explicacion:
+  es: 'Un [[producto-minimo-viable|producto mínimo viable]] es pequeño pero útil: hace bien una sola cosa,
+    la que pone a prueba la hipótesis más arriesgada.'
+  en: 'A [[producto-minimo-viable|minimum viable product]] is small but useful: it does one thing well,
+    the one that tests the riskiest hypothesis.'

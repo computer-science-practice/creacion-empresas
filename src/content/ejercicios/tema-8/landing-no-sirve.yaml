@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: Una página de aterrizaje de una aplicación de idiomas recibe 300 reservas. ¿Qué no permite saber
+    todavía?
+  en: A language app's landing page receives 300 bookings. What does it not yet allow you to know?
+opciones:
+- texto:
+    es: Si la gente entiende lo que promete la página
+    en: Whether people understand what the page promises
+  porque:
+    es: Si reservan, algo han entendido.
+    en: If they book, they have understood something.
+- texto:
+    es: Si el precio de la página asusta a la gente
+    en: Whether the price on the page scares people off
+  porque:
+    es: Algo dice, porque la página muestra el precio.
+    en: It says something, because the page shows the price.
+- texto:
+    es: Si hay gente interesada en la aplicación
+    en: Whether there are people interested in the app
+  porque:
+    es: 'Eso sí lo dice: 300 reservas.'
+    en: 'That it does show: 300 bookings.'
+- texto:
+    es: Si la aplicación ayuda de verdad a aprender el idioma
+    en: Whether the app really helps people learn the language
+  correcta: true
+  porque:
+    es: 'Nadie la ha usado: la página solo mide interés.'
+    en: 'Nobody has used it: the page only measures interest.'
+pistas:
+- es: ¿Ha usado alguien la aplicación?
+  en: Has anyone used the app?
+explicacion:
+  es: 'Una página de aterrizaje, entre los [[tipos-de-pmv|tipos de PMV]], comprueba el interés, pero no
+    si la solución funciona: para eso alguien tiene que usarla.'
+  en: 'A landing page, among the [[tipos-de-pmv|types of MVP]], checks interest, but not whether the solution
+    works: for that someone has to use it.'

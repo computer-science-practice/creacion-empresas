@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-con-usuarios
+enunciado:
+  es: ¿Cuál es la mejor instrucción para una prueba con usuarios de una aplicación de un banco?
+  en: Which is the best instruction for a user test of a banking app?
+opciones:
+- texto:
+    es: Te explico cómo se hace una transferencia y la haces
+    en: I will explain how to make a transfer and you do it
+  porque:
+    es: Si se explica antes, la prueba ya no mide nada.
+    en: If explained beforehand, the test measures nothing.
+- texto:
+    es: Mira la aplicación y dime qué te parece
+    en: Look at the app and tell me what you think
+  porque:
+    es: Sin tarea, solo salen opiniones.
+    en: Without a task, you only get opinions.
+- texto:
+    es: ¿Te gusta el color azul de la aplicación?
+    en: Do you like the app's blue colour?
+  porque:
+    es: Es una opinión sobre el aspecto.
+    en: It is an opinion about the look.
+- texto:
+    es: Envía 20 € a tu compañera de piso por la cena
+    en: Send €20 to your flatmate for dinner
+  correcta: true
+  porque:
+    es: Es una tarea real y concreta.
+    en: It is a real, specific task.
+pistas:
+- es: Una tarea, sin explicar cómo se hace.
+  en: A task, without explaining how to do it.
+explicacion:
+  es: En una [[prueba-con-usuarios|prueba con usuarios]] se pide una tarea concreta y se observa, sin
+    ayudar.
+  en: In a [[prueba-con-usuarios|user test]] you ask for a specific task and observe, without helping.

@@ -21,3 +21,4 @@ and explaining why each option is right or wrong. Many are about a short case or
 5. [Interviewing customers](tema-5/) · [exam](tema-5/examen/)
 6. [Customers and competition](tema-6/) · [exam](tema-6/examen/)
 7. [Coming up with the solution](tema-7/) · [exam](tema-7/examen/)
+8. [Minimum viable product and prototypes](tema-8/) · [exam](tema-8/examen/)

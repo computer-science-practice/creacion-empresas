@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prototipo
+enunciado:
+  es: ¿Cuál es un prototipo de baja fidelidad?
+  en: Which is a low-fidelity prototype?
+opciones:
+- texto:
+    es: Un prototipo navegable que parece la aplicación real
+    en: A clickable prototype that looks like the real app
+  porque:
+    es: Ese es de alta fidelidad.
+    en: That is high fidelity.
+- texto:
+    es: Las pantallas dibujadas a mano en hojas de papel
+    en: The screens drawn by hand on sheets of paper
+  correcta: true
+  porque:
+    es: Se hace en minutos y se tira sin pena.
+    en: It is made in minutes and thrown away without regret.
+- texto:
+    es: La aplicación terminada, con todas sus funciones
+    en: The finished app, with all its features
+  porque:
+    es: No es un prototipo.
+    en: It is not a prototype.
+- texto:
+    es: Maquetas en pantalla, con cajas y textos
+    en: On-screen wireframes, with boxes and text
+  porque:
+    es: Son de fidelidad media.
+    en: They are medium fidelity.
+pistas:
+- es: ¿Cuál se parece menos al producto final?
+  en: Which resembles the final product least?
+explicacion:
+  es: La fidelidad de un [[prototipo|prototipo]] va de baja (bocetos en papel) a media (maquetas en pantalla)
+    y alta (navegable).
+  en: A [[prototipo|prototype]]'s fidelity goes from low (paper sketches) to medium (on-screen wireframes)
+    and high (clickable).

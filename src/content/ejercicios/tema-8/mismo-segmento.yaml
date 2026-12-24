@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrevista-de-solucion
+- segmentacion-de-clientes
+enunciado:
+  es: Un equipo validó el problema con academias de idiomas pequeñas. Para la entrevista de solución,
+    elige grandes cadenas de academias, porque "pagan más". ¿Qué falla?
+  en: A team validated the problem with small language schools. For the solution interview, it chooses
+    large chains of schools, because "they pay more". What is wrong?
+opciones:
+- texto:
+    es: 'Nada: las cadenas pagarán más por la solución'
+    en: 'Nothing: chains will pay more for the solution'
+  porque:
+    es: Puede, pero no se sabe si tienen el mismo problema.
+    en: Maybe, but nobody knows whether they have the same problem.
+- texto:
+    es: 'Cambia de segmento: el problema validado es de otros'
+    en: 'It changes segment: the validated problem belongs to others'
+  correcta: true
+  porque:
+    es: Se enseña la solución a clientes del mismo segmento.
+    en: The solution is shown to customers in the same segment.
+- texto:
+    es: Debería entrevistar a las dos a la vez y sumar
+    en: It should interview both at once and add up
+  porque:
+    es: Mezclar segmentos no dice nada de ninguno.
+    en: Mixing segments says nothing about either.
+- texto:
+    es: Que las cadenas no se pueden entrevistar
+    en: That chains cannot be interviewed
+  porque:
+    es: Sí se puede, pero no es el segmento validado.
+    en: They can, but it is not the validated segment.
+pistas:
+- es: ¿Quién tiene el problema validado?
+  en: Who has the validated problem?
+explicacion:
+  es: La [[entrevista-de-solucion|entrevista de solución]] se hace con clientes del mismo segmento; cada
+    segmento de la [[segmentacion-de-clientes|segmentación]] tiene su propio problema.
+  en: The [[entrevista-de-solucion|solution interview]] is done with customers in the same segment; each
+    segment in [[segmentacion-de-clientes|segmentation]] has its own problem.

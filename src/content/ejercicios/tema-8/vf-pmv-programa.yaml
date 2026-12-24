@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: ¿Verdadero o falso? Un producto mínimo viable siempre es un programa, aunque sea pequeño.
+  en: True or false? A minimum viable product is always a program, however small.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en la página de Huerto Vecino o en el servicio a mano.
+  en: Think of Huerto Vecino's page or the service by hand.
+explicacion:
+  es: 'Falso. Muchos [[tipos-de-pmv|tipos de PMV]] se hacen sin programar casi nada: página de aterrizaje,
+    vídeo, preventa, conserje o Mago de Oz.'
+  en: 'False. Many [[tipos-de-pmv|types of MVP]] are made with almost no programming: landing page, video,
+    pre-sale, concierge or Wizard of Oz.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prueba-con-usuarios
+enunciado:
+  es: 'Una prueba con usuarios se hace así: se reúne a 30 personas en una sala, se les enseña el prototipo
+    en una pantalla grande y se les pregunta qué les parece. ¿Qué falla?'
+  en: 'A user test is done like this: 30 people are gathered in a room, shown the prototype on a big screen
+    and asked what they think. What is wrong?'
+opciones:
+- texto:
+    es: 'Nada: es una forma rápida de probar con muchos'
+    en: 'Nothing: it is a quick way to test with many'
+  porque:
+    es: Es rápida, pero no mide lo que hacen.
+    en: It is quick, but it does not measure what they do.
+- texto:
+    es: Que 30 personas son pocas para una prueba
+    en: That 30 people are few for a test
+  porque:
+    es: 'Son muchas: bastan unas cinco por ronda.'
+    en: 'They are many: about five per round is enough.'
+- texto:
+    es: 'No usan el prototipo ni hacen una tarea: solo opinan'
+    en: 'They do not use the prototype or do a task: they only give opinions'
+  correcta: true
+  porque:
+    es: Así no se ve dónde se atasca nadie.
+    en: That way you never see where anyone gets stuck.
+- texto:
+    es: Que la pantalla debería ser más pequeña
+    en: That the screen should be smaller
+  porque:
+    es: El tamaño no es el problema.
+    en: Size is not the problem.
+pistas:
+- es: ¿Quién toca el prototipo?
+  en: Who touches the prototype?
+explicacion:
+  es: 'Una [[prueba-con-usuarios|prueba con usuarios]] da el prototipo a cada usuario con una tarea concreta,
+    y observa: pocos usuarios, varias rondas.'
+  en: 'A [[prueba-con-usuarios|user test]] gives the prototype to each user with a specific task, and
+    observes: few users, several rounds.'

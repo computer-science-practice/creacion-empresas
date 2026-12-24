@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: Una aplicación promete recomendar ropa "con inteligencia artificial". En las primeras semanas, las
+    recomendaciones las hace a mano una estilista, y los usuarios no lo saben. ¿Qué tipo de PMV es?
+  en: An app promises to recommend clothes "with artificial intelligence". In the first weeks, the recommendations
+    are made by hand by a stylist, and users do not know. What type of MVP is it?
+opciones:
+- texto:
+    es: Mago de Oz
+    en: Wizard of Oz
+  correcta: true
+  porque:
+    es: Parece automático, pero detrás lo hace una persona.
+    en: It looks automatic, but a person does it behind the scenes.
+- texto:
+    es: Página de aterrizaje
+    en: Landing page
+  porque:
+    es: Aquí los usuarios reciben recomendaciones de verdad.
+    en: Here users really receive recommendations.
+- texto:
+    es: De una sola función
+    en: Single-feature
+  porque:
+    es: No hay un programa que haga la función.
+    en: No program performs the function.
+- texto:
+    es: Conserje
+    en: Concierge
+  porque:
+    es: En ese, el cliente sabe que lo hace una persona.
+    en: In that one, the customer knows a person does it.
+pistas:
+- es: ¿Saben los usuarios que hay una persona?
+  en: Do users know there is a person?
+explicacion:
+  es: Entre los [[tipos-de-pmv|tipos de PMV]], en el Mago de Oz el cliente ve algo que parece automático,
+    pero alguien lo hace a mano detrás.
+  en: Among the [[tipos-de-pmv|types of MVP]], in the Wizard of Oz the customer sees something that looks
+    automatic, but someone does it by hand behind the scenes.

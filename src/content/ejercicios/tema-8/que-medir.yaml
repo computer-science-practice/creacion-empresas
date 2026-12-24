@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-con-usuarios
+enunciado:
+  es: En una prueba con usuarios, ¿qué dato importa más?
+  en: In a user test, which data matters most?
+opciones:
+- texto:
+    es: Si el usuario termina la tarea y dónde se atasca
+    en: Whether the user finishes the task and where they get stuck
+  correcta: true
+  porque:
+    es: Es lo que hace, no lo que dice.
+    en: It is what they do, not what they say.
+- texto:
+    es: Si al usuario le parece bonita la aplicación
+    en: Whether the user thinks the app looks nice
+  porque:
+    es: Lo que diga del aspecto importa mucho menos.
+    en: What they say about the look matters much less.
+- texto:
+    es: Qué puntuación de 1 a 10 le da al final
+    en: What score from 1 to 10 they give at the end
+  porque:
+    es: Es una opinión, no lo que ha hecho.
+    en: It is an opinion, not what they did.
+- texto:
+    es: Cuántas veces dice que la usaría en el futuro
+    en: How many times they say they would use it in future
+  porque:
+    es: 'Es una promesa: no cuesta nada.'
+    en: 'It is a promise: it costs nothing.'
+pistas:
+- es: ¿Lo que hace o lo que dice?
+  en: What they do or what they say?
+explicacion:
+  es: En una [[prueba-con-usuarios|prueba con usuarios]] se mide si termina la tarea, cuánto tarda y dónde
+    se atasca.
+  en: In a [[prueba-con-usuarios|user test]] you measure whether they finish the task, how long it takes
+    and where they get stuck.

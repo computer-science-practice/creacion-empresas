@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: ¿Verdadero o falso? Un PMV de vídeo comprueba si la solución funciona en manos del cliente.
+  en: True or false? A video MVP checks whether the solution works in the customer's hands.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Ha usado alguien el producto?
+  en: Has anyone used the product?
+explicacion:
+  es: Falso. Un vídeo, entre los [[tipos-de-pmv|tipos de PMV]], comprueba si se entiende y despierta interés,
+    pero nadie usa el producto.
+  en: False. A video, among the [[tipos-de-pmv|types of MVP]], checks whether it is understood and arouses
+    interest, but nobody uses the product.

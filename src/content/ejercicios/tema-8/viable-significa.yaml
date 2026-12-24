@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-minimo-viable
+enunciado:
+  es: En "producto mínimo viable", ¿qué significa "viable"?
+  en: In "minimum viable product", what does "viable" mean?
+opciones:
+- texto:
+    es: Que ya da beneficios a la empresa
+    en: That it already makes a profit for the company
+  porque:
+    es: No hace falta que dé beneficios.
+    en: It need not make a profit.
+- texto:
+    es: Que tiene todas las funciones previstas
+    en: That it has all the planned features
+  porque:
+    es: 'Lo contrario: tiene solo lo justo.'
+    en: 'The opposite: it has only what is needed.'
+- texto:
+    es: Que lo ha aprobado un inversor
+    en: That an investor has approved it
+  porque:
+    es: No tiene que ver con los inversores.
+    en: It has nothing to do with investors.
+- texto:
+    es: Que el cliente puede usarlo de verdad y sacar algo
+    en: That the customer can really use it and get something
+  correcta: true
+  porque:
+    es: Solo así lo que hace es un dato.
+    en: Only then is what they do a piece of data.
+pistas:
+- es: ¿Qué saca el cliente al usarlo?
+  en: What does the customer get from using it?
+explicacion:
+  es: 'Un [[producto-minimo-viable|producto mínimo viable]] es viable si el cliente lo usa de verdad y
+    saca algo: si no sirve para nada, que no lo use no enseña nada.'
+  en: 'A [[producto-minimo-viable|minimum viable product]] is viable if the customer really uses it and
+    gets something: if it is useless, their not using it teaches nothing.'

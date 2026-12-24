@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: Un equipo ya sabe que su solución funciona; lo que no sabe es si los clientes pagarán 200 € por
+    ella. ¿Qué tipo de PMV le enseña más?
+  en: A team already knows its solution works; what it does not know is whether customers will pay €200
+    for it. Which type of MVP teaches it most?
+opciones:
+- texto:
+    es: Un prototipo de papel para probar las pantallas
+    en: A paper prototype to test the screens
+  porque:
+    es: Un prototipo no comprueba si compran.
+    en: A prototype does not check whether they buy.
+- texto:
+    es: 'Una preventa: cobrarla, o una señal, antes de fabricarla'
+    en: 'A pre-sale: charging for it, or a deposit, before making it'
+  correcta: true
+  porque:
+    es: Comprueba si pagan de verdad.
+    en: It checks whether they really pay.
+- texto:
+    es: Un vídeo que enseña cómo funcionaría el producto
+    en: A video showing how the product would work
+  porque:
+    es: Comprueba si se entiende, no si pagan.
+    en: It checks whether it is understood, not whether they pay.
+- texto:
+    es: Un conserje para dar el servicio a mano
+    en: A concierge to deliver the service by hand
+  porque:
+    es: Ya sabe que funciona; la duda es el pago.
+    en: It already knows it works; the doubt is payment.
+pistas:
+- es: ¿Qué hay que aprender?
+  en: What has to be learnt?
+explicacion:
+  es: 'Los [[tipos-de-pmv|tipos de PMV]] se eligen según lo que hay que aprender: para saber si pagan,
+    una preventa.'
+  en: '[[tipos-de-pmv|Types of MVP]] are chosen according to what has to be learnt: to find out whether
+    they pay, a pre-sale.'

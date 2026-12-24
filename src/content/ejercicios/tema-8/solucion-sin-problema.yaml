@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrevista-de-solucion
+- encaje-problema-solucion
+enunciado:
+  es: Un equipo empieza directamente por entrevistas de solución, sin haber validado el problema. 15 de
+    20 dicen que la solución "es muy útil". ¿Qué se puede concluir?
+  en: A team starts straight away with solution interviews, without having validated the problem. 15 of
+    20 say the solution "is very useful". What can be concluded?
+opciones:
+- texto:
+    es: Que hay que pasar a construir la versión completa
+    en: That it is time to build the full version
+  porque:
+    es: 'Antes falta lo más básico: el problema.'
+    en: The most basic thing, the problem, is still missing.
+- texto:
+    es: Que hay encaje problema-solución, con un 75 %
+    en: That there is problem-solution fit, at 75%
+  porque:
+    es: Falta validar el problema y pedir compromisos.
+    en: The problem must be validated and commitments asked for.
+- texto:
+    es: 'Poco: no se sabe si el problema les importa'
+    en: 'Little: nobody knows whether the problem matters to them'
+  correcta: true
+  porque:
+    es: Y "muy útil" es un halago, no un compromiso.
+    en: And "very useful" is a compliment, not a commitment.
+- texto:
+    es: Que el producto ya se puede vender a todo el mundo
+    en: That the product can now be sold to everyone
+  porque:
+    es: Ni siquiera hay compromisos.
+    en: There are not even commitments.
+pistas:
+- es: ¿Qué falta antes de enseñar la solución?
+  en: What is missing before showing the solution?
+explicacion:
+  es: La [[entrevista-de-solucion|entrevista de solución]] va después de validar el problema; sin eso
+    y sin compromisos, no hay [[encaje-problema-solucion|encaje problema-solución]].
+  en: The [[entrevista-de-solucion|solution interview]] comes after validating the problem; without that
+    and without commitments, there is no [[encaje-problema-solucion|problem-solution fit]].

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- producto-minimo-viable
+- hipotesis-de-negocio
+enunciado:
+  es: Un equipo lanza "un PMV" de su aplicación de recetas con diez funciones, sin decidir antes qué quiere
+    comprobar. ¿Qué falla?
+  en: A team launches "an MVP" of its recipe app with ten features, without deciding beforehand what it
+    wants to check. What is wrong?
+opciones:
+- texto:
+    es: No pone a prueba ninguna hipótesis, y no es mínimo
+    en: It tests no hypothesis, and it is not minimal
+  correcta: true
+  porque:
+    es: Sin hipótesis, no se sabe qué medir ni qué quitar.
+    en: Without a hypothesis, you do not know what to measure or what to remove.
+- texto:
+    es: 'Nada: lo importante es lanzarlo cuanto antes'
+    en: 'Nothing: what matters is launching it as soon as possible'
+  porque:
+    es: Lanzar sin saber qué aprender no enseña nada.
+    en: Launching without knowing what to learn teaches nothing.
+- texto:
+    es: Que diez funciones son pocas para una aplicación
+    en: That ten features are few for an app
+  porque:
+    es: El problema es el contrario.
+    en: The problem is the opposite.
+- texto:
+    es: Que debería haber sido un prototipo de alta fidelidad
+    en: That it should have been a high-fidelity prototype
+  porque:
+    es: El tipo de prueba no arregla la falta de hipótesis.
+    en: The type of test does not fix the lack of a hypothesis.
+pistas:
+- es: ¿Qué quiere aprender?
+  en: What does it want to learn?
+explicacion:
+  es: 'Un [[producto-minimo-viable|producto mínimo viable]] pone a prueba la [[hipotesis-de-negocio|hipótesis]]
+    más arriesgada: sin ella, no se sabe qué es lo mínimo.'
+  en: 'A [[producto-minimo-viable|minimum viable product]] tests the riskiest [[hipotesis-de-negocio|hypothesis]]:
+    without it, you do not know what the minimum is.'

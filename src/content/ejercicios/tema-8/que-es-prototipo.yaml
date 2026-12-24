@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prototipo
+enunciado:
+  es: ¿Qué comprueba sobre todo un prototipo?
+  en: What does a prototype mainly check?
+opciones:
+- texto:
+    es: Si los clientes pagarán por el producto
+    en: Whether customers will pay for the product
+  porque:
+    es: Eso lo comprueba un PMV, no un prototipo.
+    en: An MVP checks that, not a prototype.
+- texto:
+    es: Cuánto costará fabricar el producto
+    en: How much making the product will cost
+  porque:
+    es: No mide costes.
+    en: It does not measure costs.
+- texto:
+    es: Cómo se usaría el producto y si se entiende
+    en: How the product would be used and whether it is understood
+  correcta: true
+  porque:
+    es: Si la gente encuentra lo que busca y dónde se atasca.
+    en: Whether people find what they look for and where they get stuck.
+- texto:
+    es: Cuántos competidores directos hay
+    en: How many direct competitors there are
+  porque:
+    es: No es un análisis de la competencia.
+    en: It is not a competition analysis.
+pistas:
+- es: ¿Uso o compra?
+  en: Use or purchase?
+explicacion:
+  es: Un [[prototipo|prototipo]] prueba cómo se usaría el producto, no si lo comprarían.
+  en: A [[prototipo|prototype]] tests how the product would be used, not whether people would buy it.

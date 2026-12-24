@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: En un PMV de Mago de Oz, ¿qué hay que cuidar?
+  en: In a Wizard of Oz MVP, what must be taken care of?
+opciones:
+- texto:
+    es: Cobrar más de lo normal para cubrir el trabajo a mano
+    en: Charging more than usual to cover the manual work
+  porque:
+    es: Sería engañar en lo que paga.
+    en: That would be deceiving on what they pay.
+- texto:
+    es: Que el cliente sepa desde el principio que es a mano
+    en: That the customer knows from the start it is by hand
+  porque:
+    es: Entonces sería un conserje.
+    en: Then it would be a concierge.
+- texto:
+    es: No engañar en lo que importa y contarlo al terminar
+    en: Not deceiving on what matters, and telling them at the end
+  correcta: true
+  porque:
+    es: Sus datos y lo que paga se tratan con honestidad.
+    en: Their data and what they pay are handled honestly.
+- texto:
+    es: Que nadie descubra nunca que había una persona
+    en: That nobody ever finds out there was a person
+  porque:
+    es: Se cuenta cuando termina la prueba.
+    en: It is told when the test ends.
+pistas:
+- es: ¿Qué no se puede engañar?
+  en: What must not be deceived?
+explicacion:
+  es: En el Mago de Oz, uno de los [[tipos-de-pmv|tipos de PMV]], el cliente no sabe que hay una persona;
+    por eso no se engaña en lo que importa y se cuenta al terminar.
+  en: In the Wizard of Oz, one of the [[tipos-de-pmv|types of MVP]], the customer does not know there
+    is a person; that is why you do not deceive on what matters and tell them at the end.

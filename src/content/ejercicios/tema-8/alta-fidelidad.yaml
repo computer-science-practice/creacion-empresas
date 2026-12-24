@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- prototipo
+enunciado:
+  es: Un equipo enseña a los usuarios un prototipo de alta fidelidad muy cuidado, aunque solo quería saber
+    si se entiende la idea. ¿Qué es lo más probable?
+  en: A team shows users a very polished high-fidelity prototype, although it only wanted to know whether
+    the idea is understood. What is most likely?
+opciones:
+- texto:
+    es: Que las opiniones sean mejores, porque parece real
+    en: That the opinions are better, because it looks real
+  porque:
+    es: La conversación se va a los detalles.
+    en: The conversation turns to details.
+- texto:
+    es: Que se aprenda lo mismo que con papel, pero más deprisa
+    en: That you learn the same as with paper, but faster
+  porque:
+    es: Cuesta más hacerlo y la gente critica menos.
+    en: It costs more to make and people criticise less.
+- texto:
+    es: Que los usuarios comenten colores y letras en vez de la idea
+    en: That users comment on colours and fonts instead of the idea
+  correcta: true
+  porque:
+    es: Y el equipo, tras tanto trabajo, no querrá cambiar nada.
+    en: And the team, after so much work, will not want to change anything.
+- texto:
+    es: Que los usuarios ya puedan pagar por el producto
+    en: That users can already pay for the product
+  porque:
+    es: Un prototipo no se vende.
+    en: A prototype is not sold.
+pistas:
+- es: ¿De qué se habla ante algo que parece terminado?
+  en: What do people talk about when something looks finished?
+explicacion:
+  es: Con un [[prototipo|prototipo]] de alta fidelidad la conversación se va a los detalles; para una
+    idea basta la baja fidelidad.
+  en: With a high-fidelity [[prototipo|prototype]] the conversation turns to details; for an idea, low
+    fidelity is enough.

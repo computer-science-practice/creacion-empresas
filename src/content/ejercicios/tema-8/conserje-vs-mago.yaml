@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: Un equipo quiere aprender, cliente a cliente, qué necesita cada uno para organizar su mudanza, antes
+    de decidir qué automatizar. ¿Qué PMV le conviene más?
+  en: A team wants to learn, customer by customer, what each one needs to organise their house move, before
+    deciding what to automate. Which MVP suits it best?
+opciones:
+- texto:
+    es: Página de aterrizaje con un botón para reservar
+    en: A landing page with a button to book
+  porque:
+    es: Mide el interés, pero no qué necesita cada uno.
+    en: It measures interest, but not what each one needs.
+- texto:
+    es: 'Conserje: dar el servicio a mano, hablando con cada cliente'
+    en: 'Concierge: deliver the service by hand, talking to each customer'
+  correcta: true
+  porque:
+    es: Se aprende de cerca qué necesita cada uno.
+    en: You learn up close what each one needs.
+- texto:
+    es: De una sola función, ya programada
+    en: Single-feature, already programmed
+  porque:
+    es: Todavía no sabe qué función programar.
+    en: It does not yet know which feature to program.
+- texto:
+    es: 'Mago de Oz: que parezca automático, aunque sea a mano'
+    en: 'Wizard of Oz: make it look automatic, though done by hand'
+  porque:
+    es: Oculta la persona y se pierde la conversación.
+    en: It hides the person and the conversation is lost.
+pistas:
+- es: ¿Le conviene hablar con el cliente o esconderse?
+  en: Is it better to talk to the customer or to hide?
+explicacion:
+  es: Entre los [[tipos-de-pmv|tipos de PMV]], el de conserje sirve para aprender de cerca; el Mago de
+    Oz, para ver cómo se usaría el producto de verdad.
+  en: Among the [[tipos-de-pmv|types of MVP]], the concierge one serves to learn up close; the Wizard
+    of Oz, to see how the product would really be used.

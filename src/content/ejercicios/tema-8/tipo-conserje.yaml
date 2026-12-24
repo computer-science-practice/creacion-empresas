@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: 'Un servicio de planes de comidas empieza así: una nutricionista habla con cada cliente y le prepara
+    el menú a mano, y el cliente lo sabe. ¿Qué tipo de PMV es?'
+  en: 'A meal-plan service starts like this: a nutritionist talks to each customer and prepares the menu
+    by hand, and the customer knows it. What type of MVP is it?'
+opciones:
+- texto:
+    es: Mago de Oz
+    en: Wizard of Oz
+  porque:
+    es: En ese, el cliente no sabe que hay una persona.
+    en: In that one, the customer does not know there is a person.
+- texto:
+    es: Página de aterrizaje
+    en: Landing page
+  porque:
+    es: Aquí se da el servicio de verdad.
+    en: Here the service is really delivered.
+- texto:
+    es: Preventa
+    en: Pre-sale
+  porque:
+    es: No se cobra antes de tener el producto.
+    en: Nothing is charged before having the product.
+- texto:
+    es: Conserje
+    en: Concierge
+  correcta: true
+  porque:
+    es: El servicio se da a mano y el cliente lo sabe.
+    en: The service is delivered by hand and the customer knows.
+pistas:
+- es: ¿Sabe el cliente que lo hace una persona?
+  en: Does the customer know a person does it?
+explicacion:
+  es: Entre los [[tipos-de-pmv|tipos de PMV]], el de conserje da el servicio a mano, persona a persona,
+    y el cliente lo sabe.
+  en: Among the [[tipos-de-pmv|types of MVP]], the concierge one delivers the service by hand, person
+    to person, and the customer knows it.

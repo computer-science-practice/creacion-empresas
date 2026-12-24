@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrevista-de-solucion
+enunciado:
+  es: En una entrevista de solución, ¿cuál es la mejor forma de hablar del precio?
+  en: In a solution interview, what is the best way to talk about price?
+opciones:
+- texto:
+    es: Decir un precio concreto y observar la reacción
+    en: State a specific price and watch the reaction
+  correcta: true
+  porque:
+    es: Es más fiable que preguntar cuánto pagaría.
+    en: It is more reliable than asking what they would pay.
+- texto:
+    es: Preguntar "¿cuánto pagarías como máximo?"
+    en: Ask "what is the most you would pay?"
+  porque:
+    es: Pregunta por dinero imaginado.
+    en: It asks about imagined money.
+- texto:
+    es: No hablar del precio hasta tener el producto
+    en: Not mention price until you have the product
+  porque:
+    es: El precio es parte de lo que hay que comprobar.
+    en: Price is part of what must be checked.
+- texto:
+    es: Decir que será gratis para que no se asuste
+    en: Say it will be free so they are not scared off
+  porque:
+    es: Así no se aprende nada sobre el precio.
+    en: That way nothing is learnt about price.
+pistas:
+- es: ¿Un precio dicho o uno imaginado por el cliente?
+  en: A stated price or one imagined by the customer?
+explicacion:
+  es: En la [[entrevista-de-solucion|entrevista de solución]] se dice un precio concreto y se observa
+    la reacción.
+  en: In the [[entrevista-de-solucion|solution interview]] you state a specific price and watch the reaction.

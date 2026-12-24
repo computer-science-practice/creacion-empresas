@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-pmv
+- experimento
+enunciado:
+  es: Una página de aterrizaje recibe 1500 visitas. El 4 % deja una reserva y, de quienes reservan, el
+    30 % paga después una señal. El criterio de éxito, fijado antes, era al menos 20 señales. ¿Cuántas
+    señales hay?
+  en: A landing page receives 1500 visits. 4% leave a booking and, of those who book, 30% then pay a deposit.
+    The success criterion, set beforehand, was at least 20 deposits. How many deposits are there?
+opciones:
+- texto:
+    es: '450: se cumple'
+    en: '450: met'
+  porque:
+    es: Aplica el 30 % a las visitas, no a las reservas.
+    en: It applies 30% to the visits, not the bookings.
+- texto:
+    es: '18: se cumple'
+    en: '18: met'
+  porque:
+    es: El número está bien, pero 18 no llega a 20.
+    en: The number is right, but 18 does not reach 20.
+- texto:
+    es: '60: se cumple'
+    en: '60: met'
+  porque:
+    es: Son las reservas, no las señales.
+    en: Those are the bookings, not the deposits.
+- texto:
+    es: '18: no se cumple'
+    en: '18: not met'
+  correcta: true
+  porque:
+    es: '1500 · 0,04 = 60 reservas, y 60 · 0,30 = 18 señales: menos de 20.'
+    en: '1500 · 0,04 = 60 bookings, and 60 · 0,30 = 18 deposits: fewer than 20.'
+pistas:
+- es: Primero las reservas; después, cuántas de ellas pagan.
+  en: First the bookings; then how many of them pay.
+explicacion:
+  es: 'El [[experimento|experimento]] con una página de aterrizaje, uno de los [[tipos-de-pmv|tipos de
+    PMV]], se mide contra el criterio fijado antes: 1500 · 0,04 · 0,30 = 18 señales, menos de 20.'
+  en: 'The [[experimento|experiment]] with a landing page, one of the [[tipos-de-pmv|types of MVP]], is
+    measured against the criterion set beforehand: 1500 · 0,04 · 0,30 = 18 deposits, fewer than 20.'

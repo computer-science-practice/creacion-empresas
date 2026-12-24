@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-pmv
+enunciado:
+  es: Una startup publica una página que explica su producto, con el precio y un botón para reservarlo,
+    antes de fabricarlo. ¿Qué tipo de PMV es?
+  en: A startup publishes a page explaining its product, with the price and a button to reserve it, before
+    making it. What type of MVP is it?
+opciones:
+- texto:
+    es: Conserje
+    en: Concierge
+  porque:
+    es: No se da ningún servicio a mano.
+    en: No service is delivered by hand.
+- texto:
+    es: Página de aterrizaje
+    en: Landing page
+  correcta: true
+  porque:
+    es: Comprueba si hay interés.
+    en: It checks whether there is interest.
+- texto:
+    es: De una sola función
+    en: Single-feature
+  porque:
+    es: No hay ningún programa que usar.
+    en: There is no program to use.
+- texto:
+    es: Mago de Oz
+    en: Wizard of Oz
+  porque:
+    es: Nadie usa el producto haciéndolo alguien a mano.
+    en: Nobody uses the product with someone doing it by hand.
+pistas:
+- es: '¿Qué hay: un producto o una página?'
+  en: 'What is there: a product or a page?'
+explicacion:
+  es: 'Entre los [[tipos-de-pmv|tipos de PMV]], la página de aterrizaje explica el producto con un botón
+    para dar el paso: comprueba el interés.'
+  en: 'Among the [[tipos-de-pmv|types of MVP]], the landing page explains the product with a button to
+    take the step: it checks interest.'

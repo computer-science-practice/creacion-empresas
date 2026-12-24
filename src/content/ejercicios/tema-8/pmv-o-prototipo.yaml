@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- producto-minimo-viable
+- prototipo
+enunciado:
+  es: 'Un equipo quiere saber dos cosas: si las recepcionistas entienden las pantallas de su programa
+    y si las clínicas pagarán 40 € al mes. ¿Qué conviene usar para cada una?'
+  en: 'A team wants to know two things: whether receptionists understand its program''s screens and whether
+    clinics will pay €40 a month. What should it use for each?'
+opciones:
+- texto:
+    es: Un prototipo para las dos cosas a la vez
+    en: A prototype for both at once
+  porque:
+    es: Un prototipo no comprueba si pagan.
+    en: A prototype does not check whether they pay.
+- texto:
+    es: Un prototipo para las pantallas y un PMV para el pago
+    en: A prototype for the screens and an MVP for payment
+  correcta: true
+  porque:
+    es: Uno prueba el uso; el otro, la compra.
+    en: One tests use; the other, purchase.
+- texto:
+    es: 'Ninguno: basta con preguntarlo en una encuesta'
+    en: 'Neither: a survey is enough'
+  porque:
+    es: Una encuesta recoge opiniones, no lo que hacen.
+    en: A survey collects opinions, not what people do.
+- texto:
+    es: Un PMV para las pantallas y un prototipo para el pago
+    en: An MVP for the screens and a prototype for payment
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+pistas:
+- es: ¿Qué prueba el uso y qué prueba la compra?
+  en: What tests use and what tests purchase?
+explicacion:
+  es: Un [[prototipo|prototipo]] prueba cómo se usaría el producto; un [[producto-minimo-viable|producto
+    mínimo viable]], si lo usan de verdad y pagan.
+  en: A [[prototipo|prototype]] tests how the product would be used; a [[producto-minimo-viable|minimum
+    viable product]], whether they really use it and pay.

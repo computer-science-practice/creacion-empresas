@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrevista-de-solucion
+- entrevista-de-problema
+enunciado:
+  es: ¿Cuándo se hace la entrevista de solución?
+  en: When is the solution interview done?
+opciones:
+- texto:
+    es: Cuando el producto ya está terminado y a la venta
+    en: When the product is finished and on sale
+  porque:
+    es: Se hace mucho antes, con un prototipo.
+    en: It is done much earlier, with a prototype.
+- texto:
+    es: Después de validar el problema con entrevistas de problema
+    en: After validating the problem with problem interviews
+  correcta: true
+  porque:
+    es: Es su continuación.
+    en: It is their follow-up.
+- texto:
+    es: Antes de hablar con ningún cliente
+    en: Before talking to any customer
+  porque:
+    es: Sin conocer el problema, no hay nada que enseñar.
+    en: Without knowing the problem, there is nothing to show.
+- texto:
+    es: En la primera entrevista, junto con el problema
+    en: In the first interview, together with the problem
+  porque:
+    es: En la de problema no se enseña la solución.
+    en: In the problem interview the solution is not shown.
+pistas:
+- es: ¿Qué tiene que estar validado antes?
+  en: What must be validated beforehand?
+explicacion:
+  es: 'La [[entrevista-de-solucion|entrevista de solución]] continúa la [[entrevista-de-problema|entrevista
+    de problema]]: con el problema validado, se enseña la solución.'
+  en: 'The [[entrevista-de-solucion|solution interview]] follows the [[entrevista-de-problema|problem
+    interview]]: with the problem validated, the solution is shown.'

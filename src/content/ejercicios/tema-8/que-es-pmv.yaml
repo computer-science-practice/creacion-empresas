@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-minimo-viable
+enunciado:
+  es: ¿Qué es un producto mínimo viable?
+  en: What is a minimum viable product?
+opciones:
+- texto:
+    es: Un producto barato, hecho con poca calidad para ahorrar
+    en: A cheap product, made with little quality to save money
+  porque:
+    es: 'No es un producto malo: hace bien una sola cosa.'
+    en: 'It is not a bad product: it does one thing well.'
+- texto:
+    es: El dibujo en papel de las pantallas de una aplicación
+    en: The paper drawing of an app's screens
+  porque:
+    es: Eso es un prototipo de baja fidelidad.
+    en: That is a low-fidelity prototype.
+- texto:
+    es: Lo más pequeño que permite aprender lo máximo con poco esfuerzo
+    en: The smallest thing that allows the most learning with little effort
+  correcta: true
+  porque:
+    es: Pone a prueba la hipótesis más arriesgada con clientes reales.
+    en: It tests the riskiest hypothesis with real customers.
+- texto:
+    es: La primera versión completa del producto, con todo terminado
+    en: The first complete version of the product, with everything finished
+  porque:
+    es: Eso no es mínimo.
+    en: That is not minimal.
+pistas:
+- es: ¿Para qué se construye?
+  en: What is it built for?
+explicacion:
+  es: 'El [[producto-minimo-viable|producto mínimo viable]] es lo mínimo para aprender: pone a prueba
+    la hipótesis más arriesgada con clientes reales.'
+  en: 'The [[producto-minimo-viable|minimum viable product]] is the minimum needed to learn: it tests
+    the riskiest hypothesis with real customers.'

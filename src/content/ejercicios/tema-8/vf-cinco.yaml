@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-con-usuarios
+enunciado:
+  es: ¿Verdadero o falso? En una prueba con usuarios, unos cinco usuarios por ronda bastan para encontrar
+    la mayoría de los problemas importantes.
+  en: True or false? In a user test, about five users per round are enough to find most of the important
+    problems.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Muchos usuarios a la vez o pocos en varias rondas?
+  en: Many users at once or few over several rounds?
+explicacion:
+  es: Verdadero. En una [[prueba-con-usuarios|prueba con usuarios]] se prueba con unos cinco, se arreglan
+    los problemas y se repite con otros cinco.
+  en: True. In a [[prueba-con-usuarios|user test]] you test with about five, fix the problems and repeat
+    with another five.

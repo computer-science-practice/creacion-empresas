@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prueba-con-usuarios
+enunciado:
+  es: En una prueba con usuarios, el usuario se atasca buscando un botón. ¿Qué hay que hacer?
+  en: In a user test, the user gets stuck looking for a button. What should be done?
+opciones:
+- texto:
+    es: Enseñarle dónde está el botón para seguir
+    en: Show them where the button is so you can carry on
+  porque:
+    es: Se pierde justo lo que había que aprender.
+    en: Exactly what had to be learnt is lost.
+- texto:
+    es: Explicarle antes cómo funciona toda la aplicación
+    en: Explain beforehand how the whole app works
+  porque:
+    es: Así la prueba ya no mide nada.
+    en: Then the test measures nothing.
+- texto:
+    es: Terminar la prueba, porque ya ha fallado
+    en: End the test, because it has already failed
+  porque:
+    es: Atascarse es un dato útil, no un fallo de la prueba.
+    en: Getting stuck is useful data, not a failure of the test.
+- texto:
+    es: Apuntar dónde se atasca y por qué, sin ayudarle
+    en: Note where they get stuck and why, without helping
+  correcta: true
+  porque:
+    es: El cliente real no tendrá a nadie al lado.
+    en: The real customer will have nobody beside them.
+pistas:
+- es: ¿Tendrá ayuda el cliente real?
+  en: Will the real customer have help?
+explicacion:
+  es: 'En una [[prueba-con-usuarios|prueba con usuarios]] no se ayuda: se apunta dónde se atasca el usuario
+    y por qué.'
+  en: 'In a [[prueba-con-usuarios|user test]] you do not help: you note where the user gets stuck and
+    why.'

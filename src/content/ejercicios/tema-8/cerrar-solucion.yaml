@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrevista-de-solucion
+- senales-de-compromiso
+enunciado:
+  es: ¿Cómo debe terminar una entrevista de solución?
+  en: How should a solution interview end?
+opciones:
+- texto:
+    es: Dándole las gracias por su tiempo, sin pedirle nada más
+    en: Thanking them for their time, without asking for anything else
+  porque:
+    es: Se pierde la señal más fiable.
+    en: The most reliable signal is lost.
+- texto:
+    es: Preguntando si le ha gustado la solución y por qué
+    en: Asking whether they liked the solution and why
+  porque:
+    es: Solo da halagos.
+    en: It only yields compliments.
+- texto:
+    es: Pidiéndole que puntúe la solución de 1 a 10
+    en: Asking them to score the solution from 1 to 10
+  porque:
+    es: Es una opinión.
+    en: It is an opinion.
+- texto:
+    es: Pidiendo un compromiso, como probarlo o pagar una señal
+    en: Asking for a commitment, such as trying it or a deposit
+  correcta: true
+  porque:
+    es: Los compromisos valen más que los halagos.
+    en: Commitments are worth more than compliments.
+pistas:
+- es: ¿Qué le cuesta algo al cliente?
+  en: What costs the customer something?
+explicacion:
+  es: 'La [[entrevista-de-solucion|entrevista de solución]] se cierra pidiendo [[senales-de-compromiso|señales
+    de compromiso]]: tiempo, reputación o dinero.'
+  en: 'The [[entrevista-de-solucion|solution interview]] closes by asking for [[senales-de-compromiso|commitment
+    signals]]: time, reputation or money.'

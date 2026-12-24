@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrevista-de-solucion
+- criterio-de-validacion
+- senales-de-compromiso
+enunciado:
+  es: 'Criterio fijado antes de 24 entrevistas de solución: al menos el 50 % da una señal de compromiso.
+    Al final, 9 dicen "me encanta", 8 piden probarlo y 3 pagan una señal. ¿Qué porcentaje da una señal
+    de compromiso?'
+  en: 'Criterion set before 24 solution interviews: at least 50% give a commitment signal. At the end,
+    9 say "I love it", 8 ask to try it and 3 pay a deposit. What percentage give a commitment signal?'
+opciones:
+- texto:
+    es: '12,5 %: no se cumple'
+    en: '12,5%: not met'
+  porque:
+    es: 'Pedir probarlo también es un compromiso: cuesta tiempo.'
+    en: 'Asking to try it is also a commitment: it costs time.'
+- texto:
+    es: '45,8 %: se cumple'
+    en: '45,8%: met'
+  porque:
+    es: El porcentaje está bien, pero no llega al 50 %.
+    en: The percentage is right, but it does not reach 50%.
+- texto:
+    es: '45,8 %: no se cumple'
+    en: '45,8%: not met'
+  correcta: true
+  porque:
+    es: 'Probarlo (8) y pagar (3) son compromisos: 11/24 = 45,8 %, menos del 50 %.'
+    en: 'Trying it (8) and paying (3) are commitments: 11/24 = 45,8%, less than 50%.'
+- texto:
+    es: '83,3 %: se cumple'
+    en: '83,3%: met'
+  porque:
+    es: Cuenta los "me encanta", que son halagos.
+    en: It counts the "I love it" answers, which are compliments.
+pistas:
+- es: ¿Qué respuestas le cuestan algo al cliente?
+  en: Which answers cost the customer something?
+explicacion:
+  es: 'En la [[entrevista-de-solucion|entrevista de solución]] solo cuentan las [[senales-de-compromiso|señales
+    de compromiso]]: (8 + 3)/24 = 45,8 %, por debajo del [[criterio-de-validacion|criterio]] del 50 %.'
+  en: 'In the [[entrevista-de-solucion|solution interview]] only [[senales-de-compromiso|commitment signals]]
+    count: (8 + 3)/24 = 45,8%, below the 50% [[criterio-de-validacion|criterion]].'

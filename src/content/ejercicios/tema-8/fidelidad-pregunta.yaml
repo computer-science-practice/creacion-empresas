@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- prototipo
+enunciado:
+  es: Un equipo duda de en qué orden deben ir las cuatro pantallas para pedir comida en su aplicación.
+    ¿Qué prototipo conviene?
+  en: A team is unsure in what order the four screens for ordering food in its app should go. Which prototype
+    is best?
+opciones:
+- texto:
+    es: Un prototipo navegable con el diseño final
+    en: A clickable prototype with the final design
+  porque:
+    es: Es mucho más caro de lo que hace falta.
+    en: It is much more expensive than needed.
+- texto:
+    es: 'Ninguno: el orden se decide en una reunión'
+    en: 'None: the order is decided in a meeting'
+  porque:
+    es: Hay que verlo en manos de usuarios.
+    en: It has to be seen in users' hands.
+- texto:
+    es: Bocetos en papel, una pantalla por hoja
+    en: Paper sketches, one screen per sheet
+  correcta: true
+  porque:
+    es: Probar el orden con papel cuesta minutos.
+    en: Testing the order with paper takes minutes.
+- texto:
+    es: La aplicación programada, para probarla de verdad
+    en: The programmed app, to test it for real
+  porque:
+    es: Es lo más caro y no hace falta para el orden.
+    en: It is the most expensive and not needed for the order.
+pistas:
+- es: La menor fidelidad que responda a la pregunta.
+  en: The lowest fidelity that answers the question.
+explicacion:
+  es: 'Con un [[prototipo|prototipo]] se usa la menor fidelidad que responda a la pregunta: el orden de
+    las pantallas se prueba en papel.'
+  en: 'With a [[prototipo|prototype]] you use the lowest fidelity that answers the question: the order
+    of the screens is tested on paper.'
