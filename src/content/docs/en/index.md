@@ -55,7 +55,7 @@ order.
 
 ### The numbers
 
-12. Estimating demand
+12. [Estimating demand](temario/tema-12/) · [summary](resumen/tema-12/)
 13. Costs and the break-even point
 14. Cash flow and the financial plan
 15. Funding the company

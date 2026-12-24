@@ -1,0 +1,13 @@
+nombre: { es: "Estimación de arriba abajo", en: "Top-down estimate" }
+tipo: metodo
+definicion:
+  es: 'Estimar el mercado partiendo de una cifra grande, normalmente una estadística, y aplicando porcentajes hasta llegar a los clientes. Es rápida y sirve para el mercado total y el alcanzable, pero el porcentaje final se elige casi a ojo y no dice cómo se conseguirán los clientes.'
+  en: 'Estimating the market by starting from a large figure, usually a statistic, and applying percentages until reaching the customers. It is quick and works for the total and serviceable markets, but the final percentage is chosen almost by eye and does not say how the customers will be won.'
+ejemplo:
+  es: 'De 60 000 clínicas, el 30 % tiene de dos a cinco profesionales: 18 000. "Con solo el 1 % del total, 600 clínicas" suena prudente, pero no dice cómo llegar a ellas.'
+  en: 'Of 60 000 clinics, 30% have two to five professionals: 18 000. "With just 1% of the total, 600 clinics" sounds cautious, but does not say how to reach them.'
+alias: { es: ["de arriba abajo", "estimación descendente", "solo el 1 %"], en: ["top-down", "top down", "just 1%"] }
+relacionados: [estimacion-de-abajo-arriba, mercado-total]
+errores:
+  - es: 'Creer que un porcentaje pequeño, como el 1 %, hace la estimación prudente: sigue sin decir cómo se consigue.'
+    en: 'Believing that a small percentage, such as 1%, makes the estimate cautious: it still does not say how it is achieved.'

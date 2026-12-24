@@ -1,0 +1,7 @@
+tipo: embudo
+variante: mercado
+descripcion: "El mercado de Turnia, en tres círculos uno dentro de otro: el mercado total, 60 000 clínicas pequeñas y medianas que dan citas; dentro, el alcanzable, 18 000 clínicas de dos a cinco profesionales; y dentro de este, el objetivo, 450 clínicas en tres años.|Turnia's market, in three circles one inside the other: the total market, 60 000 small and medium clinics that give appointments; inside it, the serviceable market, 18 000 clinics with two to five professionals; and inside that, the target, 450 clinics in three years."
+etapas:
+  - { texto: "Mercado total|Total market", valor: 60000 }
+  - { texto: "Alcanzable|Serviceable", valor: 18000 }
+  - { texto: "Objetivo|Target", valor: 450 }

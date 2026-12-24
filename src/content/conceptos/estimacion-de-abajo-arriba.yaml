@@ -1,0 +1,15 @@
+nombre: { es: "Estimación de abajo arriba", en: "Bottom-up estimate" }
+tipo: metodo
+definicion:
+  es: 'Estimar las ventas partiendo de lo que la empresa puede hacer: a cuántos clientes llega cada canal, con qué conversión y en cuánto tiempo. Cuesta más que la de arriba abajo, pero cada número se puede comprobar y mejorar, y convence más. Conviene hacer las dos y compararlas.'
+  en: 'Estimating sales by starting from what the company can do: how many customers each channel reaches, with what conversion and over what time. It takes more work than the top-down one, but every number can be checked and improved, and it is more convincing. It is best to do both and compare them.'
+ejemplo:
+  es: 'Turnia, el primer año: boletín, 4000 · 0,10 · 0,25 = 100; ferias, 4 · 8 = 32; anuncios, 12 · 12 = 144. Total, 276 clínicas nuevas.'
+  en: 'Turnia, first year: newsletter, 4000 · 0,10 · 0,25 = 100; trade fairs, 4 · 8 = 32; adverts, 12 · 12 = 144. Total, 276 new clinics.'
+alias: { es: ["de abajo arriba", "estimación ascendente", "canal por canal"], en: ["bottom-up", "bottom up", "channel by channel"] }
+relacionados: [estimacion-de-arriba-abajo, mercado-objetivo, tasa-de-conversion]
+errores:
+  - es: 'Aplicar todas las conversiones a la cifra del principio en lugar de una tras otra.'
+    en: 'Applying every conversion to the starting figure instead of one after another.'
+  - es: 'Olvidar algún canal, o contar dos veces los clientes que llegan por dos.'
+    en: 'Forgetting a channel, or counting twice the customers who arrive through two.'

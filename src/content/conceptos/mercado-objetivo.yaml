@@ -1,0 +1,15 @@
+nombre: { es: "Mercado objetivo", en: "Serviceable obtainable market" }
+tipo: definicion
+definicion:
+  es: 'La parte del mercado alcanzable que la empresa puede conseguir de verdad en un plazo, a menudo tres o cinco años, con la competencia que hay y el dinero que tiene (SOM). Es la cifra con la que se hacen los planes, y tiene que ser creíble.'
+  en: 'The part of the serviceable market that the company can really win within a period, often three or five years, given the competition and the money it has (SOM). It is the figure plans are made with, and it must be credible.'
+ejemplo:
+  es: 'Turnia calcula que en tres años puede tener unas 450 clínicas: el 2,5 % de las 18 000 del alcanzable, 450 · 480 = 216 000 € al año.'
+  en: 'Turnia estimates that in three years it can have about 450 clinics: 2,5% of the 18 000 in the serviceable market, 450 · 480 = €216 000 a year.'
+alias: { es: ["SOM", "mercado obtenible"], en: ["SOM", "obtainable market", "target market"] }
+relacionados: [mercado-alcanzable, estimacion-de-abajo-arriba]
+errores:
+  - es: 'Calcularlo sobre el mercado total en lugar de sobre el alcanzable.'
+    en: 'Calculating it on the total market instead of the serviceable one.'
+  - es: 'Elegir un porcentaje a ojo, sin mirar qué pueden traer los canales.'
+    en: 'Picking a percentage by eye, without looking at what the channels can bring.'

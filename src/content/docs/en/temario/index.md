@@ -30,7 +30,7 @@ A full explanation of each topic in the subject. Topics are published one at a t
 
 ## The numbers
 
-12. Estimating demand
+12. [Estimating demand](tema-12/)
 13. Costs and the break-even point
 14. Cash flow and the financial plan
 15. Funding the company

@@ -1,0 +1,15 @@
+nombre: { es: "Mercado total", en: "Total addressable market" }
+tipo: definicion
+definicion:
+  es: 'Todo el que tiene el problema y podría pagar por resolverlo, sin pensar en si la empresa puede llegar a él (TAM). Se cuenta en clientes o en euros al año, los clientes por lo que paga cada uno al año. Dice si el problema es grande.'
+  en: 'Everyone who has the problem and could pay to solve it, without considering whether the company can reach them (TAM). It is counted in customers or in euros a year, the customers times what each pays a year. It says whether the problem is big.'
+ejemplo:
+  es: 'Para Turnia, 60 000 clínicas pequeñas y medianas que dan citas; a 480 € al año cada una, 60 000 · 480 = 28,8 millones de euros al año.'
+  en: 'For Turnia, 60 000 small and medium clinics that give appointments; at €480 a year each, 60 000 · 480 = €28,8 million a year.'
+alias: { es: ["TAM", "tamaño del mercado", "tamaño de mercado"], en: ["TAM", "total market", "market size"] }
+relacionados: [mercado-alcanzable, mercado-objetivo]
+errores:
+  - es: 'Multiplicar los clientes por el precio al mes y llamarlo mercado al año.'
+    en: 'Multiplying the customers by the monthly price and calling it the yearly market.'
+  - es: 'Hacer los planes con el mercado total, como si la empresa pudiera llegar a todo él.'
+    en: 'Making plans with the total market, as if the company could reach all of it.'

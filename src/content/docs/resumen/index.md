@@ -30,7 +30,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Los números
 
-12. Estimar la demanda
+12. [Estimar la demanda](tema-12/)
 13. Costes y punto de equilibrio
 14. Tesorería y plan económico-financiero
 15. Financiar la empresa

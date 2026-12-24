@@ -1,0 +1,13 @@
+nombre: { es: "Mercado alcanzable", en: "Serviceable available market" }
+tipo: definicion
+definicion:
+  es: 'La parte del mercado total a la que la empresa puede llegar con su producto y sus canales de ahora: el segmento al que sirve, en los sitios en los que está (SAM). Crece cuando amplía el producto o llega a sitios nuevos.'
+  en: 'The part of the total market that the company can reach with its current product and channels: the segment it serves, in the places where it is (SAM). It grows when the product is extended or new places are reached.'
+ejemplo:
+  es: 'Turnia sirve a clínicas de dos a cinco profesionales y solo en español: 18 000 clínicas, 18 000 · 480 = 8,64 millones de euros al año.'
+  en: 'Turnia serves clinics with two to five professionals and only in Spanish: 18 000 clinics, 18 000 · 480 = €8,64 million a year.'
+alias: { es: ["SAM", "mercado servible", "mercado disponible"], en: ["SAM", "serviceable market", "available market"] }
+relacionados: [mercado-total, mercado-objetivo]
+errores:
+  - es: 'Confundirlo con lo que se va a conseguir: es a lo que se puede llegar, no lo que se gana.'
+    en: 'Confusing it with what will be won: it is what can be reached, not what is captured.'

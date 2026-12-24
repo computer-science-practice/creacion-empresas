@@ -1,0 +1,15 @@
+nombre: { es: "Previsión de ventas", en: "Sales forecast" }
+tipo: metodo
+definicion:
+  es: 'Cuánto se venderá cada mes, normalmente el primer año o los dos primeros, y después por años. En una suscripción, clientes al final = al principio + nuevos − bajas, e ingresos del mes = clientes que pagan · precio. Los nuevos salen de la estimación de abajo arriba y las bajas, del abandono. Es una hipótesis que se corrige con lo que pasa.'
+  en: 'How much will be sold each month, usually for the first year or two, and then by year. For a subscription, customers at the end = at the start + new − cancellations, and monthly revenue = paying customers · price. The new ones come from the bottom-up estimate and the cancellations from churn. It is a hypothesis corrected with what happens.'
+ejemplo:
+  es: 'En el mes 3, Turnia empieza con 22 clínicas, llegan 14 y se va 1 (el 4 %, redondeado): acaba con 35, que pagan 35 · 40 = 1400 €.'
+  en: 'In month 3, Turnia starts with 22 clinics, 14 arrive and 1 leaves (4%, rounded): it ends with 35, which pay 35 · 40 = €1400.'
+alias: { es: ["previsión", "plan de ventas", "ventas previstas"], en: ["forecast", "sales plan", "expected sales"] }
+relacionados: [estimacion-de-abajo-arriba, tasa-de-abandono]
+errores:
+  - es: 'Empezar vendiendo mucho desde el primer mes: los canales tardan en dar resultado.'
+    en: 'Starting with high sales from the first month: channels take time to work.'
+  - es: 'Olvidar las bajas y sumar solo los clientes nuevos.'
+    en: 'Forgetting the cancellations and adding only the new customers.'

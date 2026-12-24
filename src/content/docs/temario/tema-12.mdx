@@ -1,0 +1,179 @@
+---
+title: 'Tema 12. Estimar la demanda'
+description: El mercado total, el alcanzable y el objetivo; las estimaciones de arriba abajo y de abajo arriba, y por qué conviene hacer las dos; y la previsión de ventas mes a mes.
+sidebar:
+  label: '12. Estimar la demanda'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Antes de dedicar años a una empresa, y antes de que nadie invierta en ella, hay que responder a dos preguntas:
+**¿cuánto puede llegar a vender?** y **¿cuánto venderá de verdad, y cuándo?** La primera dice si el mercado es
+lo bastante grande para que merezca la pena; la segunda es la base de todos los números que vienen después: los
+costes, la tesorería y la financiación. La [[organizaciones/demanda|demanda]] como concepto económico, la que
+baja cuando sube el precio, se explica en Empresas y Organizaciones; aquí se trata de **contar clientes**.
+
+Las cifras de los ejemplos de Turnia son redondas e inventadas, para que se vean bien las cuentas.
+
+## Tres tamaños de mercado
+
+Se suelen dar tres tamaños, cada uno dentro del anterior. Se pueden contar en **clientes** o en **euros al año**:
+los clientes por lo que paga cada uno al año.
+
+<Diagrama nombre="tema-12/mercado-turnia" />
+
+<Explica concepto="mercado-total">
+
+### El mercado total
+
+El **mercado total** (en inglés, TAM, de *total addressable market*) es todo el que tiene el problema y podría
+pagar por resolverlo, sin pensar todavía en si la empresa puede llegar a él.
+
+**Ejemplo.** Para Turnia, todas las clínicas privadas pequeñas y medianas que dan citas: fisioterapia, dentistas,
+psicología, podología. Supongamos que en España son 60 000. A 40 € al mes, cada una paga 480 € al año:
+
+$$
+60\,000 \cdot 480 = 28\,800\,000 \text{ € al año}
+$$
+
+Dice si el problema es **grande**. Si el mercado total ya es pequeño, ninguna estrategia lo hará crecer.
+
+</Explica>
+
+<Explica concepto="mercado-alcanzable">
+
+### El mercado alcanzable
+
+El **mercado alcanzable** (SAM, de *serviceable available market*) es la parte del total a la que la empresa
+puede llegar **con su producto y sus canales de ahora**: el segmento al que sirve, en los sitios en los que está.
+
+**Ejemplo.** Turnia está pensada para clínicas de dos a cinco profesionales, su segmento del tema 6, y de momento
+solo funciona en español. Supongamos que en España son 18 000:
+
+$$
+18\,000 \cdot 480 = 8\,640\,000 \text{ € al año}
+$$
+
+Crece cuando la empresa amplía el producto o llega a sitios nuevos: si Turnia se traduce al portugués, entra
+una parte del mercado de Portugal.
+
+</Explica>
+
+<Explica concepto="mercado-objetivo">
+
+### El mercado objetivo
+
+El **mercado objetivo** (SOM, de *serviceable obtainable market*) es la parte del alcanzable que la empresa
+**puede conseguir de verdad** en un plazo, a menudo tres o cinco años, con la competencia que hay y el dinero
+que tiene.
+
+**Ejemplo.** Turnia calcula que en tres años puede tener unas 450 clínicas, como se ve más abajo. Es el 2,5 % del
+alcanzable:
+
+$$
+\frac{450}{18\,000} = 0{,}025 \qquad 450 \cdot 480 = 216\,000 \text{ € al año}
+$$
+
+Es la cifra con la que se hacen los planes. Las otras dos dan el contexto: un inversor quiere ver que el objetivo
+es **creíble** y que, detrás, hay un mercado grande para seguir creciendo.
+
+</Explica>
+
+## Cómo se estima
+
+<Explica concepto="estimacion-de-arriba-abajo">
+
+### De arriba abajo
+
+La estimación **de arriba abajo** parte de una cifra grande, normalmente de una estadística (habitantes,
+empresas de un sector, lo que se gasta en algo), y va aplicando porcentajes hasta llegar a los clientes.
+
+**Ejemplo.** De las 60 000 clínicas, el 30 % tiene de dos a cinco profesionales: son las 18 000 del mercado
+alcanzable. "Si conseguimos solo el 1 % del total, son 600 clínicas."
+
+Es rápida y sirve para el mercado total y el alcanzable. Pero tiene una trampa: **el porcentaje final se elige
+casi a ojo**. "Solo el 1 %" suena prudente, pero no dice **cómo** se va a conseguir a esos clientes, ni si los
+canales dan para tanto.
+
+</Explica>
+
+<Explica concepto="estimacion-de-abajo-arriba">
+
+### De abajo arriba
+
+La estimación **de abajo arriba** parte de lo que la empresa **puede hacer**: a cuántos clientes llega cada canal,
+con qué conversión y en cuánto tiempo. Usa los números del embudo del tema 11.
+
+**Ejemplo.** Turnia estima sus clínicas nuevas del primer año canal por canal:
+
+| Canal | Cuenta | Clínicas nuevas |
+|---|---|---|
+| Boletín de la asociación | 4000 clínicas lo reciben, el 10 % prueba y el 25 % de esas paga | $4000 \cdot 0{,}10 \cdot 0{,}25 = 100$ |
+| Ferias | 4 ferias, con unas 8 clínicas cada una, como en el tema 11 | $4 \cdot 8 = 32$ |
+| Anuncios | Unas 12 clínicas al mes, como en el tema 11 | $12 \cdot 12 = 144$ |
+| **Total** | | **276** |
+
+Si cada año consigue unas 280 y pierde el 4 % de sus clínicas cada mes, en tres años tendrá unas 450: es el
+mercado objetivo de antes.
+
+Cuesta más, pero cada número se puede **comprobar** y **mejorar**: si la conversión de las ferias sale peor, se
+sabe qué cambiar. Por eso es la que más convence a un inversor.
+
+</Explica>
+
+### Las dos a la vez
+
+Conviene hacer **las dos** y compararlas. De arriba abajo, "el 1 % del total" daba 600 clínicas; de abajo arriba
+salen unas 450 en tres años. Si la diferencia es muy grande, la estimación de arriba abajo suele ser la que se
+equivoca: para llegar a 600, Turnia necesitaría más canales o mejores conversiones de las que ha medido.
+
+## La previsión de ventas
+
+<Explica concepto="prevision-de-ventas">
+
+La **previsión de ventas** dice cuánto se venderá **cada mes**, normalmente durante el primer año o los dos
+primeros, y después por años. Para un negocio de suscripción se calcula así:
+
+- Clientes al final del mes = clientes al principio + nuevos − bajas.
+- Ingresos del mes = clientes que pagan ese mes · precio.
+
+Los clientes nuevos salen de la estimación de abajo arriba, y las bajas, del abandono.
+
+**Ejemplo.** Los seis primeros meses de Turnia, con los clientes nuevos creciendo a medida que entran los canales,
+un abandono del 4 % (redondeado a clínicas enteras) y 40 € al mes. Cada clínica paga desde el mes en el que
+llega:
+
+| Mes | Al principio | Nuevas | Bajas | Al final | Ingresos |
+|---|---|---|---|---|---|
+| 1 | 0 | 10 | 0 | 10 | 400 € |
+| 2 | 10 | 12 | 0 | 22 | 880 € |
+| 3 | 22 | 14 | 1 | 35 | 1400 € |
+| 4 | 35 | 16 | 1 | 50 | 2000 € |
+| 5 | 50 | 18 | 2 | 66 | 2640 € |
+| 6 | 66 | 20 | 3 | 83 | 3320 € |
+
+En el mes 3, por ejemplo, empieza con 22, llegan 14 y se van $22 \cdot 0{,}04 \approx 1$: acaba con
+$22 + 14 - 1 = 35$, que pagan $35 \cdot 40 = 1400$ €.
+
+Hay que recordar tres cosas:
+
+- Es una **hipótesis**, como todo lo demás: cada mes se compara con lo que ha pasado de verdad y se corrige.
+- Al empezar, las ventas **crecen despacio**: los canales tardan en dar resultado. Una previsión que empieza
+  vendiendo mucho desde el primer mes suele estar equivocada.
+- Es la base de los temas siguientes: con ella se calcula cuándo se cubren los costes y cuánto dinero hace falta
+  hasta entonces.
+
+</Explica>
+
+## Para practicar
+
+- Una aplicación para organizar bodas: en un país se celebran 160 000 bodas al año, y la aplicación cuesta 60 € por
+  boda. ¿Cuál es el mercado total en euros? Si solo funciona en las ciudades grandes, donde hay un 40 % de las
+  bodas, ¿cuál es el alcanzable?
+- Huerto Vecino quiere estimar sus hortelanos del primer año de abajo arriba. Visita 20 colegios, cada uno con
+  300 familias; el 5 % se interesa y la mitad de esas alquila un huerto. ¿Cuántos huertos alquila?
+- Compara: "si conseguimos el 2 % del mercado alcanzable" frente a una estimación canal por canal. ¿Cuál
+  convencería más a un inversor? ¿Por qué?
+- Continúa la previsión de Turnia dos meses más, con 22 y 24 clínicas nuevas y el mismo abandono.

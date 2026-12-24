@@ -1,0 +1,178 @@
+---
+title: 'Topic 12. Estimating demand'
+description: The total, serviceable and target markets; top-down and bottom-up estimates, and why it is worth doing both; and the month-by-month sales forecast.
+sidebar:
+  label: '12. Estimating demand'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Before spending years on a company, and before anyone invests in it, two questions need answering: **how much
+could it sell?** and **how much will it really sell, and when?** The first says whether the market is big
+enough to be worth it; the second is the basis for all the numbers that come later: costs, cash and funding.
+[[organizaciones/demanda|Demand]] as an economic concept, the one that falls when the price rises, is covered in
+Business and Organisations; here the task is **counting customers**.
+
+The figures in the Turnia examples are round and made up, so that the calculations are easy to follow.
+
+## Three market sizes
+
+Three sizes are usually given, each inside the previous one. They can be counted in **customers** or in **euros
+a year**: the customers times what each one pays a year.
+
+<Diagrama nombre="tema-12/mercado-turnia" />
+
+<Explica concepto="mercado-total">
+
+### The total market
+
+The **total addressable market** (TAM) is everyone who has the problem and could pay to solve it, without yet
+thinking about whether the company can reach them.
+
+**Example.** For Turnia, all the small and medium private clinics that give appointments: physiotherapy,
+dentists, psychology, podiatry. Suppose there are 60 000 in Spain. At €40 a month, each one pays €480 a year:
+
+$$
+60\,000 \cdot 480 = 28\,800\,000 \text{ € a year}
+$$
+
+It says whether the problem is **big**. If the total market is already small, no strategy will make it grow.
+
+</Explica>
+
+<Explica concepto="mercado-alcanzable">
+
+### The serviceable market
+
+The **serviceable available market** (SAM) is the part of the total that the company can reach **with its
+current product and channels**: the segment it serves, in the places where it is.
+
+**Example.** Turnia is designed for clinics with two to five professionals, its segment from topic 6, and for now
+only works in Spanish. Suppose there are 18 000 in Spain:
+
+$$
+18\,000 \cdot 480 = 8\,640\,000 \text{ € a year}
+$$
+
+It grows when the company extends the product or reaches new places: if Turnia is translated into Portuguese,
+part of the Portuguese market comes in.
+
+</Explica>
+
+<Explica concepto="mercado-objetivo">
+
+### The target market
+
+The **serviceable obtainable market** (SOM) is the part of the serviceable market that the company **can really
+win** within a period, often three or five years, given the competition and the money it has.
+
+**Example.** Turnia estimates that in three years it can have about 450 clinics, as shown below. That is 2,5% of
+the serviceable market:
+
+$$
+\frac{450}{18\,000} = 0{,}025 \qquad 450 \cdot 480 = 216\,000 \text{ € a year}
+$$
+
+This is the figure plans are made with. The other two give the context: an investor wants to see that the target
+is **credible** and that, behind it, there is a large market to keep growing into.
+
+</Explica>
+
+## How it is estimated
+
+<Explica concepto="estimacion-de-arriba-abajo">
+
+### Top-down
+
+A **top-down** estimate starts from a large figure, usually a statistic (inhabitants, companies in a sector,
+what is spent on something), and applies percentages until it reaches the customers.
+
+**Example.** Of the 60 000 clinics, 30% have two to five professionals: those are the 18 000 of the serviceable
+market. "If we win just 1% of the total, that is 600 clinics."
+
+It is quick and works for the total and serviceable markets. But it has a trap: **the final percentage is chosen
+almost by eye**. "Just 1%" sounds cautious, but it does not say **how** those customers will be won, or whether
+the channels can deliver that many.
+
+</Explica>
+
+<Explica concepto="estimacion-de-abajo-arriba">
+
+### Bottom-up
+
+A **bottom-up** estimate starts from what the company **can do**: how many customers each channel reaches, with
+what conversion and over what time. It uses the funnel figures from topic 11.
+
+**Example.** Turnia estimates its new clinics for the first year channel by channel:
+
+| Channel | Calculation | New clinics |
+|---|---|---|
+| Association newsletter | 4000 clinics receive it, 10% try it and 25% of those pay | $4000 \cdot 0{,}10 \cdot 0{,}25 = 100$ |
+| Trade fairs | 4 fairs, with about 8 clinics each, as in topic 11 | $4 \cdot 8 = 32$ |
+| Adverts | About 12 clinics a month, as in topic 11 | $12 \cdot 12 = 144$ |
+| **Total** | | **276** |
+
+If it wins about 280 each year and loses 4% of its clinics each month, in three years it will have about 450:
+the target market from before.
+
+It takes more work, but every number can be **checked** and **improved**: if the conversion at fairs turns out
+worse, you know what to change. That is why it is the one that convinces investors most.
+
+</Explica>
+
+### Both at once
+
+It is worth doing **both** and comparing them. Top-down, "1% of the total" gave 600 clinics; bottom-up gives
+about 450 in three years. If the gap is very large, the top-down estimate is usually the one that is wrong: to
+reach 600, Turnia would need more channels or better conversions than it has measured.
+
+## The sales forecast
+
+<Explica concepto="prevision-de-ventas">
+
+The **sales forecast** says how much will be sold **each month**, usually for the first year or two, and then by
+year. For a subscription business it is calculated like this:
+
+- Customers at the end of the month = customers at the start + new − cancellations.
+- Revenue for the month = customers paying that month · price.
+
+The new customers come from the bottom-up estimate, and the cancellations from churn.
+
+**Example.** Turnia's first six months, with new customers growing as the channels come in, a churn of 4%
+(rounded to whole clinics) and €40 a month. Each clinic pays from the month it arrives:
+
+| Month | At the start | New | Cancellations | At the end | Revenue |
+|---|---|---|---|---|---|
+| 1 | 0 | 10 | 0 | 10 | €400 |
+| 2 | 10 | 12 | 0 | 22 | €880 |
+| 3 | 22 | 14 | 1 | 35 | €1400 |
+| 4 | 35 | 16 | 1 | 50 | €2000 |
+| 5 | 50 | 18 | 2 | 66 | €2640 |
+| 6 | 66 | 20 | 3 | 83 | €3320 |
+
+In month 3, for example, it starts with 22, 14 arrive and $22 \cdot 0{,}04 \approx 1$ leaves: it ends with
+$22 + 14 - 1 = 35$, which pay $35 \cdot 40 = 1400$ €.
+
+Three things to remember:
+
+- It is a **hypothesis**, like everything else: each month it is compared with what really happened and
+  corrected.
+- At the start, sales **grow slowly**: channels take time to work. A forecast that starts selling a lot from the
+  first month is usually wrong.
+- It is the basis for the following topics: it is used to work out when costs are covered and how much money is
+  needed until then.
+
+</Explica>
+
+## Practice
+
+- A wedding planning app: 160 000 weddings a year are held in a country, and the app costs €60 per wedding. What
+  is the total market in euros? If it only works in the big cities, where 40% of the weddings are, what is the
+  serviceable market?
+- Huerto Vecino wants to estimate its growers for the first year bottom-up. It visits 20 schools, each with 300
+  families; 5% are interested and half of those rent a plot. How many plots does it rent?
+- Compare: "if we win 2% of the serviceable market" against a channel-by-channel estimate. Which would convince
+  an investor more? Why?
+- Continue Turnia's forecast for two more months, with 22 and 24 new clinics and the same churn.
