@@ -1,4 +1,5 @@
 import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
 import { docsLoader } from '@astrojs/starlight/loaders';
 import { docsSchema } from '@astrojs/starlight/schema';
 import { conceptSchema, conceptsLoader } from '@computer-science-practice/toolkit/concepts';
@@ -8,6 +9,7 @@ import {
 	topicSchema,
 	topicsLoader,
 } from '@computer-science-practice/toolkit/exercises';
+import { diagramSchema } from '@computer-science-practice/toolkit/figures/uml';
 
 export const collections = {
 	docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
@@ -17,4 +19,6 @@ export const collections = {
 	ejercicios: defineCollection({ loader: exercisesLoader(), schema: exerciseSchema() }),
 	// Configuración de cada tema (cuántos ejercicios de cada nivel se sortean): src/content/temas/.
 	temas: defineCollection({ loader: topicsLoader(), schema: topicSchema }),
+	// Figuras del temario (lienzos, embudos): un YAML por figura en src/content/diagramas/<tema>/.
+	diagramas: defineCollection({ loader: glob({ pattern: '**/*.yaml', base: './src/content/diagramas' }), schema: diagramSchema }),
 };
