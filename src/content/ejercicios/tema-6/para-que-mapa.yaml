@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mapa-de-posicionamiento
+enunciado:
+  es: ¿Para qué sirve un mapa de posicionamiento?
+  en: What is a positioning map for?
+opciones:
+- texto:
+    es: Para calcular cuántos clientes tendrá la empresa el primer año
+    en: To calculate how many customers the business will have in its first year
+  porque:
+    es: No da cifras de ventas.
+    en: It gives no sales figures.
+- texto:
+    es: Para repartir las tareas entre los miembros del equipo
+    en: To share out tasks among the team members
+  porque:
+    es: No tiene que ver con el equipo.
+    en: It has nothing to do with the team.
+- texto:
+    es: Para ver cómo se reparten los competidores y si queda un hueco
+    en: To see how competitors are spread and whether a gap remains
+  correcta: true
+  porque:
+    es: Coloca a cada uno según dos atributos que el cliente valora.
+    en: It places each according to two attributes the customer values.
+- texto:
+    es: Para saber en qué ciudades conviene abrir una tienda nueva
+    en: To know in which cities a new shop should be opened
+  porque:
+    es: No es un mapa geográfico.
+    en: It is not a geographical map.
+pistas:
+- es: ¿Qué se coloca en el mapa?
+  en: What is placed on the map?
+explicacion:
+  es: El [[mapa-de-posicionamiento|mapa de posicionamiento]] coloca a los competidores en dos ejes que
+    el cliente valora para ver el hueco que queda.
+  en: The [[mapa-de-posicionamiento|positioning map]] places competitors on two axes the customer values
+    to see the gap that remains.

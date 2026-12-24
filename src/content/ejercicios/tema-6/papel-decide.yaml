@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- cliente-b2b
+enunciado:
+  es: Una empresa de 200 personas estudia comprar un programa de vacaciones. Lo usará todo el personal;
+    lo elige la directora de recursos humanos; lo paga el departamento de compras, y el de informática
+    revisa si es seguro. ¿Quién decide?
+  en: A 200-person company is considering buying a holiday program. All staff will use it; the HR director
+    chooses it; the purchasing department pays, and IT checks whether it is secure. Who decides?
+opciones:
+- texto:
+    es: Informática, porque revisa la seguridad
+    en: IT, because it checks security
+  porque:
+    es: Influye, pero no decide.
+    en: It influences, but does not decide.
+- texto:
+    es: La directora de recursos humanos
+    en: The HR director
+  correcta: true
+  porque:
+    es: Es quien dice sí o no.
+    en: She is the one who says yes or no.
+- texto:
+    es: El departamento de compras, porque paga
+    en: The purchasing department, because it pays
+  porque:
+    es: Es el comprador.
+    en: It is the buyer.
+- texto:
+    es: Todo el personal, porque lo usará
+    en: All staff, because they will use it
+  porque:
+    es: Son los usuarios.
+    en: They are the users.
+pistas:
+- es: ¿Quién dice sí o no a la compra?
+  en: Who says yes or no to the purchase?
+explicacion:
+  es: En un [[cliente-b2b|cliente B2B]] hay usuario, quien decide, comprador e influenciador, y suelen
+    ser personas distintas.
+  en: In a [[cliente-b2b|B2B customer]] there is a user, a decision-maker, a buyer and an influencer,
+    and they are usually different people.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- segmentacion-de-clientes
+enunciado:
+  es: ¿Cuál de estos segmentos está mejor definido para una aplicación que ayuda a preparar oposiciones?
+  en: Which of these segments is best defined for an app that helps prepare for public-sector exams?
+opciones:
+- texto:
+    es: Gente estudiosa a la que le gustan las aplicaciones
+    en: Studious people who like apps
+  porque:
+    es: No se puede saber quién está dentro.
+    en: You cannot tell who is in.
+- texto:
+    es: Jóvenes de entre 18 y 65 años con conexión a internet
+    en: Young people aged 18 to 65 with internet access
+  porque:
+    es: Casi todo el mundo cabe ahí, y no comparten problema.
+    en: Almost everyone fits, and they share no problem.
+- texto:
+    es: Personas que preparan oposiciones de maestro este año
+    en: People preparing for teaching exams this year
+  correcta: true
+  porque:
+    es: Se puede saber quién está dentro, comparten el problema y se les puede encontrar.
+    en: You can tell who is in, they share the problem and can be found.
+- texto:
+    es: Cualquier persona que quiera mejorar su futuro laboral
+    en: Anyone who wants to improve their job prospects
+  porque:
+    es: 'Es demasiado amplio: no se puede reconocer ni alcanzar.'
+    en: 'It is too broad: it cannot be recognised or reached.'
+pistas:
+- es: ¿De cuál podrías decir si alguien está dentro o fuera?
+  en: For which could you say whether someone is in or out?
+explicacion:
+  es: Un segmento está bien definido en la [[segmentacion-de-clientes|segmentación]] si se puede reconocer
+    y alcanzar, comparte el problema y es suficiente.
+  en: A segment is well defined in [[segmentacion-de-clientes|segmentation]] if it can be recognised and
+    reached, shares the problem and is large enough.

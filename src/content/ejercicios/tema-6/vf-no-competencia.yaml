@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-competidores
+enunciado:
+  es: ¿Verdadero o falso? Si nadie vende un producto como el tuyo, no tienes competencia.
+  en: True or false? If nobody sells a product like yours, you have no competition.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué hace hoy el cliente con su problema?
+  en: What does the customer do with their problem today?
+explicacion:
+  es: 'Falso. El cliente ya resuelve el problema de alguna forma, aunque sea a mano o sin hacer nada,
+    y eso compite: son los sustitutivos entre los [[tipos-de-competidores|tipos de competidores]].'
+  en: 'False. The customer already solves the problem somehow, even by hand or by doing nothing, and that
+    competes: they are the substitutes among the [[tipos-de-competidores|types of competitors]].'

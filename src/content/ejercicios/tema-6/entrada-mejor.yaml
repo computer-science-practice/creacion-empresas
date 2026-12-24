@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- segmento-de-entrada
+- primeros-clientes
+enunciado:
+  es: Un programa para gestionar reservas en restaurantes duda entre tres segmentos para empezar. ¿Cuál
+    es mejor segmento de entrada?
+  en: A restaurant booking program is choosing between three segments to start with. Which is the best
+    beachhead segment?
+opciones:
+- texto:
+    es: Restaurantes de una ciudad que ya apuntan las reservas en una hoja de cálculo
+    en: Restaurants in one city that already record bookings in a spreadsheet
+  correcta: true
+  porque:
+    es: Sufren el problema, ya intentan resolverlo y se les alcanza.
+    en: They suffer the problem, already try to solve it and can be reached.
+- texto:
+    es: Los restaurantes que no tienen problemas con las reservas
+    en: The restaurants that have no problems with bookings
+  porque:
+    es: No sufren el problema.
+    en: They do not suffer the problem.
+- texto:
+    es: Las grandes cadenas, porque pagan más por cada restaurante
+    en: The large chains, because they pay more per restaurant
+  porque:
+    es: Compran despacio y suelen tener su propio sistema.
+    en: They buy slowly and usually have their own system.
+- texto:
+    es: Todos los restaurantes del país, para tener más clientes posibles
+    en: All restaurants in the country, to have as many customers as possible
+  porque:
+    es: Es demasiado para empezar con pocos recursos.
+    en: It is too much to start with few resources.
+pistas:
+- es: ¿Quién sufre más el problema y ya intenta resolverlo?
+  en: Who suffers the problem most and already tries to solve it?
+explicacion:
+  es: 'El [[segmento-de-entrada|segmento de entrada]] es el que más sufre el problema, se alcanza con
+    poco dinero y tiene [[primeros-clientes|primeros clientes]]: quienes ya se apañan con una solución
+    propia.'
+  en: 'The [[segmento-de-entrada|beachhead segment]] is the one that suffers the problem most, can be
+    reached with little money and has [[primeros-clientes|early adopters]]: those who already make do
+    with their own solution.'

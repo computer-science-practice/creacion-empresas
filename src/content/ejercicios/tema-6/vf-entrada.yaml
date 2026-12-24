@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- segmento-de-entrada
+enunciado:
+  es: ¿Verdadero o falso? Una startup debería dirigirse desde el principio a todos los segmentos posibles,
+    para crecer más deprisa.
+  en: True or false? A startup should target every possible segment from the start, to grow faster.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Tiene gente y dinero para todos?
+  en: Does it have people and money for all of them?
+explicacion:
+  es: 'Falso. Con pocos recursos se elige un [[segmento-de-entrada|segmento de entrada]] y se pasa a los
+    vecinos después: se decide el orden.'
+  en: 'False. With few resources you choose a [[segmento-de-entrada|beachhead segment]] and move on to
+    the neighbouring ones later: you decide the order.'

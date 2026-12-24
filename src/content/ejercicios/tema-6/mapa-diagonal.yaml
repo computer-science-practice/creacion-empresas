@@ -1,0 +1,90 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mapa-de-posicionamiento
+enunciado:
+  es: ¿Qué falla en este mapa de posicionamiento de empresas de mudanzas?
+  en: What is wrong with this positioning map of removal companies?
+figura:
+  grafica:
+    descripcion:
+      es: Mapa de posicionamiento de cuatro empresas de mudanzas con el precio en el eje horizontal y
+        el coste total para el cliente en el vertical. Las cuatro están en una línea diagonal, de abajo
+        a la izquierda a arriba a la derecha.
+      en: Positioning map of four removal companies with price on the horizontal axis and total cost to
+        the customer on the vertical one. All four lie on a diagonal line, from bottom left to top right.
+    x:
+    - 0
+    - 10
+    y:
+    - 0
+    - 10
+    paso:
+    - 5
+    - 5
+    numeros: false
+    ancho: 440
+    ejes:
+    - es: precio
+      en: price
+    - es: coste total
+      en: total cost
+    puntos:
+    - x: 2
+      y: 2.2
+      etiqueta:
+        es: A
+        en: A
+      lado: e
+    - x: 4
+      y: 4.3
+      etiqueta:
+        es: B
+        en: B
+      lado: e
+    - x: 6
+      y: 5.8
+      etiqueta:
+        es: C
+        en: C
+      lado: e
+    - x: 8
+      y: 8.1
+      etiqueta:
+        es: D
+        en: D
+      lado: o
+opciones:
+- texto:
+    es: Ninguna empresa es barata y de coste alto
+    en: No company is cheap and of high cost
+  porque:
+    es: 'Es lógico: si el precio es bajo, el coste también.'
+    en: 'That makes sense: if the price is low, so is the cost.'
+- texto:
+    es: Los dos ejes miden casi lo mismo
+    en: The two axes measure almost the same thing
+  correcta: true
+  porque:
+    es: Por eso todos quedan en una diagonal y el mapa no distingue nada.
+    en: That is why they all lie on a diagonal and the map distinguishes nothing.
+- texto:
+    es: Falta un hueco donde colocar la empresa
+    en: A gap to place the business in is missing
+  porque:
+    es: El problema está en los ejes, no en los huecos.
+    en: The problem is in the axes, not the gaps.
+- texto:
+    es: Hay demasiados competidores en el mapa
+    en: There are too many competitors on the map
+  porque:
+    es: Cuatro es un número razonable.
+    en: Four is a reasonable number.
+pistas:
+- es: ¿Puede una empresa ser barata y tener un coste total alto?
+  en: Can a company be cheap and have a high total cost?
+explicacion:
+  es: En un [[mapa-de-posicionamiento|mapa de posicionamiento]] los dos ejes tienen que medir cosas distintas;
+    si no, los competidores quedan en una diagonal.
+  en: In a [[mapa-de-posicionamiento|positioning map]] the two axes must measure different things; otherwise
+    the competitors end up on a diagonal.

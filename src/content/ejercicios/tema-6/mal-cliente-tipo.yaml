@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- cliente-tipo
+enunciado:
+  es: '¿Qué tiene de malo este cliente tipo: "Personas de 18 a 70 años, de cualquier ciudad, con o sin
+    hijos, que a veces compran por internet"?'
+  en: 'What is wrong with this buyer persona: "People aged 18 to 70, from any city, with or without children,
+    who sometimes buy online"?'
+opciones:
+- texto:
+    es: 'Nada: describe bien a todos los clientes posibles'
+    en: 'Nothing: it describes all possible customers well'
+  porque:
+    es: Por describir a todos, no ayuda a decidir nada.
+    en: By describing everyone, it helps decide nothing.
+- texto:
+    es: Es una media tan amplia que no se parece a nadie
+    en: It is such a broad average that it resembles nobody
+  correcta: true
+  porque:
+    es: No dice qué problema tiene ni qué valora.
+    en: It does not say what problem they have or what they value.
+- texto:
+    es: Que es demasiado concreto y deja fuera a clientes
+    en: That it is too specific and leaves customers out
+  porque:
+    es: Es justo lo contrario.
+    en: It is exactly the opposite.
+- texto:
+    es: Que no dice el nombre del producto que compra
+    en: That it does not name the product they buy
+  porque:
+    es: El problema es que no describe a una persona.
+    en: The problem is that it does not describe a person.
+pistas:
+- es: ¿Podrías imaginar a esa persona?
+  en: Could you picture that person?
+explicacion:
+  es: El [[cliente-tipo|cliente tipo]] es una persona concreta, con su problema y lo que valora, no un
+    promedio que no se parece a nadie.
+  en: The [[cliente-tipo|buyer persona]] is a specific person, with their problem and what they value,
+    not an average that resembles nobody.

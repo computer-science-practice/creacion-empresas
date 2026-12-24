@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cliente-tipo
+enunciado:
+  es: ¿Qué es el cliente tipo?
+  en: What is the buyer persona?
+opciones:
+- texto:
+    es: El primer cliente que compró el producto
+    en: The first customer who bought the product
+  porque:
+    es: El cliente tipo describe al segmento, no a un comprador real.
+    en: The buyer persona describes the segment, not a real buyer.
+- texto:
+    es: Una persona concreta que representa al segmento
+    en: A specific person who represents the segment
+  correcta: true
+  porque:
+    es: Con nombre, problema, cómo lo resuelve hoy y qué valora.
+    en: With a name, problem, how they solve it today and what they value.
+- texto:
+    es: La media de edad e ingresos de todos los clientes
+    en: The average age and income of all customers
+  porque:
+    es: Una media no se parece a nadie.
+    en: An average resembles nobody.
+- texto:
+    es: El cliente que más dinero ha gastado en la empresa
+    en: The customer who has spent most money with the business
+  porque:
+    es: No tiene por qué representar a nadie más.
+    en: They need not represent anyone else.
+pistas:
+- es: ¿Una persona o un promedio?
+  en: A person or an average?
+explicacion:
+  es: El [[cliente-tipo|cliente tipo]] es una persona concreta, construida con lo oído en las entrevistas,
+    que representa al segmento.
+  en: The [[cliente-tipo|buyer persona]] is a specific person, built from what was heard in interviews,
+    who represents the segment.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-competidores
+enunciado:
+  es: Un programa para gestionar el inventario de pequeñas tiendas. En las entrevistas, casi todos los
+    tenderos dicen que lo apuntan en una libreta y "que más o menos les va bien". ¿Cuál es el competidor
+    más difícil?
+  en: A program for managing small shops' inventory. In the interviews, almost all shopkeepers say they
+    write it in a notebook and "it more or less works". Which is the hardest competitor?
+opciones:
+- texto:
+    es: Ninguno, porque ninguno tiene un programa
+    en: None, because none of them has a program
+  porque:
+    es: La libreta es un sustitutivo, y compite.
+    en: The notebook is a substitute, and it competes.
+- texto:
+    es: 'La libreta: no cuesta nada y ya les va más o menos bien'
+    en: 'The notebook: it costs nothing and more or less works already'
+  correcta: true
+  porque:
+    es: Si el programa no mejora mucho, seguirán con ella.
+    en: If the program does not improve things a lot, they will stay with it.
+- texto:
+    es: Una gran empresa de programas de gestión
+    en: A large management software company
+  porque:
+    es: No es la que usan estos tenderos.
+    en: It is not what these shopkeepers use.
+- texto:
+    es: Otro programa de inventario que vale el doble
+    en: Another inventory program that costs twice as much
+  porque:
+    es: Casi nadie lo usa en el segmento.
+    en: Hardly anyone in the segment uses it.
+pistas:
+- es: ¿Qué usan hoy?
+  en: What do they use today?
+explicacion:
+  es: 'Los sustitutivos, uno de los [[tipos-de-competidores|tipos de competidores]], son difíciles de
+    vencer: seguir como se está no cuesta dinero ni esfuerzo de cambio.'
+  en: 'Substitutes, one of the [[tipos-de-competidores|types of competitors]], are hard to beat: staying
+    as you are costs no money or effort to switch.'

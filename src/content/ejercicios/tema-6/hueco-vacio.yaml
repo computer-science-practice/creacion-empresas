@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mapa-de-posicionamiento
+- hipotesis-de-negocio
+enunciado:
+  es: En el mapa de las agencias de viajes de una ciudad, nadie ofrece viajes de lujo muy baratos. ¿Qué
+    se debe concluir?
+  en: On the map of a city's travel agencies, nobody offers very cheap luxury trips. What should be concluded?
+opciones:
+- texto:
+    es: Que conviene abrir esa agencia lo antes posible
+    en: That this agency should open as soon as possible
+  porque:
+    es: Primero hay que comprobar que es posible y que alguien lo quiere.
+    en: First you must check it is possible and that someone wants it.
+- texto:
+    es: Que el mapa está mal dibujado y hay que repetirlo
+    en: That the map is badly drawn and must be redone
+  porque:
+    es: 'El mapa puede estar bien: el hueco es real.'
+    en: 'The map may be fine: the gap is real.'
+- texto:
+    es: 'Que es una hipótesis: quizá no se puede dar a ese precio'
+    en: 'That it is a hypothesis: perhaps it cannot be delivered at that price'
+  correcta: true
+  porque:
+    es: Hay que comprobarlo antes de lanzarse.
+    en: It must be checked before going ahead.
+- texto:
+    es: Que es una oportunidad segura, porque nadie la ocupa
+    en: That it is a sure opportunity, because nobody occupies it
+  porque:
+    es: Un hueco no es una oportunidad por sí mismo.
+    en: A gap is not an opportunity in itself.
+pistas:
+- es: ¿Por qué podría estar vacío?
+  en: Why might it be empty?
+explicacion:
+  es: 'Un hueco en el [[mapa-de-posicionamiento|mapa de posicionamiento]] es una [[hipotesis-de-negocio|hipótesis]]:
+    puede estar vacío porque nadie lo quiere o porque no se puede dar a ese precio.'
+  en: 'A gap on the [[mapa-de-posicionamiento|positioning map]] is a [[hipotesis-de-negocio|hypothesis]]:
+    it may be empty because nobody wants it or because it cannot be delivered at that price.'

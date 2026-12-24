@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- segmentacion-de-clientes
+enunciado:
+  es: ¿Qué es un segmento de clientes?
+  en: What is a customer segment?
+opciones:
+- texto:
+    es: Los clientes que ya han comprado el producto al menos una vez
+    en: The customers who have already bought the product at least once
+  porque:
+    es: Un segmento incluye también a quienes aún no han comprado.
+    en: A segment also includes those who have not bought yet.
+- texto:
+    es: Un grupo de clientes con el mismo problema que compran de forma parecida
+    en: A group of customers with the same problem who buy in a similar way
+  correcta: true
+  porque:
+    es: Por eso se les puede hablar y vender de la misma forma.
+    en: That is why they can be spoken and sold to in the same way.
+- texto:
+    es: La zona geográfica en la que la empresa vende sus productos
+    en: The geographical area where the business sells its products
+  porque:
+    es: El lugar puede ser un criterio, pero no es el segmento.
+    en: Location may be a criterion, but it is not the segment.
+- texto:
+    es: Todas las personas que podrían llegar a comprar el producto algún día
+    en: Everyone who might buy the product some day
+  porque:
+    es: 'Eso es demasiado amplio: no se puede alcanzar a todos igual.'
+    en: 'That is too broad: not everyone can be reached the same way.'
+pistas:
+- es: ¿Qué tienen en común sus miembros?
+  en: What do its members have in common?
+explicacion:
+  es: La [[segmentacion-de-clientes|segmentación]] agrupa a clientes que tienen el mismo problema, compran
+    igual y se alcanzan por los mismos canales.
+  en: '[[segmentacion-de-clientes|Segmentation]] groups customers who have the same problem, buy the same
+    way and are reached through the same channels.'

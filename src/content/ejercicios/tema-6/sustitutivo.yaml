@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-competidores
+enunciado:
+  es: Para una aplicación que reparte comida a domicilio, ¿cuál es un sustitutivo?
+  en: For a home food delivery app, which is a substitute?
+opciones:
+- texto:
+    es: Un restaurante que reparte con su propia moto
+    en: A restaurant delivering with its own scooter
+  porque:
+    es: Es otro tipo de servicio de reparto.
+    en: It is another kind of delivery service.
+- texto:
+    es: Otra aplicación de reparto de comida
+    en: Another food delivery app
+  porque:
+    es: 'Ofrece lo mismo: es directo.'
+    en: 'It offers the same: it is direct.'
+- texto:
+    es: Cocinar en casa
+    en: Cooking at home
+  correcta: true
+  porque:
+    es: Cubre la necesidad de comer sin comprar nada parecido.
+    en: It meets the need to eat without buying anything similar.
+- texto:
+    es: Un supermercado con reparto de platos preparados
+    en: A supermarket delivering ready meals
+  porque:
+    es: Vende comida a domicilio con otro producto.
+    en: It sells food delivered with another product.
+pistas:
+- es: ¿Cuál no se parece en nada a la aplicación?
+  en: Which is nothing like the app?
+explicacion:
+  es: Los sustitutivos, uno de los [[tipos-de-competidores|tipos de competidores]], cubren la necesidad
+    de una forma distinta, a menudo sin comprar nada parecido.
+  en: Substitutes, one of the [[tipos-de-competidores|types of competitors]], meet the need in a different
+    way, often without buying anything similar.

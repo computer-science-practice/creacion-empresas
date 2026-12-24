@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-competidores
+enunciado:
+  es: 'Una plataforma que une a personas mayores con estudiantes que les hacen compañía unas horas a la
+    semana. Clasifica: P, otra plataforma igual; Q, una residencia de día; R, que un familiar vaya a verla
+    más a menudo.'
+  en: 'A platform that connects elderly people with students who keep them company a few hours a week.
+    Classify: P, an identical platform; Q, a day centre; R, a relative visiting more often.'
+opciones:
+- texto:
+    es: P, directo; Q, sustitutivo; R, indirecto
+    en: P, direct; Q, substitute; R, indirect
+  porque:
+    es: Están cambiados Q y R.
+    en: Q and R are swapped.
+- texto:
+    es: Los tres son competidores directos
+    en: All three are direct competitors
+  porque:
+    es: Solo P ofrece algo parecido.
+    en: Only P offers something similar.
+- texto:
+    es: P, directo; Q, indirecto; R, sustitutivo
+    en: P, direct; Q, indirect; R, substitute
+  correcta: true
+  porque:
+    es: P es lo mismo, Q es otro producto y R no compra nada.
+    en: P is the same, Q is another product and R buys nothing.
+- texto:
+    es: P, indirecto; Q, directo; R, sustitutivo
+    en: P, indirect; Q, direct; R, substitute
+  porque:
+    es: Una plataforma igual es directa.
+    en: An identical platform is direct.
+pistas:
+- es: ¿Cuál no compra nada?
+  en: Which one buys nothing?
+explicacion:
+  es: 'Entre los [[tipos-de-competidores|tipos de competidores]]: directos (lo mismo), indirectos (otro
+    producto para el mismo problema) y sustitutivos (otra forma, a menudo sin comprar nada).'
+  en: 'Among the [[tipos-de-competidores|types of competitors]]: direct (the same), indirect (another
+    product for the same problem) and substitutes (another way, often without buying anything).'

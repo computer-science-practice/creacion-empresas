@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- segmentacion-de-clientes
+- criterio-de-validacion
+enunciado:
+  es: 'Una aplicación de rutas en bici entrevista a 20 personas: 10 ciclistas que entrenan para carreras
+    y 10 familias que pasean el domingo. Las necesidades de unos y otros no se parecen. ¿Qué conviene
+    hacer?'
+  en: 'A cycling route app interviews 20 people: 10 cyclists training for races and 10 families who ride
+    on Sundays. Their needs are nothing alike. What should be done?'
+opciones:
+- texto:
+    es: Descartar las entrevistas y empezar de cero
+    en: Discard the interviews and start from scratch
+  porque:
+    es: Las entrevistas sirven; solo hay que separarlas.
+    en: The interviews are useful; they just need to be separated.
+- texto:
+    es: Quedarse con el grupo que más guste al equipo
+    en: Keep the group the team likes most
+  porque:
+    es: Se elige por el problema, no por gusto.
+    en: You choose by the problem, not by taste.
+- texto:
+    es: Juntar las 20 entrevistas y sacar un único porcentaje
+    en: Combine the 20 interviews and take a single percentage
+  porque:
+    es: Un porcentaje de la mezcla no dice nada de ninguno.
+    en: A percentage of the mix says nothing about either.
+- texto:
+    es: Tratarlos como dos segmentos y contar cada uno por separado
+    en: Treat them as two segments and count each separately
+  correcta: true
+  porque:
+    es: Tienen problemas distintos y no se venden igual.
+    en: They have different problems and are not sold to the same way.
+pistas:
+- es: ¿Comparten el mismo problema?
+  en: Do they share the same problem?
+explicacion:
+  es: La [[segmentacion-de-clientes|segmentación]] separa a quienes tienen problemas distintos, y el [[criterio-de-validacion|criterio
+    de validación]] se cuenta por segmento.
+  en: '[[segmentacion-de-clientes|Segmentation]] separates those with different problems, and the [[criterio-de-validacion|validation
+    criterion]] is counted per segment.'

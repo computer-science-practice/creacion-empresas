@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cliente-b2b
+enunciado:
+  es: Una empresa vende un programa de nóminas a gestorías. ¿Qué tipo de venta es?
+  en: A company sells a payroll program to accounting firms. What type of sale is it?
+opciones:
+- texto:
+    es: Ninguna, porque es software
+    en: Neither, because it is software
+  porque:
+    es: 'Que sea software no importa: importa a quién se vende.'
+    en: 'Being software does not matter: who it is sold to does.'
+- texto:
+    es: 'B2B: vende a otras empresas'
+    en: 'B2B: it sells to other businesses'
+  correcta: true
+  porque:
+    es: Los clientes son gestorías, no personas.
+    en: The customers are firms, not people.
+- texto:
+    es: Las dos a la vez
+    en: Both at once
+  porque:
+    es: Solo vende a empresas.
+    en: It only sells to businesses.
+- texto:
+    es: 'B2C: vende a consumidores'
+    en: 'B2C: it sells to consumers'
+  porque:
+    es: Las gestorías son empresas.
+    en: Accounting firms are businesses.
+pistas:
+- es: ¿Quién es el cliente?
+  en: Who is the customer?
+explicacion:
+  es: B2B (business to business) es vender a empresas, y en la compra de un [[cliente-b2b|cliente B2B]]
+    intervienen varios papeles.
+  en: B2B (business to business) is selling to businesses, and several roles take part in a [[cliente-b2b|B2B
+    customer]]'s purchase.

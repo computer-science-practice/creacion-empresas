@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- mapa-de-posicionamiento
+enunciado:
+  es: Al dibujar el mapa de posicionamiento de un gimnasio, ¿de dónde deben salir los dos ejes?
+  en: When drawing a gym's positioning map, where should the two axes come from?
+opciones:
+- texto:
+    es: De lo que los clientes valoran, oído en las entrevistas
+    en: From what customers value, heard in the interviews
+  correcta: true
+  porque:
+    es: Así el mapa enseña lo que decide la compra.
+    en: That way the map shows what decides the purchase.
+- texto:
+    es: De lo que eligieron los competidores en sus propios mapas
+    en: From what competitors chose in their own maps
+  porque:
+    es: Lo que importa es lo que valoran los clientes.
+    en: What matters is what customers value.
+- texto:
+    es: De dos cifras cualesquiera que se puedan medir con facilidad
+    en: From any two figures that are easy to measure
+  porque:
+    es: Que se midan fácil no las hace importantes.
+    en: Being easy to measure does not make them important.
+- texto:
+    es: De lo que el gimnasio hace mejor que nadie en su barrio
+    en: From what the gym does better than anyone in its area
+  porque:
+    es: El mapa saldría favorable, pero no diría nada.
+    en: The map would look favourable but say nothing.
+pistas:
+- es: ¿Quién decide qué importa?
+  en: Who decides what matters?
+explicacion:
+  es: En el [[mapa-de-posicionamiento|mapa de posicionamiento]], cada eje es un atributo que el cliente
+    valora, y sale de las entrevistas.
+  en: In the [[mapa-de-posicionamiento|positioning map]], each axis is an attribute the customer values,
+    and it comes from the interviews.

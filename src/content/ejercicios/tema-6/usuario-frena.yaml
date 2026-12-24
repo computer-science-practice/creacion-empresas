@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cliente-b2b
+enunciado:
+  es: Un programa de citas convence a la dueña de una peluquería por su precio. Pero las peluqueras, que
+    lo usarían cada día, lo encuentran lento y se quejan. ¿Qué es lo más probable?
+  en: An appointment program convinces a hair salon's owner with its price. But the hairdressers, who
+    would use it every day, find it slow and complain. What is most likely?
+opciones:
+- texto:
+    es: Que se compre, porque las peluqueras no deciden
+    en: That it is bought, because the hairdressers do not decide
+  porque:
+    es: No deciden, pero su queja pesa.
+    en: They do not decide, but their complaint carries weight.
+- texto:
+    es: 'Nada: las usuarias no intervienen en la compra'
+    en: 'Nothing: users take no part in the purchase'
+  porque:
+    es: Son uno de los papeles de la compra.
+    en: They are one of the roles in the purchase.
+- texto:
+    es: Que la compra no salga, aunque la dueña sea quien decide
+    en: That the purchase does not happen, even though the owner decides
+  correcta: true
+  porque:
+    es: Las usuarias pesan en la decisión.
+    en: The users carry weight in the decision.
+- texto:
+    es: Que se compre, porque el precio es lo único que importa
+    en: That it is bought, because price is all that matters
+  porque:
+    es: En B2B importan todos los papeles.
+    en: In B2B all the roles matter.
+pistas:
+- es: ¿Comprará la dueña algo que su equipo no quiere usar?
+  en: Will the owner buy something her team does not want to use?
+explicacion:
+  es: 'En un [[cliente-b2b|cliente B2B]], los papeles quieren cosas distintas: si a la usuaria no le sirve,
+    quien decide no compra.'
+  en: 'In a [[cliente-b2b|B2B customer]], the roles want different things: if it does not work for the
+    user, the decision-maker does not buy.'

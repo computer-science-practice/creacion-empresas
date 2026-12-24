@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cliente-tipo
+- entrevista-de-problema
+enunciado:
+  es: ¿Verdadero o falso? El cliente tipo se escribe antes de hacer ninguna entrevista, para saber a quién
+    buscar.
+  en: True or false? The buyer persona is written before doing any interview, so you know whom to look
+    for.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De dónde sale lo que se sabe del cliente?
+  en: Where does what is known about the customer come from?
+explicacion:
+  es: Falso. El [[cliente-tipo|cliente tipo]] se construye con lo oído en cada [[entrevista-de-problema|entrevista
+    de problema]]; antes de hablar con nadie, solo describe lo que el equipo imagina.
+  en: False. The [[cliente-tipo|buyer persona]] is built from what was heard in each [[entrevista-de-problema|problem
+    interview]]; before talking to anyone, it only describes what the team imagines.

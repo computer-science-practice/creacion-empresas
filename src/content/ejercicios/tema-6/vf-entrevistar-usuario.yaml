@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- cliente-b2b
+enunciado:
+  es: ¿Verdadero o falso? En una venta B2B basta con entrevistar a quien va a usar el producto.
+  en: True or false? In a B2B sale it is enough to interview whoever will use the product.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Quién decide y quién paga?
+  en: Who decides and who pays?
+explicacion:
+  es: Falso. En un [[cliente-b2b|cliente B2B]] quien decide y quien paga pueden querer cosas muy distintas
+    que el usuario, y sin ellos no hay venta.
+  en: False. In a [[cliente-b2b|B2B customer]] the decision-maker and the buyer may want very different
+    things from the user, and without them there is no sale.

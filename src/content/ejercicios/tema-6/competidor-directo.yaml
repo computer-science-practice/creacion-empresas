@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-competidores
+enunciado:
+  es: Una aplicación para reservar pistas de pádel. ¿Cuál es un competidor directo?
+  en: An app for booking padel courts. Which is a direct competitor?
+opciones:
+- texto:
+    es: Una aplicación general de calendario con avisos
+    en: A general calendar app with reminders
+  porque:
+    es: 'Otro tipo de producto: como mucho, indirecto.'
+    en: 'Another kind of product: indirect at most.'
+- texto:
+    es: Un gimnasio que abre cerca del club de pádel
+    en: A gym that opens near the padel club
+  porque:
+    es: Compite por el tiempo libre, no por las reservas.
+    en: It competes for free time, not for bookings.
+- texto:
+    es: Otra aplicación para reservar pistas de pádel
+    en: Another app for booking padel courts
+  correcta: true
+  porque:
+    es: Una solución parecida para el mismo cliente.
+    en: A similar solution for the same customer.
+- texto:
+    es: Llamar por teléfono al club para reservar
+    en: Phoning the club to book
+  porque:
+    es: 'Es otra forma de cubrir la necesidad: un sustitutivo.'
+    en: 'It is another way of meeting the need: a substitute.'
+pistas:
+- es: ¿Cuál ofrece lo mismo al mismo cliente?
+  en: Which offers the same thing to the same customer?
+explicacion:
+  es: Entre los [[tipos-de-competidores|tipos de competidores]], los directos ofrecen una solución parecida
+    al mismo cliente.
+  en: Among the [[tipos-de-competidores|types of competitors]], direct ones offer a similar solution to
+    the same customer.

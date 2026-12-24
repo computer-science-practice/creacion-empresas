@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-competidores
+enunciado:
+  es: Una aplicación para aprender inglés con lecciones de cinco minutos. ¿Qué tipo de competidor es una
+    academia de idiomas presencial?
+  en: An app for learning English in five-minute lessons. What type of competitor is an in-person language
+    school?
+opciones:
+- texto:
+    es: 'Ninguno: no compite con la aplicación'
+    en: 'None: it does not compete with the app'
+  porque:
+    es: El cliente puede elegir una u otra.
+    en: The customer can choose one or the other.
+- texto:
+    es: 'Directo: ofrece lo mismo al mismo cliente'
+    en: 'Direct: it offers the same to the same customer'
+  porque:
+    es: No es una aplicación de lecciones cortas.
+    en: It is not an app with short lessons.
+- texto:
+    es: 'Sustitutivo: no se parece en nada a la aplicación'
+    en: 'Substitute: it is nothing like the app'
+  porque:
+    es: También vende clases de inglés.
+    en: It also sells English lessons.
+- texto:
+    es: 'Indirecto: otro tipo de producto para el mismo problema'
+    en: 'Indirect: another kind of product for the same problem'
+  correcta: true
+  porque:
+    es: Resuelve lo mismo, aprender inglés, con otro producto.
+    en: It solves the same thing, learning English, with another product.
+pistas:
+- es: ¿Resuelve el mismo problema? ¿Con el mismo producto?
+  en: Does it solve the same problem? With the same product?
+explicacion:
+  es: Entre los [[tipos-de-competidores|tipos de competidores]], el indirecto resuelve el mismo problema
+    con otro tipo de producto.
+  en: Among the [[tipos-de-competidores|types of competitors]], an indirect one solves the same problem
+    with another kind of product.

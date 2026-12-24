@@ -1,0 +1,93 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mapa-de-posicionamiento
+enunciado:
+  es: El mapa coloca cuatro cafeterías cerca de una universidad. En las entrevistas, los estudiantes piden
+    café barato y rápido entre clases. ¿Qué conclusión es la correcta?
+  en: The map places four cafés near a university. In the interviews, students ask for cheap coffee, fast,
+    between classes. Which conclusion is correct?
+figura:
+  grafica:
+    descripcion:
+      es: 'Mapa de posicionamiento de cuatro cafeterías con el precio en el eje horizontal y la rapidez
+        en el vertical. A: barata y rápida. B: cara y rápida. C: cara y lenta. D: barata y lenta, cerca
+        de C en rapidez.'
+      en: 'Positioning map of four cafés with price on the horizontal axis and speed on the vertical one.
+        A: cheap and fast. B: expensive and fast. C: expensive and slow. D: cheap and slow, close to C
+        in speed.'
+    x:
+    - 0
+    - 10
+    y:
+    - 0
+    - 10
+    paso:
+    - 5
+    - 5
+    numeros: false
+    ancho: 440
+    ejes:
+    - es: precio
+      en: price
+    - es: rapidez
+      en: speed
+    puntos:
+    - x: 2
+      y: 8
+      etiqueta:
+        es: A
+        en: A
+      lado: e
+    - x: 8
+      y: 8.5
+      etiqueta:
+        es: B
+        en: B
+      lado: o
+    - x: 8.5
+      y: 2
+      etiqueta:
+        es: C
+        en: C
+      lado: o
+    - x: 2.5
+      y: 2.5
+      etiqueta:
+        es: D
+        en: D
+      lado: e
+opciones:
+- texto:
+    es: Hay que abrir otra cafetería cara y lenta como C
+    en: Another expensive, slow café like C should open
+  porque:
+    es: Nadie pide eso en las entrevistas.
+    en: Nobody asks for that in the interviews.
+- texto:
+    es: Hay un hueco en barata y rápida, sin ningún competidor
+    en: There is a gap in cheap and fast, with no competitor
+  porque:
+    es: Ahí está A.
+    en: A is there.
+- texto:
+    es: El mapa no sirve, porque los ejes no son útiles
+    en: The map is useless, because the axes are not useful
+  porque:
+    es: Los ejes salen de lo que piden los estudiantes.
+    en: The axes come from what students ask for.
+- texto:
+    es: 'No hay hueco en lo que piden: A ya es barata y rápida'
+    en: 'There is no gap in what they ask for: A is already cheap and fast'
+  correcta: true
+  porque:
+    es: El cuadrante que buscan ya está ocupado.
+    en: The quadrant they want is already taken.
+pistas:
+- es: ¿Quién está donde piden los estudiantes?
+  en: Who is where students want?
+explicacion:
+  es: 'El [[mapa-de-posicionamiento|mapa de posicionamiento]] enseña si lo que valoran los clientes está
+    cubierto. Aquí lo está: competir con A exigiría otra ventaja.'
+  en: 'The [[mapa-de-posicionamiento|positioning map]] shows whether what customers value is covered.
+    Here it is: competing with A would need another advantage.'

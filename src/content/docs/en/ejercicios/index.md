@@ -19,3 +19,4 @@ and explaining why each option is right or wrong. Many are about a short case or
 
 4. [Finding a problem](tema-4/) · [exam](tema-4/examen/)
 5. [Interviewing customers](tema-5/) · [exam](tema-5/examen/)
+6. [Customers and competition](tema-6/) · [exam](tema-6/examen/)

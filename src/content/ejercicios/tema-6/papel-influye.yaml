@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- cliente-b2b
+enunciado:
+  es: Una empresa compra un programa de vacaciones para su personal. ¿Qué papel tiene el departamento
+    de informática, que revisa si es seguro?
+  en: A company is buying a holiday program for its staff. What role does the IT department, which checks
+    whether it is secure, play?
+opciones:
+- texto:
+    es: 'Influenciador: su opinión pesa, aunque no decida'
+    en: 'Influencer: its opinion carries weight, though it does not decide'
+  correcta: true
+  porque:
+    es: Puede frenar la compra con un informe.
+    en: It can stop the purchase with a report.
+- texto:
+    es: 'Usuario: es quien más usará el programa'
+    en: 'User: it is the one that will use the program most'
+  porque:
+    es: Lo usa todo el personal, no solo informática.
+    en: All staff use it, not only IT.
+- texto:
+    es: 'Comprador: paga el programa con su presupuesto'
+    en: 'Buyer: it pays for the program from its budget'
+  porque:
+    es: Paga el departamento de compras.
+    en: The purchasing department pays.
+- texto:
+    es: 'Ninguno: no interviene en la compra'
+    en: 'None: it takes no part in the purchase'
+  porque:
+    es: Revisa la seguridad, así que interviene.
+    en: It checks security, so it takes part.
+pistas:
+- es: Opina, pero no dice sí o no.
+  en: It gives its opinion, but does not say yes or no.
+explicacion:
+  es: 'El influenciador de un [[cliente-b2b|cliente B2B]] no decide, pero su opinión pesa: un técnico,
+    un asesor, un colega de confianza.'
+  en: 'The influencer in a [[cliente-b2b|B2B customer]] does not decide, but their opinion carries weight:
+    a technician, an adviser, a trusted colleague.'

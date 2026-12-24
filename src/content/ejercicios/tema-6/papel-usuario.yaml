@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cliente-b2b
+enunciado:
+  es: Un colegio compra una plataforma de deberes. ¿Quién es el usuario?
+  en: A school buys a homework platform. Who is the user?
+opciones:
+- texto:
+    es: El asesor informático que la recomienda
+    en: The IT adviser who recommends it
+  porque:
+    es: Ese es un influenciador.
+    en: That is an influencer.
+- texto:
+    es: El director, que dice si se compra o no
+    en: The head teacher, who says whether it is bought
+  porque:
+    es: Ese es quien decide.
+    en: That is the decision-maker.
+- texto:
+    es: La administración del colegio, que paga la factura
+    en: The school office, which pays the invoice
+  porque:
+    es: Ese es el comprador.
+    en: That is the buyer.
+- texto:
+    es: Los profesores y los alumnos que la usan cada día
+    en: The teachers and pupils who use it every day
+  correcta: true
+  porque:
+    es: El usuario es quien usa el producto.
+    en: The user is whoever uses the product.
+pistas:
+- es: ¿Quién la tiene delante cada día?
+  en: Who has it in front of them every day?
+explicacion:
+  es: En un [[cliente-b2b|cliente B2B]], el usuario es quien usa el producto, y a menudo no es quien decide
+    ni quien paga.
+  en: In a [[cliente-b2b|B2B customer]], the user is whoever uses the product, and often not the one who
+    decides or pays.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cliente-tipo
+- cliente-b2b
+enunciado:
+  es: 'Un programa de nóminas para empresas medianas tiene un cliente tipo: "Javier, director financiero,
+    que decide qué programas se compran". ¿Qué le falta?'
+  en: 'A payroll program for medium-sized businesses has a buyer persona: "Javier, finance director, who
+    decides which programs are bought". What is missing?'
+opciones:
+- texto:
+    es: Su edad exacta y su color favorito
+    en: His exact age and favourite colour
+  porque:
+    es: No cambian cómo compra la empresa.
+    en: They do not change how the business buys.
+- texto:
+    es: Que represente a todos los papeles a la vez
+    en: That he represent all the roles at once
+  porque:
+    es: Mezclarlos daría un retrato que no se parece a nadie.
+    en: Mixing them would give a portrait that resembles nobody.
+- texto:
+    es: Otro cliente tipo para quien lo usa cada día
+    en: Another buyer persona for whoever uses it every day
+  correcta: true
+  porque:
+    es: En B2B suele hacer falta uno por papel.
+    en: In B2B one per role is usually needed.
+- texto:
+    es: 'Nada: basta con describir a quien decide'
+    en: 'Nothing: describing the decision-maker is enough'
+  porque:
+    es: Quien usa el programa quiere otras cosas.
+    en: Whoever uses the program wants other things.
+pistas:
+- es: ¿Quién usará el programa?
+  en: Who will use the program?
+explicacion:
+  es: En B2B, el [[cliente-tipo|cliente tipo]] suele hacerse uno por papel, porque en un [[cliente-b2b|cliente
+    B2B]] el usuario y quien decide quieren cosas distintas.
+  en: In B2B, a [[cliente-tipo|buyer persona]] is usually made per role, because in a [[cliente-b2b|B2B
+    customer]] the user and the decision-maker want different things.

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- segmento-de-entrada
+enunciado:
+  es: Un equipo de tres personas crea un programa para gestionar turnos. Duda entre empezar por los hospitales
+    públicos de todo el país (enormes, compran por concurso en un año o más) o por las residencias de
+    mayores de su provincia (pequeñas, hacen los turnos a mano y se conocen entre ellas). ¿Qué conviene?
+  en: A three-person team creates a shift-management program. It is torn between starting with public
+    hospitals nationwide (huge, buying by tender in a year or more) or care homes in its province (small,
+    doing shifts by hand and knowing each other). What is advisable?
+opciones:
+- texto:
+    es: Los hospitales, porque es el segmento más grande
+    en: The hospitals, because it is the largest segment
+  porque:
+    es: 'Más grande no es mejor para empezar: se vende despacio.'
+    en: 'Larger is not better to start: sales are slow.'
+- texto:
+    es: 'Ninguno: hay que buscar un segmento aún mayor'
+    en: 'Neither: an even larger segment is needed'
+  porque:
+    es: 'Lo contrario: hay que empezar pequeño.'
+    en: 'The opposite: you must start small.'
+- texto:
+    es: 'Las residencias: lo sufren, se alcanzan y se recomiendan'
+    en: 'The care homes: they suffer it, can be reached and recommend each other'
+  correcta: true
+  porque:
+    es: Es un buen segmento de entrada.
+    en: It is a good beachhead segment.
+- texto:
+    es: Los dos a la vez, para no perder ninguna venta
+    en: Both at once, so as not to miss any sale
+  porque:
+    es: Con tres personas no se llega a ser la mejor opción para ninguno.
+    en: With three people you never become the best option for either.
+pistas:
+- es: ¿Cuánto tardaría la primera venta en cada uno?
+  en: How long would the first sale take in each?
+explicacion:
+  es: El [[segmento-de-entrada|segmento de entrada]] sufre más el problema, se alcanza con poco dinero,
+    es pequeño pero suficiente y sus miembros se recomiendan entre sí.
+  en: The [[segmento-de-entrada|beachhead segment]] suffers the problem more, can be reached with little
+    money, is small but sufficient and its members recommend each other.

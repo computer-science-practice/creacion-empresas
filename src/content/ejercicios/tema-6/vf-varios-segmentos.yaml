@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- segmentacion-de-clientes
+enunciado:
+  es: ¿Verdadero o falso? Una empresa puede tener a la vez dos segmentos de clientes que se necesitan
+    entre sí.
+  en: True or false? A business can have two customer segments at once that need each other.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Piensa en una plataforma que une a dos tipos de cliente.
+  en: Think of a platform that connects two types of customer.
+explicacion:
+  es: 'Verdadero. Huerto Vecino, por ejemplo, tiene propietarios de terrenos y gente que quiere un huerto:
+    la [[segmentacion-de-clientes|segmentación]] da dos segmentos que se necesitan.'
+  en: 'True. Huerto Vecino, for example, has landowners and people who want a plot: [[segmentacion-de-clientes|segmentation]]
+    gives two segments that need each other.'

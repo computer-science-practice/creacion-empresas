@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- segmentacion-de-clientes
+enunciado:
+  es: Una aplicación para aprender a cocinar divide a sus clientes en "estudiantes que viven solos por
+    primera vez" y "padres que quieren cocinar más sano para sus hijos". ¿Qué tipo de criterio usa, sobre
+    todo?
+  en: A cooking app divides its customers into "students living alone for the first time" and "parents
+    who want to cook healthier for their children". What kind of criterion does it mainly use?
+opciones:
+- texto:
+    es: 'Necesidades y motivos: lo que cada grupo quiere conseguir'
+    en: 'Needs and motives: what each group wants to achieve'
+  correcta: true
+  porque:
+    es: Cada grupo cocina por una razón distinta.
+    en: Each group cooks for a different reason.
+- texto:
+    es: Sector y tamaño, como al vender a otras empresas
+    en: Sector and size, as when selling to businesses
+  porque:
+    es: Son criterios para empresas, y aquí vende a personas.
+    en: They are criteria for businesses, and here it sells to people.
+- texto:
+    es: 'Geográfico: el lugar en el que vive cada persona'
+    en: 'Geographical: where each person lives'
+  porque:
+    es: No dice nada del lugar.
+    en: It says nothing about location.
+- texto:
+    es: 'Solo demográfico: la edad de cada grupo de personas'
+    en: 'Demographic only: each group''s age'
+  porque:
+    es: La edad influye, pero lo que los separa es para qué cocinan.
+    en: Age plays a part, but what separates them is why they cook.
+pistas:
+- es: ¿Qué distingue a un grupo del otro?
+  en: What distinguishes one group from the other?
+explicacion:
+  es: Al vender a personas, la [[segmentacion-de-clientes|segmentación]] usa datos demográficos, comportamiento
+    y necesidades. Aquí lo que separa a los grupos es para qué quieren cocinar.
+  en: When selling to people, [[segmentacion-de-clientes|segmentation]] uses demographics, behaviour and
+    needs. Here what separates the groups is why they want to cook.

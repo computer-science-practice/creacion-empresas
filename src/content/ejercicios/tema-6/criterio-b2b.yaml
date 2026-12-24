@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- segmentacion-de-clientes
+enunciado:
+  es: Un programa de facturación quiere segmentar a sus clientes, que son empresas. ¿Qué criterios son
+    los más útiles?
+  en: An invoicing program wants to segment its customers, which are businesses. Which criteria are most
+    useful?
+opciones:
+- texto:
+    es: Solo el número de clientes que tiene cada una
+    en: Only how many customers each one has
+  porque:
+    es: Es un dato, pero solo uno, y no siempre el que importa.
+    en: It is a fact, but only one, and not always the one that matters.
+- texto:
+    es: Sector, tamaño, lugar y cómo compran
+    en: Sector, size, location and how they buy
+  correcta: true
+  porque:
+    es: Son los criterios habituales al vender a empresas.
+    en: They are the usual criteria when selling to businesses.
+- texto:
+    es: Edad, ingresos y aficiones del dueño
+    en: The owner's age, income and hobbies
+  porque:
+    es: Son criterios para personas, y casi no cambian cómo compra la empresa.
+    en: They are criteria for people, and hardly change how the business buys.
+- texto:
+    es: El color del logotipo y el nombre de la empresa
+    en: The colour of the logo and the company's name
+  porque:
+    es: No cambian cómo compran ni qué problema tienen.
+    en: They change neither how they buy nor what problem they have.
+pistas:
+- es: ¿Qué cambia cómo compra una empresa?
+  en: What changes how a business buys?
+explicacion:
+  es: Al vender a empresas, la [[segmentacion-de-clientes|segmentación]] usa el sector, el tamaño, el
+    lugar y la forma de comprar.
+  en: When selling to businesses, [[segmentacion-de-clientes|segmentation]] uses sector, size, location
+    and way of buying.
