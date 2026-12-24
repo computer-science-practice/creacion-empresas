@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-de-captacion
+- canales-de-adquisicion
+enunciado:
+  es: Una empresa de cursos prueba dos canales en un mes. Una feria le cuesta 2000 € y le trae 10 alumnos;
+    los anuncios, 1800 € y 15 alumnos. Cada alumno deja lo mismo. ¿Qué dice el coste de captación?
+  en: A course company tests two channels in a month. A trade fair costs it €2000 and brings 10 students;
+    adverts cost €1800 and bring 15 students. Each student brings in the same. What does the acquisition
+    cost say?
+opciones:
+- texto:
+    es: La feria sale mejor, porque trae menos alumnos
+    en: The fair does better, because it brings fewer students
+  porque:
+    es: Menos alumnos por más dinero es peor.
+    en: Fewer students for more money is worse.
+- texto:
+    es: 'Los anuncios salen mejor: 120 € frente a 200 €'
+    en: 'The adverts do better: €120 against €200'
+  correcta: true
+  porque:
+    es: 1800 / 15 y 2000 / 10.
+    en: 1800 / 15 and 2000 / 10.
+- texto:
+    es: 'Los dos salen igual: unos 190 € cada alumno'
+    en: 'Both do the same: about €190 per student'
+  porque:
+    es: Esa es la media de los dos, no la de cada canal.
+    en: That is the average of both, not each channel's.
+- texto:
+    es: 'La feria sale mejor: trae alumnos más fieles'
+    en: 'The fair does better: it brings more loyal students'
+  porque:
+    es: Nada dice que sean más fieles.
+    en: Nothing says they are more loyal.
+pistas:
+- es: Calcula el coste de captación de cada canal.
+  en: Calculate the acquisition cost of each channel.
+explicacion:
+  es: 'Calculado por canal, el [[coste-de-captacion|coste de captación]] dice cuál sale más a cuenta:
+    120 € por alumno con anuncios y 200 € con la feria.'
+  en: 'Calculated per channel, the [[coste-de-captacion|acquisition cost]] shows which pays off best:
+    €120 per student with adverts and €200 with the fair.'

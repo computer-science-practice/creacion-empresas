@@ -51,7 +51,7 @@ order.
 
 9. [The business model](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/) · [exam](ejercicios/tema-9/examen/)
 10. [Revenue and pricing](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
-11. [Marketing, sales and traction](temario/tema-11/) · [summary](resumen/tema-11/)
+11. [Marketing, sales and traction](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
 
 ### The numbers
 

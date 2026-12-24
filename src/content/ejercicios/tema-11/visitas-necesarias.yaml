@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-de-conversion
+enunciado:
+  es: Una tienda de té en línea convierte en compra el 0,8 % de sus visitas. ¿Cuántas visitas necesita
+    para conseguir 40 compras?
+  en: An online tea shop converts 0,8% of its visits into purchases. How many visits does it need to get
+    40 purchases?
+opciones:
+- texto:
+    es: '50'
+    en: '50'
+  porque:
+    es: Divide entre 0,8, sin pasar el porcentaje a tanto por uno.
+    en: It divides by 0,8, without turning the percentage into a fraction.
+- texto:
+    es: 0,32
+    en: 0,32
+  porque:
+    es: Multiplica en lugar de dividir.
+    en: It multiplies instead of dividing.
+- texto:
+    es: '5000'
+    en: '5000'
+  correcta: true
+  porque:
+    es: 40 / 0,008 = 5000.
+    en: 40 / 0,008 = 5000.
+- texto:
+    es: '500'
+    en: '500'
+  porque:
+    es: Usa 0,08 en lugar de 0,008.
+    en: It uses 0,08 instead of 0,008.
+pistas:
+- es: 'Al revés: visitas = compras / conversión.'
+  en: 'Backwards: visits = purchases / conversion.'
+explicacion:
+  es: 'La [[tasa-de-conversion|conversión]] se puede usar al revés: visitas = compras / conversión = 40
+    / 0,008 = 5000.'
+  en: '[[tasa-de-conversion|Conversion]] can be used backwards: visits = purchases / conversion = 40 /
+    0,008 = 5000.'

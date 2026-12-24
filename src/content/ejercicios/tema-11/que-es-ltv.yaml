@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-de-vida-del-cliente
+enunciado:
+  es: ¿Con qué se calcula el valor de vida del cliente (LTV)?
+  en: What is the customer lifetime value (LTV) calculated with?
+opciones:
+- texto:
+    es: El precio al mes por los meses que dura
+    en: The monthly price times the months they stay
+  porque:
+    es: Con el precio, el cliente parece valer más.
+    en: With the price, the customer seems worth more.
+- texto:
+    es: El margen al mes por los meses que dura
+    en: The monthly margin times the months they stay
+  correcta: true
+  porque:
+    es: Lo que deja en todo su tiempo.
+    en: What they bring in over their whole time.
+- texto:
+    es: El gasto en captar entre los clientes
+    en: Acquisition spending divided by customers
+  porque:
+    es: Eso es el coste de captación.
+    en: That is the acquisition cost.
+- texto:
+    es: El margen al mes por el abandono
+    en: The monthly margin times the churn
+  porque:
+    es: Los meses son uno entre el abandono.
+    en: The months are one divided by the churn.
+pistas:
+- es: ¿Lo que paga o lo que queda?
+  en: What they pay or what is left?
+explicacion:
+  es: El [[valor-de-vida-del-cliente|valor de vida del cliente]] es el margen al mes por cliente por los
+    meses que dura.
+  en: The [[valor-de-vida-del-cliente|customer lifetime value]] is the monthly margin per customer times
+    the months they stay.

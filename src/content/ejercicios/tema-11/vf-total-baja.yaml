@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metricas-de-vanidad
+enunciado:
+  es: ¿Verdadero o falso? El número total de usuarios registrados desde el lanzamiento baja cuando el
+    negocio va mal.
+  en: True or false? The total number of users registered since launch goes down when the business is
+    doing badly.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Se puede borrar un registro que ya pasó?
+  en: Can a past registration be undone?
+explicacion:
+  es: 'Falso. Un total acumulado solo puede subir, aunque el negocio vaya mal: por eso es una de las [[metricas-de-vanidad|métricas
+    de vanidad]].'
+  en: 'False. A cumulative total can only go up, even when the business is doing badly: that is why it
+    is one of the [[metricas-de-vanidad|vanity metrics]].'

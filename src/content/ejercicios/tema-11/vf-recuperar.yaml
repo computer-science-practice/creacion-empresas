@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ltv-frente-a-cac
+enunciado:
+  es: ¿Verdadero o falso? Aunque el cociente LTV / CAC sea bueno, una startup con poco dinero puede pasarlo
+    mal si tarda muchos meses en recuperar lo que le cuesta cada cliente.
+  en: True or false? Even if the LTV / CAC ratio is good, a startup with little money may struggle if
+    it takes many months to recover what each customer costs it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cuándo se gasta el dinero de captar y cuándo vuelve?
+  en: When is the acquisition money spent and when does it come back?
+explicacion:
+  es: Verdadero. El dinero de la captación se gasta al principio y vuelve con el margen de cada mes; por
+    eso importa el tiempo de recuperación, además del cociente [[ltv-frente-a-cac|LTV / CAC]].
+  en: True. Acquisition money is spent at the start and comes back with each month's margin; that is why
+    the payback time matters, as well as the [[ltv-frente-a-cac|LTV / CAC]] ratio.

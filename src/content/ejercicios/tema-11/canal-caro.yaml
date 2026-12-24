@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- canales-de-adquisicion
+enunciado:
+  es: Una aplicación para organizar apuntes cuesta 3 € al mes y está pensada para estudiantes universitarios.
+    ¿Qué canal parece el peor?
+  en: An app for organising notes costs €3 a month and is aimed at university students. Which channel
+    looks worst?
+opciones:
+- texto:
+    es: Un comercial que visite a cada estudiante
+    en: A salesperson visiting each student
+  correcta: true
+  porque:
+    es: Cuesta mucho más de lo que deja cada cliente.
+    en: It costs far more than each customer brings in.
+- texto:
+    es: Vídeos cortos en las redes sociales
+    en: Short videos on social media
+  porque:
+    es: Están donde están los estudiantes.
+    en: They are where the students are.
+- texto:
+    es: Un acuerdo con una asociación de estudiantes
+    en: A deal with a student association
+  porque:
+    es: Llega a muchos de golpe.
+    en: It reaches many at once.
+- texto:
+    es: Que unos estudiantes se la recomienden a otros
+    en: Students recommending it to each other
+  porque:
+    es: Es barato y llega a gente parecida.
+    en: It is cheap and reaches similar people.
+pistas:
+- es: ¿Cuánto deja cada cliente?
+  en: How much does each customer bring in?
+explicacion:
+  es: 'Los [[canales-de-adquisicion|canales]] se eligen según dónde está el cliente y cuánto deja: un
+    producto de 3 € al mes no puede pagar una visita por cliente.'
+  en: '[[canales-de-adquisicion|Channels]] are chosen by where the customer is and how much they bring
+    in: a €3-a-month product cannot pay for one visit per customer.'

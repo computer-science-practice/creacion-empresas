@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tasa-de-conversion
+enunciado:
+  es: Una tienda de muebles en línea quiere 60 ventas al mes. El 5 % de las visitas se registra, el 30
+    % de los registrados pide presupuesto y el 20 % de los que lo piden compra. ¿Cuántas visitas necesita
+    al mes?
+  en: An online furniture shop wants 60 sales a month. 5% of visits sign up, 30% of those who sign up
+    ask for a quote and 20% of those who ask buy. How many visits does it need a month?
+opciones:
+- texto:
+    es: 20 000
+    en: 20 000
+  correcta: true
+  porque:
+    es: Total 0,05 · 0,30 · 0,20 = 0,003, y 60 / 0,003 = 20 000.
+    en: Overall 0,05 · 0,30 · 0,20 = 0,003, and 60 / 0,003 = 20 000.
+- texto:
+    es: '300'
+    en: '300'
+  porque:
+    es: Solo tiene en cuenta el último paso.
+    en: It only takes the last step into account.
+- texto:
+    es: 109,09
+    en: 109,09
+  porque:
+    es: Suma las conversiones en lugar de multiplicarlas.
+    en: It adds the conversions instead of multiplying them.
+- texto:
+    es: '2000'
+    en: '2000'
+  porque:
+    es: Usa 0,03 en lugar de 0,003.
+    en: It uses 0,03 instead of 0,003.
+pistas:
+- es: Primero la conversión total; después, al revés.
+  en: First the overall conversion; then backwards.
+explicacion:
+  es: La [[tasa-de-conversion|conversión total]] es 0,05 · 0,30 · 0,20 = 0,003; las visitas, 60 / 0,003
+    = 20 000.
+  en: The [[tasa-de-conversion|overall conversion]] is 0,05 · 0,30 · 0,20 = 0,003; the visits, 60 / 0,003
+    = 20 000.

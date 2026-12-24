@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-de-captacion
+enunciado:
+  es: ¿Qué es el coste de captación (CAC)?
+  en: What is the customer acquisition cost (CAC)?
+opciones:
+- texto:
+    es: Lo que cuesta conseguir un cliente nuevo
+    en: What it costs to win a new customer
+  correcta: true
+  porque:
+    es: Todo el gasto en captar entre los clientes nuevos.
+    en: All acquisition spending divided by the new customers.
+- texto:
+    es: El precio que paga cada cliente nuevo
+    en: The price each new customer pays
+  porque:
+    es: No es lo que cuesta conseguirlo.
+    en: It is not what it costs to win them.
+- texto:
+    es: Lo que deja un cliente mientras lo es
+    en: What a customer brings in while they are one
+  porque:
+    es: Ese es el valor de vida.
+    en: That is the lifetime value.
+- texto:
+    es: Lo que cuesta atender a un cliente cada mes
+    en: What it costs to serve a customer each month
+  porque:
+    es: Ese es el coste de cada cliente, no el de conseguirlo.
+    en: That is the cost of each customer, not of winning them.
+pistas:
+- es: Captar es conseguir.
+  en: Acquiring is winning.
+explicacion:
+  es: El [[coste-de-captacion|coste de captación]] es todo el gasto en conseguir clientes de un periodo
+    entre los clientes nuevos.
+  en: The [[coste-de-captacion|acquisition cost]] is all the spending on winning customers in a period
+    divided by the new customers.

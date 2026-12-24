@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-de-marketing
+- criterio-de-validacion
+enunciado:
+  es: Un taller de cerámica va a probar anuncios en redes con 200 €. ¿Qué tiene que decidir antes de empezar?
+  en: A pottery workshop is going to test social media adverts with €200. What must it decide before starting?
+opciones:
+- texto:
+    es: Cuánto gastará en el canal el año que viene
+    en: How much it will spend on the channel next year
+  porque:
+    es: Eso depende del resultado.
+    en: That depends on the result.
+- texto:
+    es: Qué diseño tendrá su próxima página web
+    en: What design its next website will have
+  porque:
+    es: No tiene que ver con la prueba.
+    en: It has nothing to do with the test.
+- texto:
+    es: Qué dirá a los clientes si sale mal
+    en: What it will tell customers if it goes badly
+  porque:
+    es: No es lo que decide la prueba.
+    en: It is not what decides the test.
+- texto:
+    es: Cuántas reservas harán que siga con el canal
+    en: How many bookings will make it keep the channel
+  correcta: true
+  porque:
+    es: Es el criterio, fijado antes.
+    en: It is the criterion, set beforehand.
+pistas:
+- es: ¿Con qué se compara el resultado?
+  en: What is the result compared with?
+explicacion:
+  es: Una [[prueba-de-marketing|prueba de marketing]], como cualquier experimento, lleva un [[criterio-de-validacion|criterio]]
+    fijado antes.
+  en: A [[prueba-de-marketing|marketing test]], like any experiment, has a [[criterio-de-validacion|criterion]]
+    set beforehand.

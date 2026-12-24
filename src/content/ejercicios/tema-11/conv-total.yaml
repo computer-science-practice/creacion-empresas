@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-de-conversion
+enunciado:
+  es: Un embudo tiene tres pasos. El 4 % de las visitas se registra, el 25 % de los registrados prueba
+    el producto y el 50 % de los que lo prueban paga. ¿Qué parte de las visitas acaba pagando?
+  en: A funnel has three steps. 4% of visits sign up, 25% of those who sign up try the product and 50%
+    of those who try it pay. What share of the visits ends up paying?
+opciones:
+- texto:
+    es: 50 %
+    en: 50%
+  porque:
+    es: Es solo el último paso.
+    en: That is only the last step.
+- texto:
+    es: 79 %
+    en: 79%
+  porque:
+    es: Suma las conversiones, pero se multiplican.
+    en: It adds the conversions, but they are multiplied.
+- texto:
+    es: 26,3 %
+    en: 26,3%
+  porque:
+    es: Hace la media de las conversiones.
+    en: It averages the conversions.
+- texto:
+    es: 0,5 %
+    en: 0,5%
+  correcta: true
+  porque:
+    es: 0,04 · 0,25 · 0,50 = 0,005.
+    en: 0,04 · 0,25 · 0,50 = 0,005.
+pistas:
+- es: La total es el producto de las de cada paso.
+  en: The overall one is the product of the step conversions.
+explicacion:
+  es: 'La [[tasa-de-conversion|conversión total]] es el producto de las de cada paso: 0,04 · 0,25 · 0,50
+    = 0,005, el 0,5 %.'
+  en: 'The [[tasa-de-conversion|overall conversion]] is the product of the step conversions: 0,04 · 0,25
+    · 0,50 = 0,005, that is 0,5%.'

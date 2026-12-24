@@ -1,0 +1,60 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-de-conversion
+- embudo-de-conversion
+enunciado:
+  es: En el embudo de una aplicación de recetas, el 10 % de los que la usan una semana acaba pagando.
+    ¿Cuántos pagan?
+  en: In the funnel of a recipe app, 10% of those who use it for a week end up paying. How many pay?
+figura:
+  diagrama:
+    tipo: embudo
+    descripcion: 'Embudo de una aplicación de recetas: 10 000 descargas, 800 registros, 200 que la usan
+      una semana y una última etapa, los que pagan, con un interrogante.|Funnel of a recipe app: 10 000
+      downloads, 800 sign-ups, 200 who use it for a week and a last stage, those who pay, with a question
+      mark.'
+    ancho: 560
+    etapas:
+    - texto: Descargas|Downloads
+      valor: 10000
+    - texto: Se registran|Sign up
+      valor: 800
+    - texto: La usan una semana|Use it for a week
+      valor: 200
+    - texto: Pagan|Pay
+      valor: 20
+    pregunta: 3
+    porcentajes: false
+opciones:
+- texto:
+    es: '20'
+    en: '20'
+  correcta: true
+  porque:
+    es: 200 · 0,10 = 20.
+    en: 200 · 0,10 = 20.
+- texto:
+    es: '80'
+    en: '80'
+  porque:
+    es: Aplica el 10 % a los registros.
+    en: It applies 10% to the sign-ups.
+- texto:
+    es: '1000'
+    en: '1000'
+  porque:
+    es: Aplica el 10 % a las descargas, no a los que llegan al paso.
+    en: It applies 10% to the downloads, not to those reaching the step.
+- texto:
+    es: '2'
+    en: '2'
+  porque:
+    es: Usa el 1 % en lugar del 10 %.
+    en: It uses 1% instead of 10%.
+pistas:
+- es: El 10 % de los del paso anterior.
+  en: 10% of those in the previous step.
+explicacion:
+  es: 'Cada [[tasa-de-conversion|conversión]] se aplica a los que llegan a ese paso: 200 · 0,10 = 20.'
+  en: 'Each [[tasa-de-conversion|conversion]] applies to those reaching that step: 200 · 0,10 = 20.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-de-vida-del-cliente
+enunciado:
+  es: Alguien calcula el valor de vida del cliente con el precio en lugar del margen. ¿Qué le pasa?
+  en: Someone calculates the customer lifetime value using the price instead of the margin. What happens?
+opciones:
+- texto:
+    es: El cliente parece valer más de lo que vale
+    en: The customer seems worth more than they are
+  correcta: true
+  porque:
+    es: Se olvida lo que cuesta atenderle.
+    en: It forgets what it costs to serve them.
+- texto:
+    es: Le sale lo mismo, porque es solo otra forma
+    en: They get the same, because it is just another way
+  porque:
+    es: El margen es menor que el precio.
+    en: The margin is lower than the price.
+- texto:
+    es: Le sale el coste de captación
+    en: They get the acquisition cost
+  porque:
+    es: No tiene que ver con captar.
+    en: It has nothing to do with acquisition.
+- texto:
+    es: El cliente parece valer menos de lo que vale
+    en: The customer seems worth less than they are
+  porque:
+    es: El precio es mayor que el margen.
+    en: The price is higher than the margin.
+pistas:
+- es: ¿Qué es mayor, el precio o el margen?
+  en: Which is larger, the price or the margin?
+explicacion:
+  es: El [[valor-de-vida-del-cliente|valor de vida del cliente]] se calcula con el margen; con el precio
+    sale de más.
+  en: The [[valor-de-vida-del-cliente|customer lifetime value]] is calculated with the margin; with the
+    price it comes out too high.

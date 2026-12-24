@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- traccion
+enunciado:
+  es: ¿Cuál de estas cosas muestra tracción?
+  en: Which of these shows traction?
+opciones:
+- texto:
+    es: Mil visitas en un día por una noticia
+    en: A thousand visits in one day from a news story
+  porque:
+    es: Es un pico puntual, sin pago.
+    en: It is a one-off spike, with no payment.
+- texto:
+    es: Clientes de pago que crecen cada mes
+    en: Paying customers growing every month
+  correcta: true
+  porque:
+    es: Pagan, siguen y crecen.
+    en: They pay, stay and grow.
+- texto:
+    es: Muchos seguidores en las redes sociales
+    en: Many followers on social media
+  porque:
+    es: Seguir no le cuesta nada a nadie.
+    en: Following costs nobody anything.
+- texto:
+    es: Gente que dice que la idea le gusta
+    en: People who say they like the idea
+  porque:
+    es: Decirlo no cuesta nada.
+    en: Saying it costs nothing.
+pistas:
+- es: ¿Qué le cuesta algo al cliente?
+  en: What costs the customer something?
+explicacion:
+  es: La [[traccion|tracción]] son clientes que pagan, siguen y crecen, con un crecimiento que se repite.
+  en: '[[traccion|Traction]] is customers who pay, stay and grow, with growth that repeats.'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-de-vida-del-cliente
+- tasa-de-abandono
+enunciado:
+  es: Un programa para restaurantes cobra 50 € al mes y cada restaurante le cuesta 10 € al mes. Empezó
+    el mes con 250 restaurantes y se dieron de baja 10. Con ese abandono, ¿cuál es el valor de vida del
+    cliente?
+  en: A program for restaurants charges €50 a month and each restaurant costs it €10 a month. It started
+    the month with 250 restaurants and 10 cancelled. With that churn, what is the customer lifetime value?
+opciones:
+- texto:
+    es: 400 €
+    en: €400
+  porque:
+    es: Multiplica por las bajas.
+    en: It multiplies by the cancellations.
+- texto:
+    es: 1000 €
+    en: €1000
+  correcta: true
+  porque:
+    es: Abandono 10 / 250 = 4 %, dura 1 / 0,04 = 25 meses y deja (50 − 10) · 25 = 1000 €.
+    en: Churn 10 / 250 = 4%, it stays 1 / 0,04 = 25 months and brings in (50 − 10) · 25 = €1000.
+- texto:
+    es: 160 €
+    en: €160
+  porque:
+    es: Multiplica por el abandono en lugar de por los meses.
+    en: It multiplies by the churn instead of by the months.
+- texto:
+    es: 1250 €
+    en: €1250
+  porque:
+    es: Usa el precio en lugar del margen.
+    en: It uses the price instead of the margin.
+pistas:
+- es: Primero el abandono; después, los meses que dura; al final, por el margen.
+  en: First the churn; then the months they stay; finally, times the margin.
+explicacion:
+  es: Con la [[tasa-de-abandono|tasa de abandono]] del 4 %, cada restaurante dura 25 meses, y su [[valor-de-vida-del-cliente|valor
+    de vida]] es 40 · 25 = 1000 €.
+  en: With a [[tasa-de-abandono|churn rate]] of 4%, each restaurant stays 25 months, and its [[valor-de-vida-del-cliente|lifetime
+    value]] is 40 · 25 = €1000.

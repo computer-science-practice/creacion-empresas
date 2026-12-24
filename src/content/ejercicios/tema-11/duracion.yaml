@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-de-abandono
+enunciado:
+  es: Una aplicación de meditación tiene un abandono del 5 % al mes. ¿Cuánto dura de media un cliente?
+  en: A meditation app has a churn of 5% a month. How long does a customer last on average?
+opciones:
+- texto:
+    es: 12 meses
+    en: 12 months
+  porque:
+    es: Supone que todos duran un año.
+    en: It assumes they all last a year.
+- texto:
+    es: 20 meses
+    en: 20 months
+  correcta: true
+  porque:
+    es: 1 / 0,05 = 20.
+    en: 1 / 0,05 = 20.
+- texto:
+    es: 5 meses
+    en: 5 months
+  porque:
+    es: Toma el porcentaje como meses.
+    en: It takes the percentage as months.
+- texto:
+    es: 95 meses
+    en: 95 months
+  porque:
+    es: Usa los que se quedan, el 95 %, como meses.
+    en: It uses those who stay, 95%, as months.
+pistas:
+- es: Uno entre el abandono.
+  en: One divided by the churn.
+explicacion:
+  es: Con un [[tasa-de-abandono|abandono]] constante, un cliente dura de media 1 / abandono = 1 / 0,05
+    = 20 meses.
+  en: With constant [[tasa-de-abandono|churn]], a customer lasts on average 1 / churn = 1 / 0,05 = 20
+    months.

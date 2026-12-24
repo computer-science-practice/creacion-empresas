@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- canales-de-adquisicion
+enunciado:
+  es: Una startup con poco dinero quiere empezar a conseguir clientes. ¿Qué es lo más sensato?
+  en: A startup with little money wants to start winning customers. What is most sensible?
+opciones:
+- texto:
+    es: Esperar a tener más dinero para empezar
+    en: Wait until there is more money to start
+  porque:
+    es: Se puede probar con poco.
+    en: You can test with little.
+- texto:
+    es: Repartir el dinero a partes iguales en todos los canales
+    en: Split the money equally across all channels
+  porque:
+    es: Estar un poco en todos rinde poco.
+    en: Being a little in every channel pays little.
+- texto:
+    es: Probar varios canales con poco y quedarse con uno o dos
+    en: Test several channels with little and keep one or two
+  correcta: true
+  porque:
+    es: Y gastar en los que funcionan.
+    en: And spend on the ones that work.
+- texto:
+    es: Gastarlo todo en el canal que usa la competencia
+    en: Spend it all on the channel competitors use
+  porque:
+    es: Sin probar, no se sabe si funciona.
+    en: Without testing, you cannot know if it works.
+pistas:
+- es: ¿Cómo se sabe qué canal funciona?
+  en: How do you find out which channel works?
+explicacion:
+  es: Lo habitual es probar varios [[canales-de-adquisicion|canales de adquisición]] con poco dinero y
+    quedarse con uno o dos.
+  en: The usual approach is to test several [[canales-de-adquisicion|acquisition channels]] with little
+    money and keep one or two.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metricas-de-vanidad
+enunciado:
+  es: ¿Cuál de estas es una métrica de vanidad?
+  en: Which of these is a vanity metric?
+opciones:
+- texto:
+    es: El abandono en el último mes
+    en: The churn in the last month
+  porque:
+    es: Lleva a decisiones.
+    en: It leads to decisions.
+- texto:
+    es: Las descargas desde el lanzamiento
+    en: Downloads since launch
+  correcta: true
+  porque:
+    es: Es un total que solo puede subir.
+    en: It is a total that can only go up.
+- texto:
+    es: Los usuarios activos en este mes
+    en: The active users this month
+  porque:
+    es: Mide lo que hacen ahora.
+    en: It measures what they do now.
+- texto:
+    es: La conversión de prueba a pago
+    en: The conversion from trial to paid
+  porque:
+    es: Dice dónde se pierden.
+    en: It shows where they are lost.
+pistas:
+- es: ¿Cuál puede subir aunque todo vaya mal?
+  en: Which can go up even when everything goes badly?
+explicacion:
+  es: Las [[metricas-de-vanidad|métricas de vanidad]] crecen y quedan bien, pero no ayudan a decidir;
+    un total acumulado solo puede subir.
+  en: '[[metricas-de-vanidad|Vanity metrics]] grow and look good but do not help decide; a cumulative
+    total can only go up.'

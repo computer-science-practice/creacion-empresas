@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metricas-de-vanidad
+enunciado:
+  es: Sofía quiere saber si a los hortelanos de Huerto Vecino les gusta la experiencia de cultivar su
+    huerto. ¿Qué número le dice más?
+  en: Sofía wants to know whether Huerto Vecino's growers like the experience of growing their plot. Which
+    number tells her most?
+opciones:
+- texto:
+    es: Los seguidores de la cuenta en redes sociales
+    en: The followers of the social media account
+  porque:
+    es: Es una métrica de vanidad.
+    en: It is a vanity metric.
+- texto:
+    es: Las visitas a la web desde el lanzamiento
+    en: Website visits since the launch
+  porque:
+    es: Es un total que solo sube.
+    en: It is a total that only goes up.
+- texto:
+    es: Los huertos que se han publicado en total
+    en: The plots published in total
+  porque:
+    es: Habla de los propietarios, no de la experiencia.
+    en: It is about the owners, not the experience.
+- texto:
+    es: Los hortelanos que renuevan al terminar la temporada
+    en: The growers who renew at the end of the season
+  correcta: true
+  porque:
+    es: Muestra si vuelven.
+    en: It shows whether they come back.
+pistas:
+- es: ¿Qué hacen los que ya lo han probado?
+  en: What do those who have tried it do?
+explicacion:
+  es: 'Frente a las [[metricas-de-vanidad|métricas de vanidad]], las útiles miden lo que hacen los clientes:
+    si renuevan pocos, el problema está en la experiencia.'
+  en: 'Unlike [[metricas-de-vanidad|vanity metrics]], useful ones measure what customers do: if few renew,
+    the problem lies in the experience.'

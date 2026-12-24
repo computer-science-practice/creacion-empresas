@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- traccion
+enunciado:
+  es: ¿Verdadero o falso? Una tienda en línea sale en un programa de televisión y ese mes vende diez veces
+    más; al siguiente vuelve a lo de siempre. Eso es tracción.
+  en: True or false? An online shop appears on a TV show and that month sells ten times more; the next
+    month it goes back to normal. That is traction.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Se repite el crecimiento?
+  en: Does the growth repeat?
+explicacion:
+  es: 'Falso. Un pico de un mes no es [[traccion|tracción]]: cuenta un crecimiento que se repite y del
+    que se sabe de dónde viene.'
+  en: 'False. A one-month spike is not [[traccion|traction]]: what counts is growth that repeats and whose
+    source is known.'

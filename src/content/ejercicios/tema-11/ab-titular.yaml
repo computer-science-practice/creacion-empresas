@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-de-marketing
+enunciado:
+  es: 'Una tienda prueba dos páginas iguales salvo en el titular. A: 1000 visitas y 40 registros. B: 1000
+    visitas y 25 registros. ¿Qué se puede concluir?'
+  en: 'A shop tests two pages that are identical except for the headline. A: 1000 visits and 40 sign-ups.
+    B: 1000 visits and 25 sign-ups. What can be concluded?'
+opciones:
+- texto:
+    es: Nada, porque las visitas son iguales
+    en: Nothing, because the visits are equal
+  porque:
+    es: Así se pueden comparar.
+    en: That is what makes them comparable.
+- texto:
+    es: Que la página B tiene peor diseño
+    en: That page B has a worse design
+  porque:
+    es: El diseño es el mismo.
+    en: The design is the same.
+- texto:
+    es: Que el titular de A funciona mejor
+    en: That A's headline works better
+  correcta: true
+  porque:
+    es: Es lo único que cambia.
+    en: It is the only thing that changes.
+- texto:
+    es: Que el producto no interesa a nadie
+    en: That nobody is interested in the product
+  porque:
+    es: Las dos tienen registros.
+    en: Both have sign-ups.
+pistas:
+- es: ¿Qué es lo único distinto?
+  en: What is the only difference?
+explicacion:
+  es: En una [[prueba-de-marketing|prueba A/B]] las versiones se diferencian en una sola cosa, así que
+    la diferencia de conversión, 4 % frente a 2,5 %, se debe al titular.
+  en: In an [[prueba-de-marketing|A/B test]] the versions differ in a single thing, so the difference
+    in conversion, 4% against 2,5%, is due to the headline.

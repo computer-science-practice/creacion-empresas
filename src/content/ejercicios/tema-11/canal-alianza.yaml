@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- canales-de-adquisicion
+enunciado:
+  es: Una aplicación de ejercicios llega a un acuerdo con una cadena de gimnasios, que la ofrece a todos
+    sus socios. ¿Qué tipo de canal es?
+  en: A workout app makes a deal with a gym chain, which offers it to all its members. What type of channel
+    is it?
+opciones:
+- texto:
+    es: Una alianza
+    en: A partnership
+  correcta: true
+  porque:
+    es: Un socio que ya llega a los clientes.
+    en: A partner who already reaches the customers.
+- texto:
+    es: Un canal de pago
+    en: A paid channel
+  porque:
+    es: No paga anuncios por cada visita.
+    en: It does not pay for adverts per visit.
+- texto:
+    es: Venta directa
+    en: Direct sales
+  porque:
+    es: No vende ella a cada cliente.
+    en: It does not sell to each customer itself.
+- texto:
+    es: Un canal orgánico
+    en: An organic channel
+  porque:
+    es: Los clientes no llegan solos por contenido o recomendaciones.
+    en: Customers do not arrive on their own through content or referrals.
+pistas:
+- es: ¿Quién llega a los clientes?
+  en: Who reaches the customers?
+explicacion:
+  es: 'Una alianza es uno de los [[canales-de-adquisicion|canales de adquisición]]: llega a muchos de
+    golpe, pero depende de otro.'
+  en: 'A partnership is one of the [[canales-de-adquisicion|acquisition channels]]: it reaches many at
+    once, but depends on someone else.'

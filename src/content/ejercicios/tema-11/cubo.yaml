@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-de-abandono
+enunciado:
+  es: Un gimnasio tiene 300 socios, consigue 30 nuevos cada mes y su abandono es del 10 % al mes. ¿Qué
+    pasa con el número de socios?
+  en: A gym has 300 members, wins 30 new ones each month and its churn is 10% a month. What happens to
+    the number of members?
+opciones:
+- texto:
+    es: 'No cambia: entran 30 y salen 30'
+    en: 'It stays the same: 30 in, 30 out'
+  correcta: true
+  porque:
+    es: El 10 % de 300 son 30.
+    en: 10% of 300 is 30.
+- texto:
+    es: Crece un 10 % cada mes, como la captación
+    en: It grows 10% each month, like acquisition
+  porque:
+    es: El 10 % es lo que se va.
+    en: The 10% is what leaves.
+- texto:
+    es: Baja 30 socios cada mes
+    en: It falls by 30 members each month
+  porque:
+    es: Olvida los nuevos.
+    en: It forgets the new ones.
+- texto:
+    es: Crece 30 socios cada mes
+    en: It grows by 30 members each month
+  porque:
+    es: Olvida las bajas.
+    en: It forgets the cancellations.
+pistas:
+- es: ¿Cuántos se van al mes?
+  en: How many leave each month?
+explicacion:
+  es: 'Con un [[tasa-de-abandono|abandono]] alto, el negocio no crece aunque la captación vaya bien: como
+    un cubo con agujeros.'
+  en: 'With high [[tasa-de-abandono|churn]], the business does not grow even when acquisition goes well:
+    like a leaking bucket.'

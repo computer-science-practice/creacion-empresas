@@ -1,0 +1,58 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-de-conversion
+- embudo-de-conversion
+enunciado:
+  es: Este es el embudo de una tienda de bicicletas en línea en un mes. ¿Qué conversión hay de "Añaden
+    al carrito" a "Compran"?
+  en: This is the funnel of an online bike shop in one month. What is the conversion from "Add to basket"
+    to "Buy"?
+figura:
+  diagrama:
+    tipo: embudo
+    descripcion: 'Embudo de una tienda de bicicletas: 6000 visitas, 300 que añaden al carrito y 90 que
+      compran.|Funnel of a bike shop: 6000 visits, 300 who add to basket and 90 who buy.'
+    ancho: 560
+    etapas:
+    - texto: Visitas|Visits
+      valor: 6000
+    - texto: Añaden al carrito|Add to basket
+      valor: 300
+    - texto: Compran|Buy
+      valor: 90
+    porcentajes: false
+opciones:
+- texto:
+    es: 1,5 %
+    en: 1,5%
+  porque:
+    es: Divide entre las visitas, no entre los que llegan a ese paso.
+    en: It divides by the visits, not by those reaching that step.
+- texto:
+    es: 30 %
+    en: 30%
+  correcta: true
+  porque:
+    es: 90 / 300 = 0,30.
+    en: 90 / 300 = 0,30.
+- texto:
+    es: 5 %
+    en: 5%
+  porque:
+    es: Es la conversión del paso anterior.
+    en: That is the conversion of the previous step.
+- texto:
+    es: 333,3 %
+    en: 333,3%
+  porque:
+    es: Divide al revés.
+    en: It divides the wrong way round.
+pistas:
+- es: Los que pasan entre los que llegan a ese paso.
+  en: Those who move on divided by those who reach that step.
+explicacion:
+  es: 'La [[tasa-de-conversion|conversión]] de un paso es los que pasan entre los que llegan a él: 90
+    / 300 = 30 %.'
+  en: 'The [[tasa-de-conversion|conversion]] of a step is those who move on divided by those who reach
+    it: 90 / 300 = 30%.'

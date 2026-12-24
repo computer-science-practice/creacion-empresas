@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-de-captacion
+enunciado:
+  es: Una empresa de comida para mascotas gasta en un mes 3000 € en anuncios y 1200 € en un puesto en
+    una feria, y consigue 30 clientes nuevos. Ya tenía 300. ¿Cuál es su coste de captación?
+  en: A pet food company spends €3000 on adverts and €1200 on a stand at a trade fair in one month, and
+    wins 30 new customers. It already had 300. What is its acquisition cost?
+opciones:
+- texto:
+    es: 14 €
+    en: €14
+  porque:
+    es: Divide entre los que ya tenía.
+    en: It divides by those it already had.
+- texto:
+    es: 100 €
+    en: €100
+  porque:
+    es: Deja fuera la feria.
+    en: It leaves out the fair.
+- texto:
+    es: 13 €
+    en: €13
+  porque:
+    es: Divide entre todos los clientes, no entre los nuevos.
+    en: It divides by all customers, not by the new ones.
+- texto:
+    es: 140 €
+    en: €140
+  correcta: true
+  porque:
+    es: (3000 + 1200) / 30 = 140 €.
+    en: (3000 + 1200) / 30 = €140.
+pistas:
+- es: Todo el gasto en captar entre los clientes nuevos.
+  en: All acquisition spending divided by the new customers.
+explicacion:
+  es: 'El [[coste-de-captacion|coste de captación]] es todo el gasto en conseguir clientes entre los nuevos:
+    4200 / 30 = 140 €.'
+  en: 'The [[coste-de-captacion|acquisition cost]] is all spending on winning customers divided by the
+    new ones: 4200 / 30 = €140.'

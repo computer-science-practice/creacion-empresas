@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- embudo-de-conversion
+enunciado:
+  es: En las métricas pirata (AARRR), ¿en qué paso está un usuario que vuelve a usar la aplicación la
+    semana siguiente?
+  en: In the pirate metrics (AARRR), at what step is a user who comes back to the app the following week?
+opciones:
+- texto:
+    es: Adquisición
+    en: Acquisition
+  porque:
+    es: Eso es llegar por primera vez.
+    en: That is arriving for the first time.
+- texto:
+    es: Recomendación
+    en: Referral
+  porque:
+    es: Eso es traer a otros.
+    en: That is bringing others.
+- texto:
+    es: Ingresos
+    en: Revenue
+  porque:
+    es: Eso es pagar.
+    en: That is paying.
+- texto:
+    es: Retención
+    en: Retention
+  correcta: true
+  porque:
+    es: Vuelve.
+    en: They come back.
+pistas:
+- es: '¿Qué hace el usuario: llegar, probar, volver, traer a otros o pagar?'
+  en: 'What does the user do: arrive, try, come back, bring others or pay?'
+explicacion:
+  es: 'En el [[embudo-de-conversion|embudo]] AARRR, la retención es volver: adquisición, activación, retención,
+    recomendación e ingresos.'
+  en: 'In the AARRR [[embudo-de-conversion|funnel]], retention is coming back: acquisition, activation,
+    retention, referral and revenue.'

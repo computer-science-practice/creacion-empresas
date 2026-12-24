@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tasa-de-abandono
+enunciado:
+  es: ¿Qué mide la tasa de abandono?
+  en: What does the churn rate measure?
+opciones:
+- texto:
+    es: La parte de las visitas que no se registra
+    en: The share of visits that do not sign up
+  porque:
+    es: Eso sale del embudo.
+    en: That comes from the funnel.
+- texto:
+    es: Lo que se pierde por cada cliente
+    en: What is lost on each customer
+  porque:
+    es: No es una cantidad de dinero.
+    en: It is not an amount of money.
+- texto:
+    es: La parte de los clientes que se da de baja
+    en: The share of customers who cancel
+  correcta: true
+  porque:
+    es: En un periodo, entre los que había al principio.
+    en: In a period, out of those there at the start.
+- texto:
+    es: Los clientes que nunca llegan a pagar
+    en: Customers who never get to pay
+  porque:
+    es: No eran clientes todavía.
+    en: They were not customers yet.
+pistas:
+- es: Abandonar es darse de baja.
+  en: Churning is cancelling.
+explicacion:
+  es: La [[tasa-de-abandono|tasa de abandono]] son las bajas de un periodo entre los clientes que había
+    al principio.
+  en: The [[tasa-de-abandono|churn rate]] is the cancellations of a period divided by the customers there
+    were at the start.

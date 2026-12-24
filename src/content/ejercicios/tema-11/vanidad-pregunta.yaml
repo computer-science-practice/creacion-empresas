@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- metricas-de-vanidad
+enunciado:
+  es: ¿Qué pregunta ayuda a saber si una métrica es de vanidad?
+  en: Which question helps tell whether a metric is a vanity metric?
+opciones:
+- texto:
+    es: ¿Es un número grande y llamativo?
+    en: Is it a big, eye-catching number?
+  porque:
+    es: El tamaño no dice si sirve.
+    en: Size does not say if it is useful.
+- texto:
+    es: ¿Ha subido desde el principio?
+    en: Has it gone up since the start?
+  porque:
+    es: Un total siempre sube.
+    en: A total always goes up.
+- texto:
+    es: ¿Lo mira también la competencia?
+    en: Do the competitors also watch it?
+  porque:
+    es: No dice si me sirve a mí.
+    en: It does not say if it is useful to me.
+- texto:
+    es: ¿Qué haría distinto si cambiara?
+    en: What would I do differently if it changed?
+  correcta: true
+  porque:
+    es: Si nada, es de vanidad.
+    en: If nothing, it is vanity.
+pistas:
+- es: Una métrica útil lleva a una decisión.
+  en: A useful metric leads to a decision.
+explicacion:
+  es: 'Las [[metricas-de-vanidad|métricas de vanidad]] no ayudan a decidir: si nada cambiaría al cambiar
+    el número, es de vanidad.'
+  en: '[[metricas-de-vanidad|Vanity metrics]] do not help decide: if nothing would change when the number
+    changes, it is vanity.'

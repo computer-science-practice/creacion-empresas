@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ltv-frente-a-cac
+enunciado:
+  es: Un servicio cobra 25 € al mes, cada cliente le cuesta 5 € al mes y conseguir cada cliente cuesta
+    240 €. ¿Cuántos meses tarda en recuperar lo que costó un cliente?
+  en: A service charges €25 a month, each customer costs it €5 a month and winning each customer costs
+    €240. How many months does it take to recover what a customer cost?
+opciones:
+- texto:
+    es: 48 meses
+    en: 48 months
+  porque:
+    es: Divide entre el coste del cliente.
+    en: It divides by the cost of the customer.
+- texto:
+    es: 8,3 meses
+    en: 8,3 months
+  porque:
+    es: Divide al revés.
+    en: It divides the wrong way round.
+- texto:
+    es: 12 meses
+    en: 12 months
+  correcta: true
+  porque:
+    es: 240 / (25 − 5) = 12.
+    en: 240 / (25 − 5) = 12.
+- texto:
+    es: 9,6 meses
+    en: 9,6 months
+  porque:
+    es: Divide entre el precio, no entre el margen.
+    en: It divides by the price, not by the margin.
+pistas:
+- es: El coste de captación entre el margen al mes.
+  en: The acquisition cost divided by the monthly margin.
+explicacion:
+  es: 'El tiempo para recuperar el [[ltv-frente-a-cac|coste de captación]] es el coste de captación entre
+    el margen al mes: 240 / 20 = 12 meses.'
+  en: 'The time to recover the [[ltv-frente-a-cac|acquisition cost]] is the acquisition cost divided by
+    the monthly margin: 240 / 20 = 12 months.'

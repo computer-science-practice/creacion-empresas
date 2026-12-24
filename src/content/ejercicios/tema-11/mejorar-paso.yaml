@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-de-conversion
+enunciado:
+  es: 'Una academia en línea tiene 5000 visitas al mes: el 4 % pide una clase de prueba, el 50 % de esos
+    la hace y el 20 % de los que la hacen se apunta. Si consigue que se apunte el 30 % de los que hacen
+    la clase, con las mismas visitas, ¿cuántos alumnos nuevos tendrá al mes?'
+  en: 'An online academy has 5000 visits a month: 4% ask for a trial lesson, 50% of those take it and
+    20% of those who take it sign up. If it gets 30% of those who take the lesson to sign up, with the
+    same visits, how many new students will it have a month?'
+opciones:
+- texto:
+    es: '20'
+    en: '20'
+  porque:
+    es: Son los de ahora, con el 20 %.
+    en: That is the current number, with 20%.
+- texto:
+    es: '1500'
+    en: '1500'
+  porque:
+    es: Aplica el 30 % a las visitas.
+    en: It applies 30% to the visits.
+- texto:
+    es: '60'
+    en: '60'
+  porque:
+    es: Se salta el paso de hacer la clase.
+    en: It skips the step of taking the lesson.
+- texto:
+    es: '30'
+    en: '30'
+  correcta: true
+  porque:
+    es: 5000 · 0,04 · 0,50 · 0,30 = 30.
+    en: 5000 · 0,04 · 0,50 · 0,30 = 30.
+pistas:
+- es: Multiplica los pasos con el nuevo porcentaje.
+  en: Multiply the steps with the new percentage.
+explicacion:
+  es: 'Con la [[tasa-de-conversion|conversión]] total, 5000 · 0,04 · 0,50 · 0,30 = 30 alumnos, en lugar
+    de 20: mejorar un paso multiplica el final.'
+  en: 'With the overall [[tasa-de-conversion|conversion]], 5000 · 0,04 · 0,50 · 0,30 = 30 students instead
+    of 20: improving one step multiplies the end.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- prueba-de-marketing
+enunciado:
+  es: 'Una prueba A/B da: A, 20 visitas y 3 compras; B, 20 visitas y 1 compra. ¿Qué conviene hacer?'
+  en: 'An A/B test gives: A, 20 visits and 3 purchases; B, 20 visits and 1 purchase. What is best to do?'
+opciones:
+- texto:
+    es: Quedarse con A, que vende el triple
+    en: Keep A, which sells three times more
+  porque:
+    es: Son 2 compras de diferencia.
+    en: The difference is 2 purchases.
+- texto:
+    es: Seguir hasta tener más visitas en cada una
+    en: Keep going until each has more visits
+  correcta: true
+  porque:
+    es: Con tan pocas puede ser casualidad.
+    en: With so few it may be chance.
+- texto:
+    es: Quedarse con B, que gasta menos
+    en: Keep B, which spends less
+  porque:
+    es: No hay nada que diga eso.
+    en: Nothing says so.
+- texto:
+    es: Repetirla cambiando varias cosas
+    en: Repeat it changing several things
+  porque:
+    es: Entonces no se sabría qué ha hecho el efecto.
+    en: Then you would not know what made the difference.
+pistas:
+- es: ¿Cuántas personas han visto cada versión?
+  en: How many people saw each version?
+explicacion:
+  es: 'En una [[prueba-de-marketing|prueba de marketing]], con números pequeños la diferencia puede ser
+    casualidad: hace falta que lleguen bastantes personas a cada versión.'
+  en: 'In a [[prueba-de-marketing|marketing test]], with small numbers the difference may be chance: enough
+    people need to reach each version.'

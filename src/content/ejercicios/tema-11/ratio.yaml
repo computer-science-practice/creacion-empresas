@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ltv-frente-a-cac
+enunciado:
+  es: Cada cliente de una empresa deja 900 € en todo el tiempo que sigue siéndolo, y conseguirlo cuesta
+    300 €. ¿Cuánto vale el cociente LTV / CAC?
+  en: Each customer of a company brings in €900 over the whole time they remain one, and winning them
+    costs €300. What is the LTV / CAC ratio?
+opciones:
+- texto:
+    es: '1200'
+    en: '1200'
+  porque:
+    es: Suma en lugar de dividir.
+    en: It adds instead of dividing.
+- texto:
+    es: 0,33
+    en: 0,33
+  porque:
+    es: Divide al revés.
+    en: It divides the wrong way round.
+- texto:
+    es: '600'
+    en: '600'
+  porque:
+    es: Resta en lugar de dividir.
+    en: It subtracts instead of dividing.
+- texto:
+    es: '3'
+    en: '3'
+  correcta: true
+  porque:
+    es: 900 / 300 = 3.
+    en: 900 / 300 = 3.
+pistas:
+- es: Lo que deja entre lo que cuesta.
+  en: What they bring in divided by what they cost.
+explicacion:
+  es: 'El cociente [[ltv-frente-a-cac|LTV / CAC]] es 900 / 300 = 3: cada cliente deja tres veces lo que
+    costó, lo que se considera sano.'
+  en: 'The [[ltv-frente-a-cac|LTV / CAC]] ratio is 900 / 300 = 3: each customer brings in three times
+    what they cost, which is considered healthy.'

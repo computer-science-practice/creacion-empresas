@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ltv-frente-a-cac
+- valor-de-vida-del-cliente
+enunciado:
+  es: Una aplicación de idiomas cobra 20 € al mes, cada usuario le cuesta 4 € al mes y el abandono es
+    del 8 % al mes. Conseguir cada usuario cuesta 100 €. ¿Cuánto vale el cociente LTV / CAC?
+  en: A language app charges €20 a month, each user costs it €4 a month and churn is 8% a month. Winning
+    each user costs €100. What is the LTV / CAC ratio?
+opciones:
+- texto:
+    es: '2'
+    en: '2'
+  correcta: true
+  porque:
+    es: Dura 1 / 0,08 = 12,5 meses, LTV = 16 · 12,5 = 200 € y 200 / 100 = 2.
+    en: It stays 1 / 0,08 = 12,5 months, LTV = 16 · 12,5 = €200 and 200 / 100 = 2.
+- texto:
+    es: 1,28
+    en: 1,28
+  porque:
+    es: Multiplica por el abandono en lugar de por los meses.
+    en: It multiplies by the churn instead of by the months.
+- texto:
+    es: 2,5
+    en: 2,5
+  porque:
+    es: Usa el precio en lugar del margen.
+    en: It uses the price instead of the margin.
+- texto:
+    es: 0,5
+    en: 0,5
+  porque:
+    es: Divide al revés.
+    en: It divides the wrong way round.
+pistas:
+- es: Primero el LTV, con el margen y los meses que dura.
+  en: First the LTV, with the margin and the months they stay.
+explicacion:
+  es: 'El [[valor-de-vida-del-cliente|LTV]] es 16 · 12,5 = 200 €, y el cociente [[ltv-frente-a-cac|LTV
+    / CAC]], 200 / 100 = 2: por debajo de 3, justo.'
+  en: 'The [[valor-de-vida-del-cliente|LTV]] is 16 · 12,5 = €200, and the [[ltv-frente-a-cac|LTV / CAC]]
+    ratio is 200 / 100 = 2: below 3, tight.'

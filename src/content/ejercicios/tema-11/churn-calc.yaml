@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-de-abandono
+enunciado:
+  es: Un servicio de cajas de fruta empieza el mes con 400 clientes. Durante el mes se dan de baja 12
+    y llegan 30 nuevos. ¿Cuál es su abandono ese mes?
+  en: A fruit box service starts the month with 400 customers. During the month 12 cancel and 30 new ones
+    arrive. What is its churn that month?
+opciones:
+- texto:
+    es: 40 %
+    en: 40%
+  porque:
+    es: Divide entre los nuevos.
+    en: It divides by the new ones.
+- texto:
+    es: 2,9 %
+    en: 2,9%
+  porque:
+    es: Divide entre los clientes del final.
+    en: It divides by the customers at the end.
+- texto:
+    es: 7,5 %
+    en: 7,5%
+  porque:
+    es: Usa los nuevos en lugar de las bajas.
+    en: It uses the new ones instead of the cancellations.
+- texto:
+    es: 3 %
+    en: 3%
+  correcta: true
+  porque:
+    es: 12 / 400 = 0,03.
+    en: 12 / 400 = 0,03.
+pistas:
+- es: Las bajas entre los del principio.
+  en: Cancellations divided by those at the start.
+explicacion:
+  es: 'La [[tasa-de-abandono|tasa de abandono]] son las bajas entre los clientes del principio: 12 / 400
+    = 3 %.'
+  en: 'The [[tasa-de-abandono|churn rate]] is the cancellations divided by the customers at the start:
+    12 / 400 = 3%.'

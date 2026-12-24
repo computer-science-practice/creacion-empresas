@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- embudo-de-conversion
+enunciado:
+  es: ¿Qué muestra un embudo de conversión?
+  en: What does a conversion funnel show?
+opciones:
+- texto:
+    es: Cuántos llegan a cada paso hasta pagar
+    en: How many reach each step up to paying
+  correcta: true
+  porque:
+    es: Así se ve dónde se pierden.
+    en: That shows where they are lost.
+- texto:
+    es: Cuánto cuesta conseguir cada cliente
+    en: How much each customer costs to win
+  porque:
+    es: Eso es el coste de captación.
+    en: That is the acquisition cost.
+- texto:
+    es: Cuánto tiempo sigue un cliente
+    en: How long a customer stays
+  porque:
+    es: Eso depende del abandono.
+    en: That depends on churn.
+- texto:
+    es: Qué canales usa la competencia
+    en: Which channels the competitors use
+  porque:
+    es: El embudo es de los propios clientes.
+    en: The funnel is about your own customers.
+pistas:
+- es: Piensa en los pasos de un cliente.
+  en: Think of a customer's steps.
+explicacion:
+  es: El [[embudo-de-conversion|embudo de conversión]] son los pasos desde que se conoce el producto hasta
+    que se paga, con cuántos llegan a cada uno.
+  en: The [[embudo-de-conversion|conversion funnel]] is the steps from learning about the product to paying,
+    with how many reach each one.

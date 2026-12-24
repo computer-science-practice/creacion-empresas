@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ltv-frente-a-cac
+enunciado:
+  es: Cada cliente de una empresa de patinetes deja 400 € y conseguirlo cuesta 500 €. Los fundadores quieren
+    gastar más en anuncios para crecer rápido. ¿Qué pasará?
+  en: Each customer of a scooter company brings in €400 and winning them costs €500. The founders want
+    to spend more on adverts to grow fast. What will happen?
+opciones:
+- texto:
+    es: Perderá más dinero cuantos más clientes consiga
+    en: It will lose more money the more customers it wins
+  correcta: true
+  porque:
+    es: Con cada uno pierde 100 €.
+    en: It loses €100 on each one.
+- texto:
+    es: Ganará dinero en cuanto tenga suficientes clientes
+    en: It will make money once it has enough customers
+  porque:
+    es: Cada cliente nuevo hace perder.
+    en: Each new customer loses money.
+- texto:
+    es: Bajará el coste de captación hasta los 400 €
+    en: The acquisition cost will fall to €400
+  porque:
+    es: Más anuncios no lo abaratan solos.
+    en: More adverts do not make it cheaper on their own.
+- texto:
+    es: Nada, porque el cociente no depende de crecer
+    en: Nothing, because the ratio does not depend on growth
+  porque:
+    es: Por eso crecer empeora las cosas.
+    en: That is why growing makes things worse.
+pistas:
+- es: ¿Cuánto vale LTV / CAC?
+  en: What is LTV / CAC?
+explicacion:
+  es: 'Con [[ltv-frente-a-cac|LTV / CAC]] = 400 / 500 = 0,8, por debajo de 1, cada cliente nuevo hace
+    perder dinero: crecer empeora las cosas.'
+  en: 'With [[ltv-frente-a-cac|LTV / CAC]] = 400 / 500 = 0,8, below 1, each new customer loses money:
+    growing makes things worse.'

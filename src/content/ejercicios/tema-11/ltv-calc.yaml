@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-de-vida-del-cliente
+enunciado:
+  es: Un programa de facturas cobra 30 € al mes, cada cliente le cuesta 6 € al mes y cada cliente dura
+    de media 25 meses. ¿Cuál es el valor de vida del cliente?
+  en: An invoicing program charges €30 a month, each customer costs it €6 a month and each customer stays
+    25 months on average. What is the customer lifetime value?
+opciones:
+- texto:
+    es: 600 €
+    en: €600
+  correcta: true
+  porque:
+    es: (30 − 6) · 25 = 600 €.
+    en: (30 − 6) · 25 = €600.
+- texto:
+    es: 750 €
+    en: €750
+  porque:
+    es: Usa el precio en lugar del margen.
+    en: It uses the price instead of the margin.
+- texto:
+    es: 288 €
+    en: €288
+  porque:
+    es: Cuenta un año, no lo que dura el cliente.
+    en: It counts a year, not how long the customer stays.
+- texto:
+    es: 150 €
+    en: €150
+  porque:
+    es: Usa el coste en lugar del margen.
+    en: It uses the cost instead of the margin.
+pistas:
+- es: Margen al mes por los meses que dura.
+  en: Monthly margin times the months they stay.
+explicacion:
+  es: 'El [[valor-de-vida-del-cliente|valor de vida del cliente]] es el margen al mes por los meses que
+    dura: (30 − 6) · 25 = 600 €.'
+  en: 'The [[valor-de-vida-del-cliente|customer lifetime value]] is the monthly margin times the months
+    they stay: (30 − 6) · 25 = €600.'

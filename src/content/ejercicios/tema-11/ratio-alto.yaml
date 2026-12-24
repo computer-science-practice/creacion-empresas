@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ltv-frente-a-cac
+enunciado:
+  es: Una empresa de software tiene un cociente LTV / CAC de 12 y crece despacio. ¿Qué puede querer decir?
+  en: A software company has an LTV / CAC ratio of 12 and grows slowly. What might it mean?
+opciones:
+- texto:
+    es: Que gasta poco en captar y podría crecer más rápido
+    en: That it spends little on acquisition and could grow faster
+  correcta: true
+  porque:
+    es: Muy por encima de 3, sobra margen.
+    en: Far above 3, there is margin to spare.
+- texto:
+    es: Que cada cliente nuevo le hace perder dinero
+    en: That each new customer loses it money
+  porque:
+    es: Eso es por debajo de 1.
+    en: That is below 1.
+- texto:
+    es: Que el precio está por encima del valor
+    en: That the price is above the value
+  porque:
+    es: Entonces no tendría clientes que duren.
+    en: Then it would have no customers who stay.
+- texto:
+    es: Que el abandono es muy alto
+    en: That churn is very high
+  porque:
+    es: Con abandono alto, el LTV sería bajo.
+    en: With high churn, the LTV would be low.
+pistas:
+- es: ¿Qué pasa si se gasta más en captar?
+  en: What happens if more is spent on acquisition?
+explicacion:
+  es: Un cociente [[ltv-frente-a-cac|LTV / CAC]] muy por encima de 3 puede querer decir que se gasta poco
+    en crecer.
+  en: An [[ltv-frente-a-cac|LTV / CAC]] ratio far above 3 may mean too little is spent on growth.

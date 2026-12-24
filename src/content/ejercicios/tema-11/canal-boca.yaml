@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- canales-de-adquisicion
+enunciado:
+  es: Una academia de idiomas consigue la mayoría de sus alumnos porque los que ya van se lo cuentan a
+    sus amigos. ¿Qué tipo de canal es?
+  en: A language school gets most of its students because current students tell their friends. What type
+    of channel is it?
+opciones:
+- texto:
+    es: De pago
+    en: Paid
+  porque:
+    es: No paga anuncios por cada visita.
+    en: It does not pay for adverts per visit.
+- texto:
+    es: Orgánico
+    en: Organic
+  correcta: true
+  porque:
+    es: El boca a boca no se paga por cada cliente.
+    en: Word of mouth is not paid per customer.
+- texto:
+    es: Alianza
+    en: Partnership
+  porque:
+    es: No hay un socio que llegue a los clientes por ella.
+    en: No partner reaches the customers for it.
+- texto:
+    es: Venta directa
+    en: Direct sales
+  porque:
+    es: No hay un comercial que vaya a buscarlos.
+    en: No salesperson goes out to find them.
+pistas:
+- es: ¿Quién trae a los alumnos nuevos?
+  en: Who brings the new students?
+explicacion:
+  es: 'El boca a boca es uno de los [[canales-de-adquisicion|canales]] orgánicos: barato en dinero, pero
+    lento.'
+  en: 'Word of mouth is one of the organic [[canales-de-adquisicion|channels]]: cheap in money, but slow.'
