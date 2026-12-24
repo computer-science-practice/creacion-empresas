@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- mercado-objetivo
+- mercado-total
+enunciado:
+  es: ¿Qué quiere ver un inversor en los tres tamaños de mercado?
+  en: What does an investor want to see in the three market sizes?
+opciones:
+- texto:
+    es: Un mercado objetivo igual al mercado total
+    en: A target market equal to the total market
+  porque:
+    es: Nadie consigue todo el mercado.
+    en: Nobody wins the whole market.
+- texto:
+    es: Un objetivo creíble con un mercado grande detrás
+    en: A credible target with a large market behind it
+  correcta: true
+  porque:
+    es: Para crecer después.
+    en: To grow later.
+- texto:
+    es: El mercado total más grande posible
+    en: The largest possible total market
+  porque:
+    es: Sin un objetivo creíble, no basta.
+    en: Without a credible target, it is not enough.
+- texto:
+    es: Un mercado alcanzable que no cambie nunca
+    en: A serviceable market that never changes
+  porque:
+    es: Lo bueno es que pueda crecer.
+    en: What is good is that it can grow.
+pistas:
+- es: ¿Con cuál se hacen los planes y qué dan los otros dos?
+  en: Which one are plans made with, and what do the other two give?
+explicacion:
+  es: El [[mercado-objetivo|mercado objetivo]] tiene que ser creíble, y el [[mercado-total|total]] muestra
+    que hay sitio para seguir creciendo.
+  en: The [[mercado-objetivo|target market]] must be credible, and the [[mercado-total|total]] shows there
+    is room to keep growing.

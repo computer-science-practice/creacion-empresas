@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mercado-total
+- mercado-alcanzable
+enunciado:
+  es: Una aplicación para reparar bicicletas a domicilio solo funciona en Sevilla. ¿Qué es "todas las
+    personas con bicicleta del país"?
+  en: An app for repairing bikes at home only works in Seville. What is "everyone in the country with
+    a bike"?
+opciones:
+- texto:
+    es: El segmento de entrada
+    en: The entry segment
+  porque:
+    es: Es mucho más que un segmento.
+    en: It is much more than a segment.
+- texto:
+    es: El mercado objetivo
+    en: The target market
+  porque:
+    es: No es lo que se puede conseguir.
+    en: It is not what can be won.
+- texto:
+    es: El mercado total
+    en: The total market
+  correcta: true
+  porque:
+    es: Tienen el problema, aunque no se llegue a ellos.
+    en: They have the problem, even if they cannot be reached.
+- texto:
+    es: El mercado alcanzable
+    en: The serviceable market
+  porque:
+    es: La aplicación solo llega a Sevilla.
+    en: The app only reaches Seville.
+pistas:
+- es: ¿Llega la aplicación a todos ellos?
+  en: Does the app reach all of them?
+explicacion:
+  es: El [[mercado-total|mercado total]] cuenta a todos los que tienen el problema; el [[mercado-alcanzable|alcanzable]]
+    serían los de Sevilla.
+  en: The [[mercado-total|total market]] counts everyone with the problem; the [[mercado-alcanzable|serviceable]]
+    one would be those in Seville.

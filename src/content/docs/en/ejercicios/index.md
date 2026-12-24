@@ -28,3 +28,7 @@ and explaining why each option is right or wrong. Many are about a short case or
 9. [The business model](tema-9/) · [exam](tema-9/examen/)
 10. [Revenue and pricing](tema-10/) · [exam](tema-10/examen/)
 11. [Marketing, sales and traction](tema-11/) · [exam](tema-11/examen/)
+
+## The numbers
+
+12. [Estimating demand](tema-12/) · [exam](tema-12/examen/)

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- prevision-de-ventas
+enunciado:
+  es: Una previsión de ventas de una startup empieza con 500 clientes el primer mes, y la empresa todavía
+    no tiene ninguno. ¿Qué le pasa?
+  en: A startup's sales forecast starts with 500 customers in the first month, and the company does not
+    have any yet. What is wrong with it?
+opciones:
+- texto:
+    es: 'Nada: el primer mes es cuando más se vende'
+    en: 'Nothing: the first month is when most is sold'
+  porque:
+    es: Al principio se vende poco.
+    en: At the start, little is sold.
+- texto:
+    es: Que le faltan los costes del mes
+    en: That it is missing the month's costs
+  porque:
+    es: La previsión de ventas no lleva costes.
+    en: The sales forecast does not include costs.
+- texto:
+    es: 'Los canales tardan en dar resultado: se crece despacio'
+    en: 'Channels take time to work: growth is slow'
+  correcta: true
+  porque:
+    es: Empezar vendiendo mucho suele estar mal.
+    en: Starting with high sales is usually wrong.
+- texto:
+    es: Que debería empezar con el mercado objetivo entero
+    en: That it should start with the whole target market
+  porque:
+    es: El objetivo es para varios años.
+    en: The target is for several years.
+pistas:
+- es: ¿De dónde salen los clientes del primer mes?
+  en: Where do the first month's customers come from?
+explicacion:
+  es: 'En una [[prevision-de-ventas|previsión de ventas]], al principio se crece despacio: una que empieza
+    vendiendo mucho desde el primer mes suele estar equivocada.'
+  en: 'In a [[prevision-de-ventas|sales forecast]], growth is slow at first: one that starts selling a
+    lot from the first month is usually wrong.'

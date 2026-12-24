@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mercado-alcanzable
+enunciado:
+  es: ¿Qué hace crecer el mercado alcanzable de una empresa?
+  en: What makes a company's serviceable market grow?
+opciones:
+- texto:
+    es: Traducir el producto para venderlo en otro país
+    en: Translating the product to sell in another country
+  correcta: true
+  porque:
+    es: Llega a sitios nuevos.
+    en: It reaches new places.
+- texto:
+    es: Bajar el abandono de los clientes que ya tiene
+    en: Lowering churn among its current customers
+  porque:
+    es: No cambia a quién llega.
+    en: It does not change whom it reaches.
+- texto:
+    es: Que crezca el número de seguidores en redes
+    en: Its number of social media followers growing
+  porque:
+    es: No amplía el producto ni los sitios.
+    en: It does not extend the product or the places.
+- texto:
+    es: Que la empresa consiga más clientes este mes
+    en: The company winning more customers this month
+  porque:
+    es: Eso es vender más, no llegar a más.
+    en: That is selling more, not reaching more.
+pistas:
+- es: ¿A quién puede llegar con su producto y sus canales?
+  en: Whom can it reach with its product and channels?
+explicacion:
+  es: El [[mercado-alcanzable|mercado alcanzable]] crece cuando la empresa amplía el producto o llega
+    a sitios nuevos.
+  en: The [[mercado-alcanzable|serviceable market]] grows when the company extends the product or reaches
+    new places.

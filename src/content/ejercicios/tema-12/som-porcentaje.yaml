@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- mercado-objetivo
+enunciado:
+  es: Una empresa tiene un mercado total de 48 000 clientes y un alcanzable de 12 000. Calcula que en
+    tres años puede tener 300 clientes. ¿Qué parte del mercado alcanzable es?
+  en: A company has a total market of 48 000 customers and a serviceable one of 12 000. It estimates it
+    can have 300 customers in three years. What share of the serviceable market is that?
+opciones:
+- texto:
+    es: 40 %
+    en: 40%
+  porque:
+    es: Divide al revés.
+    en: It divides the wrong way round.
+- texto:
+    es: 2,5 %
+    en: 2,5%
+  correcta: true
+  porque:
+    es: 300 / 12 000 = 0,025.
+    en: 300 / 12 000 = 0,025.
+- texto:
+    es: 25 %
+    en: 25%
+  porque:
+    es: Se equivoca al pasar a porcentaje.
+    en: It goes wrong converting to a percentage.
+- texto:
+    es: 0,625 %
+    en: 0,625%
+  porque:
+    es: Divide entre el total, no entre el alcanzable.
+    en: It divides by the total, not by the serviceable one.
+pistas:
+- es: Los 300 entre los del alcanzable.
+  en: The 300 divided by those in the serviceable market.
+explicacion:
+  es: 'El [[mercado-objetivo|mercado objetivo]] se compara con el alcanzable: 300 / 12 000 = 2,5 %.'
+  en: 'The [[mercado-objetivo|target market]] is compared with the serviceable one: 300 / 12 000 = 2,5%.'

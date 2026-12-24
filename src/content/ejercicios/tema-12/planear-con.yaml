@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estimacion-de-abajo-arriba
+- mercado-objetivo
+enunciado:
+  es: De arriba abajo, una empresa calcula 2000 clientes en tres años; de abajo arriba, 400. Quiere presentar
+    su plan a un inversor. ¿Qué es lo más sensato?
+  en: Top-down, a company calculates 2000 customers in three years; bottom-up, 400. It wants to present
+    its plan to an investor. What is most sensible?
+opciones:
+- texto:
+    es: Planear con 400 y decir qué haría falta para más
+    en: Plan with 400 and say what more would need
+  correcta: true
+  porque:
+    es: Cada número se puede defender.
+    en: Every number can be defended.
+- texto:
+    es: Planear con 2000, que es lo que quiere ver el inversor
+    en: Plan with 2000, which is what the investor wants to see
+  porque:
+    es: No puede explicar cómo llegar.
+    en: It cannot explain how to get there.
+- texto:
+    es: No dar ninguna cifra hasta tener clientes
+    en: Give no figure until there are customers
+  porque:
+    es: El plan necesita una cifra.
+    en: The plan needs a figure.
+- texto:
+    es: Planear con la media de las dos, 1200
+    en: Plan with the average of both, 1200
+  porque:
+    es: La media no tiene fundamento.
+    en: The average has no basis.
+pistas:
+- es: ¿Qué cifra se puede explicar canal por canal?
+  en: Which figure can be explained channel by channel?
+explicacion:
+  es: El [[mercado-objetivo|mercado objetivo]] tiene que ser creíble, y la [[estimacion-de-abajo-arriba|estimación
+    de abajo arriba]] es la que se puede comprobar; si se quiere más, hay que decir con qué canales.
+  en: The [[mercado-objetivo|target market]] must be credible, and the [[estimacion-de-abajo-arriba|bottom-up
+    estimate]] is the one that can be checked; to aim higher, you must say with which channels.

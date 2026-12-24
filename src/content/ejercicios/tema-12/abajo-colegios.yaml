@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- estimacion-de-abajo-arriba
+enunciado:
+  es: Huerto Vecino estima sus hortelanos del primer año de abajo arriba. Visitará 20 colegios, cada uno
+    con 300 familias; el 5 % se interesa y la mitad de esas alquila un huerto. ¿Cuántos huertos alquilará?
+  en: Huerto Vecino estimates its first-year growers bottom-up. It will visit 20 schools, each with 300
+    families; 5% are interested and half of those rent a plot. How many plots will it rent?
+opciones:
+- texto:
+    es: '300'
+    en: '300'
+  porque:
+    es: Se queda en las que se interesan.
+    en: It stops at those who are interested.
+- texto:
+    es: '3000'
+    en: '3000'
+  porque:
+    es: Se salta el 5 %.
+    en: It skips the 5%.
+- texto:
+    es: 7,5
+    en: 7,5
+  porque:
+    es: Cuenta un solo colegio.
+    en: It counts a single school.
+- texto:
+    es: '150'
+    en: '150'
+  correcta: true
+  porque:
+    es: 20 · 300 = 6000 familias; 6000 · 0,05 · 0,5 = 150.
+    en: 20 · 300 = 6000 families; 6000 · 0,05 · 0,5 = 150.
+pistas:
+- es: Primero, todas las familias; después, cada porcentaje.
+  en: First all the families; then each percentage.
+explicacion:
+  es: 'La [[estimacion-de-abajo-arriba|estimación de abajo arriba]] aplica una conversión tras otra: 6000
+    · 0,05 · 0,5 = 150 huertos.'
+  en: 'The [[estimacion-de-abajo-arriba|bottom-up estimate]] applies one conversion after another: 6000
+    · 0,05 · 0,5 = 150 plots.'

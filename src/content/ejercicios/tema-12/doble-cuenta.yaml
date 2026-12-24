@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estimacion-de-abajo-arriba
+enunciado:
+  es: 'Una academia estima sus alumnos canal por canal: 40 por las redes, 30 por recomendaciones y 20
+    por la feria. Pero muchos de la feria también la habían visto en las redes. ¿Qué riesgo tiene sumar
+    90?'
+  en: 'An academy estimates its students channel by channel: 40 from social media, 30 from referrals and
+    20 from the fair. But many from the fair had also seen it on social media. What is the risk of adding
+    up 90?'
+opciones:
+- texto:
+    es: Aplicar mal la conversión de la feria
+    en: Applying the fair's conversion wrongly
+  porque:
+    es: No hay ninguna conversión mal aplicada.
+    en: No conversion is applied wrongly.
+- texto:
+    es: Olvidar algún canal que trae alumnos
+    en: Forgetting a channel that brings students
+  porque:
+    es: Aquí el riesgo es el contrario.
+    en: Here the risk is the opposite.
+- texto:
+    es: 'Ninguno: los canales siempre se suman'
+    en: 'None: channels are always added up'
+  porque:
+    es: Si se solapan, se cuenta de más.
+    en: If they overlap, you overcount.
+- texto:
+    es: Contar dos veces a algunos alumnos
+    en: Counting some students twice
+  correcta: true
+  porque:
+    es: Así la cifra sale de más.
+    en: That makes the figure too high.
+pistas:
+- es: ¿Un alumno de la feria que vio las redes cuenta una vez o dos?
+  en: Does a student from the fair who saw the social media count once or twice?
+explicacion:
+  es: En la [[estimacion-de-abajo-arriba|estimación de abajo arriba]] hay que cuidar no olvidar canales
+    ni contar dos veces a los clientes que llegan por dos.
+  en: In the [[estimacion-de-abajo-arriba|bottom-up estimate]] you must be careful not to forget channels
+    or count twice the customers who arrive through two.

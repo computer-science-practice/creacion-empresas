@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estimacion-de-abajo-arriba
+enunciado:
+  es: Una empresa de café para oficinas cuenta cuántas oficinas puede visitar su comercial cada semana
+    y cuántas suelen contratar. ¿Qué tipo de estimación es?
+  en: An office coffee company counts how many offices its salesperson can visit each week and how many
+    usually sign up. What type of estimate is it?
+opciones:
+- texto:
+    es: De abajo arriba
+    en: Bottom-up
+  correcta: true
+  porque:
+    es: Parte de lo que puede hacer la empresa.
+    en: It starts from what the company can do.
+- texto:
+    es: De arriba abajo
+    en: Top-down
+  porque:
+    es: No parte de una estadística.
+    en: It does not start from a statistic.
+- texto:
+    es: Una métrica de vanidad
+    en: A vanity metric
+  porque:
+    es: Lleva a decidir.
+    en: It leads to decisions.
+- texto:
+    es: El mercado total
+    en: The total market
+  porque:
+    es: No cuenta a todos los que tienen el problema.
+    en: It does not count everyone with the problem.
+pistas:
+- es: ¿De dónde parte?
+  en: Where does it start from?
+explicacion:
+  es: 'La [[estimacion-de-abajo-arriba|estimación de abajo arriba]] parte de lo que la empresa puede hacer:
+    alcance de cada canal, conversión y tiempo.'
+  en: 'A [[estimacion-de-abajo-arriba|bottom-up estimate]] starts from what the company can do: each channel''s
+    reach, conversion and time.'

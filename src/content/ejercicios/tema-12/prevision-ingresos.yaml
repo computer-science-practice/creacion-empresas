@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- prevision-de-ventas
+enunciado:
+  es: Un servicio de suscripción de 25 € al mes empieza el mes con 40 clientes, llegan 8 y se van 2. Cada
+    cliente paga desde el mes en el que llega. ¿Cuánto ingresa ese mes?
+  en: A €25-a-month subscription service starts the month with 40 customers, 8 arrive and 2 leave. Each
+    customer pays from the month they arrive. How much does it take in that month?
+opciones:
+- texto:
+    es: 1200 € al mes
+    en: €1200 a month
+  porque:
+    es: Olvida las bajas.
+    en: It forgets the cancellations.
+- texto:
+    es: 1000 € al mes
+    en: €1000 a month
+  porque:
+    es: Usa los clientes del principio.
+    en: It uses the customers at the start.
+- texto:
+    es: 200 € al mes
+    en: €200 a month
+  porque:
+    es: Cuenta solo los nuevos.
+    en: It counts only the new ones.
+- texto:
+    es: 1150 € al mes
+    en: €1150 a month
+  correcta: true
+  porque:
+    es: 40 + 8 − 2 = 46 clientes; 46 · 25 = 1150 €.
+    en: 40 + 8 − 2 = 46 customers; 46 · 25 = €1150.
+pistas:
+- es: Primero, los clientes que pagan ese mes.
+  en: First, the customers paying that month.
+explicacion:
+  es: En la [[prevision-de-ventas|previsión de ventas]], ingresos del mes = clientes que pagan · precio
+    = 46 · 25 = 1150 €.
+  en: In the [[prevision-de-ventas|sales forecast]], monthly revenue = paying customers · price = 46 ·
+    25 = €1150.

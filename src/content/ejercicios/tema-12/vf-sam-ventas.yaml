@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mercado-alcanzable
+- mercado-objetivo
+enunciado:
+  es: ¿Verdadero o falso? El mercado alcanzable es lo que la empresa va a vender en los próximos años.
+  en: True or false? The serviceable market is what the company will sell in the coming years.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿A cuántos se puede llegar y a cuántos se va a conseguir?
+  en: How many can be reached and how many will be won?
+explicacion:
+  es: Falso. El [[mercado-alcanzable|mercado alcanzable]] es a lo que se puede llegar; lo que se espera
+    conseguir es el [[mercado-objetivo|mercado objetivo]], una parte de él.
+  en: False. The [[mercado-alcanzable|serviceable market]] is what can be reached; what is expected to
+    be won is the [[mercado-objetivo|target market]], a part of it.

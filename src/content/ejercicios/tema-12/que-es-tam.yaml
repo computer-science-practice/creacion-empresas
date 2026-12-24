@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mercado-total
+enunciado:
+  es: ¿Qué es el mercado total (TAM)?
+  en: What is the total addressable market (TAM)?
+opciones:
+- texto:
+    es: Los clientes que la empresa tiene ahora
+    en: The customers the company has now
+  porque:
+    es: Eso son sus clientes, no el mercado.
+    en: Those are its customers, not the market.
+- texto:
+    es: Los clientes a los que llegan sus canales
+    en: The customers its channels reach
+  porque:
+    es: Ese es el mercado alcanzable.
+    en: That is the serviceable market.
+- texto:
+    es: Lo que la empresa venderá en tres años
+    en: What the company will sell in three years
+  porque:
+    es: Ese es el mercado objetivo.
+    en: That is the target market.
+- texto:
+    es: Todos los que tienen el problema y podrían pagar
+    en: Everyone who has the problem and could pay
+  correcta: true
+  porque:
+    es: Sin pensar en si se llega a ellos.
+    en: Without thinking about whether they can be reached.
+pistas:
+- es: Es el más grande de los tres.
+  en: It is the biggest of the three.
+explicacion:
+  es: El [[mercado-total|mercado total]] es todo el que tiene el problema y podría pagar por resolverlo;
+    dice si el problema es grande.
+  en: The [[mercado-total|total market]] is everyone who has the problem and could pay to solve it; it
+    says whether the problem is big.

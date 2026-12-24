@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- prevision-de-ventas
+- tasa-de-abandono
+enunciado:
+  es: Un servicio de cajas de verdura empieza el mes con 40 clientes. Llegan 8 nuevos y el abandono es
+    del 5 %. ¿Con cuántos clientes acaba el mes?
+  en: A vegetable box service starts the month with 40 customers. 8 new ones arrive and churn is 5%. How
+    many customers does it end the month with?
+opciones:
+- texto:
+    es: '48'
+    en: '48'
+  porque:
+    es: Olvida las bajas.
+    en: It forgets the cancellations.
+- texto:
+    es: '46'
+    en: '46'
+  correcta: true
+  porque:
+    es: 'Bajas: 40 · 0,05 = 2; 40 + 8 − 2 = 46.'
+    en: 'Cancellations: 40 · 0,05 = 2; 40 + 8 − 2 = 46.'
+- texto:
+    es: '32'
+    en: '32'
+  porque:
+    es: Resta los nuevos en lugar de sumarlos.
+    en: It subtracts the new ones instead of adding them.
+- texto:
+    es: '50'
+    en: '50'
+  porque:
+    es: Suma las bajas en lugar de restarlas.
+    en: It adds the cancellations instead of subtracting them.
+pistas:
+- es: Al final = al principio + nuevos − bajas.
+  en: End = start + new − cancellations.
+explicacion:
+  es: En la [[prevision-de-ventas|previsión de ventas]], clientes al final = al principio + nuevos − bajas
+    = 40 + 8 − 2 = 46.
+  en: In the [[prevision-de-ventas|sales forecast]], customers at the end = at the start + new − cancellations
+    = 40 + 8 − 2 = 46.

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- estimacion-de-arriba-abajo
+- estimacion-de-abajo-arriba
+enunciado:
+  es: De arriba abajo, una empresa calcula 1000 clientes en tres años; de abajo arriba, canal por canal,
+    200. ¿Qué es lo más probable?
+  en: Top-down, a company calculates 1000 customers in three years; bottom-up, channel by channel, 200.
+    What is most likely?
+opciones:
+- texto:
+    es: Que las dos sean igual de fiables
+    en: That both are equally reliable
+  porque:
+    es: La de abajo arriba se puede comprobar.
+    en: The bottom-up one can be checked.
+- texto:
+    es: Que la de arriba abajo sea demasiado optimista
+    en: That the top-down one is too optimistic
+  correcta: true
+  porque:
+    es: Sus canales no dan para tanto.
+    en: Its channels cannot deliver that much.
+- texto:
+    es: Que la de abajo arriba olvide la mayoría de los clientes
+    en: That the bottom-up one misses most of the customers
+  porque:
+    es: Cuenta lo que los canales pueden traer.
+    en: It counts what the channels can bring.
+- texto:
+    es: Que lo correcto sea la media, 600 clientes
+    en: That the right answer is the average, 600 customers
+  porque:
+    es: La media no tiene ningún fundamento.
+    en: The average has no basis.
+pistas:
+- es: ¿Cuál se puede comprobar número a número?
+  en: Which one can be checked number by number?
+explicacion:
+  es: 'Conviene hacer las dos: si difieren mucho, la [[estimacion-de-arriba-abajo|de arriba abajo]] suele
+    ser la que se equivoca, porque la [[estimacion-de-abajo-arriba|de abajo arriba]] mira lo que dan los
+    canales.'
+  en: 'It is worth doing both: if they differ a lot, the [[estimacion-de-arriba-abajo|top-down]] one is
+    usually wrong, because the [[estimacion-de-abajo-arriba|bottom-up]] one looks at what the channels
+    deliver.'

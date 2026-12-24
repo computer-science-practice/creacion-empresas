@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- mercado-total
+enunciado:
+  es: Un programa para academias de música cuesta 30 € al mes. En el país hay 8000 academias. ¿Cuál es
+    el mercado total en euros al año?
+  en: A program for music schools costs €30 a month. There are 8000 music schools in the country. What
+    is the total market in euros a year?
+opciones:
+- texto:
+    es: 360 € al año
+    en: €360 a year
+  porque:
+    es: Es lo que paga una sola academia.
+    en: That is what a single school pays.
+- texto:
+    es: 2 880 000 € al año
+    en: €2 880 000 a year
+  correcta: true
+  porque:
+    es: 8000 · 30 · 12 = 2 880 000 €.
+    en: 8000 · 30 · 12 = €2 880 000.
+- texto:
+    es: 240 000 € al año
+    en: €240 000 a year
+  porque:
+    es: Es lo de un mes, no lo de un año.
+    en: That is one month, not a year.
+- texto:
+    es: 96 000 € al año
+    en: €96 000 a year
+  porque:
+    es: Le falta el precio.
+    en: It is missing the price.
+pistas:
+- es: 'Cada academia paga 30 € al mes: ¿cuánto al año?'
+  en: 'Each school pays €30 a month: how much a year?'
+explicacion:
+  es: 'El [[mercado-total|mercado total]] al año son las academias por lo que paga cada una al año: 8000
+    · 360 = 2 880 000 €.'
+  en: 'The [[mercado-total|total market]] per year is the schools times what each pays a year: 8000 ·
+    360 = €2 880 000.'

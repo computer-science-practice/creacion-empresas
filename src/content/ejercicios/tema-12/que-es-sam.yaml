@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mercado-alcanzable
+enunciado:
+  es: ¿Qué es el mercado alcanzable (SAM)?
+  en: What is the serviceable available market (SAM)?
+opciones:
+- texto:
+    es: Lo que se puede conseguir de verdad en unos años
+    en: What can really be won in a few years
+  porque:
+    es: Ese es el mercado objetivo.
+    en: That is the target market.
+- texto:
+    es: La parte a la que se llega con el producto y los canales de ahora
+    en: The part reached with the current product and channels
+  correcta: true
+  porque:
+    es: El segmento al que sirve, donde está.
+    en: The segment it serves, where it is.
+- texto:
+    es: Todos los que podrían pagar por resolver el problema
+    en: Everyone who could pay to solve the problem
+  porque:
+    es: Ese es el mercado total.
+    en: That is the total market.
+- texto:
+    es: Los clientes que ya han probado el producto
+    en: The customers who have already tried the product
+  porque:
+    es: No es un tamaño de mercado.
+    en: It is not a market size.
+pistas:
+- es: ¿Hasta dónde llega hoy la empresa?
+  en: How far does the company reach today?
+explicacion:
+  es: El [[mercado-alcanzable|mercado alcanzable]] es la parte del total a la que se llega con el producto
+    y los canales de ahora.
+  en: The [[mercado-alcanzable|serviceable market]] is the part of the total reached with the current
+    product and channels.

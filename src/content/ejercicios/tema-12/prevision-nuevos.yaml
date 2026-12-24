@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- prevision-de-ventas
+- estimacion-de-abajo-arriba
+enunciado:
+  es: En una previsión de ventas, ¿de dónde salen los clientes nuevos de cada mes?
+  en: In a sales forecast, where do each month's new customers come from?
+opciones:
+- texto:
+    es: Del mercado total dividido entre los meses
+    en: From the total market divided by the months
+  porque:
+    es: Así se repartiría un mercado al que no se llega.
+    en: That would share out a market that cannot be reached.
+- texto:
+    es: De la estimación de abajo arriba, canal por canal
+    en: From the bottom-up estimate, channel by channel
+  correcta: true
+  porque:
+    es: Y las bajas, del abandono.
+    en: And cancellations, from churn.
+- texto:
+    es: De un porcentaje fijo del mercado alcanzable
+    en: From a fixed share of the serviceable market
+  porque:
+    es: Es elegir a ojo.
+    en: That is picking by eye.
+- texto:
+    es: De lo que la empresa necesita para cubrir costes
+    en: From what the company needs to cover costs
+  porque:
+    es: Necesitar no hace que lleguen.
+    en: Needing them does not make them arrive.
+pistas:
+- es: ¿Qué cálculo dice lo que traen los canales?
+  en: Which calculation says what the channels bring?
+explicacion:
+  es: Los clientes nuevos de la [[prevision-de-ventas|previsión de ventas]] salen de la [[estimacion-de-abajo-arriba|estimación
+    de abajo arriba]], y las bajas, del abandono.
+  en: The new customers in the [[prevision-de-ventas|sales forecast]] come from the [[estimacion-de-abajo-arriba|bottom-up
+    estimate]], and the cancellations from churn.

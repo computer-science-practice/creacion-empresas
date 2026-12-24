@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estimacion-de-arriba-abajo
+- mercado-total
+enunciado:
+  es: ¿Para qué sirve mejor una estimación de arriba abajo?
+  en: What is a top-down estimate best for?
+opciones:
+- texto:
+    es: Para decidir qué canal funciona mejor
+    en: To decide which channel works best
+  porque:
+    es: Eso lo dicen las pruebas de marketing.
+    en: Marketing tests say that.
+- texto:
+    es: Para el mercado total y el alcanzable
+    en: For the total and serviceable markets
+  correcta: true
+  porque:
+    es: Son estadísticas y porcentajes conocidos.
+    en: They are known statistics and percentages.
+- texto:
+    es: Para los clientes nuevos de cada mes
+    en: For each month's new customers
+  porque:
+    es: Eso sale de abajo arriba.
+    en: That comes bottom-up.
+- texto:
+    es: Para el mercado objetivo, con un porcentaje pequeño
+    en: For the target market, with a small percentage
+  porque:
+    es: Es la trampa de "solo el 1 %".
+    en: That is the "just 1%" trap.
+pistas:
+- es: ¿Dónde no hace falta saber cómo se consiguen los clientes?
+  en: Where is there no need to know how customers are won?
+explicacion:
+  es: La [[estimacion-de-arriba-abajo|estimación de arriba abajo]] es rápida y sirve para el [[mercado-total|mercado
+    total]] y el alcanzable; para el objetivo, mejor de abajo arriba.
+  en: The [[estimacion-de-arriba-abajo|top-down estimate]] is quick and works for the [[mercado-total|total
+    market]] and the serviceable one; for the target, bottom-up is better.

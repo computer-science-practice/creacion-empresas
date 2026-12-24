@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- estimacion-de-abajo-arriba
+enunciado:
+  es: Una empresa de limpieza para oficinas estima sus clientes del año. Su comercial hace 15 visitas
+    a la semana durante 48 semanas, y contrata el 10 % de las oficinas visitadas. Además, por la web llegan
+    unos 5 clientes al mes. ¿Cuántos clientes nuevos tendrá en el año?
+  en: An office cleaning company estimates its customers for the year. Its salesperson makes 15 visits
+    a week for 48 weeks, and 10% of the offices visited sign up. In addition, about 5 customers a month
+    arrive through the website. How many new customers will it have in the year?
+opciones:
+- texto:
+    es: '77'
+    en: '77'
+  porque:
+    es: Cuenta la web un solo mes.
+    en: It counts the website for one month only.
+- texto:
+    es: '132'
+    en: '132'
+  correcta: true
+  porque:
+    es: '15 · 48 · 0,10 = 72 y 5 · 12 = 60: 132.'
+    en: '15 · 48 · 0,10 = 72 and 5 · 12 = 60: 132.'
+- texto:
+    es: '780'
+    en: '780'
+  porque:
+    es: Cuenta todas las visitas como clientes.
+    en: It counts every visit as a customer.
+- texto:
+    es: '72'
+    en: '72'
+  porque:
+    es: Olvida la web.
+    en: It forgets the website.
+pistas:
+- es: Canal por canal, y después se suman.
+  en: Channel by channel, then add them up.
+explicacion:
+  es: 'La [[estimacion-de-abajo-arriba|estimación de abajo arriba]] va canal por canal: 72 por el comercial
+    y 60 por la web, 132 en total.'
+  en: 'The [[estimacion-de-abajo-arriba|bottom-up estimate]] goes channel by channel: 72 from the salesperson
+    and 60 from the website, 132 in all.'

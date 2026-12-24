@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- mercado-alcanzable
+- estimacion-de-arriba-abajo
+enunciado:
+  es: Un programa de reservas para restaurantes tiene un mercado total de 40 000 restaurantes. Solo funciona
+    en las ciudades grandes, donde está el 25 % de ellos. ¿Cuántos restaurantes tiene su mercado alcanzable?
+  en: A booking program for restaurants has a total market of 40 000 restaurants. It only works in big
+    cities, where 25% of them are. How many restaurants are in its serviceable market?
+opciones:
+- texto:
+    es: '1000'
+    en: '1000'
+  porque:
+    es: Usa 0,025 en lugar de 0,25.
+    en: It uses 0,025 instead of 0,25.
+- texto:
+    es: '1600'
+    en: '1600'
+  porque:
+    es: Divide entre 25 en lugar de tomar el 25 %.
+    en: It divides by 25 instead of taking 25%.
+- texto:
+    es: 10 000
+    en: 10 000
+  correcta: true
+  porque:
+    es: 40 000 · 0,25 = 10 000.
+    en: 40 000 · 0,25 = 10 000.
+- texto:
+    es: 30 000
+    en: 30 000
+  porque:
+    es: Son los que quedan fuera.
+    en: Those are the ones left out.
+pistas:
+- es: El 25 % de los del mercado total.
+  en: 25% of those in the total market.
+explicacion:
+  es: 'El [[mercado-alcanzable|mercado alcanzable]] es la parte del total a la que se llega: 40 000 ·
+    0,25 = 10 000 restaurantes.'
+  en: 'The [[mercado-alcanzable|serviceable market]] is the part of the total that can be reached: 40
+    000 · 0,25 = 10 000 restaurants.'

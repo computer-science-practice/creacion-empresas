@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estimacion-de-arriba-abajo
+enunciado:
+  es: Una empresa de mochilas escolares parte del número de alumnos de primaria del país y aplica porcentajes.
+    ¿Qué tipo de estimación es?
+  en: A school backpack company starts from the number of primary pupils in the country and applies percentages.
+    What type of estimate is it?
+opciones:
+- texto:
+    es: Una prueba de marketing
+    en: A marketing test
+  porque:
+    es: No pone a prueba un canal.
+    en: It does not test a channel.
+- texto:
+    es: De abajo arriba
+    en: Bottom-up
+  porque:
+    es: No parte de lo que puede hacer la empresa.
+    en: It does not start from what the company can do.
+- texto:
+    es: De arriba abajo
+    en: Top-down
+  correcta: true
+  porque:
+    es: Parte de una estadística grande.
+    en: It starts from a large statistic.
+- texto:
+    es: Una previsión de ventas
+    en: A sales forecast
+  porque:
+    es: No dice cuánto venderá cada mes.
+    en: It does not say how much it will sell each month.
+pistas:
+- es: ¿De dónde parte?
+  en: Where does it start from?
+explicacion:
+  es: La [[estimacion-de-arriba-abajo|estimación de arriba abajo]] parte de una cifra grande, normalmente
+    una estadística, y aplica porcentajes.
+  en: A [[estimacion-de-arriba-abajo|top-down estimate]] starts from a large figure, usually a statistic,
+    and applies percentages.

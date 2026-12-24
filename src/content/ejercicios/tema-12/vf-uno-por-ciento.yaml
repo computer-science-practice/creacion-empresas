@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estimacion-de-arriba-abajo
+enunciado:
+  es: ¿Verdadero o falso? Decir "con que consigamos solo el 1 % del mercado" hace que una estimación sea
+    prudente y fiable.
+  en: True or false? Saying "if we win just 1% of the market" makes an estimate cautious and reliable.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Dice cómo se conseguirán esos clientes?
+  en: Does it say how those customers will be won?
+explicacion:
+  es: 'Falso. En la [[estimacion-de-arriba-abajo|estimación de arriba abajo]] el porcentaje se elige casi
+    a ojo: "solo el 1 %" suena prudente, pero no dice cómo llegar a esos clientes.'
+  en: 'False. In a [[estimacion-de-arriba-abajo|top-down estimate]] the percentage is chosen almost by
+    eye: "just 1%" sounds cautious, but does not say how to reach those customers.'

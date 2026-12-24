@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prevision-de-ventas
+- tasa-de-abandono
+enunciado:
+  es: Una aplicación de suscripción empieza con 100 clientes. El primer mes llegan 10 y el segundo, 12.
+    El abandono es del 5 % al mes, sobre los clientes del principio de cada mes, redondeado a clientes
+    enteros. ¿Cuántos clientes tiene al final del segundo mes?
+  en: A subscription app starts with 100 customers. 10 arrive in the first month and 12 in the second.
+    Churn is 5% a month, on the customers at the start of each month, rounded to whole customers. How
+    many customers does it have at the end of the second month?
+opciones:
+- texto:
+    es: '112'
+    en: '112'
+  correcta: true
+  porque:
+    es: 'Mes 1: 100 + 10 − 5 = 105. Mes 2: 105 + 12 − 5 = 112 (105 · 0,05 = 5,25, unos 5).'
+    en: 'Month 1: 100 + 10 − 5 = 105. Month 2: 105 + 12 − 5 = 112 (105 · 0,05 = 5,25, about 5).'
+- texto:
+    es: '122'
+    en: '122'
+  porque:
+    es: Olvida las bajas.
+    en: It forgets the cancellations.
+- texto:
+    es: '105'
+    en: '105'
+  porque:
+    es: Se queda en el primer mes.
+    en: It stops at the first month.
+- texto:
+    es: '117'
+    en: '117'
+  porque:
+    es: Resta las bajas de un solo mes.
+    en: It subtracts one month's cancellations only.
+pistas:
+- es: 'Mes a mes: al final = al principio + nuevos − bajas.'
+  en: 'Month by month: end = start + new − cancellations.'
+explicacion:
+  es: 'La [[prevision-de-ventas|previsión de ventas]] se hace mes a mes, y el final de un mes es el principio
+    del siguiente: 105 y después 112.'
+  en: 'The [[prevision-de-ventas|sales forecast]] is done month by month, and the end of one month is
+    the start of the next: 105 and then 112.'

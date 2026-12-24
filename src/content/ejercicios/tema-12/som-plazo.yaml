@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mercado-objetivo
+enunciado:
+  es: ¿Por qué el mercado objetivo se da con un plazo, como "en tres años"?
+  en: Why is the target market given with a period, such as "in three years"?
+opciones:
+- texto:
+    es: Porque así lo exige la ley
+    en: Because the law requires it
+  porque:
+    es: No es un requisito legal.
+    en: It is not a legal requirement.
+- texto:
+    es: Porque es cuando se acaba el dinero
+    en: Because that is when the money runs out
+  porque:
+    es: No tiene que ver con el dinero.
+    en: It has nothing to do with the money.
+- texto:
+    es: Porque lo que se consigue depende del tiempo
+    en: Because what is won depends on time
+  correcta: true
+  porque:
+    es: Los clientes llegan poco a poco.
+    en: Customers arrive gradually.
+- texto:
+    es: Porque el mercado total cambia cada tres años
+    en: Because the total market changes every three years
+  porque:
+    es: El plazo es para conseguir los clientes.
+    en: The period is for winning customers.
+pistas:
+- es: ¿Se consiguen todos los clientes a la vez?
+  en: Are all the customers won at once?
+explicacion:
+  es: 'El [[mercado-objetivo|mercado objetivo]] es lo que se puede conseguir en un plazo, a menudo tres
+    o cinco años: los clientes llegan poco a poco.'
+  en: 'The [[mercado-objetivo|target market]] is what can be won within a period, often three or five
+    years: customers arrive gradually.'

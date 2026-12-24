@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- mercado-total
+enunciado:
+  es: En un país se celebran 160 000 bodas al año, y una aplicación para organizarlas cobra 60 € por boda,
+    una sola vez. ¿Cuál es su mercado total en euros al año?
+  en: 160 000 weddings a year are held in a country, and an app for organising them charges €60 per wedding,
+    just once. What is its total market in euros a year?
+opciones:
+- texto:
+    es: 115 200 000 € al año
+    en: €115 200 000 a year
+  porque:
+    es: Multiplica por 12, pero cada boda paga una vez.
+    en: It multiplies by 12, but each wedding pays once.
+- texto:
+    es: 9 600 000 € al año
+    en: €9 600 000 a year
+  correcta: true
+  porque:
+    es: 160 000 · 60 = 9 600 000 €.
+    en: 160 000 · 60 = €9 600 000.
+- texto:
+    es: 160 060 € al año
+    en: €160 060 a year
+  porque:
+    es: Suma en lugar de multiplicar.
+    en: It adds instead of multiplying.
+- texto:
+    es: 800 000 € al año
+    en: €800 000 a year
+  porque:
+    es: Divide entre 12 sin motivo.
+    en: It divides by 12 for no reason.
+pistas:
+- es: Clientes al año por lo que paga cada uno.
+  en: Customers a year times what each pays.
+explicacion:
+  es: 'El [[mercado-total|mercado total]] en euros son los clientes por lo que paga cada uno al año: 160
+    000 · 60 = 9,6 millones de euros.'
+  en: 'The [[mercado-total|total market]] in euros is the customers times what each pays a year: 160 000
+    · 60 = €9,6 million.'

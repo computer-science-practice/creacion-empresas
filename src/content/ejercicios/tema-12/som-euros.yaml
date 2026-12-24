@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- mercado-objetivo
+enunciado:
+  es: Una aplicación de recetas para dietas cuesta 15 € al mes y su mercado objetivo es de 600 clientes.
+    ¿Cuánto es en euros al año?
+  en: A diet recipe app costs €15 a month and its target market is 600 customers. How much is it in euros
+    a year?
+opciones:
+- texto:
+    es: 108 000 € al año
+    en: €108 000 a year
+  correcta: true
+  porque:
+    es: 600 · 15 · 12 = 108 000 €.
+    en: 600 · 15 · 12 = €108 000.
+- texto:
+    es: 324 000 € al año
+    en: €324 000 a year
+  porque:
+    es: Multiplica por tres años.
+    en: It multiplies by three years.
+- texto:
+    es: 9000 € al año
+    en: €9000 a year
+  porque:
+    es: Es lo de un mes.
+    en: That is one month.
+- texto:
+    es: 7200 € al año
+    en: €7200 a year
+  porque:
+    es: Le falta el precio.
+    en: It is missing the price.
+pistas:
+- es: Clientes por lo que paga cada uno al año.
+  en: Customers times what each pays a year.
+explicacion:
+  es: El [[mercado-objetivo|mercado objetivo]] en euros al año es 600 · 180 = 108 000 €.
+  en: The [[mercado-objetivo|target market]] in euros a year is 600 · 180 = €108 000.

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prevision-de-ventas
+enunciado:
+  es: '¿Verdadero o falso? Una previsión de ventas es una hipótesis: cada mes se compara con lo que ha
+    pasado de verdad y se corrige.'
+  en: 'True or false? A sales forecast is a hypothesis: each month it is compared with what really happened
+    and corrected.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Se sabe de antemano lo que se venderá?
+  en: Do you know in advance what will be sold?
+explicacion:
+  es: Verdadero. La [[prevision-de-ventas|previsión de ventas]] es una hipótesis, como todo lo demás,
+    y se corrige con los datos reales.
+  en: True. The [[prevision-de-ventas|sales forecast]] is a hypothesis, like everything else, and is corrected
+    with real data.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mercado-total
+- mercado-alcanzable
+- mercado-objetivo
+enunciado:
+  es: ¿Cómo van los tres tamaños de mercado?
+  en: How do the three market sizes fit together?
+opciones:
+- texto:
+    es: Son tres partes del mercado que no se tocan
+    en: They are three parts of the market that do not overlap
+  porque:
+    es: Cada uno está dentro del anterior.
+    en: Each is inside the previous one.
+- texto:
+    es: El alcanzable, dentro del objetivo, y este, dentro del total
+    en: The serviceable inside the target, and that inside the total
+  porque:
+    es: El objetivo es el más pequeño.
+    en: The target is the smallest.
+- texto:
+    es: El total, dentro del alcanzable, y este, dentro del objetivo
+    en: The total inside the serviceable, and that inside the target
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: El objetivo, dentro del alcanzable, y este, dentro del total
+    en: The target inside the serviceable, and that inside the total
+  correcta: true
+  porque:
+    es: Cada uno, dentro del anterior.
+    en: Each inside the previous one.
+pistas:
+- es: ¿Cuál es el más grande?
+  en: Which is the biggest?
+explicacion:
+  es: Del [[mercado-total|mercado total]] sale el [[mercado-alcanzable|alcanzable]], y de este, el [[mercado-objetivo|objetivo]].
+  en: The [[mercado-alcanzable|serviceable market]] comes out of the [[mercado-total|total market]], and
+    the [[mercado-objetivo|target]] out of the serviceable one.

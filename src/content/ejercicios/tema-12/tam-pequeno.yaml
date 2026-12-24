@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- mercado-total
+enunciado:
+  es: Una empresa quiere vender un programa a los fabricantes de órganos de iglesia de su país, que son
+    12. ¿Qué dice esto?
+  en: A company wants to sell a program to the church organ makers in its country, of which there are
+    12. What does this say?
+opciones:
+- texto:
+    es: Que la competencia será muy dura
+    en: That competition will be very tough
+  porque:
+    es: El número de clientes no dice eso.
+    en: The number of customers does not say that.
+- texto:
+    es: Que el mercado alcanzable es muy grande
+    en: That the serviceable market is very large
+  porque:
+    es: No puede ser mayor que el total.
+    en: It cannot be larger than the total.
+- texto:
+    es: Que el mercado total es muy pequeño
+    en: That the total market is very small
+  correcta: true
+  porque:
+    es: Ninguna estrategia lo hará crecer.
+    en: No strategy will make it grow.
+- texto:
+    es: Que conviene una estimación de abajo arriba
+    en: That a bottom-up estimate is needed
+  porque:
+    es: Ya se sabe que son 12.
+    en: It is already known there are 12.
+pistas:
+- es: ¿Cuántos clientes podría tener como mucho?
+  en: How many customers could it have at most?
+explicacion:
+  es: 'El [[mercado-total|mercado total]] dice si el problema es grande: si ya es pequeño, ninguna estrategia
+    lo hará crecer.'
+  en: 'The [[mercado-total|total market]] says whether the problem is big: if it is already small, no
+    strategy will make it grow.'

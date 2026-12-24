@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mercado-objetivo
+enunciado:
+  es: ¿Qué es el mercado objetivo (SOM)?
+  en: What is the serviceable obtainable market (SOM)?
+opciones:
+- texto:
+    es: El mercado que la empresa querría tener algún día
+    en: The market the company would like to have one day
+  porque:
+    es: Tiene que ser creíble, no un deseo.
+    en: It must be credible, not a wish.
+- texto:
+    es: Todos los clientes del segmento de entrada
+    en: All the customers in the entry segment
+  porque:
+    es: No dice cuántos se conseguirán.
+    en: It does not say how many will be won.
+- texto:
+    es: La parte del mercado a la que llegan los canales
+    en: The part of the market the channels reach
+  porque:
+    es: Ese es el mercado alcanzable.
+    en: That is the serviceable market.
+- texto:
+    es: Lo que se puede conseguir de verdad en un plazo
+    en: What can really be won within a period
+  correcta: true
+  porque:
+    es: Con la competencia y el dinero que hay.
+    en: Given the competition and the money there is.
+pistas:
+- es: ¿Con qué cifra se hacen los planes?
+  en: Which figure are plans made with?
+explicacion:
+  es: El [[mercado-objetivo|mercado objetivo]] es la parte del alcanzable que se puede conseguir en un
+    plazo, a menudo tres o cinco años.
+  en: The [[mercado-objetivo|target market]] is the part of the serviceable market that can be won within
+    a period, often three or five years.
