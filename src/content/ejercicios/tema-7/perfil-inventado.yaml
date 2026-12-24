@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lienzo-de-propuesta-de-valor
+- entrevista-de-problema
+enunciado:
+  es: Un equipo rellena el perfil del cliente de su lienzo en una tarde, sin haber hablado con nadie,
+    y después diseña el mapa de valor. ¿Qué es lo más probable?
+  en: A team fills in its canvas's customer profile in an afternoon, without having talked to anyone,
+    and then designs the value map. What is most likely?
+opciones:
+- texto:
+    es: Que no haga falta hacer entrevistas de problema después
+    en: That problem interviews are not needed afterwards
+  porque:
+    es: Son justo lo que falta.
+    en: They are exactly what is missing.
+- texto:
+    es: Que el lienzo sea mejor, porque nadie lo ha influido
+    en: That the canvas is better, because nobody influenced it
+  porque:
+    es: Sin clientes, solo describe lo que cree el equipo.
+    en: Without customers, it only describes what the team believes.
+- texto:
+    es: Que el lienzo sea válido, porque el orden es el correcto
+    en: That the canvas is valid, because the order is correct
+  porque:
+    es: El orden está bien, pero el perfil no sale de clientes.
+    en: The order is right, but the profile does not come from customers.
+- texto:
+    es: Que el encaje sea con lo que imagina el equipo, no con el cliente
+    en: That the fit is with what the team imagines, not with the customer
+  correcta: true
+  porque:
+    es: El perfil tiene que salir de las entrevistas.
+    en: The profile must come from the interviews.
+pistas:
+- es: ¿De dónde sale lo que pone en el perfil?
+  en: Where does what is in the profile come from?
+explicacion:
+  es: El perfil del [[lienzo-de-propuesta-de-valor|lienzo de propuesta de valor]] se rellena con lo oído
+    en cada [[entrevista-de-problema|entrevista de problema]].
+  en: The profile in the [[lienzo-de-propuesta-de-valor|value proposition canvas]] is filled in with what
+    was heard in each [[entrevista-de-problema|problem interview]].

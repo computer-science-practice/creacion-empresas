@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- scamper
+enunciado:
+  es: Un restaurante decide que los clientes paguen al entrar, eligiendo el menú, en lugar de al salir.
+    ¿Qué letra de SCAMPER ha aplicado?
+  en: A restaurant decides that customers pay on the way in, choosing the menu, instead of on the way
+    out. Which SCAMPER letter has it applied?
+opciones:
+- texto:
+    es: 'Modificar: ha hecho el pago más pequeño'
+    en: 'Modify: it has made the payment smaller'
+  porque:
+    es: El importe no cambia.
+    en: The amount does not change.
+- texto:
+    es: 'Reordenar: ha cambiado el orden de los pasos'
+    en: 'Rearrange: it has changed the order of the steps'
+  correcta: true
+  porque:
+    es: Pagar va antes de comer.
+    en: Paying comes before eating.
+- texto:
+    es: 'Eliminar: ha quitado el pago al final'
+    en: 'Eliminate: it has removed payment at the end'
+  porque:
+    es: 'El pago sigue estando: solo cambia de sitio.'
+    en: 'Payment is still there: it only moves.'
+- texto:
+    es: 'Sustituir: ha cambiado el pago por otra cosa'
+    en: 'Substitute: it has replaced payment with something else'
+  porque:
+    es: Se sigue pagando, con el mismo dinero.
+    en: Customers still pay, with the same money.
+pistas:
+- es: ¿Se ha quitado el pago o se ha movido?
+  en: Has payment been removed or moved?
+explicacion:
+  es: En [[scamper|SCAMPER]], reordenar es cambiar el orden de los pasos o invertirlo.
+  en: In [[scamper|SCAMPER]], rearranging is changing the order of the steps or reversing it.

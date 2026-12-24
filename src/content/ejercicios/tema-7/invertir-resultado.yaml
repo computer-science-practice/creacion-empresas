@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pensamiento-lateral
+enunciado:
+  es: 'Al invertir el problema "los clientes abandonan el carrito de la compra en la tienda online", sale:
+    "pedir muchos datos antes de pagar". ¿Qué idea de solución da?'
+  en: 'Reversing the problem "customers abandon their shopping basket in the online shop" gives: "ask
+    for lots of details before paying". What solution idea does it give?'
+opciones:
+- texto:
+    es: Quitar el carrito de la compra de la tienda
+    en: Remove the shopping basket from the shop
+  porque:
+    es: No responde a la causa encontrada.
+    en: It does not answer the cause found.
+- texto:
+    es: 'Ninguna: invertir el problema no da ideas útiles'
+    en: 'None: reversing the problem gives no useful ideas'
+  porque:
+    es: Darle la vuelta a cada respuesta da ideas.
+    en: Turning each answer round gives ideas.
+- texto:
+    es: Pedir los menos datos posibles antes de pagar
+    en: Ask for as few details as possible before paying
+  correcta: true
+  porque:
+    es: Se le da la vuelta a la respuesta.
+    en: The answer is turned round.
+- texto:
+    es: Pedir todavía más datos para conocer al cliente
+    en: Ask for even more details to know the customer
+  porque:
+    es: Eso empeora el problema.
+    en: That makes the problem worse.
+pistas:
+- es: Dale la vuelta a lo que empeora el problema.
+  en: Turn round what makes the problem worse.
+explicacion:
+  es: Al invertir el problema en el [[pensamiento-lateral|pensamiento lateral]], cada forma de empeorarlo,
+    vuelta del revés, es una idea de solución.
+  en: When reversing the problem in [[pensamiento-lateral|lateral thinking]], each way of making it worse,
+    turned inside out, is a solution idea.

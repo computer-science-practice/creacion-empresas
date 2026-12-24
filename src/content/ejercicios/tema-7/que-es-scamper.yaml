@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- scamper
+enunciado:
+  es: ¿Para qué sirve SCAMPER?
+  en: What is SCAMPER for?
+opciones:
+- texto:
+    es: Para dividir a los clientes en varios segmentos
+    en: To divide customers into several segments
+  porque:
+    es: Eso es la segmentación.
+    en: That is segmentation.
+- texto:
+    es: Para elegir la mejor idea puntuando cada criterio
+    en: To choose the best idea by scoring each criterion
+  porque:
+    es: Eso es cerrar con criterios.
+    en: That is closing with criteria.
+- texto:
+    es: Para transformar algo que ya existe con siete preguntas
+    en: To transform something that already exists with seven questions
+  correcta: true
+  porque:
+    es: 'Una por letra: sustituir, combinar, adaptar…'
+    en: 'One per letter: substitute, combine, adapt…'
+- texto:
+    es: Para calcular cuánto costará fabricar un producto
+    en: To calculate how much a product will cost to make
+  porque:
+    es: No tiene nada que ver con costes.
+    en: It has nothing to do with costs.
+pistas:
+- es: ¿De dónde parte?
+  en: Where does it start from?
+explicacion:
+  es: '[[scamper|SCAMPER]] transforma algo que ya existe: sustituir, combinar, adaptar, modificar, poner
+    otros usos, eliminar y reordenar.'
+  en: '[[scamper|SCAMPER]] transforms something that already exists: substitute, combine, adapt, modify,
+    put to other uses, eliminate and rearrange.'

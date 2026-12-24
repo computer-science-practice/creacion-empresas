@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- lienzo-de-propuesta-de-valor
+enunciado:
+  es: 'Frustración de un estudiante que comparte piso: "nunca sé quién me debe dinero de las compras".
+    ¿Qué sería un aliviador de esa frustración?'
+  en: 'A flatmate''s pain: "I never know who owes me money for the shopping". What would be a pain reliever
+    for that pain?'
+opciones:
+- texto:
+    es: Un chat para hablar con los compañeros de piso
+    en: A chat for talking to flatmates
+  porque:
+    es: No dice quién debe qué.
+    en: It does not say who owes what.
+- texto:
+    es: Una lista de recetas para cocinar entre todos
+    en: A list of recipes to cook together
+  porque:
+    es: Es otra cosa.
+    en: It is something else.
+- texto:
+    es: Una cuenta que dice en cada momento cuánto debe cada uno
+    en: An account showing at all times how much each person owes
+  correcta: true
+  porque:
+    es: Responde a esa frustración concreta.
+    en: It answers that specific pain.
+- texto:
+    es: Un diseño con colores más bonitos y modernos
+    en: A design with nicer, more modern colours
+  porque:
+    es: No toca la frustración.
+    en: It does not touch the pain.
+pistas:
+- es: ¿Cuál responde a esa frustración?
+  en: Which one answers that pain?
+explicacion:
+  es: En el [[lienzo-de-propuesta-de-valor|lienzo de propuesta de valor]], cada aliviador responde a una
+    frustración del perfil del cliente.
+  en: In the [[lienzo-de-propuesta-de-valor|value proposition canvas]], each pain reliever answers a pain
+    in the customer profile.

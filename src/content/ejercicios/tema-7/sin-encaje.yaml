@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lienzo-de-propuesta-de-valor
+enunciado:
+  es: En el perfil del cliente de una aplicación de recetas, la frustración más repetida es "no sé qué
+    cocinar con lo que tengo en la nevera". El mapa de valor ofrece vídeos de chefs famosos, recetas de
+    cocina de autor y un concurso semanal. ¿Hay encaje?
+  en: In a recipe app's customer profile, the most repeated pain is "I do not know what to cook with what
+    is in my fridge". The value map offers videos by famous chefs, gourmet recipes and a weekly contest.
+    Is there fit?
+opciones:
+- texto:
+    es: 'Sí: el mapa ofrece muchas cosas para el cliente'
+    en: 'Yes: the map offers many things for the customer'
+  porque:
+    es: Muchas cosas no son encaje si no responden a lo que le importa.
+    en: Many things are not fit if they do not answer what matters.
+- texto:
+    es: No se puede saber sin conocer el precio de la aplicación
+    en: It cannot be known without knowing the app's price
+  porque:
+    es: El encaje se ve comparando las dos partes del lienzo.
+    en: Fit is seen by comparing the two parts of the canvas.
+- texto:
+    es: Sí, porque los chefs famosos atraen a mucha gente
+    en: Yes, because famous chefs attract many people
+  porque:
+    es: Puede que atraigan, pero no alivian esa frustración.
+    en: They may attract, but they do not relieve that pain.
+- texto:
+    es: 'No: nada del mapa responde a la frustración principal'
+    en: 'No: nothing in the map answers the main pain'
+  correcta: true
+  porque:
+    es: Haría falta algo como buscar recetas por ingredientes.
+    en: Something like searching recipes by ingredients would be needed.
+pistas:
+- es: ¿Qué del mapa alivia "no sé qué cocinar con lo que tengo"?
+  en: What in the map relieves "I do not know what to cook with what I have"?
+explicacion:
+  es: En el [[lienzo-de-propuesta-de-valor|lienzo de propuesta de valor]] hay encaje cuando el mapa responde
+    a lo que más le importa al cliente, no a otras cosas.
+  en: In the [[lienzo-de-propuesta-de-valor|value proposition canvas]] there is fit when the map answers
+    what matters most to the customer, not other things.

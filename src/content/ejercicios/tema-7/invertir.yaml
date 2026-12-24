@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- pensamiento-lateral
+enunciado:
+  es: 'Un gimnasio se pregunta: "¿cómo conseguiríamos que los socios dejaran de venir?". ¿Qué técnica
+    está usando?'
+  en: 'A gym asks itself: "how would we get members to stop coming?". What technique is it using?'
+opciones:
+- texto:
+    es: Estímulo al azar
+    en: Random stimulus
+  porque:
+    es: No parte de una palabra cualquiera.
+    en: It does not start from a random word.
+- texto:
+    es: Pensamiento convergente
+    en: Convergent thinking
+  porque:
+    es: No está eligiendo entre ideas.
+    en: It is not choosing among ideas.
+- texto:
+    es: Invertir el problema
+    en: Reversing the problem
+  correcta: true
+  porque:
+    es: Pregunta lo contrario para darle la vuelta a cada respuesta.
+    en: It asks the opposite to turn each answer round.
+- texto:
+    es: Lluvia de ideas sin reglas
+    en: Brainstorming without rules
+  porque:
+    es: Es una técnica concreta del pensamiento lateral.
+    en: It is a specific lateral thinking technique.
+pistas:
+- es: Pregunta lo contrario de lo que quiere.
+  en: It asks the opposite of what it wants.
+explicacion:
+  es: 'Una técnica del [[pensamiento-lateral|pensamiento lateral]] es invertir el problema: cómo empeorarlo,
+    y después darle la vuelta a cada respuesta.'
+  en: 'A [[pensamiento-lateral|lateral thinking]] technique is reversing the problem: how to make it worse,
+    then turn each answer round.'

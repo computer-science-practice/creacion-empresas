@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- scamper
+enunciado:
+  es: Un restaurante decide quitar la carta y servir un único menú del día. ¿Qué letra de SCAMPER ha aplicado?
+  en: A restaurant decides to drop the menu and serve a single set meal of the day. Which SCAMPER letter
+    has it applied?
+opciones:
+- texto:
+    es: Combinar
+    en: Combine
+  porque:
+    es: No junta nada con otra cosa.
+    en: It does not join anything with something else.
+- texto:
+    es: Eliminar
+    en: Eliminate
+  correcta: true
+  porque:
+    es: Ha quitado la carta.
+    en: It has removed the menu.
+- texto:
+    es: Adaptar
+    en: Adapt
+  porque:
+    es: No copia una idea de otro sector.
+    en: It does not copy an idea from another sector.
+- texto:
+    es: Poner otros usos
+    en: Put to other uses
+  porque:
+    es: El restaurante sigue sirviendo comidas.
+    en: The restaurant still serves meals.
+pistas:
+- es: ¿Qué ha hecho con la carta?
+  en: What has it done with the menu?
+explicacion:
+  es: En [[scamper|SCAMPER]], eliminar es preguntarse qué se puede quitar.
+  en: In [[scamper|SCAMPER]], eliminating is asking what can be taken away.

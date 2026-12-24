@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- scamper
+enunciado:
+  es: Una clínica copia de las aerolíneas la idea de dar más citas que huecos porque algunos pacientes
+    no vendrán. ¿Qué letra de SCAMPER es?
+  en: A clinic copies from airlines the idea of giving more appointments than slots because some patients
+    will not come. Which SCAMPER letter is it?
+opciones:
+- texto:
+    es: Modificar
+    en: Modify
+  porque:
+    es: No cambia el tamaño ni la forma de algo.
+    en: It does not change the size or form of something.
+- texto:
+    es: Poner otros usos
+    en: Put to other uses
+  porque:
+    es: Las citas siguen siendo citas.
+    en: Appointments are still appointments.
+- texto:
+    es: Combinar
+    en: Combine
+  porque:
+    es: No junta la clínica con otra cosa.
+    en: It does not join the clinic with something else.
+- texto:
+    es: Adaptar
+    en: Adapt
+  correcta: true
+  porque:
+    es: Toma una idea de otro sector.
+    en: It takes an idea from another sector.
+pistas:
+- es: ¿De dónde viene la idea?
+  en: Where does the idea come from?
+explicacion:
+  es: En [[scamper|SCAMPER]], adaptar es copiar una idea de otro sector.
+  en: In [[scamper|SCAMPER]], adapting is copying an idea from another sector.

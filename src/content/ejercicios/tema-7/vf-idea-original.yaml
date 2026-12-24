@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pensamiento-lateral
+- pensamiento-divergente-y-convergente
+enunciado:
+  es: ¿Verdadero o falso? Una idea que sale del pensamiento lateral se puede dar por buena sin pasar por
+    los criterios, porque ya es original.
+  en: True or false? An idea that comes from lateral thinking can be accepted without going through the
+    criteria, because it is already original.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Ser original basta para resolver el problema?
+  en: Is being original enough to solve the problem?
+explicacion:
+  es: Falso. El [[pensamiento-lateral|pensamiento lateral]] da ideas de partida; después se cierran con
+    criterios, como en el [[pensamiento-divergente-y-convergente|pensamiento convergente]].
+  en: False. [[pensamiento-lateral|Lateral thinking]] gives starting ideas; afterwards they are narrowed
+    down with criteria, as in [[pensamiento-divergente-y-convergente|convergent thinking]].

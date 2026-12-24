@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- propuesta-de-valor
+enunciado:
+  es: ¿Cuál es la mejor propuesta de valor para una aplicación que reparte la compra del supermercado
+    en una hora?
+  en: Which is the best value proposition for an app that delivers supermarket shopping in an hour?
+opciones:
+- texto:
+    es: La aplicación de compras con más funciones del mercado
+    en: The shopping app with the most features on the market
+  porque:
+    es: Una lista de funciones no es una propuesta de valor.
+    en: A list of features is not a value proposition.
+- texto:
+    es: Para todo el mundo que compre comida alguna vez
+    en: For everyone who ever buys food
+  porque:
+    es: '"Todo el mundo" no es un segmento.'
+    en: '"Everyone" is not a segment.'
+- texto:
+    es: Usamos un algoritmo propio para calcular las rutas de reparto
+    en: We use our own algorithm to calculate delivery routes
+  porque:
+    es: Habla de técnica, no del beneficio.
+    en: It talks about technology, not the benefit.
+- texto:
+    es: 'Para familias sin tiempo: la compra en casa en una hora, sin colas'
+    en: 'For families short of time: shopping at home in an hour, no queues'
+  correcta: true
+  porque:
+    es: Habla de un segmento y de lo que gana.
+    en: It talks about a segment and what it gains.
+pistas:
+- es: ¿Cuál habla de un cliente concreto y de lo que gana?
+  en: Which one talks about a specific customer and what they gain?
+explicacion:
+  es: La [[propuesta-de-valor|propuesta de valor]] se escribe para un segmento concreto y habla del beneficio,
+    no de la técnica.
+  en: The [[propuesta-de-valor|value proposition]] is written for a specific segment and talks about the
+    benefit, not the technology.

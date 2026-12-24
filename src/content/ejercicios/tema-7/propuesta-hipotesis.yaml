@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propuesta-de-valor
+- hipotesis-de-negocio
+enunciado:
+  es: Un equipo escribe su propuesta de valor y la cuelga en la pared de la oficina. ¿Qué le falta?
+  en: A team writes its value proposition and hangs it on the office wall. What is it missing?
+opciones:
+- texto:
+    es: Añadirle una lista con todas las funciones del producto
+    en: Adding a list of all the product's features
+  porque:
+    es: No es una lista de funciones.
+    en: It is not a list of features.
+- texto:
+    es: 'Comprobarla con clientes: es una hipótesis, no un hecho'
+    en: 'Testing it with customers: it is a hypothesis, not a fact'
+  correcta: true
+  porque:
+    es: Hasta que no se compruebe, es lo que el equipo cree.
+    en: Until tested, it is what the team believes.
+- texto:
+    es: 'Nada: una vez escrita, la propuesta de valor ya está validada'
+    en: 'Nothing: once written, the value proposition is validated'
+  porque:
+    es: Escribirla no demuestra nada.
+    en: Writing it proves nothing.
+- texto:
+    es: Traducirla a varios idiomas para venderla fuera
+    en: Translating it into several languages to sell abroad
+  porque:
+    es: Antes hay que comprobar que convence.
+    en: First it must be checked that it convinces.
+pistas:
+- es: ¿Sabe ya que el cliente la valora?
+  en: Does it already know the customer values it?
+explicacion:
+  es: 'La [[propuesta-de-valor|propuesta de valor]] es una [[hipotesis-de-negocio|hipótesis]] más: se
+    pone a prueba con clientes.'
+  en: 'The [[propuesta-de-valor|value proposition]] is one more [[hipotesis-de-negocio|hypothesis]]: it
+    is tested with customers.'

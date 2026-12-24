@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lienzo-de-propuesta-de-valor
+enunciado:
+  es: ¿Verdadero o falso? En el lienzo de propuesta de valor se rellena primero el mapa de valor, con
+    lo que ofrece la empresa.
+  en: True or false? In the value proposition canvas the value map, with what the company offers, is filled
+    in first.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De qué parte se sabe más tras las entrevistas?
+  en: Which part do you know more about after the interviews?
+explicacion:
+  es: Falso. En el [[lienzo-de-propuesta-de-valor|lienzo de propuesta de valor]] se empieza por el perfil
+    del cliente, con lo oído en las entrevistas; si no, se buscan frustraciones que justifiquen lo que
+    se quería hacer.
+  en: False. In the [[lienzo-de-propuesta-de-valor|value proposition canvas]] you start with the customer
+    profile, with what was heard in the interviews; otherwise you look for pains to justify what you wanted
+    to build.

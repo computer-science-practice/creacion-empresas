@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- pensamiento-lateral
+enunciado:
+  es: 'Una librería apunta lo que "todo el mundo sabe": "en una librería se compran libros". Se pregunta:
+    "¿y si no se compraran, sino que se alquilaran?". ¿Qué técnica es?'
+  en: 'A bookshop writes down what "everyone knows": "books are bought in a bookshop". It asks: "what
+    if they were rented instead of bought?". What technique is this?'
+opciones:
+- texto:
+    es: Provocar con algo absurdo
+    en: Provoking with something absurd
+  porque:
+    es: 'Alquilar libros no es absurdo: existe.'
+    en: 'Renting books is not absurd: it exists.'
+- texto:
+    es: Cuestionar los supuestos
+    en: Questioning assumptions
+  correcta: true
+  porque:
+    es: Parte de algo que se da por hecho y pregunta qué pasa si no fuera así.
+    en: It starts from something taken for granted and asks what if it were not so.
+- texto:
+    es: 'SCAMPER: combinar'
+    en: 'SCAMPER: combine'
+  porque:
+    es: No junta dos cosas.
+    en: It does not join two things.
+- texto:
+    es: Invertir el problema
+    en: Reversing the problem
+  porque:
+    es: No pregunta cómo empeorar el problema.
+    en: It does not ask how to make the problem worse.
+pistas:
+- es: ¿De qué parte la pregunta?
+  en: Where does the question start from?
+explicacion:
+  es: 'Una técnica del [[pensamiento-lateral|pensamiento lateral]] es cuestionar los supuestos: lo que
+    todo el mundo da por hecho.'
+  en: 'A [[pensamiento-lateral|lateral thinking]] technique is questioning assumptions: what everyone
+    takes for granted.'

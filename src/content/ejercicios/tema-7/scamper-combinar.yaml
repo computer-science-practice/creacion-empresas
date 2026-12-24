@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- scamper
+enunciado:
+  es: Una lavandería pone mesas y café para que los clientes trabajen mientras esperan. ¿Qué letra de
+    SCAMPER es?
+  en: A laundrette puts in tables and coffee so customers can work while they wait. Which SCAMPER letter
+    is it?
+opciones:
+- texto:
+    es: Reordenar
+    en: Rearrange
+  porque:
+    es: No cambia el orden de nada.
+    en: It does not change the order of anything.
+- texto:
+    es: Sustituir
+    en: Substitute
+  porque:
+    es: No cambia una parte por otra.
+    en: It does not replace one part with another.
+- texto:
+    es: Eliminar
+    en: Eliminate
+  porque:
+    es: No quita nada.
+    en: It does not remove anything.
+- texto:
+    es: Combinar
+    en: Combine
+  correcta: true
+  porque:
+    es: Junta la lavandería con un café para trabajar.
+    en: It joins the laundrette with a café for working.
+pistas:
+- es: ¿Junta, quita o cambia algo?
+  en: Does it join, remove or change something?
+explicacion:
+  es: En [[scamper|SCAMPER]], combinar es juntar lo que hay con otra cosa.
+  en: In [[scamper|SCAMPER]], combining is joining what there is with something else.

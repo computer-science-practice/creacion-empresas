@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- pensamiento-divergente-y-convergente
+enunciado:
+  es: Al cerrar, ¿cuál de estos criterios es el menos útil para elegir una idea de solución?
+  en: When closing, which of these criteria is least useful for choosing a solution idea?
+opciones:
+- texto:
+    es: Que sea distinta de lo que ofrecen los competidores
+    en: That it differs from what competitors offer
+  porque:
+    es: Es uno de los criterios del tema.
+    en: It is one of the topic's criteria.
+- texto:
+    es: Que se pueda hacer con el equipo y el dinero que hay
+    en: That it can be done with the team and money available
+  porque:
+    es: Es uno de los criterios del tema.
+    en: It is one of the topic's criteria.
+- texto:
+    es: Que la haya propuesto la persona con más experiencia
+    en: That the most experienced person proposed it
+  correcta: true
+  porque:
+    es: Quién la dice no dice nada de la idea.
+    en: Who says it tells nothing about the idea.
+- texto:
+    es: Que resuelva el problema que contaron los clientes
+    en: That it solves the problem customers described
+  porque:
+    es: Es uno de los criterios del tema.
+    en: It is one of the topic's criteria.
+pistas:
+- es: ¿Cuál no habla de la idea?
+  en: Which one says nothing about the idea?
+explicacion:
+  es: 'Para cerrar en el [[pensamiento-divergente-y-convergente|pensamiento convergente]] se usan criterios
+    sobre la idea: si resuelve el problema, si se puede hacer y si es distinta.'
+  en: 'To close in [[pensamiento-divergente-y-convergente|convergent thinking]], criteria about the idea
+    are used: whether it solves the problem, whether it can be done and whether it is different.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lluvia-de-ideas
+enunciado:
+  es: En una lluvia de ideas, alguien propone "premiar a los pacientes que nunca faltan". ¿Qué respuesta
+    sigue mejor las reglas?
+  en: In a brainstorm, someone proposes "rewarding patients who never miss". Which response best follows
+    the rules?
+opciones:
+- texto:
+    es: No, porque premiar cuesta dinero a la clínica
+    en: No, because rewarding costs the clinic money
+  porque:
+    es: Critica durante la sesión.
+    en: It criticises during the session.
+- texto:
+    es: Mejor pasamos a algo que se pueda hacer
+    en: Let us move on to something that can be done
+  porque:
+    es: Juzga si se puede hacer antes de tiempo.
+    en: It judges feasibility too early.
+- texto:
+    es: Esa idea ya la ha tenido otra empresa antes
+    en: Another company has had that idea before
+  porque:
+    es: También es una crítica.
+    en: That is also criticism.
+- texto:
+    es: Sí, y además se podría premiar con una cita prioritaria
+    en: Yes, and we could also reward with a priority appointment
+  correcta: true
+  porque:
+    es: Construye sobre la idea de otro.
+    en: It builds on someone else's idea.
+pistas:
+- es: '"Sí, y además…" o "no, porque…".'
+  en: '"Yes, and also…" or "no, because…".'
+explicacion:
+  es: En la [[lluvia-de-ideas|lluvia de ideas]] se construye sobre las ideas de los demás, sin criticarlas.
+  en: In [[lluvia-de-ideas|brainstorming]] you build on others' ideas, without criticising them.

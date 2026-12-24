@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lluvia-de-ideas
+enunciado:
+  es: ¿Qué pregunta abre más soluciones para una lluvia de ideas de una empresa de bicis compartidas?
+  en: Which question opens up more solutions for a bike-sharing company's brainstorm?
+opciones:
+- texto:
+    es: ¿De qué color pintamos las bicis nuevas?
+    en: What colour do we paint the new bikes?
+  porque:
+    es: Es un detalle, no un problema.
+    en: It is a detail, not a problem.
+- texto:
+    es: ¿Cuántas bicis más compramos este año?
+    en: How many more bikes do we buy this year?
+  porque:
+    es: Cierra la respuesta a una sola solución.
+    en: It narrows the answer to a single solution.
+- texto:
+    es: ¿Cómo conseguimos que siempre haya una bici libre cerca?
+    en: How do we make sure there is always a free bike nearby?
+  correcta: true
+  porque:
+    es: Habla del problema, no de la solución.
+    en: It talks about the problem, not the solution.
+- texto:
+    es: ¿Qué botones tiene que tener nuestra aplicación?
+    en: What buttons should our app have?
+  porque:
+    es: Ya da por hecha la solución.
+    en: It already assumes the solution.
+pistas:
+- es: ¿Cuál no da por hecha la solución?
+  en: Which one does not assume the solution?
+explicacion:
+  es: En la [[lluvia-de-ideas|lluvia de ideas]], la pregunta sobre el problema abre muchas más soluciones
+    que una sobre la solución.
+  en: In [[lluvia-de-ideas|brainstorming]], a question about the problem opens up many more solutions
+    than one about the solution.

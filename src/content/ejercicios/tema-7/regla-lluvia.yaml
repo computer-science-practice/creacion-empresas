@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lluvia-de-ideas
+enunciado:
+  es: ¿Cuál de estas es una regla de la lluvia de ideas?
+  en: Which of these is a brainstorming rule?
+opciones:
+- texto:
+    es: Solo se apuntan las ideas que se pueden hacer
+    en: Only ideas that can be done are written down
+  porque:
+    es: Las ideas locas valen.
+    en: Wild ideas are welcome.
+- texto:
+    es: Gana la idea de quien la defiende mejor
+    en: The idea of whoever defends it best wins
+  porque:
+    es: No se discute quién tiene razón.
+    en: It is not argued who is right.
+- texto:
+    es: No se critica ninguna idea durante la sesión
+    en: No idea is criticised during the session
+  correcta: true
+  porque:
+    es: Las críticas, si acaso, al cerrar.
+    en: Criticism, if any, comes when closing.
+- texto:
+    es: Cada persona propone una sola idea, la mejor
+    en: Each person proposes a single idea, their best
+  porque:
+    es: Cantidad antes que calidad.
+    en: Quantity before quality.
+pistas:
+- es: ¿Se juzga durante la sesión?
+  en: Is anything judged during the session?
+explicacion:
+  es: 'Las reglas de la [[lluvia-de-ideas|lluvia de ideas]]: no se critica, cantidad antes que calidad,
+    las ideas locas valen y se construye sobre las de los demás.'
+  en: 'The [[lluvia-de-ideas|brainstorming]] rules: no criticism, quantity before quality, wild ideas
+    are welcome and you build on others'' ideas.'

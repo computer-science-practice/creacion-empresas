@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propuesta-de-valor
+- tipos-de-competidores
+enunciado:
+  es: 'Una aplicación para que los pequeños comercios lleven sus cuentas escribe: "A diferencia de los
+    grandes programas de contabilidad, somos más baratos". En las entrevistas, casi todos los comercios
+    llevan las cuentas en una libreta. ¿Qué falla?'
+  en: 'An app for small shops to keep their accounts writes: "Unlike the big accounting programs, we are
+    cheaper". In the interviews, almost all shops keep their accounts in a notebook. What is wrong?'
+opciones:
+- texto:
+    es: Falta decir qué tecnología usa la aplicación
+    en: It fails to say what technology the app uses
+  porque:
+    es: Al cliente le importa lo que gana, no la técnica.
+    en: The customer cares about what they gain, not the technology.
+- texto:
+    es: Debería compararse con todos los competidores a la vez
+    en: It should compare itself with all competitors at once
+  porque:
+    es: Basta con la alternativa real del cliente.
+    en: The customer's real alternative is enough.
+- texto:
+    es: Se compara con lo que el cliente no usa, no con la libreta
+    en: It compares itself with what the customer does not use, not the notebook
+  correcta: true
+  porque:
+    es: Tiene que explicar por qué es mejor que la libreta.
+    en: It must explain why it is better than the notebook.
+- texto:
+    es: 'Nada: ser más barato es la mejor propuesta de valor'
+    en: 'Nothing: being cheaper is the best value proposition'
+  porque:
+    es: Más barato que algo que no usan no les convence.
+    en: Cheaper than something they do not use does not convince them.
+pistas:
+- es: ¿Qué usan hoy esos comercios?
+  en: What do those shops use today?
+explicacion:
+  es: 'La [[propuesta-de-valor|propuesta de valor]] se compara con la alternativa real del cliente, que
+    aquí es un sustitutivo de los [[tipos-de-competidores|tipos de competidores]]: la libreta.'
+  en: 'The [[propuesta-de-valor|value proposition]] is compared with the customer''s real alternative,
+    here a substitute among the [[tipos-de-competidores|types of competitors]]: the notebook.'

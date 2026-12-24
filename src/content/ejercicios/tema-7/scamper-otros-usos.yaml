@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- scamper
+enunciado:
+  es: Una empresa que fabrica cajas de cartón para mudanzas empieza a venderlas como casas de juguete
+    para niños, para que las pinten. ¿Qué letra de SCAMPER es?
+  en: A company that makes cardboard boxes for house moves starts selling them as playhouses for children
+    to paint. Which SCAMPER letter is it?
+opciones:
+- texto:
+    es: Poner otros usos
+    en: Put to other uses
+  correcta: true
+  porque:
+    es: El mismo producto sirve para otra cosa.
+    en: The same product serves another purpose.
+- texto:
+    es: Adaptar
+    en: Adapt
+  porque:
+    es: No copia una idea de otro sector.
+    en: It does not copy an idea from another sector.
+- texto:
+    es: Combinar
+    en: Combine
+  porque:
+    es: No junta la caja con otro producto.
+    en: It does not join the box with another product.
+- texto:
+    es: Modificar
+    en: Modify
+  porque:
+    es: La caja es la misma; cambia el uso.
+    en: The box is the same; the use changes.
+pistas:
+- es: ¿Ha cambiado la caja o para qué sirve?
+  en: Has the box changed, or what it is for?
+explicacion:
+  es: En [[scamper|SCAMPER]], poner otros usos es preguntarse para qué más podría servir lo que ya existe.
+  en: In [[scamper|SCAMPER]], putting to other uses is asking what else something that already exists
+    could be for.

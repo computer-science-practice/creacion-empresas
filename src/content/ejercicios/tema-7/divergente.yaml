@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pensamiento-divergente-y-convergente
+enunciado:
+  es: ¿Qué se hace en la fase de pensamiento divergente?
+  en: What is done in the divergent thinking phase?
+opciones:
+- texto:
+    es: Elegir la mejor idea con unos criterios
+    en: Choose the best idea with some criteria
+  porque:
+    es: 'Eso es cerrar: pensamiento convergente.'
+    en: 'That is closing: convergent thinking.'
+- texto:
+    es: Generar muchas ideas sin juzgarlas
+    en: Generate many ideas without judging them
+  correcta: true
+  porque:
+    es: Es la fase de abrir.
+    en: It is the opening phase.
+- texto:
+    es: Descartar las ideas que parecen raras
+    en: Discard the ideas that seem odd
+  porque:
+    es: En esta fase no se descarta nada.
+    en: Nothing is discarded in this phase.
+- texto:
+    es: Comprobar las ideas con los clientes
+    en: Check the ideas with customers
+  porque:
+    es: Eso viene después, con un experimento.
+    en: That comes later, with an experiment.
+pistas:
+- es: ¿Abrir o cerrar?
+  en: Opening or closing?
+explicacion:
+  es: 'El [[pensamiento-divergente-y-convergente|pensamiento divergente]] abre: muchas ideas, sin juzgar.'
+  en: '[[pensamiento-divergente-y-convergente|Divergent thinking]] opens up: many ideas, without judging.'

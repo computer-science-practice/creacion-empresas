@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propuesta-de-valor
+enunciado:
+  es: ¿Qué explica la propuesta de valor?
+  en: What does the value proposition explain?
+opciones:
+- texto:
+    es: Por qué el cliente debería elegir el producto y no lo de hoy
+    en: Why the customer should choose the product over today's option
+  correcta: true
+  porque:
+    es: Qué problema le quita y qué le da.
+    en: What problem it takes away and what it gives them.
+- texto:
+    es: Qué tecnología usa el producto por dentro
+    en: What technology the product uses inside
+  porque:
+    es: Al cliente le importa lo que gana, no la técnica.
+    en: The customer cares about what they gain, not the technology.
+- texto:
+    es: La lista de todas las funciones del producto
+    en: The list of all the product's features
+  porque:
+    es: No es una lista de funciones, sino lo que gana el cliente.
+    en: It is not a list of features but what the customer gains.
+- texto:
+    es: Cuánto vale la empresa si se quisiera vender hoy
+    en: How much the company is worth if it were sold today
+  porque:
+    es: Es una valoración, no la propuesta de valor.
+    en: That is a valuation, not the value proposition.
+pistas:
+- es: Piensa en lo que gana el cliente.
+  en: Think of what the customer gains.
+explicacion:
+  es: 'La [[propuesta-de-valor|propuesta de valor]] dice por qué elegir el producto: qué problema quita
+    y qué da.'
+  en: 'The [[propuesta-de-valor|value proposition]] says why to choose the product: what problem it takes
+    away and what it gives.'

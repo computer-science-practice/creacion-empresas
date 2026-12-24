@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lienzo-de-propuesta-de-valor
+enunciado:
+  es: En el lienzo de propuesta de valor, ¿qué tiene el perfil del cliente?
+  en: In the value proposition canvas, what does the customer profile contain?
+opciones:
+- texto:
+    es: Precio, canales y competidores
+    en: Price, channels and competitors
+  porque:
+    es: No son partes del lienzo de propuesta de valor.
+    en: They are not parts of the value proposition canvas.
+- texto:
+    es: Trabajos, frustraciones y alegrías
+    en: Jobs, pains and gains
+  correcta: true
+  porque:
+    es: Lo que intenta hacer, lo que le molesta y lo que querría.
+    en: What they try to do, what bothers them and what they would like.
+- texto:
+    es: Edad, ciudad e ingresos del cliente
+    en: The customer's age, city and income
+  porque:
+    es: Son datos para segmentar, no el perfil del lienzo.
+    en: They are data for segmenting, not the canvas profile.
+- texto:
+    es: Productos, aliviadores y creadores de alegrías
+    en: Products, pain relievers and gain creators
+  porque:
+    es: Eso es el mapa de valor.
+    en: That is the value map.
+pistas:
+- es: Es la parte del cliente, no la de la empresa.
+  en: It is the customer's side, not the company's.
+explicacion:
+  es: El [[lienzo-de-propuesta-de-valor|lienzo de propuesta de valor]] enfrenta el perfil del cliente
+    (trabajos, frustraciones, alegrías) con el mapa de valor.
+  en: The [[lienzo-de-propuesta-de-valor|value proposition canvas]] sets the customer profile (jobs, pains,
+    gains) against the value map.

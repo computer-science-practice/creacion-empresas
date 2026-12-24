@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pensamiento-divergente-y-convergente
+enunciado:
+  es: 'Un equipo puntúa tres ideas de 1 a 5 en tres criterios (resuelve el problema, se puede hacer, es
+    distinta). A: 5, 2, 4. B: 3, 5, 3. C: 4, 4, 4. ¿Con cuál se quedan si eligen la que más suma?'
+  en: 'A team scores three ideas from 1 to 5 on three criteria (solves the problem, can be done, is different).
+    A: 5, 2, 4. B: 3, 5, 3. C: 4, 4, 4. Which do they keep if they choose the highest total?'
+opciones:
+- texto:
+    es: B, porque es la más fácil de hacer
+    en: B, because it is the easiest to do
+  porque:
+    es: Suma 11.
+    en: It totals 11.
+- texto:
+    es: A, porque es la que mejor resuelve el problema
+    en: A, because it solves the problem best
+  porque:
+    es: Tiene un 5 en un criterio, pero suma 11.
+    en: It has a 5 on one criterion, but totals 11.
+- texto:
+    es: C, con 12 puntos
+    en: C, with 12 points
+  correcta: true
+  porque:
+    es: A suma 11 y B, 11.
+    en: A totals 11 and B, 11.
+- texto:
+    es: Empatan las tres a 11 puntos
+    en: All three tie on 11 points
+  porque:
+    es: C suma 12.
+    en: C totals 12.
+pistas:
+- es: Suma los tres números de cada idea.
+  en: Add the three numbers for each idea.
+explicacion:
+  es: 'Al cerrar en el [[pensamiento-divergente-y-convergente|pensamiento convergente]], puntuar en cada
+    criterio ayuda a decidir: A, 5 + 2 + 4 = 11; B, 3 + 5 + 3 = 11; C, 4 + 4 + 4 = 12.'
+  en: 'When closing in [[pensamiento-divergente-y-convergente|convergent thinking]], scoring on each criterion
+    helps decide: A, 5 + 2 + 4 = 11; B, 3 + 5 + 3 = 11; C, 4 + 4 + 4 = 12.'

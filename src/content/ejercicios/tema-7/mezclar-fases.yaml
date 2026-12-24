@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- pensamiento-divergente-y-convergente
+enunciado:
+  es: En una reunión para buscar ideas, cada vez que alguien propone algo, el jefe dice si le parece viable
+    o no. ¿Qué problema tiene?
+  en: In a meeting to find ideas, each time someone proposes something, the boss says whether it seems
+    viable. What is the problem?
+opciones:
+- texto:
+    es: Que el jefe no debería estar en la reunión
+    en: That the boss should not be in the meeting
+  porque:
+    es: Puede estar; el problema es que juzga demasiado pronto.
+    en: He can be there; the problem is that he judges too early.
+- texto:
+    es: Que no hay suficientes personas en la reunión
+    en: That there are not enough people in the meeting
+  porque:
+    es: El fallo es juzgar, no el número.
+    en: The flaw is judging, not the number.
+- texto:
+    es: 'Ninguno: así se ahorra tiempo al final'
+    en: 'None: it saves time at the end'
+  porque:
+    es: Se pierden las ideas que no llegan a decirse.
+    en: The ideas that are never said are lost.
+- texto:
+    es: 'Mezcla abrir y cerrar: se juzga mientras se genera'
+    en: 'It mixes opening and closing: judging while generating'
+  correcta: true
+  porque:
+    es: Las ideas raras ya no se dirán.
+    en: The odd ideas will no longer be said.
+pistas:
+- es: ¿Cuándo se juzga?
+  en: When is there judging?
+explicacion:
+  es: 'El [[pensamiento-divergente-y-convergente|pensamiento divergente y el convergente]] se hacen por
+    separado: si se juzga mientras se genera, las ideas raras se descartan antes de decirlas.'
+  en: '[[pensamiento-divergente-y-convergente|Divergent and convergent thinking]] are done separately:
+    if you judge while generating, odd ideas are dropped before being said.'

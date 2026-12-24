@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lluvia-de-ideas
+enunciado:
+  es: ¿Verdadero o falso? En una lluvia de ideas, conviene que cada persona apunte primero sus ideas en
+    silencio y después se pongan en común.
+  en: True or false? In a brainstorm, it is best for each person first to write down their ideas in silence
+    and then share them.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué pasa si se empieza directamente en voz alta?
+  en: What happens if you start straight away out loud?
+explicacion:
+  es: Verdadero. Así no se imponen las primeras ideas ni las de quien más habla en la [[lluvia-de-ideas|lluvia
+    de ideas]].
+  en: True. That way the first ideas and those of whoever talks most do not take over the [[lluvia-de-ideas|brainstorm]].

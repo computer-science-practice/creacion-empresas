@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- lienzo-de-propuesta-de-valor
+enunciado:
+  es: 'Una tienda de bicis oye en las entrevistas: "me encantaría salir a rodar con gente de mi nivel".
+    ¿Dónde va en el perfil del cliente?'
+  en: 'A bike shop hears in the interviews: "I would love to go riding with people at my level". Where
+    does it go in the customer profile?'
+opciones:
+- texto:
+    es: 'Alegrías: es algo que le gustaría conseguir'
+    en: 'Gains: it is something they would like to achieve'
+  correcta: true
+  porque:
+    es: No es algo que le moleste, sino algo que desea.
+    en: It is not something that bothers them, but something they want.
+- texto:
+    es: 'Aliviadores: es lo que ofrece la tienda'
+    en: 'Pain relievers: it is what the shop offers'
+  porque:
+    es: Los aliviadores son del mapa de valor, no del cliente.
+    en: Pain relievers belong to the value map, not the customer.
+- texto:
+    es: 'Frustraciones: es algo que le molesta'
+    en: 'Pains: it is something that bothers them'
+  porque:
+    es: No describe una molestia.
+    en: It does not describe an annoyance.
+- texto:
+    es: 'Trabajos: es lo que intenta hacer cada día'
+    en: 'Jobs: it is what they try to do every day'
+  porque:
+    es: Describe un deseo, más que una tarea.
+    en: It describes a wish, more than a task.
+pistas:
+- es: ¿Le molesta o le gustaría?
+  en: Does it bother them or would they like it?
+explicacion:
+  es: En el [[lienzo-de-propuesta-de-valor|lienzo de propuesta de valor]], las alegrías son lo que al
+    cliente le gustaría conseguir; las frustraciones, lo que le molesta o le cuesta.
+  en: In the [[lienzo-de-propuesta-de-valor|value proposition canvas]], gains are what the customer would
+    like to achieve; pains, what bothers or costs them.

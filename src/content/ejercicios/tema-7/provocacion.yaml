@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pensamiento-lateral
+enunciado:
+  es: 'En una sesión de pensamiento lateral, alguien dice: "que los alumnos de la academia den las clases".
+    ¿Qué hay que hacer con esa frase?'
+  en: 'In a lateral thinking session, someone says: "let the academy''s students teach the classes". What
+    should be done with that sentence?'
+opciones:
+- texto:
+    es: 'Buscar qué tiene de útil: alumnos que ayuden a otros'
+    en: 'Look for what is useful: students helping others'
+  correcta: true
+  porque:
+    es: Una provocación es un punto de partida; aquí, quizá alumnos avanzados que ayuden a los nuevos.
+    en: A provocation is a starting point; here, perhaps advanced students helping new ones.
+- texto:
+    es: Votarla junto con las demás ideas al final
+    en: Vote on it with the other ideas at the end
+  porque:
+    es: Antes hay que sacarle una idea útil.
+    en: First a useful idea must be drawn from it.
+- texto:
+    es: Aplicarla tal cual y despedir a los profesores
+    en: Apply it as it is and dismiss the teachers
+  porque:
+    es: No se toma al pie de la letra.
+    en: It is not taken literally.
+- texto:
+    es: Descartarla enseguida, porque es absurda
+    en: Discard it at once, because it is absurd
+  porque:
+    es: 'Es absurda a propósito: sirve para salir del camino obvio.'
+    en: 'It is deliberately absurd: it helps leave the obvious path.'
+pistas:
+- es: Es absurda a propósito.
+  en: It is deliberately absurd.
+explicacion:
+  es: En el [[pensamiento-lateral|pensamiento lateral]], la provocación no es la solución, sino un punto
+    de partida del que se saca algo útil.
+  en: In [[pensamiento-lateral|lateral thinking]], provocation is not the solution but a starting point
+    from which something useful is drawn.
