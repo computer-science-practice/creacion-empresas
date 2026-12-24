@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- primeros-clientes
+enunciado:
+  es: Una startup vende un programa que detecta fugas de agua en edificios. Habla con dos comunidades
+    de vecinos. La primera paga facturas de agua altísimas, pero cree que es normal. La segunda ha contratado
+    a un fontanero para revisar las tuberías cada mes. ¿Qué es correcto?
+  en: A start-up sells a program that detects water leaks in buildings. It talks to two residents' associations.
+    The first pays very high water bills, but thinks it is normal. The second has hired a plumber to check
+    the pipes every month. Which is correct?
+opciones:
+- texto:
+    es: Las dos son primeros clientes, y por igual
+    en: Both are early adopters, and equally
+  porque:
+    es: Solo la segunda cumple saber que lo tiene y haberse apañado.
+    en: Only the second meets knowing it and having got by.
+- texto:
+    es: La primera es mejor primer cliente, porque pierde más dinero
+    en: The first is a better early adopter, because it loses more money
+  porque:
+    es: 'No sabe que tiene el problema: habría que convencerla primero.'
+    en: 'It does not know it has the problem: it would have to be convinced first.'
+- texto:
+    es: Ninguna tiene el problema, porque ninguna se queja
+    en: Neither has the problem, because neither complains
+  porque:
+    es: Las dos lo tienen; una sin saberlo.
+    en: Both have it; one without knowing.
+- texto:
+    es: Las dos lo tienen, pero solo la segunda lo sabe
+    en: Both have it, but only the second knows it
+  correcta: true
+  porque:
+    es: 'Y lo combate: está mucho más cerca de ser un primer cliente.'
+    en: 'And fights it: it is much closer to being an early adopter.'
+pistas:
+- es: ¿Cuál de las dos sabe que tiene el problema?
+  en: Which of the two knows it has the problem?
+explicacion:
+  es: 'Los [[primeros-clientes|primeros clientes]] no solo tienen el problema: saben que lo tienen y ya
+    hacen algo por resolverlo.'
+  en: '[[primeros-clientes|Early adopters]] do not just have the problem: they know they have it and already
+    do something to solve it.'

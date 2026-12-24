@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- primeros-clientes
+enunciado:
+  es: 'Tres restaurantes: A pierde comida cada semana pero cree que es normal; B sabe que pierde dinero
+    y quiere arreglarlo, pero no ha hecho nada; C pesa lo que tira cada noche, lo apunta en una hoja de
+    cálculo y tiene presupuesto. ¿A cuál debería ir primero una startup que vende un programa para reducir
+    lo que se tira?'
+  en: 'Three restaurants: A wastes food every week but thinks it is normal; B knows it loses money and
+    wants to fix it, but has done nothing; C weighs what it throws away every night, records it in a spreadsheet
+    and has a budget. Which should a start-up selling a program to reduce waste approach first?'
+opciones:
+- texto:
+    es: A C, que cumple las cinco condiciones
+    en: C, which meets all five conditions
+  correcta: true
+  porque:
+    es: Tiene el problema, lo sabe, lo busca, se ha apañado y puede pagar.
+    en: It has the problem, knows it, seeks a solution, has got by and can pay.
+- texto:
+    es: A los tres a la vez, para no perder ninguno
+    en: All three at once, so as not to lose any
+  porque:
+    es: Al principio conviene ir a por los pocos que sufren más el problema.
+    en: At the start it pays to go for the few who suffer the problem most.
+- texto:
+    es: 'A A: es el que más comida tira'
+    en: 'A: it is the one that wastes most food'
+  porque:
+    es: 'No sabe que tiene el problema: habría que convencerle primero.'
+    en: 'It does not know it has the problem: it would have to be convinced first.'
+- texto:
+    es: 'A B: quiere arreglarlo'
+    en: 'B: it wants to fix it'
+  porque:
+    es: 'Le faltan dos condiciones: no se ha apañado y no consta que pueda pagar.'
+    en: 'It lacks two conditions: it has not got by and it is not clear it can pay.'
+pistas:
+- es: ¿Cuál está haciendo ya algo por resolverlo?
+  en: Which one is already doing something to solve it?
+explicacion:
+  es: 'Los [[primeros-clientes|primeros clientes]] ideales cumplen las cinco condiciones: tienen el problema,
+    lo saben, buscan, se han apañado y pueden pagar.'
+  en: 'Ideal [[primeros-clientes|early adopters]] meet all five conditions: they have the problem, know
+    it, seek, have got by and can pay.'

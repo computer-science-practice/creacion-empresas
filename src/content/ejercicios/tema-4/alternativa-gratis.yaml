@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: Una startup quiere cobrar 10 € al mes a grupos de amigos por una aplicación que reparte los gastos
+    de un viaje. Casi todos los grupos ya lo hacen gratis con una hoja de cálculo compartida y les va
+    bien. ¿Qué dice esto del problema?
+  en: A start-up wants to charge groups of friends €10 a month for an app that splits travel expenses.
+    Almost all groups already do it for free with a shared spreadsheet and it works well for them. What
+    does this say about the problem?
+opciones:
+- texto:
+    es: Que el problema no existe, porque ya está resuelto
+    en: That the problem does not exist, because it is already solved
+  porque:
+    es: Existe, pero ya está bien resuelto.
+    en: It exists, but it is already well solved.
+- texto:
+    es: 'Que la alternativa de hoy es gratis y funciona: será difícil cobrar'
+    en: 'That today''s alternative is free and works: it will be hard to charge'
+  correcta: true
+  porque:
+    es: Hay que mejorar mucho lo que ya tienen para que paguen.
+    en: It must improve a lot on what they have for them to pay.
+- texto:
+    es: Que es una gran oportunidad, porque todos tienen el problema
+    en: That it is a great opportunity, because everyone has the problem
+  porque:
+    es: Tenerlo no basta si ya lo resuelven gratis.
+    en: Having it is not enough if they already solve it for free.
+- texto:
+    es: Que los grupos son primeros clientes ideales
+    en: That the groups are ideal early adopters
+  porque:
+    es: 'Se han apañado, pero con algo que les va bien: no buscan otra solución.'
+    en: 'They have got by, but with something that works: they are not looking for another solution.'
+pistas:
+- es: ¿Cómo lo resuelven hoy, y les va bien?
+  en: How do they solve it today, and does it work?
+explicacion:
+  es: 'Al [[valorar-un-problema|valorar un problema]], las alternativas de hoy importan: si son gratis
+    y funcionan, cobrar será difícil.'
+  en: 'When [[valorar-un-problema|assessing a problem]], today''s alternatives matter: if they are free
+    and work, charging will be hard.'

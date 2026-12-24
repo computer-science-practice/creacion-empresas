@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-antes-que-la-idea
+enunciado:
+  es: Dos equipos quieren ayudar a las academias. El primero quiere hacer una aplicación de realidad virtual
+    para las clases y busca academias que la quieran. El segundo ha visto que las academias pierden alumnos
+    porque no les avisan de las clases que se cancelan. Si su primera solución falla, ¿quién lo tiene
+    más fácil para seguir?
+  en: Two teams want to help academies. The first wants to build a virtual reality app for lessons and
+    looks for academies that want it. The second has seen that academies lose students because they do
+    not warn them of cancelled lessons. If their first solution fails, who has it easier to carry on?
+opciones:
+- texto:
+    es: 'El segundo: puede probar otra solución para el mismo problema'
+    en: 'The second: it can try another solution to the same problem'
+  correcta: true
+  porque:
+    es: Se ha enamorado del problema, no de una solución.
+    en: It has fallen in love with the problem, not a solution.
+- texto:
+    es: Los dos por igual, porque los dos tienen una idea
+    en: Both equally, because both have an idea
+  porque:
+    es: Solo uno parte de un problema que seguirá ahí.
+    en: Only one starts from a problem that will still be there.
+- texto:
+    es: Ninguno, porque si la primera solución falla hay que abandonar
+    en: Neither, because if the first solution fails you must give up
+  porque:
+    es: Se puede pivotar y probar otra solución.
+    en: You can pivot and try another solution.
+- texto:
+    es: 'El primero: la realidad virtual es una tecnología muy nueva'
+    en: 'The first: virtual reality is a very new technology'
+  porque:
+    es: Si nadie la quiere, la tecnología no le salva.
+    en: If nobody wants it, the technology does not save it.
+pistas:
+- es: ¿Qué le queda a cada uno si falla su primera solución?
+  en: What does each have left if its first solution fails?
+explicacion:
+  es: Quien empieza [[problema-antes-que-la-idea|por el problema]] puede cambiar de solución; quien empieza
+    por la idea se queda sin nada si no gusta.
+  en: Whoever starts [[problema-antes-que-la-idea|with the problem]] can change solutions; whoever starts
+    with the idea is left with nothing if it is not liked.

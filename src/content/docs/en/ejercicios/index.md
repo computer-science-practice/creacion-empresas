@@ -14,3 +14,7 @@ and explaining why each option is right or wrong. Many are about a short case or
 1. [Entrepreneurship and innovation](tema-1/) · [exam](tema-1/examen/)
 2. [The founding team](tema-2/) · [exam](tema-2/examen/)
 3. [Working under uncertainty](tema-3/) · [exam](tema-3/examen/)
+
+## From problem to solution
+
+4. [Finding a problem](tema-4/) · [exam](tema-4/examen/)

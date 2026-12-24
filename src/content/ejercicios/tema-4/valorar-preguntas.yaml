@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: ¿Qué problema es mejor oportunidad, si todo lo demás es igual?
+  en: Which problem is a better opportunity, all else being equal?
+opciones:
+- texto:
+    es: Uno que molesta un poco una vez al año
+    en: One that bothers a little once a year
+  porque:
+    es: Duele poco y pasa poco.
+    en: It hurts little and happens rarely.
+- texto:
+    es: Uno que sufre mucha gente que no tiene con qué pagar
+    en: One suffered by many people who have no means to pay
+  porque:
+    es: Si no pueden pagar, no hay negocio, aunque sean muchos.
+    en: If they cannot pay, there is no business, however many there are.
+- texto:
+    es: Uno que ya se resuelve bien y gratis con una aplicación conocida
+    en: One already solved well and for free with a well-known app
+  porque:
+    es: 'La alternativa de hoy es gratis y funciona: será difícil cobrar.'
+    en: 'Today''s alternative is free and works: it will be hard to charge.'
+- texto:
+    es: Uno que cuesta mucho dinero cada semana y hoy se resuelve mal
+    en: One that costs a lot of money every week and is solved badly today
+  correcta: true
+  porque:
+    es: Duele, pasa a menudo y hay hueco.
+    en: It hurts, happens often and there is room.
+pistas:
+- es: Piensa en el dolor, la frecuencia, el pago y las alternativas.
+  en: Think of pain, frequency, payment and alternatives.
+explicacion:
+  es: Para [[valorar-un-problema|valorar un problema]] se mira cuánto duele, con qué frecuencia pasa,
+    si pagarían y cómo se resuelve hoy.
+  en: To [[valorar-un-problema|assess a problem]] you look at how much it hurts, how often it happens,
+    whether they would pay and how it is solved today.

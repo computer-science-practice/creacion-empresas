@@ -1,0 +1,32 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuentes-de-oportunidades
+- problema-antes-que-la-idea
+enunciado:
+  es: ¿Verdadero o falso? La mejor forma de empezar es elegir una tecnología muy nueva y después buscar
+    qué se puede hacer con ella.
+  en: True or false? The best way to start is to choose a very new technology and then look for what can
+    be done with it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué se pone primero, la tecnología o el problema?
+  en: What comes first, the technology or the problem?
+explicacion:
+  es: Falso. La tecnología es una de las [[fuentes-de-oportunidades|fuentes de oportunidades]] cuando
+    resuelve mejor un problema que ya existía; [[problema-antes-que-la-idea|el problema va primero]].
+  en: False. Technology is one of the [[fuentes-de-oportunidades|sources of opportunities]] when it solves
+    an existing problem better; [[problema-antes-que-la-idea|the problem comes first]].

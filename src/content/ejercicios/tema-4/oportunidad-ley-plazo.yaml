@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fuentes-de-oportunidades
+- valorar-un-problema
+enunciado:
+  es: Una ley obligará dentro de dos años a los talleres a registrar cada reparación en un sistema público.
+    Hoy casi ningún taller sabe cómo hacerlo, y la multa por no cumplir es alta. Una startup prepara un
+    programa sencillo. ¿Qué hace especialmente buena esta oportunidad?
+  en: A law will require garages in two years to record each repair in a public system. Today almost no
+    garage knows how to do it, and the fine for not complying is high. A start-up is preparing a simple
+    program. What makes this opportunity especially good?
+opciones:
+- texto:
+    es: Que no haga falta preguntar a ningún taller antes de construirlo
+    en: That no garage needs to be asked before building it
+  porque:
+    es: Siempre hay que hablar con clientes; la ley no lo dice todo.
+    en: You must always talk to customers; the law does not say everything.
+- texto:
+    es: Que los talleres ya sepan resolverlo con lo que usan hoy
+    en: That garages already know how to solve it with what they use today
+  porque:
+    es: El enunciado dice lo contrario.
+    en: The question says the opposite.
+- texto:
+    es: Que sea una moda, y por eso se venderá muy deprisa
+    en: That it is a fad, and so it will sell very quickly
+  porque:
+    es: Una obligación legal no es una moda.
+    en: A legal obligation is not a fad.
+- texto:
+    es: El problema dolerá a muchos a la vez, y no cumplir costará caro
+    en: The problem will hurt many at once, and not complying will be costly
+  correcta: true
+  porque:
+    es: La ley crea un problema que duele, para todos los talleres.
+    en: The law creates a painful problem, for all garages.
+pistas:
+- es: Piensa en cuánto duele no resolverlo y a cuántos afecta.
+  en: Think about how much not solving it hurts and how many it affects.
+explicacion:
+  es: 'Un cambio en las leyes es una de las [[fuentes-de-oportunidades|fuentes de oportunidades]]. Al
+    [[valorar-un-problema|valorarlo]]: duele (multa), afecta a todos y hoy no está resuelto.'
+  en: 'A change in the law is one of the [[fuentes-de-oportunidades|sources of opportunities]]. On [[valorar-un-problema|assessing
+    it]]: it hurts (a fine), affects everyone and is not solved today.'

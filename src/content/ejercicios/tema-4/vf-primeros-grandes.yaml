@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- primeros-clientes
+enunciado:
+  es: ¿Verdadero o falso? Los primeros clientes de una startup deberían ser los más grandes del sector,
+    porque tienen más dinero para pagar.
+  en: True or false? A start-up's first customers should be the largest in the sector, because they have
+    more money to pay.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué necesita un cliente para comprar un producto incompleto?
+  en: What does a customer need to buy an incomplete product?
+explicacion:
+  es: Falso. Los [[primeros-clientes|primeros clientes]] son los que más sufren el problema y ya lo combaten,
+    no necesariamente los más grandes.
+  en: False. [[primeros-clientes|Early adopters]] are those who suffer the problem most and already fight
+    it, not necessarily the largest.

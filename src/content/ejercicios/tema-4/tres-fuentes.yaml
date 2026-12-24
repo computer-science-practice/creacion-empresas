@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuentes-de-oportunidades
+enunciado:
+  es: ¿Cuál de estas NO es una de las fuentes de oportunidades del tema?
+  en: Which of these is NOT one of the topic's sources of opportunities?
+opciones:
+- texto:
+    es: Lo que más gusta a los propios socios, aunque nadie lo pida
+    en: What the partners themselves like most, even if nobody asks for it
+  correcta: true
+  porque:
+    es: Eso es empezar por la idea, no por un problema.
+    en: That is starting with the idea, not with a problem.
+- texto:
+    es: Los problemas que uno ve de cerca en su propio trabajo
+    en: The problems you see closely in your own work
+  porque:
+    es: 'Sí es una fuente: quien los vive conoce los detalles.'
+    en: 'It is a source: whoever lives them knows the details.'
+- texto:
+    es: Los cambios duraderos en la población, los hábitos o las leyes
+    en: Lasting changes in population, habits or laws
+  porque:
+    es: 'Sí es una fuente: crean problemas nuevos.'
+    en: 'It is a source: they create new problems.'
+- texto:
+    es: Las tecnologías que abaratan o hacen posible algo nuevo
+    en: Technologies that make something new cheaper or possible
+  porque:
+    es: Sí es una fuente, si resuelven mejor un problema que ya existía.
+    en: It is a source, if they solve an existing problem better.
+pistas:
+- es: Las tres fuentes parten de un problema. ¿Cuál no?
+  en: The three sources start from a problem. Which one does not?
+explicacion:
+  es: Las [[fuentes-de-oportunidades|fuentes de oportunidades]] son los cambios duraderos, las tecnologías
+    nuevas y la experiencia propia.
+  en: The [[fuentes-de-oportunidades|sources of opportunities]] are lasting changes, new technologies
+    and your own experience.

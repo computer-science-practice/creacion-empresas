@@ -14,3 +14,7 @@ momento y explican por qué cada opción es correcta o no. Muchas tratan de un c
 1. [Emprender e innovar](tema-1/) · [examen](tema-1/examen/)
 2. [El equipo fundador](tema-2/) · [examen](tema-2/examen/)
 3. [Trabajar con incertidumbre](tema-3/) · [examen](tema-3/examen/)
+
+## Del problema a la solución
+
+4. [Encontrar un problema](tema-4/) · [examen](tema-4/examen/)

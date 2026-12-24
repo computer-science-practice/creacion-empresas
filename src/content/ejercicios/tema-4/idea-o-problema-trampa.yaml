@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- problema-antes-que-la-idea
+enunciado:
+  es: ¿Cuál de estas frases describe un problema, y no una idea disfrazada?
+  en: Which of these sentences describes a problem, and not a disguised idea?
+opciones:
+- texto:
+    es: Falta un programa que enseñe la carta a los camareros nuevos en su primer día
+    en: There is a lack of a program that teaches new waiters the menu on their first day
+  porque:
+    es: Es la falta de la solución, no el problema.
+    en: It is the lack of the solution, not the problem.
+- texto:
+    es: Los camareros nuevos tardan dos semanas en aprenderse la carta y se equivocan en los pedidos
+    en: New waiters take two weeks to learn the menu and get orders wrong
+  correcta: true
+  porque:
+    es: Dice qué le pasa al cliente y cuánto le cuesta.
+    en: It says what happens to the customer and how much it costs them.
+- texto:
+    es: Los restaurantes necesitan una aplicación de formación para sus camareros nuevos
+    en: Restaurants need a training app for their new waiters
+  porque:
+    es: Dice qué solución necesitan, no qué les pasa.
+    en: It says what solution they need, not what happens to them.
+- texto:
+    es: El problema es que no hay vídeos de formación para los camareros nuevos
+    en: The problem is that there are no training videos for new waiters
+  porque:
+    es: Otra vez, describe una solución que falta.
+    en: Again, it describes a missing solution.
+pistas:
+- es: ¿Cuál no menciona ninguna solución?
+  en: Which one mentions no solution?
+explicacion:
+  es: Un problema bien descrito dice qué le pasa al cliente, sin nombrar la solución; [[problema-antes-que-la-idea|el
+    problema va antes que la idea]].
+  en: A well-described problem says what happens to the customer, without naming the solution; [[problema-antes-que-la-idea|the
+    problem comes before the idea]].

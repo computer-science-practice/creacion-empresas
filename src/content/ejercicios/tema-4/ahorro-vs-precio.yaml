@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: Una clínica pierde 3 horas a la semana por ausencias, y cada hora se cobra a 40 €. Un programa que
+    cuesta 50 € al mes promete reducir las ausencias a la mitad. ¿Cuánto ahorra la clínica al mes, de
+    media, ya descontado el precio del programa? Usa 52 semanas al año.
+  en: A clinic loses 3 hours a week to no-shows, and each hour is charged at €40. A program costing €50
+    a month promises to halve the no-shows. How much does the clinic save per month, on average, after
+    paying for the program? Use 52 weeks a year.
+opciones:
+- texto:
+    es: 470 € al mes
+    en: €470 a month
+  porque:
+    es: Olvida que solo se reduce la mitad de las ausencias.
+    en: It forgets that only half the no-shows are avoided.
+- texto:
+    es: 260 € al mes
+    en: €260 a month
+  porque:
+    es: Olvida restar el precio del programa.
+    en: It forgets to subtract the programs price.
+- texto:
+    es: 210 € al mes
+    en: €210 a month
+  correcta: true
+  porque:
+    es: 'El problema cuesta 3 · 40 · 52 : 12 = 520 € al mes; la mitad son 260; menos 50, quedan 210.'
+    en: 'The problem costs 3 · 40 · 52 : 12 = €520 a month; half is 260; minus 50, 210 remain.'
+- texto:
+    es: 190 € al mes
+    en: €190 a month
+  porque:
+    es: Cuenta cuatro semanas por mes.
+    en: It counts four weeks a month.
+pistas:
+- es: Pasa el coste a meses antes de comparar con el precio.
+  en: Convert the cost to months before comparing with the price.
+- es: Primero el coste mensual del problema, luego la mitad, luego resta el precio.
+  en: First the problems monthly cost, then half, then subtract the price.
+explicacion:
+  es: 'Al [[valorar-un-problema|valorar el problema]] todo va al mismo periodo: 3 · 40 · 52 : 12 = 520
+    € al mes; reducir la mitad ahorra 260; menos 50 de precio, 210 € al mes.'
+  en: 'When [[valorar-un-problema|assessing the problem]] everything goes to the same period: 3 · 40 ·
+    52 : 12 = €520 a month; halving saves 260; minus the €50 price, €210 a month.'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tendencia
+enunciado:
+  es: Desde hace tres meses, un tipo de té con bolitas se vende muchísimo en una ciudad, y abren seis
+    tiendas nuevas. Un emprendedor quiere montar una cadena de quince tiendas con un préstamo a diez años.
+    ¿Cuál es el mayor riesgo?
+  en: For three months, a type of bubble tea has been selling hugely in a city, and six new shops have
+    opened. An entrepreneur wants to set up a chain of fifteen shops with a ten-year loan. What is the
+    biggest risk?
+opciones:
+- texto:
+    es: 'Ninguno: si se vende tanto, es una tendencia segura'
+    en: 'None: if it sells so much, it is a sure trend'
+  porque:
+    es: Las modas también se venden muchísimo… durante unos meses.
+    en: Fads also sell hugely… for a few months.
+- texto:
+    es: Que el té con bolitas sea una tecnología demasiado nueva
+    en: That bubble tea is too new a technology
+  porque:
+    es: No es una tecnología.
+    en: It is not a technology.
+- texto:
+    es: Que haya demasiada competencia en una tendencia tan clara
+    en: That there is too much competition in such a clear trend
+  porque:
+    es: Todavía no se sabe si es una tendencia.
+    en: It is not yet known whether it is a trend.
+- texto:
+    es: 'Que sea una moda: el préstamo dura mucho más que el interés'
+    en: 'That it is a fad: the loan lasts much longer than the interest'
+  correcta: true
+  porque:
+    es: Tres meses de éxito no demuestran una tendencia.
+    en: Three months of success do not prove a trend.
+pistas:
+- es: ¿Cuánto tiempo lleva el interés y cuánto dura el préstamo?
+  en: How long has the interest lasted and how long is the loan?
+explicacion:
+  es: Una [[tendencia|tendencia]] dura años; una moda, meses. Atarse diez años a algo que lleva tres meses
+    de éxito es apostar a que no sea una moda.
+  en: A [[tendencia|trend]] lasts years; a fad, months. Tying yourself for ten years to something with
+    three months of success is betting that it is not a fad.

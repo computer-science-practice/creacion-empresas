@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuentes-de-oportunidades
+enunciado:
+  es: Una ley obliga a todos los comercios a enviar sus facturas en un formato electrónico nuevo. Una
+    startup crea un programa sencillo para hacerlo. ¿De qué fuente sale la oportunidad sobre todo?
+  en: A law requires all shops to send their invoices in a new electronic format. A start-up creates a
+    simple program to do it. Which source does the opportunity mainly come from?
+opciones:
+- texto:
+    es: De una tecnología nueva
+    en: A new technology
+  porque:
+    es: 'El formato no es nuevo para los programadores: lo nuevo es la obligación.'
+    en: 'The format is not new to programmers: what is new is the obligation.'
+- texto:
+    es: De la experiencia propia de los socios
+    en: The partners' own experience
+  porque:
+    es: El caso no dice que la hayan vivido.
+    en: The case does not say they lived it.
+- texto:
+    es: De una moda pasajera
+    en: A passing fad
+  porque:
+    es: Una ley no sube y baja en meses.
+    en: A law does not rise and fall within months.
+- texto:
+    es: De un cambio duradero en las leyes
+    en: A lasting change in the law
+  correcta: true
+  porque:
+    es: La ley crea un problema nuevo para muchos comercios.
+    en: The law creates a new problem for many shops.
+pistas:
+- es: ¿Qué ha cambiado para que los comercios tengan un problema nuevo?
+  en: What has changed for shops to have a new problem?
+explicacion:
+  es: 'Los cambios en las leyes son una de las [[fuentes-de-oportunidades|fuentes de oportunidades]]:
+    crean problemas nuevos para mucha gente a la vez.'
+  en: 'Changes in the law are one of the [[fuentes-de-oportunidades|sources of opportunities]]: they create
+    new problems for many people at once.'

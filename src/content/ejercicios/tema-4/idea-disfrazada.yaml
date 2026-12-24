@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-antes-que-la-idea
+enunciado:
+  es: '"El problema es que no hay ninguna aplicación para pedir cita en la peluquería." ¿Qué le pasa a
+    esta frase?'
+  en: '"The problem is that there is no app for booking a hairdresser appointment." What is wrong with
+    this sentence?'
+opciones:
+- texto:
+    es: 'Es la idea disfrazada de problema: no dice qué le pasa al cliente'
+    en: 'It is the idea disguised as a problem: it does not say what happens to the customer'
+  correcta: true
+  porque:
+    es: El problema sería, por ejemplo, perder clientes por no coger el teléfono.
+    en: The problem would be, for example, losing customers by not answering the phone.
+- texto:
+    es: 'Nada: describe un problema concreto y fácil de medir'
+    en: 'Nothing: it describes a concrete, easy-to-measure problem'
+  porque:
+    es: Describe la falta de una solución, no un problema.
+    en: It describes the lack of a solution, not a problem.
+- texto:
+    es: Que es demasiado concreta para ser útil
+    en: That it is too concrete to be useful
+  porque:
+    es: El fallo no es ser concreta, sino hablar de la solución.
+    en: The flaw is not being concrete, but talking about the solution.
+- texto:
+    es: Que las peluquerías no tienen problemas que resolver
+    en: That hairdressers have no problems to solve
+  porque:
+    es: Seguro que los tienen; la frase no dice cuáles.
+    en: They surely do; the sentence does not say which.
+pistas:
+- es: ¿Habla de lo que le pasa a la peluquería o de lo que falta?
+  en: Does it talk about what happens to the hairdresser or about what is missing?
+explicacion:
+  es: Describir como problema la falta de la propia solución es la idea disfrazada; [[problema-antes-que-la-idea|el
+    problema va antes que la idea]].
+  en: Describing the lack of your own solution as the problem is the idea in disguise; [[problema-antes-que-la-idea|the
+    problem comes before the idea]].

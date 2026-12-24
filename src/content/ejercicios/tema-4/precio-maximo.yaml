@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: Una tienda tarda 4 horas a la semana en hacer el inventario a mano, y valora cada hora en 15 €.
+    Un programa le ahorraría 3 de esas 4 horas. Si la tienda solo lo compra cuando el programa cuesta
+    como mucho la mitad de lo que le ahorra, ¿cuál es el precio máximo al mes? Usa 52 semanas al año.
+  en: A shop takes 4 hours a week to do its inventory by hand, and values each hour at €15. A program
+    would save it 3 of those 4 hours. If the shop only buys it when the program costs at most half of
+    what it saves, what is the maximum price per month? Use 52 weeks a year.
+opciones:
+- texto:
+    es: 130 € al mes
+    en: €130 a month
+  porque:
+    es: Cuenta las 4 horas, pero el programa solo ahorra 3.
+    en: It counts the 4 hours, but the program only saves 3.
+- texto:
+    es: 98 € al mes
+    en: €98 a month
+  correcta: true
+  porque:
+    es: 'Ahorra 3 · 15 · 52 : 12 = 195 € al mes; la mitad, 97,5 €, unos 98.'
+    en: 'It saves 3 · 15 · 52 : 12 = €195 a month; half, €97,5, about 98.'
+- texto:
+    es: 195 € al mes
+    en: €195 a month
+  porque:
+    es: Es todo el ahorro; la tienda solo paga la mitad.
+    en: That is the whole saving; the shop only pays half.
+- texto:
+    es: 90 € al mes
+    en: €90 a month
+  porque:
+    es: Cuenta cuatro semanas por mes.
+    en: It counts four weeks a month.
+pistas:
+- es: ¿Cuántas horas ahorra de verdad el programa?
+  en: How many hours does the program really save?
+explicacion:
+  es: 'Al [[valorar-un-problema|valorar el problema]] cuenta lo que se ahorra: 3 h · 15 € · 52 : 12 =
+    195 € al mes. La mitad son 97,5 €.'
+  en: 'When [[valorar-un-problema|assessing the problem]] what counts is what is saved: 3 h · €15 · 52
+    : 12 = €195 a month. Half is €97,5.'

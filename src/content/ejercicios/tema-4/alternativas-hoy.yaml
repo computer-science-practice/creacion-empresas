@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: Un pequeño hotel apunta las reservas en una libreta y las pasa cada noche a una hoja de cálculo.
+    Para una startup que quiere venderle un programa de reservas, ¿qué es la libreta?
+  en: A small hotel writes bookings in a notebook and copies them to a spreadsheet every night. For a
+    start-up wanting to sell it a booking program, what is the notebook?
+opciones:
+- texto:
+    es: Un primer cliente
+    en: An early adopter
+  porque:
+    es: El primer cliente sería el hotel, no la libreta.
+    en: The early adopter would be the hotel, not the notebook.
+- texto:
+    es: Una alternativa de hoy, con la que competirá su solución
+    en: A current alternative, which its solution will compete with
+  correcta: true
+  porque:
+    es: Aunque no sea una empresa, es lo que el cliente usa ahora.
+    en: Even if it is not a company, it is what the customer uses now.
+- texto:
+    es: Nada que importe, porque no es un programa
+    en: Nothing that matters, because it is not a program
+  porque:
+    es: Si el cliente se apaña con ella, compite con el programa.
+    en: If the customer gets by with it, it competes with the program.
+- texto:
+    es: Una prueba de que el hotel no tiene ningún problema
+    en: Proof that the hotel has no problem
+  porque:
+    es: 'Al revés: apañarse a mano indica que lo tiene.'
+    en: 'The opposite: getting by by hand indicates it has one.'
+pistas:
+- es: ¿Cómo resuelve hoy el hotel su problema?
+  en: How does the hotel solve its problem today?
+explicacion:
+  es: 'Al [[valorar-un-problema|valorar un problema]] se mira cómo se resuelve hoy: esas alternativas,
+    aunque sean una libreta, son la competencia.'
+  en: 'When [[valorar-un-problema|assessing a problem]] you look at how it is solved today: those alternatives,
+    even a notebook, are the competition.'

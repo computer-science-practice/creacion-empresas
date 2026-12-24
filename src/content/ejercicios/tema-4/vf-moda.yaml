@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tendencia
+enunciado:
+  es: ¿Verdadero o falso? Una moda que todos siguen este verano es una buena base para una startup, porque
+    afecta a mucha gente.
+  en: True or false? A fad everyone follows this summer is a good basis for a start-up, because it affects
+    many people.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuánto tarda una startup en tener el producto listo?
+  en: How long does a start-up take to have its product ready?
+explicacion:
+  es: 'Falso. Una moda sube y baja en meses: cuando el producto esté listo, quizá el interés haya pasado.
+    Una [[tendencia|tendencia]] dura años.'
+  en: 'False. A fad rises and falls within months: by the time the product is ready, the interest may
+    have gone. A [[tendencia|trend]] lasts years.'

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fuentes-de-oportunidades
+- tendencia
+enunciado:
+  es: Una enfermera ve en su trabajo que muchos mayores que viven solos se olvidan de tomar sus medicinas.
+    Los sensores baratos permiten saber si se ha abierto un pastillero, y cada año hay más mayores que
+    viven solos. ¿Qué fuentes de oportunidades se juntan?
+  en: A nurse sees at work that many older people living alone forget to take their medicines. Cheap sensors
+    make it possible to know whether a pill box has been opened, and every year more older people live
+    alone. Which sources of opportunities come together?
+opciones:
+- texto:
+    es: Solo la tecnología, porque los sensores son lo nuevo
+    en: Only technology, because the sensors are what is new
+  porque:
+    es: También lo ve en su trabajo y hay una tendencia de población.
+    en: She also sees it at work and there is a population trend.
+- texto:
+    es: 'Las tres: experiencia propia, una tecnología nueva y una tendencia'
+    en: 'All three: own experience, a new technology and a trend'
+  correcta: true
+  porque:
+    es: Las mejores oportunidades suelen juntar varias.
+    en: The best opportunities usually combine several.
+- texto:
+    es: Una moda y una tecnología
+    en: A fad and a technology
+  porque:
+    es: 'Que haya más mayores solos dura años: es una tendencia.'
+    en: 'More older people living alone lasts years: it is a trend.'
+- texto:
+    es: Solo una tendencia, porque hay más mayores solos
+    en: Only a trend, because there are more older people alone
+  porque:
+    es: Faltan la experiencia y la tecnología.
+    en: Experience and technology are missing.
+pistas:
+- es: Busca en el caso cada una de las tres fuentes.
+  en: Look for each of the three sources in the case.
+explicacion:
+  es: 'Las [[fuentes-de-oportunidades|fuentes de oportunidades]] se refuerzan: la experiencia da los detalles,
+    la tecnología lo hace posible y la [[tendencia|tendencia]] hace que el problema crezca.'
+  en: 'The [[fuentes-de-oportunidades|sources of opportunities]] reinforce each other: experience gives
+    the details, technology makes it possible and the [[tendencia|trend]] makes the problem grow.'

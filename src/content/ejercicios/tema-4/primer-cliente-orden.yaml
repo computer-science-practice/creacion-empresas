@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primeros-clientes
+enunciado:
+  es: De las condiciones de los primeros clientes, ¿cuál va justo después de "tienen el problema"?
+  en: Of the early adopter conditions, which comes right after "they have the problem"?
+opciones:
+- texto:
+    es: Tienen con qué pagar
+    en: They have the means to pay
+  porque:
+    es: Esa es la última.
+    en: That is the last one.
+- texto:
+    es: Saben que lo tienen
+    en: They know they have it
+  correcta: true
+  porque:
+    es: Si no lo saben, primero hay que convencerles.
+    en: If they do not know, they must be convinced first.
+- texto:
+    es: Recomiendan el producto a otros
+    en: They recommend the product to others
+  porque:
+    es: No es una de las condiciones.
+    en: It is not one of the conditions.
+- texto:
+    es: Se han apañado con una solución propia
+    en: They have put together their own solution
+  porque:
+    es: Esa es la cuarta.
+    en: That is the fourth.
+pistas:
+- es: Hay quien sufre un problema sin darse cuenta.
+  en: Some people suffer a problem without realising.
+explicacion:
+  es: Los [[primeros-clientes|primeros clientes]] tienen el problema, saben que lo tienen, buscan solución,
+    se han apañado con una propia y tienen con qué pagar.
+  en: '[[primeros-clientes|Early adopters]] have the problem, know they have it, are looking for a solution,
+    have put together their own and have the means to pay.'

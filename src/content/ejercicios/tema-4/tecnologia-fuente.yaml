@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuentes-de-oportunidades
+enunciado:
+  es: ¿Cuándo es una tecnología nueva una buena fuente de oportunidades?
+  en: When is a new technology a good source of opportunities?
+opciones:
+- texto:
+    es: Cuando resuelve mejor un problema que ya existía
+    en: When it solves an existing problem better
+  correcta: true
+  porque:
+    es: La tecnología es el medio; el problema, el punto de partida.
+    en: Technology is the means; the problem, the starting point.
+- texto:
+    es: Siempre que sea muy nueva, aunque no resuelva nada
+    en: Whenever it is very new, even if it solves nothing
+  porque:
+    es: Sin problema, el producto no lo necesita nadie.
+    en: Without a problem, nobody needs the product.
+- texto:
+    es: Solo si nadie más en el mundo la conoce
+    en: Only if nobody else in the world knows it
+  porque:
+    es: 'No hace falta: lo que cuenta es el problema que resuelve.'
+    en: 'It is not needed: what counts is the problem it solves.'
+- texto:
+    es: Cuando es cara, porque así se cobra más
+    en: When it is expensive, because that way you charge more
+  porque:
+    es: Muchas oportunidades nacen justo porque algo se abarata.
+    en: Many opportunities arise precisely because something gets cheaper.
+pistas:
+- es: ¿Qué tiene que hacer la tecnología por el cliente?
+  en: What must the technology do for the customer?
+explicacion:
+  es: Las tecnologías son una de las [[fuentes-de-oportunidades|fuentes de oportunidades]] cuando resuelven
+    mejor un problema que ya existía.
+  en: Technologies are one of the [[fuentes-de-oportunidades|sources of opportunities]] when they solve
+    an existing problem better.

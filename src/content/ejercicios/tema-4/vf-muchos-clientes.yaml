@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: ¿Verdadero o falso? Si un problema lo tienen millones de personas, siempre es una buena oportunidad
+    de negocio.
+  en: True or false? If millions of people have a problem, it is always a good business opportunity.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Basta con que lo tengan muchos?
+  en: Is it enough for many people to have it?
+explicacion:
+  es: Falso. Al [[valorar-un-problema|valorar un problema]] cuentan también cuánto duele, cuánto pasa,
+    si pagarían y cómo lo resuelven hoy. Millones de personas con un problema leve y bien resuelto no
+    son un negocio.
+  en: False. When [[valorar-un-problema|assessing a problem]], how much it hurts, how often it happens,
+    whether they would pay and how it is solved today also count. Millions of people with a mild, well-solved
+    problem are not a business.

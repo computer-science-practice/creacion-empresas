@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valorar-un-problema
+- primeros-clientes
+enunciado:
+  es: Los vecinos de un barrio pierden de media 20 minutos al día buscando aparcamiento. Una startup quiere
+    cobrarles 3 € al mes por una aplicación de plazas libres. En las entrevistas, todos se quejan, pero
+    ninguno ha hecho nada por resolverlo y casi ninguno ha pagado nunca por aparcar. ¿Qué conclusión es
+    más razonable?
+  en: Residents of a neighbourhood lose on average 20 minutes a day looking for parking. A start-up wants
+    to charge them €3 a month for a free-spaces app. In interviews, everyone complains, but none has done
+    anything to solve it and almost none has ever paid to park. What conclusion is most reasonable?
+opciones:
+- texto:
+    es: 'El problema duele, pero no hay primeros clientes claros: nadie lo combate ni paga'
+    en: 'The problem hurts, but there are no clear early adopters: nobody fights it or pays'
+  correcta: true
+  porque:
+    es: Quejarse no basta.
+    en: Complaining is not enough.
+- texto:
+    es: No hay ningún problema, porque nadie hace nada
+    en: There is no problem, because nobody does anything
+  porque:
+    es: 'Pierden tiempo cada día: el problema existe.'
+    en: 'They lose time every day: the problem exists.'
+- texto:
+    es: Hay que cobrar más, porque 3 € es demasiado poco
+    en: The price must be higher, because €3 is too little
+  porque:
+    es: Si casi nadie paga por aparcar, subir el precio empeora las cosas.
+    en: If almost nobody pays to park, raising the price makes things worse.
+- texto:
+    es: 'Es una gran oportunidad: todos se quejan, así que todos pagarán'
+    en: 'It is a great opportunity: everyone complains, so everyone will pay'
+  porque:
+    es: Quejarse no es pagar.
+    en: Complaining is not paying.
+pistas:
+- es: 'Repasa las condiciones de los primeros clientes: ¿cuáles cumplen?'
+  en: 'Go through the early adopter conditions: which do they meet?'
+explicacion:
+  es: 'Al [[valorar-un-problema|valorar un problema]] no basta con que duela: hay que ver si pagarían.
+    Aquí faltan [[primeros-clientes|primeros clientes]]: no buscan, no se han apañado y no pagan.'
+  en: 'When [[valorar-un-problema|assessing a problem]] it is not enough that it hurts: you must see whether
+    they would pay. Here there are no [[primeros-clientes|early adopters]]: they do not seek, have not
+    got by and do not pay.'

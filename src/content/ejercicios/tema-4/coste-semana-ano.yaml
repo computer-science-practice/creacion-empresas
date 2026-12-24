@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: Una gestoría pierde 5 horas a la semana buscando documentos que los clientes envían por correo.
+    Cada hora de trabajo le cuesta 30 €. ¿Cuánto le cuesta el problema al año (52 semanas)?
+  en: An accountancy office loses 5 hours a week looking for documents that clients send by email. Each
+    hour of work costs it €30. How much does the problem cost it a year (52 weeks)?
+opciones:
+- texto:
+    es: 7200 €
+    en: €7200
+  porque:
+    es: Cuenta 48 semanas (cuatro por mes), pero un año tiene 52.
+    en: It counts 48 weeks (four a month), but a year has 52.
+- texto:
+    es: 7800 €
+    en: €7800
+  correcta: true
+  porque:
+    es: 5 · 30 = 150 € a la semana, y 150 · 52 = 7800 € al año.
+    en: 5 · 30 = €150 a week, and 150 · 52 = €7800 a year.
+- texto:
+    es: 150 €
+    en: €150
+  porque:
+    es: Es lo que cuesta en una semana, no en un año.
+    en: That is the cost for one week, not a year.
+- texto:
+    es: 1800 €
+    en: €1800
+  porque:
+    es: Multiplica por 12, como si fueran meses, pero el dato es semanal.
+    en: It multiplies by 12, as if they were months, but the figure is weekly.
+pistas:
+- es: Primero calcula el coste de una semana.
+  en: First work out the cost of one week.
+explicacion:
+  es: 'Al [[valorar-un-problema|valorar un problema]]: coste = tiempo perdido · valor del tiempo = 5 ·
+    30 = 150 € a la semana; al año, 150 · 52 = 7800 €.'
+  en: 'When [[valorar-un-problema|assessing a problem]]: cost = time lost · value of time = 5 · 30 = €150
+    a week; a year, 150 · 52 = €7800.'

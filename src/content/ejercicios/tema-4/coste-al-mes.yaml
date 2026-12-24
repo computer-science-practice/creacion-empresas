@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: Un taller pierde 2 horas a la semana llamando a los clientes para avisar de que su coche está listo,
+    y valora cada hora en 25 €. ¿Cuánto le cuesta el problema al mes, de media? Usa 52 semanas al año.
+  en: A garage loses 2 hours a week calling customers to tell them their car is ready, and values each
+    hour at €25. How much does the problem cost it per month, on average? Use 52 weeks a year.
+opciones:
+- texto:
+    es: 2600 € al mes, aproximadamente
+    en: €2600 a month, approximately
+  porque:
+    es: Es lo de un año entero.
+    en: That is a whole years cost.
+- texto:
+    es: 50 € al mes, aproximadamente
+    en: €50 a month, approximately
+  porque:
+    es: Es lo de una semana.
+    en: That is one weeks cost.
+- texto:
+    es: 217 € al mes, aproximadamente
+    en: €217 a month, approximately
+  correcta: true
+  porque:
+    es: '2 · 25 = 50 € a la semana; 50 · 52 = 2600 € al año; 2600 : 12 ≈ 217 € al mes.'
+    en: '2 · 25 = €50 a week; 50 · 52 = €2600 a year; 2600 : 12 ≈ €217 a month.'
+- texto:
+    es: 200 € al mes, aproximadamente
+    en: €200 a month, approximately
+  porque:
+    es: Cuenta cuatro semanas por mes, pero un mes tiene unas 4,3.
+    en: It counts four weeks a month, but a month has about 4,3.
+pistas:
+- es: Pasa primero el coste semanal a un año, y después divide entre 12.
+  en: First convert the weekly cost to a year, then divide by 12.
+explicacion:
+  es: 'Para [[valorar-un-problema|valorar el problema]] en el mismo periodo que un precio mensual: 50
+    · 52 : 12 ≈ 217 € al mes. Un mes no son cuatro semanas.'
+  en: 'To [[valorar-un-problema|assess the problem]] over the same period as a monthly price: 50 · 52
+    : 12 ≈ €217 a month. A month is not four weeks.'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: Hacer la declaración de la renta cuesta a muchas familias unas 6 horas, una vez al año. Cuadrar
+    los turnos de una residencia cuesta a su directora 3 horas cada semana. Valorando solo el tiempo perdido,
+    ¿cuál duele más al cabo del año?
+  en: Filing the tax return takes many families about 6 hours, once a year. Drawing up the shifts at a
+    care home takes its director 3 hours every week. Judging only by time lost, which hurts more over
+    the year?
+opciones:
+- texto:
+    es: 'Los turnos: 3 · 52 = 156 horas, frente a 6'
+    en: 'The shifts: 3 · 52 = 156 hours, against 6'
+  correcta: true
+  porque:
+    es: La frecuencia multiplica el dolor.
+    en: Frequency multiplies the pain.
+- texto:
+    es: Los dos igual, porque los dos son molestos
+    en: Both the same, because both are annoying
+  porque:
+    es: Al año, uno son 156 horas y el otro, 6.
+    en: Over a year, one is 156 hours and the other, 6.
+- texto:
+    es: 'La declaración: 6 horas es el doble que 3'
+    en: 'The tax return: 6 hours is twice 3'
+  porque:
+    es: Compara una vez con una semana, no un año con un año.
+    en: It compares one time with one week, not a year with a year.
+- texto:
+    es: No se pueden comparar, porque son clientes distintos
+    en: They cannot be compared, because they are different customers
+  porque:
+    es: El tiempo perdido sí se compara, en el mismo periodo.
+    en: Time lost can be compared, over the same period.
+pistas:
+- es: Pasa los dos al mismo periodo.
+  en: Convert both to the same period.
+explicacion:
+  es: 'Al [[valorar-un-problema|valorar un problema]] cuenta la frecuencia: lo que pasa cada semana suma
+    mucho más al año que lo que pasa una vez.'
+  en: 'When [[valorar-un-problema|assessing a problem]] frequency counts: what happens every week adds
+    up to much more over the year than what happens once.'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- valorar-un-problema
+enunciado:
+  es: A los estudiantes de bachillerato les cuesta mucho organizar sus horas de estudio, y les pasa cada
+    semana. Una startup quiere cobrarles 20 € al mes por una aplicación. ¿Qué pregunta de valorar el problema
+    es más dudosa?
+  en: Secondary school students find it very hard to organise their study hours, and it happens every
+    week. A start-up wants to charge them €20 a month for an app. Which problem-assessment question is
+    most doubtful?
+opciones:
+- texto:
+    es: 'Con qué frecuencia pasa: les pasa cada semana'
+    en: 'How often it happens: it happens every week'
+  porque:
+    es: Pasa a menudo.
+    en: It happens often.
+- texto:
+    es: 'Cuánto duele: les cuesta mucho, como dice el enunciado'
+    en: 'How much it hurts: they find it very hard, as the question says'
+  porque:
+    es: El enunciado dice que les cuesta mucho.
+    en: The question says they find it very hard.
+- texto:
+    es: 'Si pagarían: muchos no tienen ingresos y quizá decidan sus padres'
+    en: 'Whether they would pay: many have no income and their parents may decide'
+  correcta: true
+  porque:
+    es: Duele y pasa a menudo, pero ¿quién paga?
+    en: It hurts and happens often, but who pays?
+- texto:
+    es: 'Ninguna: un problema de tantas personas siempre es un buen negocio'
+    en: 'None: a problem of so many people is always a good business'
+  porque:
+    es: Si no pueden pagar, no lo es, por muchos que sean.
+    en: If they cannot pay, it is not, however many there are.
+pistas:
+- es: ¿Tienen dinero los estudiantes, y deciden ellos?
+  en: Do students have money, and do they decide?
+explicacion:
+  es: 'Para [[valorar-un-problema|valorar un problema]] no basta con que duela y pase a menudo: el cliente
+    tiene que tener con qué pagar, o alguien que decida pagar.'
+  en: 'To [[valorar-un-problema|assess a problem]] it is not enough that it hurts and happens often: the
+    customer must have the means to pay, or someone who decides to pay.'

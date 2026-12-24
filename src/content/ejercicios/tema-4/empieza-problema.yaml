@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-antes-que-la-idea
+enunciado:
+  es: ¿Cuál de estas frases empieza por el problema y no por la idea?
+  en: Which of these sentences starts with the problem and not with the idea?
+opciones:
+- texto:
+    es: El problema es que no existe un programa de horarios para autoescuelas
+    en: The problem is that there is no timetable program for driving schools
+  porque:
+    es: Es la idea disfrazada de problema.
+    en: It is the idea disguised as a problem.
+- texto:
+    es: Vamos a crear la mejor plataforma del mundo para autoescuelas
+    en: We are going to create the best platform in the world for driving schools
+  porque:
+    es: Es un deseo sobre la solución.
+    en: It is a wish about the solution.
+- texto:
+    es: Los profesores de autoescuela pierden horas cuadrando las clases de cada alumno
+    en: Driving instructors lose hours fitting in each student's lessons
+  correcta: true
+  porque:
+    es: Describe lo que le pasa al cliente.
+    en: It describes what happens to the customer.
+- texto:
+    es: Quiero hacer una aplicación de autoescuelas con inteligencia artificial
+    en: I want to build a driving school app with artificial intelligence
+  porque:
+    es: Empieza por una solución que gusta.
+    en: It starts with a solution one likes.
+pistas:
+- es: ¿Cuál describe lo que le pasa a alguien?
+  en: Which describes what happens to someone?
+explicacion:
+  es: 'Se empieza [[problema-antes-que-la-idea|por el problema, no por la idea]]: lo que le pasa al cliente,
+    no la solución que nos gusta.'
+  en: 'You start [[problema-antes-que-la-idea|with the problem, not the idea]]: what happens to the customer,
+    not the solution we like.'

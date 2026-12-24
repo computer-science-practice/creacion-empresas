@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primeros-clientes
+enunciado:
+  es: ¿Cuál de estos clientes es más probable que compre un producto nuevo y todavía incompleto?
+  en: Which of these customers is most likely to buy a new, still incomplete product?
+opciones:
+- texto:
+    es: Uno que no tiene el problema pero quiere probar cosas nuevas
+    en: One who does not have the problem but likes trying new things
+  porque:
+    es: Sin problema, no tiene motivo para pagar.
+    en: Without the problem, they have no reason to pay.
+- texto:
+    es: Uno que tiene el problema pero no se ha dado cuenta
+    en: One who has the problem but has not realised
+  porque:
+    es: Antes habría que convencerle de que lo tiene.
+    en: First they would have to be convinced they have it.
+- texto:
+    es: El cliente más grande del sector, porque tiene más dinero
+    en: The largest customer in the sector, because it has more money
+  porque:
+    es: 'Tener dinero no basta: tiene que sufrir el problema y buscar solución.'
+    en: 'Having money is not enough: it must suffer the problem and seek a solution.'
+- texto:
+    es: Uno que ya se ha montado una solución propia con una hoja de cálculo
+    en: One who has already built their own solution with a spreadsheet
+  correcta: true
+  porque:
+    es: Tiene el problema, lo sabe y lo combate.
+    en: They have the problem, know it and fight it.
+pistas:
+- es: ¿Quién está haciendo ya algo por resolverlo?
+  en: Who is already doing something to solve it?
+explicacion:
+  es: Los [[primeros-clientes|primeros clientes]] tienen el problema, lo saben, buscan solución, se han
+    apañado con una propia y pueden pagar.
+  en: '[[primeros-clientes|Early adopters]] have the problem, know it, are looking for a solution, have
+    put together their own and can pay.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tendencia
+enunciado:
+  es: ¿Cuál de estos cambios es una tendencia, y no una moda?
+  en: Which of these changes is a trend, and not a fad?
+opciones:
+- texto:
+    es: Que la población envejezca año tras año
+    en: The population ageing year after year
+  correcta: true
+  porque:
+    es: Dura décadas y afecta a mucha gente.
+    en: It lasts decades and affects many people.
+- texto:
+    es: Un juego para el móvil que todos descargan este verano
+    en: A phone game that everyone downloads this summer
+  porque:
+    es: 'Sube y baja en meses: es una moda.'
+    en: 'It rises and falls within months: it is a fad.'
+- texto:
+    es: Un color de zapatillas que se lleva mucho esta temporada
+    en: A colour of trainers that is very popular this season
+  porque:
+    es: 'Dura una temporada: es una moda.'
+    en: 'It lasts a season: it is a fad.'
+- texto:
+    es: Un baile que se hace viral en las redes durante un mes
+    en: A dance that goes viral on social media for a month
+  porque:
+    es: 'Dura un mes: es una moda.'
+    en: 'It lasts a month: it is a fad.'
+pistas:
+- es: ¿Cuál durará años?
+  en: Which one will last years?
+explicacion:
+  es: Una [[tendencia|tendencia]] dura años y afecta a mucha gente; una moda sube y baja en meses.
+  en: A [[tendencia|trend]] lasts years and affects many people; a fad rises and falls within months.

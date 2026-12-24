@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tendencia
+enunciado:
+  es: El teletrabajo lleva años creciendo. ¿Qué problema crea esta tendencia que podría ser una oportunidad?
+  en: Remote work has been growing for years. What problem does this trend create that could be an opportunity?
+opciones:
+- texto:
+    es: Oficinas medio vacías que sus dueños pagan igual
+    en: Half-empty offices that their owners pay for anyway
+  correcta: true
+  porque:
+    es: Un problema real, de mucha gente y que durará.
+    en: A real problem, of many people, that will last.
+- texto:
+    es: Que haya más atascos a primera hora
+    en: There being more traffic jams first thing in the morning
+  porque:
+    es: Con menos desplazamientos, habría menos atascos.
+    en: With fewer journeys, there would be fewer jams.
+- texto:
+    es: Que la gente compre más ropa de oficina
+    en: People buying more office clothes
+  porque:
+    es: 'Más bien al revés: se va menos a la oficina.'
+    en: 'Rather the opposite: people go to the office less.'
+- texto:
+    es: Que los programas de videollamada sean una moda
+    en: Video call programs being a fad
+  porque:
+    es: 'Con el teletrabajo, durarán: no es una moda.'
+    en: 'With remote work, they will last: it is not a fad.'
+pistas:
+- es: ¿Qué se queda sin usar cuando la gente trabaja desde casa?
+  en: What goes unused when people work from home?
+explicacion:
+  es: Una [[tendencia|tendencia]] crea problemas nuevos o hace que importen más los de siempre; por eso
+    es una buena fuente de oportunidades.
+  en: A [[tendencia|trend]] creates new problems or makes the usual ones matter more; that is why it is
+    a good source of opportunities.
