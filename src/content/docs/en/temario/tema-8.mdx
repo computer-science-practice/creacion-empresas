@@ -1,0 +1,159 @@
+---
+title: 'Topic 8. Minimum viable product and prototypes'
+description: What a minimum viable product is and its most common types, software prototypes by fidelity, how a prototype is tested with users and how a solution interview is carried out.
+sidebar:
+  label: '8. Minimum viable product and prototypes'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+In topic 7 a solution was chosen and its value proposition written. It is still a
+[[hipotesis-de-negocio|hypothesis]]: nobody has used it or paid for it. The temptation is to shut yourself away
+for months programming all of it. This topic explains the alternative: build **the minimum** to check that the
+solution works and that someone wants it, and show it to customers as soon as possible.
+
+## The minimum viable product
+
+<Explica concepto="producto-minimo-viable">
+
+A **minimum viable product** (MVP) is the smallest version of the product that allows you **to learn the most
+with the least effort**: it tests the riskiest hypothesis with real customers. It is the **build** step of the
+[[construir-medir-aprender|build, measure, learn]] loop.
+
+Both words matter:
+
+- **Minimum**: just enough to learn what you want to know. Everything else is left for later.
+- **Viable**: the customer can really use it and get something out of it, however little. Only then is what they
+  do a piece of data: if the product is useless, their not using it teaches nothing.
+
+An MVP **is not** a bad product or the full version with everything half done. It is a small product that does
+one thing well. If the final goal were a car, the MVP would not be a wheel (it takes you nowhere) but a
+scooter: small, but it already takes someone from one place to another, and it shows what the customer wants
+from the next step.
+
+**Example.** The first Turnia has no diary, no invoices and no mobile app. It only sends each patient a message
+the day before their appointment, with a button to confirm or cancel, and tells the clinic about
+cancellations. With that, Nerea and Ilyas can check the riskiest thing: whether the reminders reduce no-shows
+and whether clinics pay for them.
+
+</Explica>
+
+<Explica concepto="tipos-de-pmv">
+
+### Types of MVP
+
+Not every MVP is a program. Many are made with almost no programming:
+
+| Type | What it is like | What it checks |
+|---|---|---|
+| **Landing page** | A page explaining the product, with the price and a button to book or sign up | Whether there is interest: how many people take the step |
+| **Video** | A video showing how the product would work, before it exists | Whether it is understood and arouses interest |
+| **Pre-sale** | The product, or a deposit, is charged before it is made | Whether people really pay |
+| **Concierge** | The service is delivered by hand, person to person, and the customer knows it | Whether the solution solves the problem and what each customer needs |
+| **Wizard of Oz** | The customer sees a product that looks automatic, but behind it someone does it by hand | Whether customers use the solution as if it were real |
+| **Single-feature** | A program that does only the most important thing | Whether that feature is enough for people to use it and pay |
+
+The difference between **concierge** and **Wizard of Oz** is whether the customer knows there is a person
+behind it. In a concierge MVP it shows, and it serves to learn up close; in a Wizard of Oz it does not, and it
+serves to see how the product would really be used. In that case you must be careful not to deceive on what
+matters (their data, what they pay) and to tell them when the test ends.
+
+Two examples from earlier topics were already MVPs:
+
+- Huerto Vecino's advert in topic 3 led to a **landing page**, with the price and a booking form: 72 bookings
+  checked the interest without a single plot.
+- The waiting list Ilyas ran by hand, by text message, was a **Wizard of Oz**: patients received the notice of
+  the free slot as if a program had sent it.
+
+The type is chosen according to **what has to be learnt**: if the doubt is whether anyone wants it, a page or a
+pre-sale is enough; if the doubt is whether the solution works, someone has to use it, with a concierge, a
+Wizard of Oz or a single feature.
+
+</Explica>
+
+## Prototypes
+
+<Explica concepto="prototipo">
+
+A **prototype** is a representation of the product used to test **how it would be used**: whether it is
+understood, whether people find what they are looking for, where they get stuck. It does not check whether
+they would buy it, which is the MVP's job, but whether the solution makes sense in the customer's hands.
+
+Prototypes differ in their **fidelity**, how closely they resemble the final product:
+
+| Fidelity | In software | What it is for |
+|---|---|---|
+| **Low** | Paper sketches, one screen per sheet | Testing the idea and the order of the screens in minutes |
+| **Medium** | On-screen wireframes: boxes and text, no colours or images | Testing what is on each screen and how you move from one to another |
+| **High** | A clickable prototype that looks like the real product, even if it does nothing behind | Testing the details: texts, buttons, the final look |
+
+The rule is to use **the lowest fidelity that answers the question**. A sketch is made in ten minutes and thrown
+away without regret; moreover, people criticise it more freely, because it is obviously unfinished. With a
+high-fidelity prototype, the conversation turns to colours and fonts, and the team no longer wants to change
+anything because it has cost so much.
+
+**Example.** Before programming anything, Ilyas draws Turnia's three screens on paper: the message the patient
+receives, the confirmation and the notice to the clinic. He shows them to five receptionists. Three do not
+understand that the cancellation notice offers them the slot for another patient: he changes it on paper, in
+five minutes.
+
+</Explica>
+
+<Explica concepto="prueba-con-usuarios">
+
+### Testing a prototype with users
+
+A **user test** consists of giving the prototype to a possible customer, asking them to do a **specific task**
+and observing what happens. Some rules:
+
+- **A real task**, not "have a look at the app": "a patient has cancelled the ten o'clock appointment; offer the
+  slot to someone else".
+- **No helping**: if they get stuck, you note where and why. Explaining how to do it spoils the test, because the
+  real customer will have nobody beside them.
+- **Thinking aloud**: they are asked to say what they are looking for and what they expect, so you know why they
+  get stuck.
+- **Few users, several rounds**: with about five users per round most of the important problems appear. They are
+  fixed and the test is run again with another five.
+
+You measure whether they **finish the task**, how long it takes and where they get stuck. What they say about the
+look ("how nice") matters much less than what they do.
+
+</Explica>
+
+## The solution interview
+
+<Explica concepto="entrevista-de-solucion">
+
+The **solution interview** is the follow-up to the [[entrevista-de-problema|problem interview]]: with the
+problem already validated, the solution is shown, usually with a prototype, to customers in the same segment. It
+is used to check [[encaje-problema-solucion|problem-solution fit]].
+
+It has this structure:
+
+1. **Recall the problem**: go over the problems customers described, to check that this one has it too.
+2. **Show the solution** with the prototype, explaining how it solves each problem.
+3. **Observe the reaction**: what they understand, what matters to them, what they miss, what is superfluous.
+4. **Talk about price**: state a specific price and watch the reaction, rather than asking "how much would you
+   pay?".
+5. **Close with a commitment**: trying it when it is ready, paying a deposit, introducing other customers.
+
+As in the problem interview, a [[criterio-de-validacion|criterion]] is set **beforehand**: for example, at least
+half of the interviewees ask to try it. And [[senales-de-compromiso|commitment signals]] are worth more than
+compliments.
+
+**Example.** This is what Nerea and Ilyas did in topic 3: they showed a mock-up of Turnia to 30 clinics and 18
+asked to try it. It was a solution interview, and asking to try it was a commitment signal, because it cost them
+time. If the criterion set beforehand was "at least half", 18 out of 30 meets it.
+
+</Explica>
+
+## Practice
+
+- An app wants to match dog walkers with owners who have no time. Design a concierge MVP and a landing-page MVP.
+  What does each one check?
+- Why is a single-feature MVP not the same as the full version with every feature half done?
+- Draw on paper the screens for booking at a hairdresser's and test them with three people, giving them a
+  specific task.
+- What prototype fidelity would you use to decide the order of the screens? And to choose the text of a button?
+- Prepare the script of a solution interview for the meal service for elderly people from topic 5.

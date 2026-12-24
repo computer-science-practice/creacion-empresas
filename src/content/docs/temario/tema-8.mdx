@@ -1,0 +1,160 @@
+---
+title: 'Tema 8. Producto mínimo viable y prototipos'
+description: Qué es un producto mínimo viable y sus tipos más habituales, los prototipos de software según su fidelidad, cómo se prueba un prototipo con usuarios y cómo se hace una entrevista de solución.
+sidebar:
+  label: '8. Producto mínimo viable y prototipos'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+En el tema 7 se eligió una solución y se escribió su propuesta de valor. Todavía es una
+[[hipotesis-de-negocio|hipótesis]]: nadie la ha usado ni ha pagado por ella. La tentación es encerrarse meses a
+programarla entera. Este tema explica la alternativa: construir **lo mínimo** para comprobar que la solución
+funciona y que alguien la quiere, y enseñarla a los clientes cuanto antes.
+
+## El producto mínimo viable
+
+<Explica concepto="producto-minimo-viable">
+
+Un **producto mínimo viable** (PMV; en inglés, *minimum viable product* o MVP) es la versión más pequeña del
+producto que permite **aprender lo máximo con el mínimo esfuerzo**: pone a prueba con clientes reales la
+hipótesis más arriesgada. Es el paso de **construir** del ciclo [[construir-medir-aprender|construir, medir,
+aprender]].
+
+Las dos palabras importan:
+
+- **Mínimo**: lo justo para aprender lo que se quiere saber. Todo lo demás se deja para después.
+- **Viable**: el cliente puede usarlo de verdad y sacar algo, aunque sea poco. Solo así lo que hace es un dato:
+  si el producto no sirve para nada, que no lo use no enseña nada.
+
+Un PMV **no es** un producto malo ni la versión completa con todo hecho a medias. Es un producto pequeño que
+hace bien una sola cosa. Si el objetivo final fuera un coche, el PMV no sería una rueda (no lleva a ningún
+sitio), sino un patinete: pequeño, pero ya lleva a alguien de un lado a otro, y enseña qué quiere el cliente
+del siguiente paso.
+
+**Ejemplo.** El primer Turnia no tiene agenda, ni facturas, ni aplicación para el móvil. Solo envía un mensaje
+a cada paciente el día antes de su cita, con un botón para confirmar o cancelar, y avisa a la clínica de las
+cancelaciones. Con eso, Nerea e Ilyas pueden comprobar lo más arriesgado: si los avisos reducen las ausencias y
+si las clínicas pagan por ellos.
+
+</Explica>
+
+<Explica concepto="tipos-de-pmv">
+
+### Tipos de PMV
+
+No todos los PMV son un programa. Muchos se hacen sin programar casi nada:
+
+| Tipo | Cómo es | Qué comprueba |
+|---|---|---|
+| **Página de aterrizaje** | Una página que explica el producto, con el precio y un botón para reservar o apuntarse | Si hay interés: cuánta gente da el paso |
+| **Vídeo** | Un vídeo que enseña cómo funcionaría el producto, antes de que exista | Si se entiende y despierta interés |
+| **Preventa** | Se cobra el producto, o una señal, antes de fabricarlo | Si pagan de verdad |
+| **Conserje** | El servicio se da a mano, persona a persona, y el cliente lo sabe | Si la solución resuelve el problema y qué necesita cada cliente |
+| **Mago de Oz** | El cliente ve un producto que parece automático, pero detrás alguien lo hace a mano | Si los clientes usan la solución como si fuera real |
+| **De una sola función** | Un programa que hace solo lo más importante | Si esa función basta para que lo usen y paguen |
+
+La diferencia entre **conserje** y **Mago de Oz** es si el cliente sabe que hay una persona detrás. En el de
+conserje se nota, y sirve para aprender de cerca; en el de Mago de Oz no, y sirve para ver cómo se usaría el
+producto de verdad. En ese caso hay que tener cuidado de no engañar en lo que importa (sus datos, lo que paga) y
+contarlo cuando termine la prueba.
+
+Dos ejemplos de los temas anteriores eran ya PMV:
+
+- El anuncio de Huerto Vecino del tema 3 llevaba a una **página de aterrizaje**, con el precio y un formulario
+  de reserva: 72 reservas comprobaron el interés sin tener ni un solo huerto.
+- La lista de espera que Ilyas llevaba a mano, por mensaje, era un **Mago de Oz**: los pacientes recibían el
+  aviso del hueco libre como si lo enviara un programa.
+
+El tipo se elige según **lo que hay que aprender**: si la duda es si alguien lo quiere, basta una página o una
+preventa; si la duda es si la solución funciona, hace falta que alguien la use, con un conserje, un Mago de Oz o
+una sola función.
+
+</Explica>
+
+## Prototipos
+
+<Explica concepto="prototipo">
+
+Un **prototipo** es una representación del producto que sirve para probar **cómo se usaría**: si se entiende,
+si se encuentra lo que se busca, dónde se atasca la gente. No comprueba si lo comprarían, que es trabajo del
+PMV, sino si la solución tiene sentido en manos del cliente.
+
+Se distinguen por su **fidelidad**, lo mucho o poco que se parecen al producto final:
+
+| Fidelidad | En software | Para qué sirve |
+|---|---|---|
+| **Baja** | Bocetos en papel, una pantalla por hoja | Probar la idea y el orden de las pantallas en minutos |
+| **Media** | Maquetas en pantalla (en inglés, *wireframes*): cajas y textos, sin colores ni imágenes | Probar qué hay en cada pantalla y cómo se pasa de una a otra |
+| **Alta** | Un prototipo navegable que parece el producto real, aunque por detrás no haga nada | Probar los detalles: textos, botones, el aspecto final |
+
+La regla es usar **la menor fidelidad que responda a la pregunta**. Un boceto se hace en diez minutos y se tira
+sin pena; además, la gente lo critica con más libertad, porque se nota que no está terminado. Con un prototipo
+de alta fidelidad, la conversación se va a los colores y los tipos de letra, y el equipo ya no quiere cambiar
+nada porque le ha costado mucho.
+
+**Ejemplo.** Antes de programar nada, Ilyas dibuja en papel las tres pantallas de Turnia: el mensaje que recibe
+el paciente, la confirmación y el aviso a la clínica. Lo enseña a cinco recepcionistas. Tres no entienden que el
+aviso de cancelación les ofrece el hueco a otro paciente: lo cambia en el papel, en cinco minutos.
+
+</Explica>
+
+<Explica concepto="prueba-con-usuarios">
+
+### Probar un prototipo con usuarios
+
+Una **prueba con usuarios** consiste en dar el prototipo a un posible cliente, pedirle que haga una **tarea
+concreta** y observar qué pasa. Unas reglas:
+
+- **Una tarea real**, no "mira la aplicación": "un paciente ha cancelado la cita de las diez; ofrece el hueco a
+  otro".
+- **No se ayuda**: si se atasca, se apunta dónde y por qué. Explicarle cómo se hace estropea la prueba, porque el
+  cliente real no tendrá a nadie al lado.
+- **Pensar en voz alta**: se le pide que diga lo que busca y lo que espera, para saber por qué se atasca.
+- **Pocos usuarios, varias rondas**: con unos cinco usuarios por ronda aparecen la mayoría de los problemas
+  importantes. Se arreglan y se prueba otra vez con otros cinco.
+
+Se mide si **termina la tarea**, cuánto tarda y dónde se atasca. Lo que diga del aspecto ("qué bonito") importa
+mucho menos que lo que haga.
+
+</Explica>
+
+## La entrevista de solución
+
+<Explica concepto="entrevista-de-solucion">
+
+La **entrevista de solución** es la continuación de la [[entrevista-de-problema|entrevista de problema]]: con
+el problema ya validado, se enseña la solución, normalmente con un prototipo, a clientes del mismo segmento.
+Sirve para comprobar el [[encaje-problema-solucion|encaje problema-solución]].
+
+Tiene esta estructura:
+
+1. **Recordar el problema**: se repasan los problemas que contaron los clientes, para comprobar que este también
+   lo tiene.
+2. **Enseñar la solución** con el prototipo, explicando cómo resuelve cada problema.
+3. **Observar la reacción**: qué entiende, qué le importa, qué echa en falta, qué sobra.
+4. **Hablar del precio**: se dice un precio concreto y se observa la reacción, mejor que preguntar "¿cuánto
+   pagarías?".
+5. **Cerrar con un compromiso**: probarlo cuando esté, pagar una señal, presentar a otros clientes.
+
+Como en la entrevista de problema, se fija **antes** un [[criterio-de-validacion|criterio]]: por ejemplo, al
+menos la mitad de los entrevistados pide probarlo. Y las [[senales-de-compromiso|señales de compromiso]] valen
+más que los halagos.
+
+**Ejemplo.** Es lo que hicieron Nerea e Ilyas en el tema 3: enseñaron una maqueta de Turnia a 30 clínicas y 18
+pidieron probarla. Era una entrevista de solución, y pedir probarla era una señal de compromiso, porque les
+costaba tiempo. Si el criterio fijado antes era "al menos la mitad", 18 de 30 lo cumple.
+
+</Explica>
+
+## Para practicar
+
+- Una aplicación quiere emparejar a personas que pasean perros con dueños que no tienen tiempo. Diseña un PMV
+  de tipo conserje y otro de tipo página de aterrizaje. ¿Qué comprueba cada uno?
+- ¿Por qué un PMV de una sola función no es lo mismo que la versión completa con cada función hecha a medias?
+- Dibuja en papel las pantallas para pedir cita en una peluquería y pruébalas con tres personas, dándoles una
+  tarea concreta.
+- ¿Qué fidelidad de prototipo usarías para decidir el orden de las pantallas? ¿Y para elegir el texto de un
+  botón?
+- Prepara el guion de una entrevista de solución para el servicio de comidas para personas mayores del tema 5.

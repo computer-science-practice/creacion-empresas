@@ -1,0 +1,15 @@
+nombre: { es: "Producto mínimo viable", en: "Minimum viable product" }
+tipo: definicion
+definicion:
+  es: 'La versión más pequeña del producto que permite aprender lo máximo con el mínimo esfuerzo, poniendo a prueba con clientes reales la hipótesis más arriesgada. Mínimo, porque lleva solo lo justo para aprender; viable, porque el cliente puede usarlo de verdad y sacar algo.'
+  en: 'The smallest version of the product that allows the most learning with the least effort, testing the riskiest hypothesis with real customers. Minimum, because it has only what is needed to learn; viable, because the customer can really use it and get something out of it.'
+ejemplo:
+  es: 'El primer Turnia no tiene agenda ni facturas: solo envía un mensaje el día antes de cada cita, con un botón para confirmar o cancelar. Basta para comprobar si reduce las ausencias y si las clínicas pagan.'
+  en: 'The first Turnia has no diary or invoices: it only sends a message the day before each appointment, with a button to confirm or cancel. That is enough to check whether it reduces no-shows and whether clinics pay.'
+alias: { es: ["PMV", "MVP", "minimum viable product", "producto mínimo", "primera versión"], en: ["MVP", "minimum product", "first version"] }
+relacionados: [tipos-de-pmv, construir-medir-aprender, prototipo]
+errores:
+  - es: 'Hacer la versión completa con cada función a medias: no es mínima ni enseña qué función importa.'
+    en: 'Building the full version with every feature half done: it is neither minimal nor shows which feature matters.'
+  - es: 'Lanzar algo que no sirve para nada al cliente: si no es viable, que no lo use no enseña nada.'
+    en: 'Launching something useless to the customer: if it is not viable, their not using it teaches nothing.'

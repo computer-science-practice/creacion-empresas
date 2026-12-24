@@ -1,0 +1,15 @@
+nombre: { es: "Prueba con usuarios", en: "User test" }
+tipo: metodo
+definicion:
+  es: 'Dar un prototipo a un posible cliente, pedirle una tarea concreta y observar sin ayudarle, mientras piensa en voz alta. Se mide si termina la tarea, cuánto tarda y dónde se atasca. Con unos cinco usuarios por ronda aparecen la mayoría de los problemas importantes; se arreglan y se repite.'
+  en: 'Giving a prototype to a possible customer, asking for a specific task and observing without helping, while they think aloud. You measure whether they finish the task, how long it takes and where they get stuck. With about five users per round most important problems appear; they are fixed and the test repeated.'
+ejemplo:
+  es: 'Se le pide a una recepcionista: "un paciente ha cancelado la cita de las diez; ofrece el hueco a otro". Si se atasca, se apunta dónde, sin explicarle cómo se hace.'
+  en: 'A receptionist is asked: "a patient has cancelled the ten o''clock appointment; offer the slot to someone else". If she gets stuck, you note where, without explaining how to do it.'
+alias: { es: ["prueba de usabilidad", "test con usuarios", "pensar en voz alta", "tarea concreta", "cinco usuarios", "usabilidad"], en: ["usability test", "user testing", "think aloud", "specific task", "five users", "usability"] }
+relacionados: [prototipo]
+errores:
+  - es: 'Ayudar al usuario cuando se atasca: el cliente real no tendrá a nadie al lado, y se pierde justo lo que había que aprender.'
+    en: 'Helping the user when they get stuck: the real customer will have nobody beside them, and exactly what had to be learnt is lost.'
+  - es: 'Pedir "mira la aplicación y dime qué te parece": sin una tarea concreta solo salen opiniones sobre el aspecto.'
+    en: 'Asking "look at the app and tell me what you think": without a specific task you only get opinions about its looks.'

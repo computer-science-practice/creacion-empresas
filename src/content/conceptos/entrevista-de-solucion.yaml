@@ -1,0 +1,15 @@
+nombre: { es: "Entrevista de solución", en: "Solution interview" }
+tipo: metodo
+definicion:
+  es: 'La continuación de la entrevista de problema: con el problema validado, se enseña la solución, normalmente con un prototipo, a clientes del mismo segmento. Se recuerda el problema, se enseña la solución, se observa la reacción, se dice un precio concreto y se cierra pidiendo un compromiso.'
+  en: 'The follow-up to the problem interview: with the problem validated, the solution is shown, usually with a prototype, to customers in the same segment. You recall the problem, show the solution, observe the reaction, state a specific price and close by asking for a commitment.'
+ejemplo:
+  es: 'Nerea e Ilyas enseñan una maqueta de Turnia a 30 clínicas y 18 piden probarla. Pedir probarla les cuesta tiempo: es una señal de compromiso, y apoya el encaje problema-solución.'
+  en: 'Nerea and Ilyas show a mock-up of Turnia to 30 clinics and 18 ask to try it. Asking to try it costs them time: it is a commitment signal, and it supports problem-solution fit.'
+alias: { es: ["enseñar la solución", "entrevista con prototipo", "validar la solución", "decir un precio"], en: ["showing the solution", "prototype interview", "validate the solution", "stating a price"] }
+relacionados: [entrevista-de-problema, encaje-problema-solucion, senales-de-compromiso]
+errores:
+  - es: 'Hacerla antes de validar el problema: el cliente opina de la solución sin que se sepa si el problema le importa.'
+    en: 'Doing it before validating the problem: the customer gives opinions on the solution without anyone knowing whether the problem matters to them.'
+  - es: 'Preguntar "¿cuánto pagarías?": mejor decir un precio concreto y observar la reacción.'
+    en: 'Asking "how much would you pay?": better to state a specific price and watch the reaction.'

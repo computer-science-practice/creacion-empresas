@@ -20,7 +20,7 @@ A condensed version of each topic, for revision.
 5. [Interviewing customers](tema-5/)
 6. [Customers and competition](tema-6/)
 7. [Coming up with the solution](tema-7/)
-8. Minimum viable product and prototypes
+8. [Minimum viable product and prototypes](tema-8/)
 
 ## The business model
 

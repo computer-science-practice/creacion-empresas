@@ -1,0 +1,15 @@
+nombre: { es: "Prototipo", en: "Prototype" }
+tipo: definicion
+definicion:
+  es: 'Una representación del producto para probar cómo se usaría: si se entiende y dónde se atasca la gente, no si lo comprarían. Según su fidelidad, de baja (bocetos en papel) a media (maquetas en pantalla) y alta (navegable, parece real). Se usa la menor fidelidad que responda a la pregunta.'
+  en: 'A representation of the product for testing how it would be used: whether it is understood and where people get stuck, not whether they would buy it. By fidelity, from low (paper sketches) to medium (on-screen wireframes) and high (clickable, looks real). The lowest fidelity that answers the question is used.'
+ejemplo:
+  es: 'Ilyas dibuja en papel las tres pantallas de Turnia y las enseña a cinco recepcionistas. Tres no entienden el aviso de cancelación: lo cambia en el papel en cinco minutos.'
+  en: 'Ilyas draws Turnia''s three screens on paper and shows them to five receptionists. Three do not understand the cancellation notice: he changes it on paper in five minutes.'
+alias: { es: ["fidelidad", "baja fidelidad", "alta fidelidad", "boceto", "bocetos en papel", "maqueta", "wireframe", "prototipo navegable"], en: ["fidelity", "low fidelity", "high fidelity", "sketch", "paper prototype", "mock-up", "wireframe", "clickable prototype"] }
+relacionados: [prueba-con-usuarios, producto-minimo-viable, entrevista-de-solucion]
+errores:
+  - es: 'Empezar por un prototipo de alta fidelidad: cuesta más, la conversación se va a los colores y el equipo ya no quiere cambiar nada.'
+    en: 'Starting with a high-fidelity prototype: it costs more, the conversation turns to colours and the team no longer wants to change anything.'
+  - es: 'Creer que un prototipo comprueba si el cliente lo comprará: prueba si lo entiende y lo sabe usar.'
+    en: 'Believing a prototype checks whether the customer will buy: it tests whether they understand it and can use it.'

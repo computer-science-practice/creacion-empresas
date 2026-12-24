@@ -45,7 +45,7 @@ order.
 5. [Interviewing customers](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
 6. [Customers and competition](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 7. [Coming up with the solution](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
-8. Minimum viable product and prototypes
+8. [Minimum viable product and prototypes](temario/tema-8/) · [summary](resumen/tema-8/)
 
 ### The business model
 

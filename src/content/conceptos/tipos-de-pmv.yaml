@@ -1,0 +1,15 @@
+nombre: { es: "Tipos de PMV", en: "Types of MVP" }
+tipo: definicion
+definicion:
+  es: 'Página de aterrizaje, vídeo y preventa comprueban si hay interés o si pagan; conserje (servicio a mano, el cliente lo sabe), Mago de Oz (parece automático, pero alguien lo hace a mano) y de una sola función comprueban si la solución funciona. Se elige según lo que haya que aprender.'
+  en: 'Landing page, video and pre-sale check whether there is interest or whether people pay; concierge (service by hand, the customer knows), Wizard of Oz (looks automatic, but someone does it by hand) and single-feature check whether the solution works. You choose according to what has to be learnt.'
+ejemplo:
+  es: 'La página de Huerto Vecino con el precio y un formulario de reserva fue un PMV de página de aterrizaje. La lista de espera que Ilyas llevaba a mano, mientras los pacientes creían que el aviso lo enviaba un programa, fue un Mago de Oz.'
+  en: 'Huerto Vecino''s page with the price and a booking form was a landing-page MVP. The waiting list Ilyas ran by hand, while patients thought a program sent the notice, was a Wizard of Oz.'
+alias: { es: ["página de aterrizaje", "landing page", "PMV de vídeo", "preventa", "conserje", "concierge", "Mago de Oz", "PMV de una sola función"], en: ["landing page", "video MVP", "pre-sale", "presale", "concierge", "Wizard of Oz", "single-feature MVP"] }
+relacionados: [producto-minimo-viable, experimento]
+errores:
+  - es: 'Confundir conserje y Mago de Oz: en el de conserje el cliente sabe que hay una persona detrás; en el de Mago de Oz, no.'
+    en: 'Confusing concierge and Wizard of Oz: in a concierge MVP the customer knows there is a person behind it; in a Wizard of Oz, they do not.'
+  - es: 'Usar una página de aterrizaje para comprobar si la solución funciona: solo dice si hay interés.'
+    en: 'Using a landing page to check whether the solution works: it only shows whether there is interest.'
