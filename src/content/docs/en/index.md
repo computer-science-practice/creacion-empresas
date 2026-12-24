@@ -26,10 +26,14 @@ it with the syllabus of your own course.
 - **Summary**: each topic on one page, for revision.
 - **[Exercises](ejercicios/)**: multiple-choice questions for each topic, many about a short case or a
   calculation, with hints and an explanation of each option, and an exam for each topic.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
+- **[Resources](recursos/)**: open books and guides, templates and free tools.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
-Topics are published one at a time. Each one builds on the previous ones, so it is best to follow the
-order.
+Each topic builds on the previous ones, so it is best to follow the order.
 
 ## The topics
 

@@ -26,10 +26,14 @@ docente de tu asignatura.
 - **Resumen**: cada tema en una página, para repasar.
 - **[Ejercicios](ejercicios/)**: preguntas de tipo test de cada tema, muchas sobre un caso corto o un cálculo,
   con pistas y la explicación de cada opción, y un examen por tema.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
+- **[Recursos](recursos/)**: libros y guías abiertos, plantillas y herramientas gratuitas.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
-Los temas se publican uno a uno. Cada uno se apoya en los anteriores, así que lo mejor es seguir el
-orden.
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ## Los temas
 
