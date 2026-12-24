@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dilucion
+- rondas-de-financiacion
+enunciado:
+  es: Una fundadora tiene el 50 % de su empresa. En la ronda semilla entra un business angel con el 20
+    %, y en la serie A, un fondo con el 25 %. ¿Qué porcentaje tiene ella al final?
+  en: A founder owns 50% of her company. In the seed round a business angel comes in with 20%, and in
+    series A, a fund with 25%. What percentage does she have at the end?
+opciones:
+- texto:
+    es: 30 %
+    en: 30%
+  correcta: true
+  porque:
+    es: 50 · 0,80 = 40, y 40 · 0,75 = 30.
+    en: 50 · 0,80 = 40, and 40 · 0,75 = 30.
+- texto:
+    es: 40 %
+    en: 40%
+  porque:
+    es: Se queda en la primera ronda.
+    en: It stops at the first round.
+- texto:
+    es: 27,5 %
+    en: 27,5%
+  porque:
+    es: Suma las dos rondas y diluye una vez con el 45 %.
+    en: It adds the two rounds and dilutes once by 45%.
+- texto:
+    es: 5 %
+    en: 5%
+  porque:
+    es: Resta los porcentajes en lugar de multiplicar.
+    en: It subtracts the percentages instead of multiplying.
+pistas:
+- es: Una ronda tras otra.
+  en: One round after another.
+explicacion:
+  es: 'Cada ronda produce [[dilucion|dilución]] sobre lo que se tenía: 50 · 0,80 · 0,75 = 30 %.'
+  en: 'Each round [[dilucion|dilutes]] what was held: 50 · 0,80 · 0,75 = 30%.'

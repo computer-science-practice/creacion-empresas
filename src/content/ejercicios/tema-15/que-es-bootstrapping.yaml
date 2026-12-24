@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dinero-propio
+enunciado:
+  es: ¿Qué es el bootstrapping?
+  en: What is bootstrapping?
+opciones:
+- texto:
+    es: Lanzar una campaña de crowdfunding
+    en: Launching a crowdfunding campaign
+  porque:
+    es: Es dinero de otros.
+    en: It is other people's money.
+- texto:
+    es: Crecer solo con el dinero propio y el que deja el negocio
+    en: Growing only with own money and what the business brings in
+  correcta: true
+  porque:
+    es: Sin ceder nada ni deber nada.
+    en: Without giving away or owing anything.
+- texto:
+    es: Conseguir mucho dinero de inversores al principio
+    en: Raising a lot of money from investors at the start
+  porque:
+    es: Es lo contrario.
+    en: It is the opposite.
+- texto:
+    es: Pedir un préstamo con aval personal
+    en: Taking out a loan with a personal guarantee
+  porque:
+    es: Eso es deuda.
+    en: That is debt.
+pistas:
+- es: ¿De quién es el dinero?
+  en: Whose money is it?
+explicacion:
+  es: 'El bootstrapping es crecer con [[dinero-propio|dinero propio]]: no se cede nada, pero se crece
+    más despacio.'
+  en: 'Bootstrapping is growing with [[dinero-propio|own money]]: nothing is given away, but growth is
+    slower.'

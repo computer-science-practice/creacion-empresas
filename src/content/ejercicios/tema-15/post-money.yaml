@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- valoracion-antes-y-despues
+enunciado:
+  es: Un inversor ofrece 150 000 € por el 25 % de una empresa. ¿Cuánto vale la empresa después de la inversión?
+  en: An investor offers €150 000 for 25% of a company. What is the company worth after the investment?
+opciones:
+- texto:
+    es: 187 500 €
+    en: €187 500
+  porque:
+    es: Suma un 25 % a la inversión.
+    en: It adds 25% to the investment.
+- texto:
+    es: 37 500 €
+    en: €37 500
+  porque:
+    es: Multiplica en lugar de dividir.
+    en: It multiplies instead of dividing.
+- texto:
+    es: 450 000 €
+    en: €450 000
+  porque:
+    es: Es la valoración de antes.
+    en: That is the pre-money valuation.
+- texto:
+    es: 600 000 €
+    en: €600 000
+  correcta: true
+  porque:
+    es: 150 000 / 0,25 = 600 000 €.
+    en: 150 000 / 0,25 = €600 000.
+pistas:
+- es: La inversión es el 25 % de la valoración de después.
+  en: The investment is 25% of the post-money valuation.
+explicacion:
+  es: Como parte del inversor = inversión / después, la [[valoracion-antes-y-despues|valoración después]]
+    es 150 000 / 0,25 = 600 000 €.
+  en: Since investor's share = investment / post-money, the [[valoracion-antes-y-despues|post-money valuation]]
+    is 150 000 / 0,25 = €600 000.

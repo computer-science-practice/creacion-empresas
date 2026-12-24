@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- capital-riesgo
+enunciado:
+  es: ¿Por qué un fondo de capital riesgo no invertiría en una panadería de barrio, aunque gane dinero?
+  en: Why would a venture capital fund not invest in a neighbourhood bakery, even if it makes money?
+opciones:
+- texto:
+    es: Porque el capital riesgo solo presta dinero
+    en: Because venture capital only lends money
+  porque:
+    es: Compra participaciones.
+    en: It buys shares.
+- texto:
+    es: Porque una panadería no tiene costes fijos
+    en: Because a bakery has no fixed costs
+  porque:
+    es: Los tiene, y no es la razón.
+    en: It has them, and that is not the reason.
+- texto:
+    es: Porque las panaderías no tienen clientes
+    en: Because bakeries have no customers
+  porque:
+    es: Los tiene.
+    en: They do.
+- texto:
+    es: No puede hacerse muy grande para dar una gran salida
+    en: It cannot become very large for a big exit
+  correcta: true
+  porque:
+    es: Busca negocios que se multipliquen.
+    en: It looks for businesses that multiply.
+pistas:
+- es: ¿Cómo gana dinero el fondo?
+  en: How does the fund make money?
+explicacion:
+  es: El [[capital-riesgo|capital riesgo]] solo invierte en negocios que puedan hacerse muy grandes; uno
+    rentable pero pequeño no le sirve.
+  en: '[[capital-riesgo|Venture capital]] only invests in businesses that can become very large; a profitable
+    but small one is of no use to it.'

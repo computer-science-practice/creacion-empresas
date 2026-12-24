@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- crowdfunding
+- deuda-o-capital
+enunciado:
+  es: En una plataforma, 300 personas ponen entre 100 y 2000 € cada una y reciben participaciones de la
+    empresa. ¿De qué tipo de crowdfunding se trata?
+  en: On a platform, 300 people put in between €100 and €2000 each and receive shares in the company.
+    What type of crowdfunding is it?
+opciones:
+- texto:
+    es: De inversión
+    en: Equity
+  correcta: true
+  porque:
+    es: Reciben participaciones.
+    en: They receive shares.
+- texto:
+    es: De recompensa
+    en: Reward
+  porque:
+    es: No reciben un producto.
+    en: They do not receive a product.
+- texto:
+    es: De préstamo
+    en: Lending
+  porque:
+    es: No les devuelven el dinero.
+    en: The money is not returned.
+- texto:
+    es: De donación
+    en: Donation
+  porque:
+    es: Reciben algo a cambio.
+    en: They receive something in return.
+pistas:
+- es: ¿Qué reciben a cambio?
+  en: What do they receive in return?
+explicacion:
+  es: 'El [[crowdfunding|crowdfunding]] de inversión da participaciones: es [[deuda-o-capital|capital]].'
+  en: 'Equity [[crowdfunding|crowdfunding]] gives shares: it is [[deuda-o-capital|equity]].'

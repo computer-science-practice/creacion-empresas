@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valoracion-antes-y-despues
+- dilucion
+enunciado:
+  es: Ilyas tiene el 44 % de Turnia. Un fondo invierte 600 000 € con una valoración antes de la inversión
+    de 2 400 000 €. ¿Qué porcentaje tiene Ilyas después?
+  en: Ilyas owns 44% of Turnia. A fund invests €600 000 at a pre-money valuation of €2 400 000. What percentage
+    does Ilyas have afterwards?
+opciones:
+- texto:
+    es: 33 %
+    en: 33%
+  porque:
+    es: Calcula la parte del fondo con la valoración de antes.
+    en: It calculates the fund's share with the pre-money valuation.
+- texto:
+    es: 35,2 %
+    en: 35,2%
+  correcta: true
+  porque:
+    es: Después vale 3 000 000 €; el fondo tiene 600 000 / 3 000 000 = 20 %, e Ilyas, 44 · 0,80 = 35,2
+      %.
+    en: Post-money is €3 000 000; the fund has 600 000 / 3 000 000 = 20%, and Ilyas, 44 · 0,80 = 35,2%.
+- texto:
+    es: 44 %
+    en: 44%
+  porque:
+    es: No tiene en cuenta la dilución.
+    en: It ignores dilution.
+- texto:
+    es: 24 %
+    en: 24%
+  porque:
+    es: Resta la parte del fondo.
+    en: It subtracts the fund's share.
+pistas:
+- es: Primero la parte del fondo, con la valoración de después.
+  en: First the fund's share, with the post-money valuation.
+explicacion:
+  es: Con la [[valoracion-antes-y-despues|valoración después]], 3 000 000 €, el fondo tiene el 20 %, y
+    la [[dilucion|dilución]] deja a Ilyas en 44 · 0,80 = 35,2 %.
+  en: With the [[valoracion-antes-y-despues|post-money valuation]], €3 000 000, the fund has 20%, and
+    [[dilucion|dilution]] leaves Ilyas at 44 · 0,80 = 35,2%.

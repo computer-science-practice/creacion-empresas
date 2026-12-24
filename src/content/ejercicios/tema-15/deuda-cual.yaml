@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- deuda-o-capital
+enunciado:
+  es: Una empresa pide al banco 30 000 € que devolverá en cinco años con intereses. ¿Qué tipo de financiación
+    es?
+  en: A business borrows €30 000 from the bank, to be repaid over five years with interest. What type
+    of funding is it?
+opciones:
+- texto:
+    es: Una subvención
+    en: A grant
+  porque:
+    es: Una subvención no se devuelve.
+    en: A grant is not repaid.
+- texto:
+    es: Dinero propio
+    en: Own money
+  porque:
+    es: Viene de un banco.
+    en: It comes from a bank.
+- texto:
+    es: Deuda
+    en: Debt
+  correcta: true
+  porque:
+    es: Se devuelve con intereses.
+    en: It is repaid with interest.
+- texto:
+    es: Capital
+    en: Equity
+  porque:
+    es: No se cede ninguna parte de la empresa.
+    en: No part of the company is given away.
+pistas:
+- es: ¿Hay que devolverlo?
+  en: Must it be repaid?
+explicacion:
+  es: 'Un préstamo es [[deuda-o-capital|deuda]]: se devuelve con intereses, pero no se cede nada de la
+    empresa.'
+  en: 'A loan is [[deuda-o-capital|debt]]: it is repaid with interest, but nothing of the company is given
+    away.'

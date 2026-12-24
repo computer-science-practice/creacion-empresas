@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- capital-riesgo
+enunciado:
+  es: ¿En qué empresas invierte un fondo de capital riesgo?
+  en: What companies does a venture capital fund invest in?
+opciones:
+- texto:
+    es: En ideas que todavía no tienen clientes
+    en: In ideas that do not yet have customers
+  porque:
+    es: Eso es más de presemilla.
+    en: That is more pre-seed.
+- texto:
+    es: En empresas que necesitan un préstamo
+    en: In companies that need a loan
+  porque:
+    es: 'No presta: compra participaciones.'
+    en: 'It does not lend: it buys shares.'
+- texto:
+    es: En cualquier negocio que sea rentable
+    en: In any business that is profitable
+  porque:
+    es: Uno rentable pero pequeño no le sirve.
+    en: A profitable but small one is of no use.
+- texto:
+    es: En startups que pueden hacerse enormes
+    en: In startups that can become huge
+  correcta: true
+  porque:
+    es: Para recuperar el dinero con la salida.
+    en: To get the money back at the exit.
+pistas:
+- es: ¿Cómo gana dinero el fondo?
+  en: How does the fund make money?
+explicacion:
+  es: El [[capital-riesgo|capital riesgo]] invierte en startups con tracción que pueden crecer muy deprisa,
+    y espera recuperar el dinero en cinco a diez años.
+  en: '[[capital-riesgo|Venture capital]] invests in startups with traction that can grow very fast, and
+    expects its money back in five to ten years.'

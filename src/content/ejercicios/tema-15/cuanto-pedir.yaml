@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rondas-de-financiacion
+- consumo-de-caja
+enunciado:
+  es: Una startup tiene un consumo neto de 15 000 € al mes y quiere pedir en su ronda lo bastante para
+    20 meses de autonomía, sin contar con que el consumo baje. ¿Cuánto debería pedir?
+  en: A startup has a net burn of €15 000 a month and wants to raise enough in its round for 20 months
+    of runway, without counting on the burn falling. How much should it raise?
+opciones:
+- texto:
+    es: 90 000 €
+    en: €90 000
+  porque:
+    es: Cuenta solo seis meses.
+    en: It counts only six months.
+- texto:
+    es: 750 €
+    en: €750
+  porque:
+    es: Divide en lugar de multiplicar.
+    en: It divides instead of multiplying.
+- texto:
+    es: 300 000 €
+    en: €300 000
+  correcta: true
+  porque:
+    es: 15 000 · 20 = 300 000 €.
+    en: 15 000 · 20 = €300 000.
+- texto:
+    es: 180 000 €
+    en: €180 000
+  porque:
+    es: Cuenta solo un año.
+    en: It counts only a year.
+pistas:
+- es: Consumo neto por los meses.
+  en: Net burn times the months.
+explicacion:
+  es: 'Cada una de las [[rondas-de-financiacion|rondas]] se pide para 18 a 24 meses: con un [[consumo-de-caja|consumo
+    neto]] de 15 000 €, 20 meses son 300 000 €.'
+  en: 'Each of the [[rondas-de-financiacion|rounds]] is raised for 18 to 24 months: with a [[consumo-de-caja|net
+    burn]] of €15 000, 20 months is €300 000.'

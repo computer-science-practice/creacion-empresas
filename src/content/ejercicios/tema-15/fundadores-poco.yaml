@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dilucion
+- rondas-de-financiacion
+enunciado:
+  es: Tras cuatro rondas, los dos fundadores de una startup tienen entre los dos el 6 % de la empresa.
+    ¿Por qué preocupa también a los inversores?
+  en: After four rounds, the two founders of a startup hold 6% of the company between them. Why does it
+    also worry the investors?
+opciones:
+- texto:
+    es: Pueden dejar de tener motivos para seguir
+    en: They may no longer have a reason to keep going
+  correcta: true
+  porque:
+    es: Y la empresa los necesita.
+    en: And the company needs them.
+- texto:
+    es: Porque los inversores tienen demasiado poco
+    en: Because the investors have too little
+  porque:
+    es: Tienen el 94 %.
+    en: They have 94%.
+- texto:
+    es: Porque con el 6 % ya no pueden vender
+    en: Because with 6% they can no longer sell
+  porque:
+    es: No es eso lo que preocupa.
+    en: That is not the worry.
+- texto:
+    es: 'No les preocupa: cuanto menos tengan, mejor'
+    en: 'It does not worry them: the less they have, the better'
+  porque:
+    es: A un inversor tampoco le conviene.
+    en: It does not suit an investor either.
+pistas:
+- es: ¿Quién hace crecer la empresa?
+  en: Who makes the company grow?
+explicacion:
+  es: 'Ronda tras ronda hay [[dilucion|dilución]]: si los fundadores se quedan con muy poco, pueden dejar
+    de tener motivos para seguir, y eso tampoco conviene a los inversores.'
+  en: 'Round after round there is [[dilucion|dilution]]: if founders are left with very little, they may
+    no longer have a reason to keep going, which does not suit investors either.'

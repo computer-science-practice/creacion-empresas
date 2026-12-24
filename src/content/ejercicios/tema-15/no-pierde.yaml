@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dilucion
+- valoracion-antes-y-despues
+enunciado:
+  es: Antes de la ronda, Nerea tiene el 45 % de una empresa que vale 320 000 €. Después tiene el 36 %
+    de una que vale 400 000 €. ¿Ha perdido dinero?
+  en: Before the round, Nerea owns 45% of a company worth €320 000. Afterwards she owns 36% of one worth
+    €400 000. Has she lost money?
+opciones:
+- texto:
+    es: 'No: su parte vale 144 000 € antes y después'
+    en: 'No: her stake is worth €144 000 before and after'
+  correcta: true
+  porque:
+    es: El dinero nuevo ha entrado en la empresa.
+    en: The new money has gone into the company.
+- texto:
+    es: 'Sí: su parte vale 28 800 € menos'
+    en: 'Yes: her stake is worth €28 800 less'
+  porque:
+    es: 0,36 · 400 000 = 144 000.
+    en: 0,36 · 400 000 = 144 000.
+- texto:
+    es: 'No: ahora vale 180 000 €, más que antes'
+    en: 'No: it is now worth €180 000, more than before'
+  porque:
+    es: Eso sería el 45 % de 400 000.
+    en: That would be 45% of 400 000.
+- texto:
+    es: 'Sí: ha perdido 9 puntos de la empresa'
+    en: 'Yes: she has lost 9 points of the company'
+  porque:
+    es: El porcentaje baja, pero el valor no.
+    en: The percentage falls, but the value does not.
+pistas:
+- es: Calcula lo que vale su parte antes y después.
+  en: Calculate what her stake is worth before and after.
+explicacion:
+  es: 'Con la [[dilucion|dilución]], 0,45 · 320 000 = 0,36 · 400 000 = 144 000 €: tiene menos porcentaje
+    de una empresa que vale más.'
+  en: 'With [[dilucion|dilution]], 0,45 · 320 000 = 0,36 · 400 000 = €144 000: she has a smaller percentage
+    of a company worth more.'

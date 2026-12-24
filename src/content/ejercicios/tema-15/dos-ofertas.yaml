@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valoracion-antes-y-despues
+- dilucion
+enunciado:
+  es: 'Dos inversores ofrecen 100 000 €: uno por el 25 % de la empresa y otro por el 20 %. ¿Qué oferta
+    valora más la empresa?'
+  en: 'Two investors offer €100 000: one for 25% of the company and the other for 20%. Which offer values
+    the company more?'
+opciones:
+- texto:
+    es: 'La del 20 %: 500 000 € después, frente a 400 000 €'
+    en: 'The 20% one: €500 000 post-money, against €400 000'
+  correcta: true
+  porque:
+    es: Por el mismo dinero, pide menos.
+    en: For the same money, it asks for less.
+- texto:
+    es: 'La del 25 %: pide más participaciones'
+    en: 'The 25% one: it asks for more shares'
+  porque:
+    es: Pedir más por lo mismo es valorar menos.
+    en: Asking for more for the same is valuing less.
+- texto:
+    es: Las dos igual, porque el dinero es el mismo
+    en: Both equally, because the money is the same
+  porque:
+    es: Cambia lo que se lleva cada uno.
+    en: What each takes differs.
+- texto:
+    es: No se puede saber sin los beneficios
+    en: It cannot be known without the profits
+  porque:
+    es: Basta con la inversión y el porcentaje.
+    en: The investment and percentage are enough.
+pistas:
+- es: Calcula la valoración después de cada una.
+  en: Calculate the post-money valuation for each.
+explicacion:
+  es: 'La [[valoracion-antes-y-despues|valoración después]] es inversión / parte: 100 000 / 0,20 = 500
+    000 € y 100 000 / 0,25 = 400 000 €. Con la primera, los socios se diluyen menos.'
+  en: 'The [[valoracion-antes-y-despues|post-money valuation]] is investment / share: 100 000 / 0,20 =
+    €500 000 and 100 000 / 0,25 = €400 000. With the first, the partners are diluted less.'

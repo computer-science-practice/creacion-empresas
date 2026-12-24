@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- crowdfunding
+enunciado:
+  es: Una campaña de crowdfunding de recompensa consigue 400 pedidos de 60 €. La plataforma se queda el
+    5 % de lo recaudado. ¿Cuánto le queda a la empresa?
+  en: A reward crowdfunding campaign gets 400 orders at €60. The platform keeps 5% of what is raised.
+    How much does the company keep?
+opciones:
+- texto:
+    es: 1200 €
+    en: €1200
+  porque:
+    es: Es lo que se queda la plataforma.
+    en: That is what the platform keeps.
+- texto:
+    es: 25 200 €
+    en: €25 200
+  porque:
+    es: Suma el 5 % en lugar de restarlo.
+    en: It adds 5% instead of subtracting it.
+- texto:
+    es: 24 000 €
+    en: €24 000
+  porque:
+    es: Olvida la parte de la plataforma.
+    en: It forgets the platform's share.
+- texto:
+    es: 22 800 €
+    en: €22 800
+  correcta: true
+  porque:
+    es: '400 · 60 = 24 000 €, menos el 5 %: 24 000 · 0,95 = 22 800 €.'
+    en: '400 · 60 = €24 000, minus 5%: 24 000 · 0,95 = €22 800.'
+pistas:
+- es: Lo recaudado menos el 5 %.
+  en: What is raised minus 5%.
+explicacion:
+  es: 'En el [[crowdfunding|crowdfunding]], de lo recaudado hay que restar lo que cobra la plataforma:
+    24 000 · 0,95 = 22 800 €. Y el producto habrá que fabricarlo.'
+  en: 'In [[crowdfunding|crowdfunding]], the platform''s fee must be subtracted from what is raised: 24
+    000 · 0,95 = €22 800. And the product still has to be made.'

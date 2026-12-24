@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- valoracion-antes-y-despues
+enunciado:
+  es: ¿Cómo se fija la valoración de una startup que acaba de empezar?
+  en: How is the valuation of a startup that has just started set?
+opciones:
+- texto:
+    es: Sumando lo que han puesto los fundadores
+    en: Adding up what the founders have put in
+  porque:
+    es: Lo que vale no es lo que ha costado.
+    en: What it is worth is not what it cost.
+- texto:
+    es: Con sus beneficios de los últimos años
+    en: With its profits over recent years
+  porque:
+    es: Todavía no los tiene.
+    en: It does not have them yet.
+- texto:
+    es: 'Se negocia: equipo, tracción, mercado, empresas parecidas'
+    en: 'It is negotiated: team, traction, market, similar companies'
+  correcta: true
+  porque:
+    es: No hay una fórmula.
+    en: There is no formula.
+- texto:
+    es: Con el punto de equilibrio multiplicado por el precio
+    en: With the break-even point times the price
+  porque:
+    es: Eso son unas ventas, no un valor.
+    en: That is a sales figure, not a value.
+pistas:
+- es: ¿Hay una fórmula?
+  en: Is there a formula?
+explicacion:
+  es: En una empresa que empieza, la [[valoracion-antes-y-despues|valoración]] se negocia, según el equipo,
+    la tracción, el mercado y lo pagado por empresas parecidas.
+  en: In a company that is starting out, [[valoracion-antes-y-despues|valuation]] is negotiated, based
+    on the team, traction, the market and what was paid for similar companies.

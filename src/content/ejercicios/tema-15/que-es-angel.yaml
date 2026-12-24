@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- business-angel
+enunciado:
+  es: ¿Qué es un business angel?
+  en: What is a business angel?
+opciones:
+- texto:
+    es: Alguien que invierte su dinero en startups
+    en: Someone investing their own money in startups
+  correcta: true
+  porque:
+    es: Y aporta experiencia y contactos.
+    en: And brings experience and contacts.
+- texto:
+    es: Un fondo que invierte el dinero de otros
+    en: A fund that invests other people's money
+  porque:
+    es: Eso es el capital riesgo.
+    en: That is venture capital.
+- texto:
+    es: Un banco que presta a empresas nuevas
+    en: A bank that lends to new companies
+  porque:
+    es: Un banco presta, no invierte.
+    en: A bank lends, it does not invest.
+- texto:
+    es: Una administración que da subvenciones
+    en: An administration that gives grants
+  porque:
+    es: Eso son ayudas públicas.
+    en: Those are public grants.
+pistas:
+- es: ¿De quién es el dinero que invierte?
+  en: Whose money does it invest?
+explicacion:
+  es: Un [[business-angel|business angel]] invierte su propio dinero en startups que empiezan, a cambio
+    de participaciones.
+  en: A [[business-angel|business angel]] invests their own money in early startups, in exchange for shares.

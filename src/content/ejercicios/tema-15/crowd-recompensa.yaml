@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- crowdfunding
+enunciado:
+  es: En una campaña de crowdfunding, quien aporta 60 € recibe una mochila cuando se fabriquen. ¿De qué
+    tipo es?
+  en: In a crowdfunding campaign, whoever contributes €60 receives a backpack once they are made. What
+    type is it?
+opciones:
+- texto:
+    es: De préstamo
+    en: Lending
+  porque:
+    es: No le devuelven el dinero.
+    en: The money is not returned.
+- texto:
+    es: De inversión
+    en: Equity
+  porque:
+    es: No recibe participaciones.
+    en: They do not receive shares.
+- texto:
+    es: De recompensa
+    en: Reward
+  correcta: true
+  porque:
+    es: Recibe el producto por adelantado.
+    en: They receive the product in advance.
+- texto:
+    es: De donación
+    en: Donation
+  porque:
+    es: Recibe algo.
+    en: They receive something.
+pistas:
+- es: ¿Qué recibe quien aporta?
+  en: What does the contributor receive?
+explicacion:
+  es: En el [[crowdfunding|crowdfunding]] de recompensa, quien aporta recibe el producto u otra recompensa.
+  en: In reward [[crowdfunding|crowdfunding]], the contributor receives the product or another reward.

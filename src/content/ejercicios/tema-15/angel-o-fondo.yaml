@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- business-angel
+- capital-riesgo
+enunciado:
+  es: ¿Qué diferencia a un business angel de un fondo de capital riesgo?
+  en: What distinguishes a business angel from a venture capital fund?
+opciones:
+- texto:
+    es: 'No hay diferencia: son lo mismo'
+    en: 'There is no difference: they are the same'
+  porque:
+    es: Cambian el dinero, el momento y la cantidad.
+    en: The money, timing and amount differ.
+- texto:
+    es: El angel invierte su dinero, antes y en menor cantidad
+    en: The angel invests their own money, earlier and in smaller amounts
+  correcta: true
+  porque:
+    es: El fondo, el de otros y más tarde.
+    en: The fund, other people's, and later.
+- texto:
+    es: El angel presta y el fondo compra participaciones
+    en: The angel lends and the fund buys shares
+  porque:
+    es: Los dos compran participaciones.
+    en: Both buy shares.
+- texto:
+    es: El angel solo invierte en empresas rentables
+    en: The angel only invests in profitable companies
+  porque:
+    es: Invierte en las que empiezan.
+    en: They invest in those starting out.
+pistas:
+- es: ¿De quién es el dinero de cada uno?
+  en: Whose money does each one use?
+explicacion:
+  es: El [[business-angel|business angel]] invierte su propio dinero en startups que empiezan; el [[capital-riesgo|capital
+    riesgo]], dinero de otros, en startups con tracción y por más dinero.
+  en: The [[business-angel|business angel]] invests their own money in early startups; [[capital-riesgo|venture
+    capital]], other people's money, in startups with traction and for larger sums.

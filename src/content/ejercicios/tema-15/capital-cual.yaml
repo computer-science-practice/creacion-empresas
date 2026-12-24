@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- deuda-o-capital
+- business-angel
+enunciado:
+  es: Un business angel pone 50 000 € en una startup a cambio del 15 % de las participaciones. ¿Qué tipo
+    de financiación es?
+  en: A business angel puts €50 000 into a startup in exchange for 15% of the shares. What type of funding
+    is it?
+opciones:
+- texto:
+    es: Deuda
+    en: Debt
+  porque:
+    es: No hay que devolverlo.
+    en: It does not have to be repaid.
+- texto:
+    es: Una subvención
+    en: A grant
+  porque:
+    es: Pide algo a cambio.
+    en: They ask for something in return.
+- texto:
+    es: Crowdfunding
+    en: Crowdfunding
+  porque:
+    es: Es una sola persona.
+    en: It is a single person.
+- texto:
+    es: Capital
+    en: Equity
+  correcta: true
+  porque:
+    es: Recibe una parte de la empresa.
+    en: They receive part of the company.
+pistas:
+- es: ¿Qué recibe a cambio?
+  en: What do they receive in return?
+explicacion:
+  es: 'La entrada de un [[business-angel|business angel]] es [[deuda-o-capital|capital]]: no se devuelve,
+    pero se cede una parte.'
+  en: 'A [[business-angel|business angel]] coming in is [[deuda-o-capital|equity]]: it is not repaid,
+    but a part is given away.'

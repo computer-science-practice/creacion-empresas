@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- rondas-de-financiacion
+- meses-de-autonomia
+enunciado:
+  es: Una startup tiene diez meses de autonomía y sabe que tendrá que conseguir otra ronda. ¿Cuándo debería
+    empezar a buscarla?
+  en: A startup has ten months of runway and knows it will need another round. When should it start looking?
+opciones:
+- texto:
+    es: Cuando la caja llegue a cero
+    en: When cash reaches zero
+  porque:
+    es: Ya sería tarde.
+    en: That would be too late.
+- texto:
+    es: Solo si el escenario pesimista se cumple
+    en: Only if the pessimistic scenario happens
+  porque:
+    es: La necesita en cualquier caso.
+    en: It needs it in any case.
+- texto:
+    es: Cuando le queden dos meses
+    en: When it has two months left
+  porque:
+    es: Puede no llegar a tiempo.
+    en: It may not make it in time.
+- texto:
+    es: Ya, porque conseguirla lleva varios meses
+    en: Now, because raising it takes several months
+  correcta: true
+  porque:
+    es: Hay que empezar mucho antes de que se acabe la caja.
+    en: You must start well before cash runs out.
+pistas:
+- es: ¿Cuánto se tarda en cerrar una ronda?
+  en: How long does it take to close a round?
+explicacion:
+  es: 'Conseguir una de las [[rondas-de-financiacion|rondas]] lleva varios meses: hay que empezar mucho
+    antes de que se acaben los [[meses-de-autonomia|meses de autonomía]].'
+  en: 'Raising one of the [[rondas-de-financiacion|rounds]] takes several months: you must start well
+    before the [[meses-de-autonomia|runway]] runs out.'

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dilucion
+enunciado:
+  es: ¿Verdadero o falso? Si un socio pasa del 55 % al 44 % de la empresa al entrar un inversor, siempre
+    pierde dinero.
+  en: True or false? If a partner goes from 55% to 44% of the company when an investor comes in, they
+    always lose money.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuánto vale la empresa después?
+  en: What is the company worth afterwards?
+explicacion:
+  es: 'Falso. Con la [[dilucion|dilución]] el porcentaje baja, pero la empresa vale más con el dinero
+    nuevo: el 44 % de 400 000 € vale lo mismo que el 55 % de 320 000 €.'
+  en: 'False. With [[dilucion|dilution]] the percentage falls, but the company is worth more with the
+    new money: 44% of €400 000 is worth the same as 55% of €320 000.'

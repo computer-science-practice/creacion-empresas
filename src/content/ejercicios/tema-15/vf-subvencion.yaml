@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prestamos-y-ayudas
+enunciado:
+  es: ¿Verdadero o falso? Una subvención suele cobrarse antes de gastar el dinero, así que sirve para
+    pagar los gastos de este mes.
+  en: True or false? A grant is usually paid before the money is spent, so it helps pay this month's costs.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuándo se suele cobrar?
+  en: When is it usually paid?
+explicacion:
+  es: 'Falso. Las subvenciones suelen cobrarse después de haber gastado el dinero y de justificarlo: hay
+    que adelantarlo. Ver [[prestamos-y-ayudas|préstamos y ayudas]].'
+  en: 'False. Grants are usually paid after the money has been spent and accounted for: it has to be advanced.
+    See [[prestamos-y-ayudas|loans and grants]].'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rondas-de-financiacion
+- business-angel
+enunciado:
+  es: ¿En qué ronda suelen entrar los business angels?
+  en: In which round do business angels usually come in?
+opciones:
+- texto:
+    es: Serie A
+    en: Series A
+  porque:
+    es: Ahí entra el capital riesgo.
+    en: That is where venture capital comes in.
+- texto:
+    es: Serie C
+    en: Series C
+  porque:
+    es: Es mucho más tarde.
+    en: That is much later.
+- texto:
+    es: Presemilla
+    en: Pre-seed
+  porque:
+    es: Es más de fundadores, familia y amigos.
+    en: That is more founders, family and friends.
+- texto:
+    es: Semilla
+    en: Seed
+  correcta: true
+  porque:
+    es: Para lanzar el producto y los primeros clientes.
+    en: To launch the product and win the first customers.
+pistas:
+- es: ¿Cuándo hay producto pero todavía pocos clientes?
+  en: When is there a product but still few customers?
+explicacion:
+  es: En las [[rondas-de-financiacion|rondas]], los business angels suelen entrar en la semilla, y el
+    capital riesgo, desde la serie A.
+  en: In [[rondas-de-financiacion|funding rounds]], business angels usually come in at seed, and venture
+    capital from series A.

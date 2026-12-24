@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- dilucion
+enunciado:
+  es: Dos socias tienen el 60 % y el 40 % de una empresa. Entra un inversor con el 25 %. ¿Qué porcentaje
+    tiene después la socia que tenía el 60 %?
+  en: Two partners hold 60% and 40% of a company. An investor comes in with 25%. What percentage does
+    the partner who had 60% have afterwards?
+opciones:
+- texto:
+    es: 60 %
+    en: 60%
+  porque:
+    es: No tiene en cuenta la dilución.
+    en: It ignores dilution.
+- texto:
+    es: 45 %
+    en: 45%
+  correcta: true
+  porque:
+    es: 60 · (1 − 0,25) = 45.
+    en: 60 · (1 − 0,25) = 45.
+- texto:
+    es: 35 %
+    en: 35%
+  porque:
+    es: Resta el 25 % en lugar de multiplicar.
+    en: It subtracts 25% instead of multiplying.
+- texto:
+    es: 15 %
+    en: 15%
+  porque:
+    es: Multiplica por el 25 %.
+    en: It multiplies by 25%.
+pistas:
+- es: Cada una conserva su parte de lo que no es del inversor.
+  en: Each keeps her share of what is not the investor's.
+explicacion:
+  es: Con la [[dilucion|dilución]], nuevo porcentaje = 60 · 0,75 = 45 %; la otra pasa al 40 · 0,75 = 30
+    %, y el inversor tiene el 25 %.
+  en: With [[dilucion|dilution]], new percentage = 60 · 0,75 = 45%; the other goes to 40 · 0,75 = 30%,
+    and the investor has 25%.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- dilucion
+- valoracion-antes-y-despues
+enunciado:
+  es: Después de una ronda, una fundadora tiene el 30 % de una empresa que vale 1 000 000 € después de
+    la inversión, y 800 000 € antes. ¿Cuánto vale su parte?
+  en: After a round, a founder holds 30% of a company worth €1 000 000 post-money, and €800 000 pre-money.
+    What is her stake worth?
+opciones:
+- texto:
+    es: 300 000 €
+    en: €300 000
+  correcta: true
+  porque:
+    es: 0,30 · 1 000 000 = 300 000 €.
+    en: 0,30 · 1 000 000 = €300 000.
+- texto:
+    es: 700 000 €
+    en: €700 000
+  porque:
+    es: Es la parte de los demás.
+    en: That is the others' share.
+- texto:
+    es: 200 000 €
+    en: €200 000
+  porque:
+    es: Es lo que se ha invertido.
+    en: That is what was invested.
+- texto:
+    es: 240 000 €
+    en: €240 000
+  porque:
+    es: Usa la valoración de antes.
+    en: It uses the pre-money valuation.
+pistas:
+- es: Su porcentaje por lo que vale la empresa ahora.
+  en: Her percentage times what the company is worth now.
+explicacion:
+  es: 'Después de la [[dilucion|dilución]], su parte vale su porcentaje por la [[valoracion-antes-y-despues|valoración
+    después]]: 0,30 · 1 000 000 = 300 000 €.'
+  en: 'After [[dilucion|dilution]], her stake is worth her percentage times the [[valoracion-antes-y-despues|post-money
+    valuation]]: 0,30 · 1 000 000 = €300 000.'

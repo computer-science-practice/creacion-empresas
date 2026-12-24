@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- prestamos-y-ayudas
+- deuda-o-capital
+enunciado:
+  es: Una startup que todavía pierde dinero pide un préstamo al banco. ¿Qué es lo más probable?
+  en: A startup that still loses money asks the bank for a loan. What is most likely?
+opciones:
+- texto:
+    es: Que pida participaciones a cambio
+    en: That it asks for shares in return
+  porque:
+    es: Un banco presta; no compra participaciones.
+    en: A bank lends; it does not buy shares.
+- texto:
+    es: Que pida un aval personal de los fundadores
+    en: That it asks for a personal guarantee from the founders
+  correcta: true
+  porque:
+    es: No tiene historial ni garantías.
+    en: It has no track record or collateral.
+- texto:
+    es: Que le dé una subvención en lugar del préstamo
+    en: That it gives a grant instead of the loan
+  porque:
+    es: Los bancos no dan subvenciones.
+    en: Banks do not give grants.
+- texto:
+    es: Que se lo dé sin condiciones, por ser innovadora
+    en: That it grants it unconditionally, for being innovative
+  porque:
+    es: Un banco pide garantías.
+    en: A bank asks for collateral.
+pistas:
+- es: ¿Qué puede ofrecer la startup como garantía?
+  en: What can the startup offer as collateral?
+explicacion:
+  es: 'Un [[prestamos-y-ayudas|préstamo bancario]] pide historial y garantías; a una startup suele pedirle
+    un aval personal: si la empresa no paga, pagan los fundadores.'
+  en: 'A [[prestamos-y-ayudas|bank loan]] requires a track record and collateral; from a startup it usually
+    requires a personal guarantee: if the company does not pay, the founders do.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- valoracion-antes-y-despues
+enunciado:
+  es: Un fondo invierte 200 000 € en una startup que vale 800 000 € antes de la inversión. ¿Qué parte
+    de la empresa tiene el fondo después?
+  en: A fund invests €200 000 in a startup worth €800 000 before the investment. What share of the company
+    does the fund have afterwards?
+opciones:
+- texto:
+    es: 400 %
+    en: 400%
+  porque:
+    es: Divide al revés.
+    en: It divides the wrong way round.
+- texto:
+    es: 25 %
+    en: 25%
+  porque:
+    es: Divide entre la valoración de antes.
+    en: It divides by the pre-money valuation.
+- texto:
+    es: 80 %
+    en: 80%
+  porque:
+    es: Es la parte de los socios de antes.
+    en: That is the existing partners' share.
+- texto:
+    es: 20 %
+    en: 20%
+  correcta: true
+  porque:
+    es: Después vale 800 000 + 200 000 = 1 000 000 €; 200 000 / 1 000 000 = 0,20.
+    en: Post-money is 800 000 + 200 000 = €1 000 000; 200 000 / 1 000 000 = 0,20.
+pistas:
+- es: Parte = inversión / valoración después.
+  en: Share = investment / post-money.
+explicacion:
+  es: Con la [[valoracion-antes-y-despues|valoración después]], 1 000 000 €, la parte del fondo es 200
+    000 / 1 000 000 = 20 %.
+  en: With the [[valoracion-antes-y-despues|post-money valuation]], €1 000 000, the fund's share is 200
+    000 / 1 000 000 = 20%.

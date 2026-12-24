@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- familia-y-amigos
+enunciado:
+  es: Un tío presta 15 000 € a su sobrina para su startup. ¿Qué conviene hacer?
+  en: An uncle lends his niece €15 000 for her startup. What is best to do?
+opciones:
+- texto:
+    es: Prometerle que no puede perderlo
+    en: Promise him he cannot lose it
+  porque:
+    es: Hay que explicar que se puede perder.
+    en: You must explain it could be lost.
+- texto:
+    es: No devolverlo si la empresa va mal
+    en: Not repay it if the business goes badly
+  porque:
+    es: Un préstamo se devuelve.
+    en: A loan is repaid.
+- texto:
+    es: Ponerlo por escrito, con el importe y los plazos
+    en: Put it in writing, with the amount and the terms
+  correcta: true
+  porque:
+    es: Como con cualquier inversor.
+    en: As with any investor.
+- texto:
+    es: Dejarlo de palabra, porque es familia
+    en: Leave it verbal, because it is family
+  porque:
+    es: Es lo que más daña la relación si sale mal.
+    en: That does the most damage if it goes wrong.
+pistas:
+- es: ¿Qué protege la relación?
+  en: What protects the relationship?
+explicacion:
+  es: 'Con [[familia-y-amigos|familia y amigos]], el riesgo es para la relación: por escrito, como con
+    cualquier inversor, y explicando que se puede perder todo.'
+  en: 'With [[familia-y-amigos|family and friends]], the risk is to the relationship: in writing, as with
+    any investor, and explaining everything could be lost.'

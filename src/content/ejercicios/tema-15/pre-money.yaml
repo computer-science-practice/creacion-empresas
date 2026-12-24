@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- valoracion-antes-y-despues
+enunciado:
+  es: Un inversor ofrece 150 000 € por el 25 % de una empresa. ¿Cuánto vale la empresa antes de la inversión?
+  en: An investor offers €150 000 for 25% of a company. What is the company worth before the investment?
+opciones:
+- texto:
+    es: 450 000 €
+    en: €450 000
+  correcta: true
+  porque:
+    es: Después vale 150 000 / 0,25 = 600 000 €; antes, 600 000 − 150 000 = 450 000 €.
+    en: Post-money is 150 000 / 0,25 = €600 000; pre-money, 600 000 − 150 000 = €450 000.
+- texto:
+    es: 600 000 €
+    en: €600 000
+  porque:
+    es: Es la valoración de después.
+    en: That is the post-money valuation.
+- texto:
+    es: 112 500 €
+    en: €112 500
+  porque:
+    es: Multiplica por el 75 %.
+    en: It multiplies by 75%.
+- texto:
+    es: 200 000 €
+    en: €200 000
+  porque:
+    es: Divide entre el 75 %.
+    en: It divides by 75%.
+pistas:
+- es: Primero la de después; después, se resta la inversión.
+  en: First the post-money; then subtract the investment.
+explicacion:
+  es: 'La [[valoracion-antes-y-despues|valoración antes]] es la de después menos la inversión: 600 000
+    − 150 000 = 450 000 €.'
+  en: 'The [[valoracion-antes-y-despues|pre-money valuation]] is the post-money minus the investment:
+    600 000 − 150 000 = €450 000.'

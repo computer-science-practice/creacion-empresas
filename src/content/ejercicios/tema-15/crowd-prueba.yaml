@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- crowdfunding
+enunciado:
+  es: Una empresa quiere fabricar unos auriculares, pero no sabe si se venderán. ¿Por qué le puede venir
+    bien un crowdfunding de recompensa?
+  en: A company wants to manufacture headphones, but does not know whether they will sell. Why might reward
+    crowdfunding suit it?
+opciones:
+- texto:
+    es: No tiene que fabricar los auriculares
+    en: It does not have to make the headphones
+  porque:
+    es: Tiene que entregarlos.
+    en: It must deliver them.
+- texto:
+    es: El dinero llega aunque no se alcance el objetivo
+    en: The money arrives even if the target is not reached
+  porque:
+    es: Puede no recibirse nada.
+    en: Nothing may be received.
+- texto:
+    es: Consigue dinero y la prueba de que interesan
+    en: It gets money and proof that they interest people
+  correcta: true
+  porque:
+    es: Si pagan por adelantado, interesan.
+    en: If people pay in advance, they are interested.
+- texto:
+    es: Le da participaciones a quien aporta
+    en: It gives shares to contributors
+  porque:
+    es: Eso es el de inversión.
+    en: That is equity crowdfunding.
+pistas:
+- es: ¿Qué dice que la gente pague antes de que exista?
+  en: What does it say if people pay before it exists?
+explicacion:
+  es: 'El [[crowdfunding|crowdfunding]] de recompensa es una preventa: da dinero y es una prueba de que
+    el producto interesa.'
+  en: 'Reward [[crowdfunding|crowdfunding]] is a pre-sale: it brings money and tests whether the product
+    interests people.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- deuda-o-capital
+enunciado:
+  es: Una panadería con años de beneficios necesita 30 000 € para un horno nuevo. Una startup que pierde
+    dinero necesita lo mismo. ¿Qué tiene más sentido para cada una?
+  en: A bakery with years of profits needs €30 000 for a new oven. A loss-making startup needs the same.
+    What makes most sense for each?
+opciones:
+- texto:
+    es: Préstamo para las dos, porque es más barato
+    en: A loan for both, because it is cheaper
+  porque:
+    es: La startup no puede pagar las cuotas.
+    en: The startup cannot pay the instalments.
+- texto:
+    es: Capital para la panadería; préstamo para la startup
+    en: Equity for the bakery; a loan for the startup
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Préstamo para la panadería; capital para la startup
+    en: A loan for the bakery; equity for the startup
+  correcta: true
+  porque:
+    es: La panadería puede pagar las cuotas.
+    en: The bakery can pay the instalments.
+- texto:
+    es: Capital para las dos, porque no se devuelve
+    en: Equity for both, because it is not repaid
+  porque:
+    es: La panadería cedería parte sin necesidad.
+    en: The bakery would give away a part needlessly.
+pistas:
+- es: ¿Quién puede pagar una cuota cada mes?
+  en: Who can pay an instalment every month?
+explicacion:
+  es: La [[deuda-o-capital|deuda]] conviene a quien puede pagar cada mes; una startup que pierde dinero
+    se financia sobre todo con capital.
+  en: '[[deuda-o-capital|Debt]] suits those who can pay every month; a loss-making startup is funded mainly
+    with equity.'
