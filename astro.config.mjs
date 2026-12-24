@@ -9,8 +9,9 @@ export default defineSubject({
 		{ label: { es: 'El modelo de negocio', en: 'The business model' }, topics: [9, 10, 11] },
 		{ label: { es: 'Los números', en: 'The numbers' }, topics: [12, 13, 14, 15] },
 	],
+	figures: '@computer-science-practice/toolkit/figures',
 	name: { es: 'Creación de Empresas', en: 'Entrepreneurship' },
-	starlight: { customCss: ['./src/styles/creacion-empresas.css'] },
+	starlight: { customCss: ['@computer-science-practice/toolkit/styles/figures.css', './src/styles/creacion-empresas.css'] },
 	description: {
 		es: 'Cómo se crea una empresa innovadora: emprender con incertidumbre, validar el problema y la solución con clientes, el modelo de negocio, la demanda, los costes, la tesorería y la financiación.',
 		en: 'How an innovative company is created: starting up under uncertainty, validating the problem and the solution with customers, the business model, demand, costs, cash flow and funding.',
