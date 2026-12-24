@@ -1,0 +1,15 @@
+nombre: { es: "Punto de equilibrio", en: "Break-even point" }
+tipo: regla
+definicion:
+  es: 'La cantidad que hay que vender para no ganar ni perder: costes fijos / margen de contribución, redondeado hacia arriba. Por debajo hay pérdidas; por encima, beneficios. Para ganar una cantidad, unidades = (fijos + beneficio que se quiere) / margen de contribución.'
+  en: 'The quantity that must be sold to neither gain nor lose: fixed costs / contribution margin, rounded up. Below it there are losses; above it, profits. To make a given profit, units = (fixed costs + desired profit) / contribution margin.'
+ejemplo:
+  es: 'Turnia: 10 200 / 34 = 300 clínicas, con 12 000 € de ingresos y de costes. Para ganar 1700 € al mes, (10 200 + 1700) / 34 = 350 clínicas.'
+  en: 'Turnia: 10 200 / 34 = 300 clinics, with €12 000 of revenue and of costs. To make €1700 a month, (10 200 + 1700) / 34 = 350 clinics.'
+alias: { es: ["umbral de rentabilidad", "break-even", "no ganar ni perder", "unidades para ganar"], en: ["break-even", "breakeven", "break even", "units for a target profit"] }
+relacionados: [margen-de-contribucion, punto-de-equilibrio-en-euros, margen-de-seguridad, { id: organizaciones/punto-muerto, nombre: { es: "Punto muerto", en: "Break-even point" } }]
+errores:
+  - es: 'Dividir los fijos entre el precio en lugar de entre el margen de contribución.'
+    en: 'Dividing the fixed costs by the price instead of by the contribution margin.'
+  - es: 'Redondear hacia abajo: con una unidad menos todavía hay pérdidas.'
+    en: 'Rounding down: with one unit fewer there are still losses.'

@@ -1,0 +1,13 @@
+nombre: { es: "Margen de seguridad", en: "Margin of safety" }
+tipo: regla
+definicion:
+  es: 'Cuánto pueden bajar las ventas previstas antes de entrar en pérdidas: (ventas previstas − punto de equilibrio) / ventas previstas. Un margen pequeño quiere decir que cualquier error en la previsión lleva a pérdidas.'
+  en: 'How far expected sales can fall before making a loss: (expected sales − break-even point) / expected sales. A small margin means any error in the forecast leads to losses.'
+ejemplo:
+  es: 'Turnia espera 450 clínicas y su punto de equilibrio es 300: (450 − 300) / 450 ≈ 33 %.'
+  en: 'Turnia expects 450 clinics and its break-even point is 300: (450 − 300) / 450 ≈ 33%.'
+alias: { es: ["seguridad", "colchón de ventas"], en: ["safety margin", "sales cushion"] }
+relacionados: [punto-de-equilibrio, prevision-de-ventas]
+errores:
+  - es: 'Dividir entre el punto de equilibrio en lugar de entre las ventas previstas.'
+    en: 'Dividing by the break-even point instead of by expected sales.'

@@ -31,6 +31,6 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 ## Los números
 
 12. [Estimar la demanda](tema-12/)
-13. Costes y punto de equilibrio
+13. [Costes y punto de equilibrio](tema-13/)
 14. Tesorería y plan económico-financiero
 15. Financiar la empresa

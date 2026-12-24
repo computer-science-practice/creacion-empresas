@@ -31,6 +31,6 @@ A condensed version of each topic, for revision.
 ## The numbers
 
 12. [Estimating demand](tema-12/)
-13. Costs and the break-even point
+13. [Costs and the break-even point](tema-13/)
 14. Cash flow and the financial plan
 15. Funding the company

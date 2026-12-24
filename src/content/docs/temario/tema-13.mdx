@@ -1,0 +1,186 @@
+---
+title: 'Tema 13. Costes y punto de equilibrio'
+description: Los costes fijos y variables, el margen de contribución, el punto de equilibrio en unidades y en euros, las ventas para ganar una cantidad, el margen de seguridad y el precio mínimo.
+sidebar:
+  label: '13. Costes y punto de equilibrio'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El tema 12 decía cuántos clientes puede tener Turnia y cuándo. Falta saber **cuántos necesita**: a partir de
+cuántas clínicas lo que entra cubre lo que sale. Es el [[organizaciones/punto-muerto|punto muerto]] que se vio en
+Empresas y Organizaciones; aquí se trata con más detalle, porque para una empresa que empieza es una de las
+cifras más importantes.
+
+<Explica concepto="costes-fijos-y-variables">
+
+## Costes fijos y variables
+
+Los costes se separan según cambien o no con lo que se vende:
+
+- Los **costes fijos** no dependen de cuánto se vende: el alquiler, los sueldos, los seguros, las herramientas.
+  Se pagan aunque no se venda nada.
+- Los **costes variables** crecen con cada unidad vendida: los materiales de cada producto, la comisión del banco
+  por cada cobro, los mensajes y servidores de cada cliente.
+
+**Ejemplo.** Los costes de Turnia al mes:
+
+| Coste | Tipo | Al mes |
+|---|---|---|
+| Sueldos de Nerea e Ilyas | Fijo | 5400 € |
+| Coworking y herramientas | Fijo | 800 € |
+| Anuncios y ferias (tema 11) | Fijo | 4000 € |
+| Mensajes y servidores de cada clínica (tema 10) | Variable | 6 € por clínica |
+
+Los fijos suman 10 200 € al mes. El gasto en captar clientes se trata aquí como fijo porque es un presupuesto que
+se decide cada mes, venda lo que venda.
+
+El **coste total** es la suma de los dos:
+
+$$
+\text{coste total} = \text{costes fijos} + \text{coste variable por unidad} \cdot \text{unidades}
+$$
+
+Con 100 clínicas: $10\,200 + 6 \cdot 100 = 10\,800$ € al mes.
+
+Dos matices:
+
+- Los fijos lo son **dentro de un margen**: si Turnia pasa de 300 a 3000 clínicas, necesitará más gente, y los
+  fijos subirán de golpe.
+- Algunos costes son **mixtos**: una tarifa de teléfono con una cuota fija y un precio por llamada. Se separan en
+  su parte fija y su parte variable.
+
+</Explica>
+
+<Explica concepto="margen-de-contribucion">
+
+## El margen de contribución
+
+El **margen de contribución** de una unidad es lo que queda de su precio después de pagar su coste variable:
+
+$$
+\text{margen de contribución} = \text{precio} - \text{coste variable por unidad}
+$$
+
+Es lo que cada unidad **aporta para pagar los costes fijos**; cuando están pagados, es beneficio. En Turnia,
+$40 - 6 = 34$ € por clínica al mes.
+
+También se da como **porcentaje del precio**: $34 : 40 = 0{,}85$. De cada euro que paga una clínica, 85 céntimos
+van a pagar los fijos.
+
+</Explica>
+
+<Explica concepto="punto-de-equilibrio">
+
+## El punto de equilibrio
+
+El **punto de equilibrio** es la cantidad que hay que vender para **no ganar ni perder**: los ingresos son justo
+iguales al coste total. Cada unidad aporta su margen de contribución, así que hacen falta las que cubren los
+fijos:
+
+$$
+\text{punto de equilibrio} = \frac{\text{costes fijos}}{\text{margen de contribución}}
+$$
+
+**Ejemplo.** Turnia necesita $10\,200 : 34 = 300$ clínicas. Con 300, ingresa $300 \cdot 40 = 12\,000$ € y gasta
+$10\,200 + 6 \cdot 300 = 12\,000$ €.
+
+Si sale un número con decimales, se redondea **hacia arriba**: con 10 000 € de fijos haría falta
+$10\,000 : 34 \approx 294{,}1$, y con 294 clínicas todavía perdería algo; hacen falta 295.
+
+<Grafica
+  descripcion="Ingresos y costes de Turnia al mes según las clínicas, de 0 a 400. Los costes fijos son una recta horizontal en 10 200 €. El coste total empieza en 10 200 € y sube 6 € por clínica. Los ingresos empiezan en 0 y suben 40 € por clínica. Se cortan en 300 clínicas y 12 000 €, el punto de equilibrio. A la izquierda, donde el coste está por encima de los ingresos, hay pérdidas; a la derecha, beneficios."
+  x={[0, 400]} y={[0, 16000]} paso={[50, 2000]} marcas={[2, 2]} ejes={['clínicas', '€ al mes']}
+  curvas={[
+    { f: '40*x', etiqueta: 'Ingresos', color: 1 },
+    { f: '10200 + 6*x', etiqueta: 'Coste total', color: 0 },
+    { f: '10200', etiqueta: 'Costes fijos', color: 0, discontinua: true },
+  ]}
+  areas={[
+    { f: '10200 + 6*x', g: '40*x', desde: 0, hasta: 300, color: 3 },
+    { f: '40*x', g: '10200 + 6*x', desde: 300, hasta: 400, color: 2 },
+  ]}
+  puntos={[{ x: 300, y: 12000, etiqueta: 'Punto de equilibrio', lado: 'no' }]}
+  pie="A la izquierda del punto, pérdidas (morado); a la derecha, beneficios (verde)."
+/>
+
+Por debajo de 300 clínicas, la recta del coste va por encima de la de los ingresos: hay **pérdidas**. Por encima,
+**beneficios**. Cada clínica de más deja 34 € de beneficio; cada una de menos, 34 € de pérdida.
+
+### Para ganar una cantidad
+
+La misma cuenta sirve para saber cuánto hay que vender para **ganar** algo: el margen tiene que cubrir los fijos y,
+además, ese beneficio.
+
+$$
+\text{unidades} = \frac{\text{costes fijos} + \text{beneficio que se quiere}}{\text{margen de contribución}}
+$$
+
+Para ganar 1700 € al mes, Turnia necesita $(10\,200 + 1700) : 34 = 350$ clínicas.
+
+</Explica>
+
+<Explica concepto="punto-de-equilibrio-en-euros">
+
+### En euros
+
+A veces interesa el punto de equilibrio en **euros de ventas**, sobre todo si se venden muchos productos con
+precios distintos. Se puede multiplicar las unidades por el precio, $300 \cdot 40 = 12\,000$ €, o dividir los
+fijos entre el margen en porcentaje:
+
+$$
+\text{ventas de equilibrio} = \frac{\text{costes fijos}}{\text{margen de contribución en porcentaje}} = \frac{10\,200}{0{,}85} = 12\,000 \text{ €}
+$$
+
+Las dos dan lo mismo. La segunda sirve, por ejemplo, para una tienda con cientos de productos: si de media el 40 %
+de cada venta es margen y tiene 6000 € de fijos al mes, necesita vender $6000 : 0{,}40 = 15\,000$ € al mes.
+
+</Explica>
+
+<Explica concepto="margen-de-seguridad">
+
+## El margen de seguridad
+
+El **margen de seguridad** dice cuánto pueden **bajar** las ventas previstas antes de entrar en pérdidas:
+
+$$
+\text{margen de seguridad} = \frac{\text{ventas previstas} - \text{punto de equilibrio}}{\text{ventas previstas}}
+$$
+
+**Ejemplo.** Turnia espera tener 450 clínicas en tres años (tema 12): $(450 - 300) : 450 \approx 0{,}33$. Aunque
+tenga un tercio menos de lo previsto, no perderá dinero. Un margen pequeño quiere decir que cualquier error en la
+previsión lleva a pérdidas.
+
+</Explica>
+
+<Explica concepto="precio-minimo">
+
+## El precio mínimo
+
+Lo mismo se puede mirar desde el precio. Para unas ventas dadas, el **precio mínimo** es el que cubre el coste
+variable de cada unidad y su parte de los fijos:
+
+$$
+\text{precio mínimo} = \text{coste variable por unidad} + \frac{\text{costes fijos}}{\text{unidades}}
+$$
+
+**Ejemplo.** Con las 450 clínicas previstas, Turnia no podría bajar de $6 + 10\,200 : 450 \approx 28{,}67$ € al
+mes. Con solo 200, el mínimo sería $6 + 10\,200 : 200 = 57$ €: con pocas clínicas, cada una tiene que cargar con
+una parte mayor de los fijos.
+
+Por debajo del **coste variable** no se debería vender nunca: cada venta haría perder dinero, por muchas que se
+hagan. Recuerda el suelo del precio por el valor, en el tema 10.
+
+</Explica>
+
+## Para practicar
+
+- Una panadería tiene 4500 € de costes fijos al mes. Cada barra le cuesta 0,30 € de harina y energía y la vende a
+  1,20 €. ¿Cuántas barras tiene que vender al mes para no perder dinero? ¿Y para ganar 900 €?
+- Una academia cobra 60 € al mes por alumno, cada alumno le cuesta 15 € en materiales y tiene 5400 € de fijos.
+  Calcula el punto de equilibrio en alumnos y en euros. Si espera 180 alumnos, ¿cuál es su margen de seguridad?
+- Una tienda en línea tiene un margen de contribución del 25 % y 3000 € de fijos al mes. ¿Cuánto tiene que
+  vender?
+- Si Turnia subiera los anuncios hasta 5900 € al mes, ¿cuántas clínicas necesitaría para no perder dinero?

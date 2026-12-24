@@ -1,0 +1,15 @@
+nombre: { es: "Punto de equilibrio en euros", en: "Break-even sales" }
+tipo: regla
+definicion:
+  es: 'Las ventas en euros con las que no se gana ni se pierde: las unidades del punto de equilibrio por el precio, o los costes fijos entre el margen de contribución en porcentaje. Sirve cuando se venden muchos productos con precios distintos.'
+  en: 'The sales in euros at which there is neither gain nor loss: the break-even units times the price, or the fixed costs divided by the contribution margin as a percentage. It is useful when many products with different prices are sold.'
+ejemplo:
+  es: 'Turnia: 300 · 40 = 12 000 €, o 10 200 / 0,85 = 12 000 €. Una tienda con un margen medio del 40 % y 6000 € de fijos necesita 6000 / 0,40 = 15 000 € al mes.'
+  en: 'Turnia: 300 · 40 = €12 000, or 10 200 / 0,85 = €12 000. A shop with an average margin of 40% and €6000 of fixed costs needs 6000 / 0,40 = €15 000 a month.'
+alias: { es: ["ventas de equilibrio", "punto de equilibrio en ventas", "umbral en euros"], en: ["break-even revenue", "break-even point in sales", "break-even in euros"] }
+relacionados: [punto-de-equilibrio, margen-de-contribucion]
+errores:
+  - es: 'Dividir los fijos entre el margen en euros de una unidad y dar el resultado como euros: eso son unidades.'
+    en: 'Dividing the fixed costs by one unit''s margin in euros and giving the result in euros: those are units.'
+  - es: 'Dividir entre el porcentaje del coste variable en lugar del margen.'
+    en: 'Dividing by the variable cost percentage instead of the margin.'

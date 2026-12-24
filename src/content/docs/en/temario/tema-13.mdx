@@ -1,0 +1,187 @@
+---
+title: 'Topic 13. Costs and the break-even point'
+description: Fixed and variable costs, the contribution margin, the break-even point in units and in euros, the sales needed to make a given profit, the margin of safety and the minimum price.
+sidebar:
+  label: '13. Costs and the break-even point'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Topic 12 said how many customers Turnia can have and when. What is still missing is **how many it needs**: from
+how many clinics what comes in covers what goes out. This is the [[organizaciones/punto-muerto|break-even
+point]] seen in Business and Organisations; here it is covered in more detail, because for a company that is
+starting out it is one of the most important figures.
+
+<Explica concepto="costes-fijos-y-variables">
+
+## Fixed and variable costs
+
+Costs are separated according to whether or not they change with how much is sold:
+
+- **Fixed costs** do not depend on how much is sold: rent, salaries, insurance, tools. They are paid even if
+  nothing is sold.
+- **Variable costs** grow with each unit sold: the materials for each product, the bank fee on each payment,
+  the messages and servers for each customer.
+
+**Example.** Turnia's costs per month:
+
+| Cost | Type | Per month |
+|---|---|---|
+| Nerea and Ilyas's salaries | Fixed | €5400 |
+| Coworking and tools | Fixed | €800 |
+| Adverts and trade fairs (topic 11) | Fixed | €4000 |
+| Messages and servers for each clinic (topic 10) | Variable | €6 per clinic |
+
+The fixed costs add up to €10 200 a month. Spending on winning customers is treated as fixed here because it is
+a budget decided each month, whatever is sold.
+
+The **total cost** is the sum of the two:
+
+$$
+\text{total cost} = \text{fixed costs} + \text{variable cost per unit} \cdot \text{units}
+$$
+
+With 100 clinics: $10\,200 + 6 \cdot 100 = 10\,800$ € a month.
+
+Two caveats:
+
+- Fixed costs are fixed **within a range**: if Turnia goes from 300 to 3000 clinics, it will need more people,
+  and fixed costs will jump.
+- Some costs are **mixed**: a phone tariff with a fixed fee and a price per call. They are split into their
+  fixed and variable parts.
+
+</Explica>
+
+<Explica concepto="margen-de-contribucion">
+
+## The contribution margin
+
+The **contribution margin** of a unit is what is left of its price after paying its variable cost:
+
+$$
+\text{contribution margin} = \text{price} - \text{variable cost per unit}
+$$
+
+It is what each unit **contributes to paying the fixed costs**; once they are paid, it is profit. At Turnia,
+$40 - 6 = 34$ € per clinic a month.
+
+It is also given as a **percentage of the price**: $34 : 40 = 0{,}85$. Of every euro a clinic pays, 85 cents go
+to paying the fixed costs.
+
+</Explica>
+
+<Explica concepto="punto-de-equilibrio">
+
+## The break-even point
+
+The **break-even point** is the quantity that must be sold to **neither gain nor lose**: revenue is exactly
+equal to total cost. Each unit contributes its contribution margin, so you need the number that covers the fixed
+costs:
+
+$$
+\text{break-even point} = \frac{\text{fixed costs}}{\text{contribution margin}}
+$$
+
+**Example.** Turnia needs $10\,200 : 34 = 300$ clinics. With 300, it takes in $300 \cdot 40 = 12\,000$ € and
+spends $10\,200 + 6 \cdot 300 = 12\,000$ €.
+
+If the result has decimals, it is rounded **up**: with €10 000 of fixed costs it would need
+$10\,000 : 34 \approx 294{,}1$, and with 294 clinics it would still lose a little; it needs 295.
+
+<Grafica
+  descripcion="Turnia's monthly revenue and costs by number of clinics, from 0 to 400. Fixed costs are a horizontal line at €10 200. Total cost starts at €10 200 and rises €6 per clinic. Revenue starts at 0 and rises €40 per clinic. They cross at 300 clinics and €12 000, the break-even point. To the left, where cost is above revenue, there are losses; to the right, profits."
+  x={[0, 400]} y={[0, 16000]} paso={[50, 2000]} marcas={[2, 2]} ejes={['clinics', '€ a month']}
+  curvas={[
+    { f: '40*x', etiqueta: 'Revenue', color: 1 },
+    { f: '10200 + 6*x', etiqueta: 'Total cost', color: 0 },
+    { f: '10200', etiqueta: 'Fixed costs', color: 0, discontinua: true },
+  ]}
+  areas={[
+    { f: '10200 + 6*x', g: '40*x', desde: 0, hasta: 300, color: 3 },
+    { f: '40*x', g: '10200 + 6*x', desde: 300, hasta: 400, color: 2 },
+  ]}
+  puntos={[{ x: 300, y: 12000, etiqueta: 'Break-even point', lado: 'no' }]}
+  pie="To the left of the point, losses (purple); to the right, profits (green)."
+/>
+
+Below 300 clinics, the cost line is above the revenue line: there are **losses**. Above it, **profits**. Each
+extra clinic brings €34 of profit; each one fewer, €34 of loss.
+
+### To make a given profit
+
+The same calculation tells you how much must be sold to **make** a profit: the margin has to cover the fixed
+costs and, on top of that, that profit.
+
+$$
+\text{units} = \frac{\text{fixed costs} + \text{desired profit}}{\text{contribution margin}}
+$$
+
+To make €1700 a month, Turnia needs $(10\,200 + 1700) : 34 = 350$ clinics.
+
+</Explica>
+
+<Explica concepto="punto-de-equilibrio-en-euros">
+
+### In euros
+
+Sometimes the break-even point is wanted in **euros of sales**, especially when many products with different
+prices are sold. You can multiply the units by the price, $300 \cdot 40 = 12\,000$ €, or divide the fixed costs
+by the margin as a percentage:
+
+$$
+\text{break-even sales} = \frac{\text{fixed costs}}{\text{contribution margin as a percentage}} = \frac{10\,200}{0{,}85} = 12\,000 \text{ €}
+$$
+
+Both give the same. The second is useful, for example, for a shop with hundreds of products: if on average 40%
+of each sale is margin and it has €6000 of fixed costs a month, it needs to sell $6000 : 0{,}40 = 15\,000$ € a
+month.
+
+</Explica>
+
+<Explica concepto="margen-de-seguridad">
+
+## The margin of safety
+
+The **margin of safety** says how far expected sales can **fall** before making a loss:
+
+$$
+\text{margin of safety} = \frac{\text{expected sales} - \text{break-even point}}{\text{expected sales}}
+$$
+
+**Example.** Turnia expects to have 450 clinics in three years (topic 12): $(450 - 300) : 450 \approx 0{,}33$.
+Even with a third fewer than expected, it will not lose money. A small margin means any error in the forecast
+leads to losses.
+
+</Explica>
+
+<Explica concepto="precio-minimo">
+
+## The minimum price
+
+The same can be looked at from the price. For a given level of sales, the **minimum price** is the one that
+covers each unit's variable cost and its share of the fixed costs:
+
+$$
+\text{minimum price} = \text{variable cost per unit} + \frac{\text{fixed costs}}{\text{units}}
+$$
+
+**Example.** With the 450 clinics expected, Turnia could not go below $6 + 10\,200 : 450 \approx 28{,}67$ € a
+month. With only 200, the minimum would be $6 + 10\,200 : 200 = 57$ €: with few clinics, each one has to carry a
+larger share of the fixed costs.
+
+You should never sell below the **variable cost**: each sale would lose money, however many are made. Remember
+the floor of value-based pricing in topic 10.
+
+</Explica>
+
+## Practice
+
+- A bakery has €4500 of fixed costs a month. Each loaf costs it €0,30 in flour and energy and it sells it for
+  €1,20. How many loaves must it sell a month not to lose money? And to make €900?
+- A school charges €60 a month per student, each student costs it €15 in materials and it has €5400 of fixed
+  costs. Calculate the break-even point in students and in euros. If it expects 180 students, what is its margin
+  of safety?
+- An online shop has a contribution margin of 25% and €3000 of fixed costs a month. How much must it sell?
+- If Turnia raised its advertising to €5900 a month, how many clinics would it need not to lose money?

@@ -1,0 +1,15 @@
+nombre: { es: "Margen de contribución", en: "Contribution margin" }
+tipo: regla
+definicion:
+  es: 'Lo que queda del precio de una unidad después de pagar su coste variable: precio − coste variable por unidad. Es lo que cada unidad aporta para pagar los fijos y, cuando están pagados, beneficio. En porcentaje, se divide entre el precio.'
+  en: 'What is left of the price of a unit after paying its variable cost: price − variable cost per unit. It is what each unit contributes to paying the fixed costs and, once they are paid, profit. As a percentage, it is divided by the price.'
+ejemplo:
+  es: 'En Turnia, 40 − 6 = 34 € por clínica al mes; en porcentaje, 34 / 40 = 85 %.'
+  en: 'At Turnia, 40 − 6 = €34 per clinic a month; as a percentage, 34 / 40 = 85%.'
+alias: { es: ["margen unitario", "margen de contribución unitario", "contribución", "margen en porcentaje"], en: ["unit margin", "unit contribution margin", "contribution", "contribution margin ratio"] }
+relacionados: [costes-fijos-y-variables, punto-de-equilibrio]
+errores:
+  - es: 'Restar también los costes fijos al precio de cada unidad: el margen de contribución solo resta el variable.'
+    en: 'Also subtracting the fixed costs from each unit''s price: the contribution margin only subtracts the variable cost.'
+  - es: 'Confundirlo con el beneficio: solo es beneficio cuando los fijos ya están cubiertos.'
+    en: 'Confusing it with profit: it is only profit once the fixed costs are covered.'

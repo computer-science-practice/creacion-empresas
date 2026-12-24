@@ -1,0 +1,15 @@
+nombre: { es: "Precio mínimo", en: "Minimum price" }
+tipo: regla
+definicion:
+  es: 'Para unas ventas dadas, el precio que cubre el coste variable de cada unidad y su parte de los fijos: coste variable por unidad + costes fijos / unidades. Cuantas menos unidades, más alto. Por debajo del coste variable no se debe vender nunca.'
+  en: 'For a given level of sales, the price that covers each unit''s variable cost and its share of the fixed costs: variable cost per unit + fixed costs / units. The fewer the units, the higher it is. You should never sell below the variable cost.'
+ejemplo:
+  es: 'Con 450 clínicas, Turnia no puede bajar de 6 + 10 200 / 450 ≈ 28,67 € al mes; con 200, de 6 + 10 200 / 200 = 57 €.'
+  en: 'With 450 clinics, Turnia cannot go below 6 + 10 200 / 450 ≈ €28,67 a month; with 200, below 6 + 10 200 / 200 = €57.'
+alias: { es: ["precio de equilibrio", "precio que cubre los costes", "vender por debajo del coste"], en: ["break-even price", "price that covers costs", "selling below cost"] }
+relacionados: [costes-fijos-y-variables, precio-por-costes, punto-de-equilibrio]
+errores:
+  - es: 'Olvidar la parte de los fijos y quedarse con el coste variable.'
+    en: 'Forgetting the share of fixed costs and keeping only the variable cost.'
+  - es: 'Repartir los fijos entre todas las unidades del mercado y no entre las que se venderán.'
+    en: 'Spreading the fixed costs over all the units in the market rather than those that will be sold.'

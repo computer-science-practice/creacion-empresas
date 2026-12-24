@@ -1,0 +1,15 @@
+nombre: { es: "Costes fijos y variables", en: "Fixed and variable costs" }
+tipo: definicion
+definicion:
+  es: 'Los costes fijos no dependen de cuánto se vende (alquiler, sueldos, seguros) y se pagan aunque no se venda nada; los variables crecen con cada unidad (materiales, comisiones por cobro). Coste total = fijos + coste variable por unidad · unidades. Los fijos lo son dentro de un margen, y los costes mixtos se separan en sus dos partes.'
+  en: 'Fixed costs do not depend on how much is sold (rent, salaries, insurance) and are paid even if nothing is sold; variable costs grow with each unit (materials, payment fees). Total cost = fixed + variable cost per unit · units. Fixed costs are fixed only within a range, and mixed costs are split into their two parts.'
+ejemplo:
+  es: 'Turnia tiene 10 200 € de fijos al mes (sueldos, coworking, anuncios y ferias) y 6 € variables por clínica. Con 100 clínicas, el coste total es 10 200 + 6 · 100 = 10 800 €.'
+  en: 'Turnia has €10 200 of fixed costs a month (salaries, coworking, adverts and fairs) and €6 of variable cost per clinic. With 100 clinics, the total cost is 10 200 + 6 · 100 = €10 800.'
+alias: { es: ["costes fijos", "costes variables", "coste fijo", "coste variable", "coste total", "costes mixtos"], en: ["fixed costs", "variable costs", "fixed cost", "variable cost", "total cost", "mixed costs"] }
+relacionados: [margen-de-contribucion, punto-de-equilibrio, { id: organizaciones/punto-muerto, nombre: { es: "Punto muerto", en: "Break-even point" } }]
+errores:
+  - es: 'Tomar un sueldo o un alquiler por variable porque cambia de un año a otro: es fijo si no depende de lo que se vende.'
+    en: 'Taking a salary or rent as variable because it changes from one year to the next: it is fixed if it does not depend on how much is sold.'
+  - es: 'Olvidar multiplicar el coste variable por las unidades al calcular el coste total.'
+    en: 'Forgetting to multiply the variable cost by the units when calculating the total cost.'

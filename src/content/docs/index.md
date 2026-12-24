@@ -56,6 +56,6 @@ orden.
 ### Los números
 
 12. [Estimar la demanda](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
-13. Costes y punto de equilibrio
+13. [Costes y punto de equilibrio](temario/tema-13/) · [resumen](resumen/tema-13/)
 14. Tesorería y plan económico-financiero
 15. Financiar la empresa
