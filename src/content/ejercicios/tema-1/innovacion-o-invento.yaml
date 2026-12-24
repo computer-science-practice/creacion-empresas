@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- innovacion
+enunciado:
+  es: ¿Qué le falta a un invento para ser una innovación?
+  en: What does an invention lack to be an innovation?
+opciones:
+- texto:
+    es: Que lo patente una gran empresa
+    en: That a large company patents it
+  porque:
+    es: Una patente protege un invento, pero no lo pone en uso.
+    en: A patent protects an invention, but does not put it into use.
+- texto:
+    es: Que lo publique una universidad
+    en: That a university publishes it
+  porque:
+    es: Publicarlo lo da a conocer, pero no hace que se use.
+    en: Publishing it makes it known, but does not make it used.
+- texto:
+    es: Que use una tecnología avanzada
+    en: That it uses an advanced technology
+  porque:
+    es: Muchas innovaciones no tienen nada de avanzado.
+    en: Many innovations have nothing advanced about them.
+- texto:
+    es: Que llegue a usarse y aporte valor
+    en: That it gets used and adds value
+  correcta: true
+  porque:
+    es: Una innovación se reconoce porque se usa.
+    en: An innovation is recognised because it gets used.
+pistas:
+- es: ¿Qué pasa con un invento que se queda en un cajón?
+  en: What happens to an invention left in a drawer?
+explicacion:
+  es: Una [[innovacion|innovación]] es algo nuevo o mejorado que llega a usarse y aporta valor; un invento
+    sin uso no lo es.
+  en: An [[innovacion|innovation]] is something new or improved that gets used and adds value; an unused
+    invention is not one.

@@ -1,0 +1,14 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de tipo test de Creación de Empresas.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Preguntas interactivas de tipo test, cada una ligada a los conceptos que practica. Se corrigen al
+momento y explican por qué cada opción es correcta o no. Muchas tratan de un caso corto o de un cálculo.
+
+## Emprender
+
+1. [Emprender e innovar](tema-1/) · [examen](tema-1/examen/)

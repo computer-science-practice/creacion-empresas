@@ -24,6 +24,8 @@ docente de tu asignatura.
 - **Conceptos**: una ficha por definición, método o herramienta. Los términos enlazados del texto abren
   una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
+- **[Ejercicios](ejercicios/)**: preguntas de tipo test de cada tema, muchas sobre un caso corto o un cálculo,
+  con pistas y la explicación de cada opción, y un examen por tema.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 Los temas se publican uno a uno. Cada uno se apoya en los anteriores, así que lo mejor es seguir el
@@ -33,7 +35,7 @@ orden.
 
 ### Emprender
 
-1. [Emprender e innovar](temario/tema-1/) · [resumen](resumen/tema-1/)
+1. [Emprender e innovar](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
 2. El equipo fundador
 3. Trabajar con incertidumbre
 

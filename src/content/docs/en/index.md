@@ -24,6 +24,8 @@ it with the syllabus of your own course.
 - **Concepts**: one card per definition, method or tool. Linked terms in the text open a small window
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **[Exercises](ejercicios/)**: multiple-choice questions for each topic, many about a short case or a
+  calculation, with hints and an explanation of each option, and an exam for each topic.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 Topics are published one at a time. Each one builds on the previous ones, so it is best to follow the
@@ -33,7 +35,7 @@ order.
 
 ### Starting up
 
-1. [Entrepreneurship and innovation](temario/tema-1/) · [summary](resumen/tema-1/)
+1. [Entrepreneurship and innovation](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
 2. The founding team
 3. Working under uncertainty
 

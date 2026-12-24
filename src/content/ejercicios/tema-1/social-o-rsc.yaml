@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- emprendimiento-social
+enunciado:
+  es: Un banco dona cada año el 1 % de sus beneficios a proyectos de reforestación. Una empresa nueva
+    vende muebles hechos con madera recogida de podas para reducir la quema de restos, y reinvierte sus
+    beneficios en recoger más. ¿Qué es cada caso, en ese orden?
+  en: A bank donates 1% of its profits to reforestation projects every year. A new company sells furniture
+    made with wood collected from pruning to reduce the burning of waste, and reinvests its profits in
+    collecting more. What is each case, in that order?
+opciones:
+- texto:
+    es: Emprendimiento social del banco y una empresa normal
+    en: The bank's social entrepreneurship and an ordinary company
+  porque:
+    es: 'Está al revés: el problema ambiental es la razón de ser de la empresa de muebles.'
+    en: 'It is the other way round: the environmental problem is the furniture company''s reason to exist.'
+- texto:
+    es: Responsabilidad social del banco y emprendimiento social
+    en: The bank's social responsibility and social entrepreneurship
+  correcta: true
+  porque:
+    es: El banco gestiona sus efectos; la empresa de muebles nace para resolver el problema.
+    en: The bank manages its effects; the furniture company is born to solve the problem.
+- texto:
+    es: Emprendimiento social en los dos casos
+    en: Social entrepreneurship in both cases
+  porque:
+    es: 'El fin del banco no es reforestar: lo hace además de su negocio.'
+    en: 'The bank''s purpose is not reforestation: it does it alongside its business.'
+- texto:
+    es: Intraemprendimiento y emprendimiento social
+    en: Intrapreneurship and social entrepreneurship
+  porque:
+    es: Donar dinero no es lanzar un proyecto nuevo dentro del banco.
+    en: Donating money is not launching a new project within the bank.
+pistas:
+- es: ¿En cuál de los dos el problema ambiental es la razón de ser del negocio?
+  en: In which of the two is the environmental problem the business's reason to exist?
+explicacion:
+  es: En el [[emprendimiento-social|emprendimiento social]], el problema es el fin del negocio. La responsabilidad
+    social es cómo cualquier empresa gestiona sus efectos, sea cual sea su fin.
+  en: In [[emprendimiento-social|social entrepreneurship]], the problem is the business's purpose. Social
+    responsibility is how any company manages its effects, whatever its purpose.

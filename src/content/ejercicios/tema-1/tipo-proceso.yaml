@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-innovacion
+enunciado:
+  es: 'Un supermercado cambia la forma de reponer: unas cámaras avisan cuando un estante se vacía y el
+    reponedor recibe el aviso en el móvil. Los clientes compran lo mismo, al mismo precio. ¿Qué tipo de
+    innovación es para el supermercado?'
+  en: 'A supermarket changes the way it restocks: cameras alert when a shelf empties and the restocker
+    gets the alert on their phone. Customers buy the same things at the same price. What type of innovation
+    is it for the supermarket?'
+opciones:
+- texto:
+    es: De modelo de negocio
+    en: Business model
+  porque:
+    es: Cobra y gana dinero igual que antes.
+    en: It charges and makes money as before.
+- texto:
+    es: De proceso
+    en: Process
+  correcta: true
+  porque:
+    es: Cambia cómo trabaja por dentro, no lo que vende.
+    en: It changes how it works internally, not what it sells.
+- texto:
+    es: No es una innovación, porque el cliente no nota nada
+    en: It is not an innovation, because the customer notices nothing
+  porque:
+    es: Una innovación de proceso aporta valor aunque el cliente no la vea.
+    en: A process innovation adds value even if the customer does not see it.
+- texto:
+    es: De producto
+    en: Product
+  porque:
+    es: Los clientes compran lo mismo.
+    en: Customers buy the same things.
+pistas:
+- es: ¿Cambia lo que se vende, cómo se trabaja o cómo se cobra?
+  en: Does what is sold change, how work is done or how it charges?
+explicacion:
+  es: Una forma nueva de producir, entregar u organizar el trabajo es una innovación de proceso, uno de
+    los [[tipos-de-innovacion|tipos de innovación]].
+  en: A new way of producing, delivering or organising work is a process innovation, one of the [[tipos-de-innovacion|types
+    of innovation]].

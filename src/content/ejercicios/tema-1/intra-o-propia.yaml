@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- intraemprendimiento
+- emprender
+enunciado:
+  es: Un equipo de una empresa de videojuegos crea, con presupuesto de la empresa, un juego para aprender
+    idiomas. Funciona tan bien que la empresa crea una sociedad nueva para él, con el equipo al frente
+    y la empresa como dueña. ¿Qué es?
+  en: A team at a video game company creates, with the company's budget, a game for learning languages.
+    It works so well that the company creates a new company for it, with the team in charge and the company
+    as owner. What is it?
+opciones:
+- texto:
+    es: No es emprender, porque el equipo no arriesga dinero
+    en: It is not entrepreneurship, because the team risks no money
+  porque:
+    es: 'Se emprende aunque el dinero sea de otro: el equipo arriesga su tiempo y su reputación.'
+    en: 'It is entrepreneurship even if the money is someone else''s: the team risks its time and its
+      reputation.'
+- texto:
+    es: 'Intraemprendimiento: la empresa pone los medios y es la dueña'
+    en: 'Intrapreneurship: the company provides the means and owns it'
+  correcta: true
+  porque:
+    es: La sociedad nueva no cambia quién pone el riesgo y de quién es.
+    en: The new company does not change who takes the risk and who owns it.
+- texto:
+    es: 'Emprendimiento por cuenta propia: hay una empresa nueva'
+    en: 'Entrepreneurship on their own account: there is a new company'
+  porque:
+    es: La empresa nueva es de la empresa de videojuegos, no del equipo.
+    en: The new company belongs to the video game company, not the team.
+- texto:
+    es: Emprendimiento social, porque sirve para aprender
+    en: Social entrepreneurship, because it is for learning
+  porque:
+    es: Enseñar idiomas es su producto, no un problema social que sea su fin.
+    en: Teaching languages is its product, not a social problem that is its purpose.
+pistas:
+- es: ¿Quién pone los medios y de quién es el negocio?
+  en: Who provides the means and who owns the business?
+explicacion:
+  es: El [[intraemprendimiento|intraemprendimiento]] se reconoce por quién pone los medios y de quién
+    es el negocio, aunque al final se cree una sociedad aparte. Sigue siendo [[emprender|emprender]].
+  en: '[[intraemprendimiento|Intrapreneurship]] is recognised by who provides the means and who owns the
+    business, even if a separate company is finally created. It is still [[emprender|entrepreneurship]].'

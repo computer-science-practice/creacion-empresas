@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- emprender
+enunciado:
+  es: ¿Qué describe mejor emprender?
+  en: What best describes entrepreneurship?
+opciones:
+- texto:
+    es: Trabajar por cuenta ajena en una empresa que acaba de crearse
+    en: Working as an employee at a company that has just been created
+  porque:
+    es: Trabajar en una empresa nueva no es lo mismo que ponerla en marcha.
+    en: Working at a new company is not the same as getting it going.
+- texto:
+    es: Tener una idea original que nadie haya tenido antes
+    en: Having an original idea that nobody has had before
+  porque:
+    es: Una idea sola no crea valor, y casi todas las ha tenido alguien antes.
+    en: An idea alone creates no value, and someone has had almost all of them before.
+- texto:
+    es: Poner en marcha un proyecto nuevo que crea valor, con riesgo
+    en: Getting a new project going that creates value, with risk
+  correcta: true
+  porque:
+    es: 'Esa es la idea: hacer, no solo pensar, y con riesgo.'
+    en: 'That is the idea: doing, not just thinking, and with risk.'
+- texto:
+    es: Invertir los ahorros en acciones de empresas tecnológicas
+    en: Investing savings in shares of technology companies
+  porque:
+    es: 'Eso es invertir: no se pone en marcha ningún proyecto.'
+    en: 'That is investing: no project is got going.'
+pistas:
+- es: ¿Basta con pensar algo?
+  en: Is thinking of something enough?
+explicacion:
+  es: '[[emprender|Emprender]] es poner en marcha un proyecto nuevo que crea valor para otros, con riesgo
+    y con recursos que hay que conseguir por el camino.'
+  en: '[[emprender|Entrepreneurship]] is getting a new project going that creates value for others, with
+    risk and with resources that have to be found along the way.'

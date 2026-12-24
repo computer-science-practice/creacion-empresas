@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-innovacion
+- innovacion
+enunciado:
+  es: 'Una plataforma no inventa nada: une a dueños de furgonetas que las usan poco con personas que necesitan
+    hacer una mudanza, y cobra una comisión por cada alquiler. ¿Qué afirmación es correcta?'
+  en: 'A platform invents nothing: it connects owners of vans they rarely use with people who need to
+    move house, and charges a commission on each rental. Which statement is correct?'
+opciones:
+- texto:
+    es: Es una innovación de modelo de negocio, aunque no haya ningún producto nuevo
+    en: It is a business model innovation, even though there is no new product
+  correcta: true
+  porque:
+    es: Lo nuevo es la forma de juntar a las partes y de cobrar.
+    en: What is new is the way of bringing the parties together and charging.
+- texto:
+    es: No es una innovación, porque las furgonetas ya existían
+    en: It is not an innovation, because vans already existed
+  porque:
+    es: 'Innovar no exige inventar: puede combinar lo que ya existía.'
+    en: 'Innovation does not require invention: it can combine what already existed.'
+- texto:
+    es: Solo sería una innovación si patentara la aplicación
+    en: It would only be an innovation if it patented the app
+  porque:
+    es: Lo que hace una innovación es que se use y aporte valor, no la patente.
+    en: What makes an innovation is being used and adding value, not a patent.
+- texto:
+    es: Es una innovación de producto, porque las furgonetas son el producto
+    en: It is a product innovation, because the vans are the product
+  porque:
+    es: Las furgonetas son las de siempre.
+    en: The vans are the same as always.
+pistas:
+- es: ¿Hace falta un invento para innovar?
+  en: Is an invention needed to innovate?
+explicacion:
+  es: Una [[innovacion|innovación]] puede combinar cosas que ya existían. Cambiar cómo se crea valor y
+    se cobra es innovar en el modelo de negocio, uno de los [[tipos-de-innovacion|tipos de innovación]].
+  en: An [[innovacion|innovation]] can combine things that already existed. Changing how value is created
+    and charged for is business model innovation, one of the [[tipos-de-innovacion|types of innovation]].

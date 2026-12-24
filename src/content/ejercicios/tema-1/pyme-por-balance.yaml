@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pyme
+enunciado:
+  es: Una empresa tiene 180 personas, factura 70 millones de euros al año y su balance es de 30 millones.
+    Según la definición de la Unión Europea, ¿es una pyme?
+  en: A company has 180 staff, a turnover of 70 million euros a year and a balance sheet of 30 million.
+    According to the European Union definition, is it an SME?
+opciones:
+- texto:
+    es: Sí, pero solo porque tiene menos de 250 personas, sin mirar nada más
+    en: Yes, but only because it has fewer than 250 staff, without looking at anything else
+  porque:
+    es: También hay que cumplir el límite de facturación o el de balance.
+    en: The turnover or balance sheet limit must also be met.
+- texto:
+    es: 'No: tiene más de 50 personas'
+    en: 'No: it has more than 50 staff'
+  porque:
+    es: Ese es el límite de la pequeña empresa; las medianas llegan hasta 249.
+    en: That is the limit for a small enterprise; medium-sized ones go up to 249.
+- texto:
+    es: 'Sí: tiene menos de 250 personas y su balance no pasa de 43 millones'
+    en: 'Yes: it has fewer than 250 staff and its balance sheet does not exceed 43 million'
+  correcta: true
+  porque:
+    es: Basta con cumplir el límite de facturación o el de balance.
+    en: Meeting either the turnover or the balance sheet limit is enough.
+- texto:
+    es: 'No: factura más de 50 millones'
+    en: 'No: its turnover is over 50 million'
+  porque:
+    es: 'El límite de facturación y el de balance son alternativos: cumple el de balance.'
+    en: 'The turnover and balance sheet limits are alternatives: it meets the balance sheet one.'
+pistas:
+- es: 'Lee con cuidado la definición: ¿facturación y balance, o facturación o balance?'
+  en: 'Read the definition carefully: turnover and balance sheet, or turnover or balance sheet?'
+explicacion:
+  es: 'Una [[pyme|pyme]] tiene menos de 250 personas y no pasa de 50 millones de facturación o de 43 de
+    balance: basta con uno de los dos.'
+  en: 'An [[pyme|SME]] has fewer than 250 staff and does not exceed 50 million of turnover or 43 of balance
+    sheet: one of the two is enough.'

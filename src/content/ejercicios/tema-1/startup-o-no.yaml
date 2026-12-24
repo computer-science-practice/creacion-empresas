@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- startup
+enunciado:
+  es: ¿Cuál de estas empresas recién creadas es una startup?
+  en: Which of these newly created companies is a start-up?
+opciones:
+- texto:
+    es: Una gestoría con dos socios que lleva la contabilidad de comercios de la zona
+    en: An accountancy office with two partners that keeps the books of local shops
+  porque:
+    es: Ofrece un servicio conocido a un precio conocido.
+    en: It offers a known service at a known price.
+- texto:
+    es: Una tienda en línea de ropa de segunda mano que copia la de un primo en otra ciudad
+    en: An online second-hand clothes shop that copies a cousin's in another city
+  porque:
+    es: 'Vender por internet no la hace startup: copia un modelo que ya funciona.'
+    en: 'Selling online does not make it a start-up: it copies a model that already works.'
+- texto:
+    es: Una panadería que abre en un barrio nuevo con un horno de leña, como otras de la ciudad
+    en: A bakery opening in a new neighbourhood with a wood-fired oven, like others in the city
+  porque:
+    es: 'Ejecuta un modelo muy conocido: es una pyme.'
+    en: 'It executes a very well-known model: it is an SME.'
+- texto:
+    es: Una que aún prueba si los talleres pagarían por un programa que predice averías
+    en: One still testing whether garages would pay for a program that predicts breakdowns
+  correcta: true
+  porque:
+    es: Busca todavía su modelo de negocio, con un producto innovador.
+    en: It is still searching for its business model, with an innovative product.
+pistas:
+- es: ¿Cuál no sabe todavía cómo va a ganar dinero?
+  en: Which one does not yet know how it will make money?
+explicacion:
+  es: Lo que hace a una [[startup|startup]] es buscar un modelo de negocio repetible y escalable, normalmente
+    con un producto innovador.
+  en: What makes a [[startup|start-up]] is searching for a repeatable, scalable business model, usually
+    with an innovative product.

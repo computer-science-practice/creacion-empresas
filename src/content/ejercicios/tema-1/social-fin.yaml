@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- emprendimiento-social
+enunciado:
+  es: En el emprendimiento social, ¿qué papel tienen los ingresos?
+  en: In social entrepreneurship, what role does revenue play?
+opciones:
+- texto:
+    es: 'Ninguno: vive solo de donaciones y subvenciones'
+    en: 'None: it lives only on donations and grants'
+  porque:
+    es: Eso se parece más a una ONG. Una empresa social vende.
+    en: That is more like an NGO. A social enterprise sells.
+- texto:
+    es: Se reparten enteros entre los socios cada año
+    en: They are shared out in full among the partners every year
+  porque:
+    es: Los beneficios se reinvierten sobre todo en la misión.
+    en: Profits are reinvested mainly in the mission.
+- texto:
+    es: 'Son el fin: la misión social es solo publicidad'
+    en: 'They are the purpose: the social mission is just advertising'
+  porque:
+    es: 'Es al revés: la misión es la razón de ser del negocio.'
+    en: 'It is the other way round: the mission is the reason the business exists.'
+- texto:
+    es: Son el medio para cumplir su misión y para durar
+    en: It is the means to fulfil its mission and to last
+  correcta: true
+  porque:
+    es: El fin es el problema social; vender hace que el proyecto se sostenga.
+    en: The purpose is the social problem; selling makes the project sustainable.
+pistas:
+- es: ¿Qué es el fin y qué es el medio?
+  en: Which is the purpose and which is the means?
+explicacion:
+  es: En el [[emprendimiento-social|emprendimiento social]], el problema social o ambiental es el fin
+    y los ingresos, el medio.
+  en: In [[emprendimiento-social|social entrepreneurship]], the social or environmental problem is the
+    purpose and revenue, the means.

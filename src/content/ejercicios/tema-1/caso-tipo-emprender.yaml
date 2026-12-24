@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- emprender
+- intraemprendimiento
+- emprendimiento-social
+enunciado:
+  es: 'Tres casos: Ana deja su trabajo para abrir una tienda de bicicletas eléctricas; Luis, sin dejar
+    su banco, dirige el equipo que lanza una cuenta para adolescentes; Marta crea una empresa que contrata
+    a personas sin hogar para reparar muebles y venderlos. ¿Qué tipo de emprendimiento es cada uno, en
+    ese orden?'
+  en: 'Three cases: Ana leaves her job to open an electric bicycle shop; Luis, without leaving his bank,
+    leads the team launching an account for teenagers; Marta creates a company that hires homeless people
+    to repair furniture and sell it. What type of entrepreneurship is each one, in that order?'
+opciones:
+- texto:
+    es: Por cuenta propia, intraemprendimiento y social
+    en: On her own account, intrapreneurship and social
+  correcta: true
+  porque:
+    es: Ana crea su empresa, Luis emprende dentro del banco y Marta tiene un fin social.
+    en: Ana creates her company, Luis starts something within the bank and Marta has a social purpose.
+- texto:
+    es: Los tres son por cuenta propia
+    en: All three are on their own account
+  porque:
+    es: 'Luis no crea ninguna empresa: sigue en el banco.'
+    en: 'Luis creates no company: he stays at the bank.'
+- texto:
+    es: Intraemprendimiento, por cuenta propia y social
+    en: Intrapreneurship, on his own account and social
+  porque:
+    es: 'Están cambiados: quien sigue en su empresa es Luis.'
+    en: 'They are swapped: the one who stays at his company is Luis.'
+- texto:
+    es: Por cuenta propia, social e intraemprendimiento
+    en: On her own account, social and intrapreneurship
+  porque:
+    es: La cuenta para adolescentes es un producto del banco, no un fin social.
+    en: The teenage account is a bank product, not a social purpose.
+pistas:
+- es: ¿Quién sigue en su empresa? ¿Qué proyecto nace para resolver un problema social?
+  en: Who stays at their company? Which project is born to solve a social problem?
+explicacion:
+  es: 'Hay tres formas de [[emprender|emprender]]: creando una empresa, dentro de una que ya existe ([[intraemprendimiento|intraemprendimiento]])
+    o con un fin social ([[emprendimiento-social|emprendimiento social]]).'
+  en: 'There are three ways of [[emprender|starting up]]: creating a company, within an existing one ([[intraemprendimiento|intrapreneurship]])
+    or with a social purpose ([[emprendimiento-social|social entrepreneurship]]).'

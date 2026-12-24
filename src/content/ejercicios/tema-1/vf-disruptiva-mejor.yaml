@@ -1,0 +1,33 @@
+tipo: test
+dificultad: alta
+conceptos:
+- innovacion-incremental-y-disruptiva
+enunciado:
+  es: ¿Verdadero o falso? Una innovación disruptiva es, desde que aparece, mejor que lo que ofrecen los
+    líderes del mercado.
+  en: True or false? A disruptive innovation is, from the moment it appears, better than what the market
+    leaders offer.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué clientes la usan primero, y por qué no la quieren los de los líderes?
+  en: Which customers use it first, and why do the leaders' customers not want it?
+explicacion:
+  es: Falso. Al principio suele ser peor en lo que valoran los clientes de los líderes; por eso la usan
+    primero clientes desatendidos, y los líderes no reaccionan ([[innovacion-incremental-y-disruptiva|incremental
+    y disruptiva]]).
+  en: False. At first it is usually worse at what the leaders' customers value; that is why underserved
+    customers use it first, and the leaders do not react ([[innovacion-incremental-y-disruptiva|incremental
+    and disruptive]]).

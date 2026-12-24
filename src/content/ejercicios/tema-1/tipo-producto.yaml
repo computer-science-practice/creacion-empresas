@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-innovacion
+enunciado:
+  es: Una empresa de auriculares lanza un modelo nuevo que traduce conversaciones al momento. Para esa
+    empresa, ¿qué tipo de innovación es?
+  en: A headphone company launches a new model that translates conversations instantly. For that company,
+    what type of innovation is it?
+opciones:
+- texto:
+    es: Disruptiva
+    en: Disruptive
+  porque:
+    es: Eso dice cómo cambia el mercado, no qué cambia. Y nada indica que entre por abajo.
+    en: That says how the market changes, not what changes. And nothing suggests it comes in from below.
+- texto:
+    es: De producto
+    en: Product
+  correcta: true
+  porque:
+    es: Lo que cambia es lo que vende.
+    en: What changes is what it sells.
+- texto:
+    es: De modelo de negocio
+    en: Business model
+  porque:
+    es: 'Cobra igual que antes: vende auriculares.'
+    en: 'It charges as before: it sells headphones.'
+- texto:
+    es: De proceso
+    en: Process
+  porque:
+    es: No cambia cómo los fabrica, sino qué hacen.
+    en: It does not change how it makes them, but what they do.
+pistas:
+- es: '¿Qué cambia: lo que vende, cómo lo hace o cómo cobra?'
+  en: 'What changes: what it sells, how it makes it or how it charges?'
+explicacion:
+  es: Un bien o un servicio nuevo o mejorado es una innovación de producto, uno de los [[tipos-de-innovacion|tipos
+    de innovación]].
+  en: A new or improved good or service is a product innovation, one of the [[tipos-de-innovacion|types
+    of innovation]].

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- innovacion-incremental-y-disruptiva
+enunciado:
+  es: Un laboratorio consigue unas baterías que duran diez veces más, muy caras, y las vende a los fabricantes
+    de coches eléctricos de lujo, que ya eran sus clientes. ¿Cómo se clasifica mejor?
+  en: A laboratory develops batteries that last ten times longer, very expensive, and sells them to luxury
+    electric car makers, who were already its customers. How is it best classified?
+opciones:
+- texto:
+    es: Incremental, porque son baterías como las de antes
+    en: Incremental, because they are batteries like before
+  porque:
+    es: Durar diez veces más no es mejorar un poco.
+    en: Lasting ten times longer is not a small improvement.
+- texto:
+    es: Radical, pero no disruptiva
+    en: Radical, but not disruptive
+  correcta: true
+  porque:
+    es: Es un gran salto técnico, pero entra por arriba, para los clientes de siempre.
+    en: It is a big technical leap, but it comes in at the top, for the usual customers.
+- texto:
+    es: Disruptiva, porque es un gran avance técnico
+    en: Disruptive, because it is a big technical advance
+  porque:
+    es: 'Disruptiva no quiere decir avanzada: se define por el mercado al que entra.'
+    en: 'Disruptive does not mean advanced: it is defined by the market it enters.'
+- texto:
+    es: Disruptiva, porque cambia el sector del automóvil
+    en: Disruptive, because it changes the car industry
+  porque:
+    es: 'Vende cara a los clientes de siempre: no entra por abajo ni donde no había clientes.'
+    en: 'It sells expensively to the usual customers: it does not come in from below or where there were
+      no customers.'
+pistas:
+- es: ¿A qué clientes vende, y es más barata o más cara?
+  en: Which customers does it sell to, and is it cheaper or more expensive?
+explicacion:
+  es: Un gran salto técnico es una innovación radical. Para ser disruptiva tendría que entrar más sencilla
+    o barata, por abajo o donde no había clientes ([[innovacion-incremental-y-disruptiva|incremental y
+    disruptiva]]).
+  en: A big technical leap is a radical innovation. To be disruptive it would have to come in simpler
+    or cheaper, from below or where there were no customers ([[innovacion-incremental-y-disruptiva|incremental
+    and disruptive]]).

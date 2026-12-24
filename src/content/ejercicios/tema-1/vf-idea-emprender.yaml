@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- emprender
+enunciado:
+  es: ¿Verdadero o falso? Tener una buena idea ya es emprender.
+  en: True or false? Having a good idea is already entrepreneurship.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué falta entre la idea y el valor para otros?
+  en: What is missing between the idea and value for others?
+explicacion:
+  es: Falso. [[emprender|Emprender]] es poner la idea en marcha y hacerla llegar a quien la necesita,
+    con riesgo. La idea sola no crea valor.
+  en: False. [[emprender|Entrepreneurship]] is getting the idea going and making it reach those who need
+    it, with risk. The idea alone creates no value.

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- emprendimiento-social
+enunciado:
+  es: Una organización recoge donaciones para dar comidas gratis y no vende nada. Otra vende menús a precio
+    de mercado y con lo que gana contrata a personas que llevan años sin trabajo. ¿Cuál es un emprendimiento
+    social?
+  en: One organisation collects donations to give free meals and sells nothing. Another sells meals at
+    market price and uses what it earns to hire people who have been out of work for years. Which is social
+    entrepreneurship?
+opciones:
+- texto:
+    es: Las dos, porque las dos ayudan a la gente
+    en: Both, because both help people
+  porque:
+    es: 'Ayudar no basta: la empresa social vive de lo que vende.'
+    en: 'Helping is not enough: a social enterprise lives on what it sells.'
+- texto:
+    es: 'Ninguna: un emprendimiento social no puede vender a precio de mercado'
+    en: 'Neither: a social venture cannot sell at market price'
+  porque:
+    es: 'Puede: lo que la define es el fin, no el precio.'
+    en: 'It can: what defines it is the purpose, not the price.'
+- texto:
+    es: 'La primera: no tiene ánimo de lucro'
+    en: 'The first: it is non-profit'
+  porque:
+    es: 'Vive de donaciones: es más bien una ONG.'
+    en: 'It lives on donations: it is more of an NGO.'
+- texto:
+    es: 'La segunda: vende, y lo que gana sirve a su fin social'
+    en: 'The second: it sells, and what it earns serves its social purpose'
+  correcta: true
+  porque:
+    es: Tiene ingresos propios al servicio de la misión.
+    en: It has its own revenue in the service of the mission.
+pistas:
+- es: ¿De qué vive cada una?
+  en: What does each one live on?
+explicacion:
+  es: Un [[emprendimiento-social|emprendimiento social]] vende y busca ingresos propios; el problema social
+    es su fin. Una ONG puede vivir de donaciones.
+  en: A [[emprendimiento-social|social venture]] sells and seeks its own revenue; the social problem is
+    its purpose. An NGO can live on donations.

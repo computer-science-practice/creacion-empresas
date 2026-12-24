@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-innovacion
+enunciado:
+  es: Un fabricante de taladros deja de venderlos en tiendas y empieza a alquilarlos por días con una
+    aplicación, con los mismos taladros de siempre. ¿Qué tipo de innovación es?
+  en: A drill maker stops selling drills in shops and starts renting them by the day through an app, with
+    the same drills as always. What type of innovation is it?
+opciones:
+- texto:
+    es: Ninguna, porque no hay nada nuevo que inventar
+    en: None, because there is nothing new to invent
+  porque:
+    es: 'Innovar no exige inventar: cambiar la forma de cobrar también es innovar.'
+    en: 'Innovation does not require invention: changing the way of charging is innovation too.'
+- texto:
+    es: De modelo de negocio
+    en: Business model
+  correcta: true
+  porque:
+    es: Cambia la forma de crear valor y de cobrar, no el producto.
+    en: It changes the way it creates value and charges, not the product.
+- texto:
+    es: De proceso
+    en: Process
+  porque:
+    es: No cambia cómo los fabrica.
+    en: It does not change how it makes them.
+- texto:
+    es: De producto
+    en: Product
+  porque:
+    es: Los taladros son los de siempre.
+    en: The drills are the same as always.
+pistas:
+- es: ¿Qué es lo único que ha cambiado?
+  en: What is the only thing that has changed?
+explicacion:
+  es: Cambiar cómo se crea valor y cómo se cobra por él es una innovación de modelo de negocio, uno de
+    los [[tipos-de-innovacion|tipos de innovación]].
+  en: Changing how value is created and how it is charged for is a business model innovation, one of the
+    [[tipos-de-innovacion|types of innovation]].

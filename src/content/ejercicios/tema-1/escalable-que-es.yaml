@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escalabilidad
+enunciado:
+  es: ¿Cuándo es escalable un negocio?
+  en: When is a business scalable?
+opciones:
+- texto:
+    es: Cuando sus ventas crecen cada año, aunque sus costes crezcan lo mismo
+    en: When its sales grow every year, even if its costs grow just as much
+  porque:
+    es: Eso es crecer, no escalar.
+    en: That is growing, not scaling.
+- texto:
+    es: Cuando tiene oficinas en varios países a la vez
+    en: When it has offices in several countries at once
+  porque:
+    es: Se puede estar en muchos países y no escalar.
+    en: A business can be in many countries and not scale.
+- texto:
+    es: Cuando puede bajar sus precios sin perder clientes
+    en: When it can lower its prices without losing customers
+  porque:
+    es: El precio no tiene que ver con escalar.
+    en: Price has nothing to do with scaling.
+- texto:
+    es: Cuando puede multiplicar sus ingresos sin que sus costes crezcan en la misma proporción
+    en: When it can multiply its revenue without its costs growing in the same proportion
+  correcta: true
+  porque:
+    es: Es la definición.
+    en: That is the definition.
+pistas:
+- es: Compara cómo crecen los ingresos y los costes.
+  en: Compare how revenue and costs grow.
+explicacion:
+  es: Un negocio tiene [[escalabilidad|escalabilidad]] si sus ingresos pueden crecer mucho más deprisa
+    que sus costes.
+  en: A business has [[escalabilidad|scalability]] if its revenue can grow much faster than its costs.

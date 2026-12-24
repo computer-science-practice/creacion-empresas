@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-innovacion
+enunciado:
+  es: Una startup vende a hospitales un programa que ordena solo los turnos de enfermería. Para la startup
+    y para un hospital que lo usa, ¿qué tipo de innovación es, en ese orden?
+  en: A start-up sells hospitals a program that draws up nursing shifts automatically. For the start-up
+    and for a hospital that uses it, what type of innovation is it, in that order?
+opciones:
+- texto:
+    es: De producto para la startup y de proceso para el hospital
+    en: Product for the start-up and process for the hospital
+  correcta: true
+  porque:
+    es: La startup vende algo nuevo; el hospital cambia cómo organiza su trabajo.
+    en: The start-up sells something new; the hospital changes how it organises its work.
+- texto:
+    es: De proceso para la startup y de producto para el hospital
+    en: Process for the start-up and product for the hospital
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: De modelo de negocio para los dos
+    en: Business model for both
+  porque:
+    es: Ninguno cambia cómo cobra por lo que hace.
+    en: Neither changes how it charges for what it does.
+- texto:
+    es: De producto para los dos
+    en: Product for both
+  porque:
+    es: 'El hospital no vende el programa: lo usa por dentro.'
+    en: 'The hospital does not sell the program: it uses it internally.'
+pistas:
+- es: 'Pregunta para quién: ¿quién lo vende y quién lo usa por dentro?'
+  en: 'Ask for whom: who sells it and who uses it internally?'
+explicacion:
+  es: 'Los [[tipos-de-innovacion|tipos de innovación]] se clasifican preguntando para quién: el producto
+    nuevo de quien vende es una innovación de proceso para quien lo usa.'
+  en: '[[tipos-de-innovacion|Types of innovation]] are classified by asking for whom: the seller''s new
+    product is a process innovation for whoever uses it.'

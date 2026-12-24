@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- intraemprendimiento
+enunciado:
+  es: Comparado con quien crea su propia empresa, ¿qué es más habitual para quien intraemprende?
+  en: Compared with someone who creates their own company, what is more usual for an intrapreneur?
+opciones:
+- texto:
+    es: Arriesga menos dinero propio, pero también decide menos
+    en: They risk less of their own money, but also decide less
+  correcta: true
+  porque:
+    es: Tiene detrás los medios de la empresa, que a cambio manda más.
+    en: They have the company's means behind them, which in exchange has more say.
+- texto:
+    es: Decide todo solo y se queda con los beneficios
+    en: They decide everything alone and keep the profits
+  porque:
+    es: Tiene que convencer a la dirección, y el negocio es de la empresa.
+    en: They have to convince management, and the business belongs to the company.
+- texto:
+    es: 'No arriesga nada: ni dinero, ni tiempo, ni reputación'
+    en: 'They risk nothing: no money, time or reputation'
+  porque:
+    es: Arriesga su tiempo y su reputación dentro de la empresa.
+    en: They risk their time and their reputation within the company.
+- texto:
+    es: Tiene que buscar inversores fuera de la empresa
+    en: They have to find investors outside the company
+  porque:
+    es: El dinero lo pone la empresa.
+    en: The money is provided by the company.
+pistas:
+- es: ¿Quién pone el dinero y quién se queda con el negocio?
+  en: Who provides the money and who keeps the business?
+explicacion:
+  es: En el [[intraemprendimiento|intraemprendimiento]], la empresa pone los medios y asume buena parte
+    del riesgo; a cambio, decide más y se queda con el negocio.
+  en: In [[intraemprendimiento|intrapreneurship]], the company provides the means and takes much of the
+    risk; in exchange, it has more say and keeps the business.

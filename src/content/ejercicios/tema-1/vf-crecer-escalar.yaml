@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- escalabilidad
+enunciado:
+  es: ¿Verdadero o falso? Una consultora que cada año duplica sus ventas contratando el doble de consultores
+    está escalando.
+  en: True or false? A consultancy that doubles its sales every year by hiring twice as many consultants
+    is scaling.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cómo crecen sus costes comparados con sus ventas?
+  en: How do its costs grow compared with its sales?
+explicacion:
+  es: Falso. Crece, pero sus costes crecen al mismo ritmo que sus ventas. La [[escalabilidad|escalabilidad]]
+    pide que los ingresos se multipliquen sin que los costes crezcan igual.
+  en: False. It grows, but its costs grow at the same pace as its sales. [[escalabilidad|Scalability]]
+    requires revenue to multiply without costs growing the same.

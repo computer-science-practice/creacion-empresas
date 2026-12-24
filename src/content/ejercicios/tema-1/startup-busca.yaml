@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- startup
+enunciado:
+  es: ¿Qué distingue a una startup de otras empresas nuevas?
+  en: What sets a start-up apart from other new companies?
+opciones:
+- texto:
+    es: Que tiene menos de diez personas en plantilla
+    en: That it has fewer than ten staff
+  porque:
+    es: 'El tamaño no la define: muchas empresas pequeñas no son startups.'
+    en: 'Size does not define it: many small companies are not start-ups.'
+- texto:
+    es: Que todavía busca un modelo de negocio repetible y escalable
+    en: That it is still searching for a repeatable, scalable business model
+  correcta: true
+  porque:
+    es: 'Es lo esencial: buscar el modelo, no ejecutar uno conocido.'
+    en: 'That is the essence: searching for the model, not executing a known one.'
+- texto:
+    es: Que tiene menos de un año desde que se constituyó
+    en: That it was set up less than a year ago
+  porque:
+    es: 'La edad no basta: una tienda recién abierta no es una startup.'
+    en: 'Age is not enough: a newly opened shop is not a start-up.'
+- texto:
+    es: Que vende sus productos solo por internet
+    en: That it sells its products only online
+  porque:
+    es: Muchas tiendas venden por internet con un modelo muy conocido.
+    en: Many shops sell online with a very well-known model.
+pistas:
+- es: ¿Qué sabe una pyme de su negocio que una startup todavía no sabe?
+  en: What does an SME know about its business that a start-up does not yet know?
+explicacion:
+  es: Una [[startup|startup]] busca un modelo de negocio que se pueda repetir y hacer crecer mucho; no
+    es su edad ni su tamaño lo que la define.
+  en: A [[startup|start-up]] searches for a business model that can be repeated and grown a lot; it is
+    not defined by its age or size.

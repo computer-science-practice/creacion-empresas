@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escalabilidad
+enunciado:
+  es: Una empresa que vende un programa por suscripción pasa de 200 a 2000 clientes. ¿Qué tendría que
+    pasar para que se diga que escala?
+  en: A company selling a program by subscription goes from 200 to 2000 customers. What would have to
+    happen for it to be said to scale?
+opciones:
+- texto:
+    es: Que sus ingresos se multipliquen por diez y sus costes, solo por dos
+    en: That its revenue multiplies by ten and its costs only by two
+  correcta: true
+  porque:
+    es: Ingresos que crecen mucho más deprisa que los costes.
+    en: Revenue growing much faster than costs.
+- texto:
+    es: Que contrate a diez veces más personas para atenderlos
+    en: That it hires ten times more people to serve them
+  porque:
+    es: Si la plantilla crece igual que los clientes, no escala.
+    en: If staff grows as fast as customers, it does not scale.
+- texto:
+    es: Basta con que tenga diez veces más clientes que antes
+    en: It is enough to have ten times more customers than before
+  porque:
+    es: Hay que mirar también los costes.
+    en: Costs also have to be looked at.
+- texto:
+    es: Que sus ingresos y sus costes se multipliquen por diez
+    en: That its revenue and costs both multiply by ten
+  porque:
+    es: Eso es crecer al mismo ritmo, no escalar.
+    en: That is growing at the same pace, not scaling.
+pistas:
+- es: Compara los ingresos y los costes, no solo los clientes.
+  en: Compare revenue and costs, not just customers.
+explicacion:
+  es: 'La [[escalabilidad|escalabilidad]] se mide comparando cómo crecen los ingresos y los costes: escala
+    si los ingresos crecen mucho más deprisa.'
+  en: '[[escalabilidad|Scalability]] is measured by comparing how revenue and costs grow: it scales if
+    revenue grows much faster.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pyme
+enunciado:
+  es: En la Unión Europea, ¿cuántas personas puede tener como mucho una pyme?
+  en: In the European Union, how many staff can an SME have at most?
+opciones:
+- texto:
+    es: Menos de 250
+    en: Fewer than 250
+  correcta: true
+  porque:
+    es: Y no pasar de 50 millones de euros de facturación (o de 43 de balance).
+    en: And no more than 50 million euros of turnover (or 43 on the balance sheet).
+- texto:
+    es: Menos de 10
+    en: Fewer than 10
+  porque:
+    es: Ese es el límite de la microempresa.
+    en: That is the limit for a micro-enterprise.
+- texto:
+    es: Menos de 50
+    en: Fewer than 50
+  porque:
+    es: Ese es el límite de la pequeña empresa, una parte de las pymes.
+    en: That is the limit for a small enterprise, one part of SMEs.
+- texto:
+    es: Menos de 1000
+    en: Fewer than 1000
+  porque:
+    es: Con tantas personas ya es una gran empresa.
+    en: With that many people it is already a large company.
+pistas:
+- es: Incluye las medianas, no solo las pequeñas.
+  en: It includes medium-sized ones, not just small ones.
+explicacion:
+  es: Una [[pyme|pyme]] tiene menos de 250 personas; la pequeña, menos de 50, y la microempresa, menos
+    de 10.
+  en: An [[pyme|SME]] has fewer than 250 staff; a small enterprise, fewer than 50, and a micro-enterprise,
+    fewer than 10.

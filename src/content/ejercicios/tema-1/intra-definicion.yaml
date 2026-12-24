@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intraemprendimiento
+enunciado:
+  es: Una empleada propone a su empresa un servicio nuevo y lo dirige con el dinero y los medios de la
+    empresa. ¿Cómo se llama esto?
+  en: An employee proposes a new service to her company and leads it with the company's money and means.
+    What is this called?
+opciones:
+- texto:
+    es: Intraemprendimiento
+    en: Intrapreneurship
+  correcta: true
+  porque:
+    es: Emprende dentro de la organización en la que ya trabaja.
+    en: She is an entrepreneur within the organisation she already works for.
+- texto:
+    es: Autoempleo
+    en: Self-employment
+  porque:
+    es: 'No trabaja por su cuenta: sigue en la empresa.'
+    en: 'She does not work for herself: she stays at the company.'
+- texto:
+    es: Emprendimiento social
+    en: Social entrepreneurship
+  porque:
+    es: Nada dice que el fin sea un problema social o ambiental.
+    en: Nothing says the purpose is a social or environmental problem.
+- texto:
+    es: Emprendimiento por cuenta propia
+    en: Entrepreneurship on her own account
+  porque:
+    es: 'No crea su propia empresa: lo hace dentro de la suya.'
+    en: 'She does not create her own company: she does it within hers.'
+pistas:
+- es: '¿Dónde está el proyecto: dentro o fuera de una empresa?'
+  en: 'Where is the project: inside or outside a company?'
+explicacion:
+  es: El [[intraemprendimiento|intraemprendimiento]] es emprender dentro de una organización que ya existe,
+    con sus medios.
+  en: '[[intraemprendimiento|Intrapreneurship]] is entrepreneurship within an existing organisation, with
+    its means.'

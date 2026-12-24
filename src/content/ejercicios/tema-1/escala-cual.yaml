@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- escalabilidad
+enunciado:
+  es: ¿Cuál de estos negocios escala mejor?
+  en: Which of these businesses scales best?
+opciones:
+- texto:
+    es: Una academia que da clases particulares de programación
+    en: An academy giving private programming lessons
+  porque:
+    es: Cada alumno más necesita más horas de profesor.
+    en: Each extra student needs more teacher hours.
+- texto:
+    es: Una consultora que cobra por horas de trabajo
+    en: A consultancy that charges by the hour
+  porque:
+    es: Para facturar el doble necesita el doble de horas.
+    en: To bill twice as much it needs twice as many hours.
+- texto:
+    es: Un curso de programación grabado que se vende en línea
+    en: A recorded programming course sold online
+  correcta: true
+  porque:
+    es: Vender una copia más casi no cuesta nada.
+    en: Selling one more copy costs almost nothing.
+- texto:
+    es: Un servicio de reparación de ordenadores a domicilio
+    en: An at-home computer repair service
+  porque:
+    es: Cada reparación necesita a un técnico que vaya.
+    en: Each repair needs a technician to go out.
+pistas:
+- es: ¿Cuánto cuesta servir a un cliente más en cada caso?
+  en: How much does serving one more customer cost in each case?
+explicacion:
+  es: La [[escalabilidad|escalabilidad]] aparece cuando servir a un cliente más cuesta muy poco. Lo que
+    depende de las horas de una persona escala mal.
+  en: '[[escalabilidad|Scalability]] appears when serving one more customer costs very little. What depends
+    on a person''s hours scales badly.'

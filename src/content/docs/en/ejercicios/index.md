@@ -1,0 +1,14 @@
+---
+title: Exercises
+description: Interactive multiple-choice exercises for Entrepreneurship.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Interactive multiple-choice questions, each linked to the concepts it practises, checked instantly
+and explaining why each option is right or wrong. Many are about a short case or a calculation.
+
+## Starting up
+
+1. [Entrepreneurship and innovation](tema-1/) · [exam](tema-1/examen/)

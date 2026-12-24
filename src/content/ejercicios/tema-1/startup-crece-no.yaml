@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- startup
+- escalabilidad
+enunciado:
+  es: Una cadena de cafeterías nueva abre veinte locales en su primer año, todos iguales, con dinero de
+    unos inversores. ¿Es una startup?
+  en: A new coffee shop chain opens twenty outlets in its first year, all the same, with money from some
+    investors. Is it a start-up?
+opciones:
+- texto:
+    es: Sí, porque tiene menos de un año de vida
+    en: Yes, because it is less than a year old
+  porque:
+    es: La edad no la define.
+    en: Age does not define it.
+- texto:
+    es: Sí, porque crece muchísimo y muy deprisa
+    en: Yes, because it grows a great deal and very fast
+  porque:
+    es: 'Crecer deprisa no basta: también lo hacen negocios muy conocidos.'
+    en: 'Growing fast is not enough: very well-known businesses do it too.'
+- texto:
+    es: Sí, porque la financian unos inversores
+    en: Yes, because some investors fund it
+  porque:
+    es: Los inversores financian muchas empresas que no son startups.
+    en: Investors fund many companies that are not start-ups.
+- texto:
+    es: 'No: crece, pero con un modelo conocido que no escala'
+    en: 'No: it grows, but with a known model that does not scale'
+  correcta: true
+  porque:
+    es: 'Ni busca su modelo ni escala: crece abriendo locales.'
+    en: 'It neither searches for its model nor scales: it grows by opening outlets.'
+pistas:
+- es: ¿Busca todavía cómo ganar dinero? ¿Sus costes crecen menos que sus ventas?
+  en: Is it still searching for how to make money? Do its costs grow less than its sales?
+explicacion:
+  es: 'Una [[startup|startup]] busca un modelo repetible y escalable. Esta cadena ejecuta uno conocido,
+    y cada local nuevo trae sus costes: crece, pero no tiene [[escalabilidad|escalabilidad]].'
+  en: 'A [[startup|start-up]] searches for a repeatable, scalable model. This chain executes a known one,
+    and each new outlet brings its costs: it grows, but it lacks [[escalabilidad|scalability]].'

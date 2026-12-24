@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- innovacion-incremental-y-disruptiva
+enunciado:
+  es: ¿Qué rasgo es típico de una innovación disruptiva cuando aparece?
+  en: What feature is typical of a disruptive innovation when it appears?
+opciones:
+- texto:
+    es: Usa la tecnología más avanzada del momento
+    en: It uses the most advanced technology of the moment
+  porque:
+    es: Eso describe una innovación radical, no una disruptiva.
+    en: That describes a radical innovation, not a disruptive one.
+- texto:
+    es: Es más sencilla o más barata y atrae a clientes a los que nadie atendía
+    en: It is simpler or cheaper and attracts customers nobody served
+  correcta: true
+  porque:
+    es: Entra por abajo o donde no había clientes.
+    en: It comes in from below or where there were no customers.
+- texto:
+    es: Es mejor que lo de los líderes en todo, desde el primer día
+    en: It is better than the leaders' in everything, from day one
+  porque:
+    es: Al principio suele ser peor en lo que valoran los clientes de los líderes.
+    en: At first it is usually worse at what the leaders' customers value.
+- texto:
+    es: Se vende primero a los mejores clientes de los líderes
+    en: It is sold first to the leaders' best customers
+  porque:
+    es: 'Esos clientes no la quieren todavía: le falta lo que piden.'
+    en: 'Those customers do not want it yet: it lacks what they ask for.'
+pistas:
+- es: ¿Por dónde entra en el mercado?
+  en: Where does it enter the market?
+explicacion:
+  es: Una innovación disruptiva empieza más sencilla o más barata, para clientes desatendidos, y mejora
+    hasta desplazar a los líderes ([[innovacion-incremental-y-disruptiva|incremental y disruptiva]]).
+  en: A disruptive innovation starts simpler or cheaper, for underserved customers, and improves until
+    it displaces the leaders ([[innovacion-incremental-y-disruptiva|incremental and disruptive]]).

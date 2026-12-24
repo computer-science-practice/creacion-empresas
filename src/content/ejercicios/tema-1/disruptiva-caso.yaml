@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- innovacion-incremental-y-disruptiva
+enunciado:
+  es: Los grandes programas de diseño cuestan cientos de euros al año. Una aplicación gratuita, mucho
+    más sencilla, la usan al principio estudiantes y pequeños comercios que no pagaban ningún programa;
+    años después, también la usan las agencias de diseño. ¿Qué describe mejor el caso?
+  en: The big design programs cost hundreds of euros a year. A free, much simpler app is used at first
+    by students and small shops that paid for no program; years later, design agencies use it too. What
+    best describes the case?
+opciones:
+- texto:
+    es: Una innovación radical, porque es gratuita para todos
+    en: A radical innovation, because it is free for everyone
+  porque:
+    es: Ser gratis no es un salto técnico; es más sencilla.
+    en: Being free is not a technical leap; it is simpler.
+- texto:
+    es: 'Una innovación disruptiva: entró donde no había clientes'
+    en: 'A disruptive innovation: it came in where there were no customers'
+  correcta: true
+  porque:
+    es: Es el recorrido típico de la disrupción.
+    en: That is the typical path of disruption.
+- texto:
+    es: 'Una innovación incremental: hace lo mismo que los programas grandes'
+    en: 'An incremental innovation: it does the same as the big programs'
+  porque:
+    es: 'No mejora lo de los líderes para sus clientes: atrae a otros.'
+    en: 'It does not improve the leaders'' product for their customers: it attracts others.'
+- texto:
+    es: No es una innovación, porque es peor que los programas grandes
+    en: It is not an innovation, because it is worse than the big programs
+  porque:
+    es: 'Se usa y aporta valor: es innovación, aunque al principio sea peor.'
+    en: 'It gets used and adds value: it is innovation, even if it is worse at first.'
+pistas:
+- es: ¿Quién la usó primero y quién después?
+  en: Who used it first and who later?
+explicacion:
+  es: Una innovación disruptiva empieza más sencilla, para quien no consumía, y mejora hasta quitar clientes
+    a los líderes ([[innovacion-incremental-y-disruptiva|incremental y disruptiva]]).
+  en: A disruptive innovation starts simpler, for non-consumers, and improves until it takes customers
+    from the leaders ([[innovacion-incremental-y-disruptiva|incremental and disruptive]]).

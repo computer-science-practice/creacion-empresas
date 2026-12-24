@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- innovacion-incremental-y-disruptiva
+enunciado:
+  es: Una aplicación de mapas añade un modo oscuro y carga los mapas un poco más deprisa. ¿Cómo es esta
+    innovación?
+  en: A maps app adds a dark mode and loads maps a little faster. What kind of innovation is this?
+opciones:
+- texto:
+    es: Incremental
+    en: Incremental
+  correcta: true
+  porque:
+    es: Mejora un poco lo que ya había, para los mismos usuarios.
+    en: It improves what was there a little, for the same users.
+- texto:
+    es: Radical
+    en: Radical
+  porque:
+    es: No hay ningún salto técnico.
+    en: There is no technical leap.
+- texto:
+    es: Disruptiva
+    en: Disruptive
+  porque:
+    es: No entra por abajo ni atrae a quien no usaba mapas.
+    en: It does not come in from below or attract people who did not use maps.
+- texto:
+    es: De modelo de negocio
+    en: Business model
+  porque:
+    es: No cambia cómo gana dinero.
+    en: It does not change how it makes money.
+pistas:
+- es: ¿Cambia el mercado o solo mejora lo de siempre?
+  en: Does it change the market or just improve the usual thing?
+explicacion:
+  es: La innovación incremental mejora un poco lo que ya hay para los clientes de siempre ([[innovacion-incremental-y-disruptiva|incremental
+    y disruptiva]]).
+  en: Incremental innovation improves what already exists a little for the usual customers ([[innovacion-incremental-y-disruptiva|incremental
+    and disruptive]]).

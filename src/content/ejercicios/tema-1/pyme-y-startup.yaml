@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- pyme
+- startup
+enunciado:
+  es: Una startup de cinco personas, ¿es también una pyme?
+  en: Is a five-person start-up also an SME?
+opciones:
+- texto:
+    es: 'No: para ser pyme tiene que tener al menos diez personas'
+    en: 'No: to be an SME it must have at least ten people'
+  porque:
+    es: Una microempresa, con menos de diez, también es una pyme.
+    en: A micro-enterprise, with fewer than ten, is also an SME.
+- texto:
+    es: Solo si ya tiene beneficios al cerrar el año
+    en: Only if it already makes a profit at year end
+  porque:
+    es: Los beneficios no cuentan para ser pyme.
+    en: Profits do not count towards being an SME.
+- texto:
+    es: 'Sí: por su tamaño es una pyme, aunque busque su modelo'
+    en: 'Yes: by size it is an SME, even if it searches for its model'
+  correcta: true
+  porque:
+    es: Pyme es una medida de tamaño; startup, de lo que hace.
+    en: SME is a measure of size; start-up, of what it does.
+- texto:
+    es: 'No: una empresa es pyme o startup, pero no las dos cosas'
+    en: 'No: a company is an SME or a start-up, but not both'
+  porque:
+    es: Las dos etiquetas miden cosas distintas.
+    en: The two labels measure different things.
+pistas:
+- es: ¿Qué mide cada palabra?
+  en: What does each word measure?
+explicacion:
+  es: Casi todas las [[startup|startups]] son [[pyme|pymes]] por tamaño. La diferencia es que buscan un
+    modelo escalable en lugar de ejecutar uno conocido.
+  en: Almost all [[startup|start-ups]] are [[pyme|SMEs]] by size. The difference is that they search for
+    a scalable model instead of executing a known one.
