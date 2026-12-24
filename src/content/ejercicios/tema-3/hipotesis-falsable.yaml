@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hipotesis-de-negocio
+enunciado:
+  es: ¿Cuál de estas hipótesis está bien escrita para poder comprobarla?
+  en: Which of these hypotheses is well written so that it can be checked?
+opciones:
+- texto:
+    es: Las academias de idiomas con menos de 200 alumnos pagarían 30 € al mes por un programa de matrícula
+    en: Language academies with fewer than 200 students would pay €30 a month for an enrolment program
+  correcta: true
+  porque:
+    es: 'Dice quién, qué y cuánto: puede resultar falsa.'
+    en: 'It says who, what and how much: it can turn out false.'
+- texto:
+    es: A la gente le interesa mucho aprender idiomas hoy en día, en todo el mundo
+    en: People are very interested in learning languages nowadays, all over the world
+  porque:
+    es: No dice quién pagaría ni cuánto.
+    en: It does not say who would pay or how much.
+- texto:
+    es: Nuestro programa de matrícula será el mejor del mercado, sin ninguna duda
+    en: Our enrolment program will be the best on the market, without doubt
+  porque:
+    es: Es un deseo, no algo que se pueda comprobar.
+    en: It is a wish, not something that can be checked.
+- texto:
+    es: Las academias necesitan una transformación digital profunda en los próximos años
+    en: Academies need a deep digital transformation in the coming years
+  porque:
+    es: Es tan vaga que ningún resultado la desmiente.
+    en: It is so vague that no result disproves it.
+pistas:
+- es: ¿Cuál podría resultar falsa con un experimento?
+  en: Which one could turn out false in an experiment?
+explicacion:
+  es: Una [[hipotesis-de-negocio|hipótesis de negocio]] útil es concreta (quién, qué y cuánto), para que
+    pueda resultar falsa.
+  en: A useful [[hipotesis-de-negocio|business hypothesis]] is concrete (who, what and how much), so that
+    it can turn out false.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- experimento
+enunciado:
+  es: Para saber si los padres pagarían 15 € al mes por una aplicación de deberes, ¿qué experimento da
+    el resultado más fiable?
+  en: To find out whether parents would pay €15 a month for a homework app, which experiment gives the
+    most reliable result?
+opciones:
+- texto:
+    es: Contar los "me gusta" de una publicación sobre la aplicación
+    en: Counting the likes on a post about the app
+  porque:
+    es: Dar a "me gusta" no dice nada de pagar.
+    en: Liking says nothing about paying.
+- texto:
+    es: Una página que cobra el primer mes por adelantado, con devolución
+    en: A page that charges the first month in advance, with a refund
+  correcta: true
+  porque:
+    es: Mide lo que hacen, y les cuesta dinero; si no se lanza, se devuelve.
+    en: It measures what they do, and it costs them money; if it does not launch, it is refunded.
+- texto:
+    es: Preguntar a los amigos de los socios si les parece una buena idea
+    en: Asking the partners' friends whether they think it is a good idea
+  porque:
+    es: Los amigos tienden a decir que sí, y no pagan nada.
+    en: Friends tend to say yes, and pay nothing.
+- texto:
+    es: Una encuesta que pregunta si pagarían 15 € al mes por la aplicación
+    en: A survey asking whether they would pay €15 a month for the app
+  porque:
+    es: Decir que sí no cuesta nada.
+    en: Saying yes costs nothing.
+pistas:
+- es: ¿Cuál le cuesta más al cliente?
+  en: Which costs the customer most?
+explicacion:
+  es: Un buen [[experimento|experimento]] mide lo que el cliente hace; cuanto más le cuesta, más fiable
+    es el resultado.
+  en: A good [[experimento|experiment]] measures what the customer does; the more it costs them, the more
+    reliable the result.

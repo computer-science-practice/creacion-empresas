@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- experimento
+enunciado:
+  es: 'Un equipo fija como criterio de éxito 100 preventas en un mes. Consigue 62 y dice: "62 preventas
+    sin publicidad es un gran resultado; la hipótesis está confirmada". ¿Qué está mal?'
+  en: 'A team sets 100 pre-sales in a month as its success criterion. It gets 62 and says: "62 pre-sales
+    with no advertising is a great result; the hypothesis is confirmed". What is wrong?'
+opciones:
+- texto:
+    es: Que un mes es demasiado poco tiempo para cualquier experimento
+    en: That a month is too short for any experiment
+  porque:
+    es: El plazo se fijó al diseñarlo; el problema es otro.
+    en: The period was set when designing it; the problem is another.
+- texto:
+    es: 'Nada: 62 preventas sin publicidad es un buen resultado'
+    en: 'Nothing: 62 pre-sales with no advertising is a good result'
+  porque:
+    es: Puede ser útil, pero no es lo que fijaron como éxito.
+    en: It may be useful, but it is not what they set as success.
+- texto:
+    es: Que las preventas no miden lo que hace el cliente
+    en: That pre-sales do not measure what the customer does
+  porque:
+    es: 'Al revés: pagar por adelantado es de lo más fiable.'
+    en: 'The opposite: paying in advance is among the most reliable.'
+- texto:
+    es: Cambia el criterio después de ver los datos
+    en: It changes the criterion after seeing the data
+  correcta: true
+  porque:
+    es: Con lo que fijaron, el experimento ha fallado.
+    en: By what they set, the experiment failed.
+pistas:
+- es: ¿Qué número fijaron antes de empezar?
+  en: What number did they set before starting?
+explicacion:
+  es: 'El criterio de un [[experimento|experimento]] se fija antes para no interpretar el resultado a
+    conveniencia. 62 de 100 es un fallo: toca preguntarse por qué.'
+  en: 'An [[experimento|experiment]]''s criterion is set beforehand so the result is not interpreted to
+    suit oneself. 62 out of 100 is a failure: it is time to ask why.'

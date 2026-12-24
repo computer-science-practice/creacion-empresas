@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- encaje-producto-mercado
+enunciado:
+  es: Se encuesta a 75 usuarios de una aplicación. Si ya no pudieran usarla, 33 estarían muy decepcionados,
+    30 algo decepcionados y 12 nada. ¿Qué dice la prueba del 40 %?
+  en: 75 users of an app are surveyed. If they could no longer use it, 33 would be very disappointed,
+    30 somewhat disappointed and 12 not at all. What does the 40% test say?
+opciones:
+- texto:
+    es: '84 % muy decepcionados: buena señal'
+    en: '84% very disappointed: a good sign'
+  porque:
+    es: Suma los algo decepcionados, pero solo cuentan los muy decepcionados.
+    en: It adds the somewhat disappointed, but only the very disappointed count.
+- texto:
+    es: '44 % muy decepcionados: aún no'
+    en: '44% very disappointed: not yet'
+  porque:
+    es: El porcentaje está bien, pero 44 % supera el 40 %.
+    en: The percentage is right, but 44% exceeds 40%.
+- texto:
+    es: '44 % muy decepcionados: buena señal'
+    en: '44% very disappointed: a good sign'
+  correcta: true
+  porque:
+    es: 33/75 = 44 %, por encima del 40 %.
+    en: 33/75 = 44%, above 40%.
+- texto:
+    es: '52,381 % muy decepcionados: buena señal'
+    en: '52,381% very disappointed: a good sign'
+  porque:
+    es: 'Deja fuera a los que no estarían nada decepcionados: también cuentan en el total.'
+    en: 'It leaves out those not at all disappointed: they count in the total too.'
+pistas:
+- es: ¿Qué respuesta cuenta en esta prueba?
+  en: Which answer counts in this test?
+explicacion:
+  es: 'Solo cuenta "muy decepcionado": 33/75 = 44 %, al menos el 40 %. Es una señal de [[encaje-producto-mercado|encaje
+    producto-mercado]], no una prueba definitiva.'
+  en: 'Only "very disappointed" counts: 33/75 = 44%, at least 40%. It is a sign of [[encaje-producto-mercado|product-market
+    fit]], not definitive proof.'

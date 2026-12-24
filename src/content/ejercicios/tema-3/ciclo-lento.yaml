@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- construir-medir-aprender
+enunciado:
+  es: Dos startups compiten en el mismo mercado. La primera prueba una hipótesis cada semana con experimentos
+    sencillos; la segunda pasa seis meses programando un producto muy completo antes de enseñarlo. Si
+    tienen el mismo dinero, ¿cuál tiene ventaja según el método lean startup?
+  en: Two start-ups compete in the same market. The first tests a hypothesis every week with simple experiments;
+    the second spends six months programming a very complete product before showing it. If they have the
+    same money, which has the advantage according to the lean startup method?
+opciones:
+- texto:
+    es: 'La segunda: su producto es mucho más completo'
+    en: 'The second: its product is much more complete'
+  porque:
+    es: Un producto completo que nadie quiere no vale nada.
+    en: A complete product nobody wants is worth nothing.
+- texto:
+    es: La segunda, porque no enseña nada hasta que está terminado
+    en: The second, because it shows nothing until it is finished
+  porque:
+    es: Así tarda seis meses en aprender lo primero.
+    en: That way it takes six months to learn the first thing.
+- texto:
+    es: Las dos por igual, porque tienen el mismo dinero
+    en: Both equally, because they have the same money
+  porque:
+    es: El dinero es el mismo, pero no lo que aprenden con él.
+    en: The money is the same, but not what they learn with it.
+- texto:
+    es: La primera, que completa muchos más ciclos
+    en: The first, which completes many more loops
+  correcta: true
+  porque:
+    es: Aprende más antes de quedarse sin dinero.
+    en: It learns more before running out of money.
+pistas:
+- es: ¿Cuántas hipótesis ha comprobado cada una en seis meses?
+  en: How many hypotheses has each checked in six months?
+explicacion:
+  es: 'En el ciclo [[construir-medir-aprender|construir-medir-aprender]], gana quien lo completa más deprisa:
+    aprende más antes de que se acabe el dinero.'
+  en: 'In the [[construir-medir-aprender|build-measure-learn]] loop, whoever completes it fastest wins:
+    they learn more before the money runs out.'

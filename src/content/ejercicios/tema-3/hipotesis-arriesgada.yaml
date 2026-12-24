@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- hipotesis-de-negocio
+enunciado:
+  es: Una startup quiere vender a los gimnasios un programa que controla el aforo. Tiene cuatro hipótesis.
+    ¿Por cuál debería empezar?
+  en: A start-up wants to sell gyms a program that controls occupancy. It has four hypotheses. Which should
+    it start with?
+opciones:
+- texto:
+    es: El programa funcionará en los navegadores más usados
+    en: The program will work in the most used browsers
+  porque:
+    es: Es fácil de comprobar y no hunde el negocio.
+    en: It is easy to check and does not sink the business.
+- texto:
+    es: Los socios podrán trabajar juntos desde la misma oficina
+    en: The partners will be able to work together from the same office
+  porque:
+    es: No es una hipótesis sobre el negocio.
+    en: It is not a hypothesis about the business.
+- texto:
+    es: El logotipo azul gustará más que el verde a los clientes
+    en: Customers will like the blue logo more than the green one
+  porque:
+    es: Si falla, se cambia el logotipo y ya está.
+    en: If it fails, the logo is changed and that is it.
+- texto:
+    es: Los gimnasios pagarían 50 € al mes por controlar el aforo
+    en: Gyms would pay €50 a month to control occupancy
+  correcta: true
+  porque:
+    es: Si es falsa, el negocio no existe, y nadie lo ha comprobado.
+    en: If false, the business does not exist, and nobody has checked it.
+pistas:
+- es: ¿Cuál hunde el negocio si es falsa?
+  en: Which one sinks the business if false?
+explicacion:
+  es: 'Se empieza por las [[hipotesis-de-negocio|hipótesis]] más arriesgadas: las que hunden el negocio
+    si fallan y de las que menos se sabe.'
+  en: 'You start with the riskiest [[hipotesis-de-negocio|hypotheses]]: those that sink the business if
+    they fail and about which least is known.'

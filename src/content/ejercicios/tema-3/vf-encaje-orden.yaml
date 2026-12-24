@@ -1,0 +1,34 @@
+tipo: test
+dificultad: alta
+conceptos:
+- encaje-problema-solucion
+- encaje-producto-mercado
+enunciado:
+  es: ¿Verdadero o falso? Una startup puede tener encaje producto-mercado sin haber comprobado antes que
+    el problema importa a sus clientes.
+  en: True or false? A start-up can have product-market fit without having first checked that the problem
+    matters to its customers.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Si los clientes compran, se quedan y recomiendan, ¿puede que el problema no les importe?
+  en: If customers buy, stay and recommend, can it be that the problem does not matter to them?
+explicacion:
+  es: 'Falso. Si los clientes compran, se quedan y recomiendan, es que el problema les importa: el [[encaje-producto-mercado|encaje
+    producto-mercado]] incluye el [[encaje-problema-solucion|problema-solución]]. Por eso se busca primero
+    el segundo.'
+  en: 'False. If customers buy, stay and recommend, the problem matters to them: [[encaje-producto-mercado|product-market
+    fit]] includes [[encaje-problema-solucion|problem-solution fit]]. That is why the latter is sought
+    first.'

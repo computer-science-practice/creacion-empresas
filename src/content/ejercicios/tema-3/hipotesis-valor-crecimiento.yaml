@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hipotesis-de-negocio
+enunciado:
+  es: '"Conseguiremos la mitad de los clientes gracias a las recomendaciones de otros clientes." ¿Qué
+    tipo de hipótesis es?'
+  en: '"We will get half our customers through other customers'' recommendations." What type of hypothesis
+    is it?'
+opciones:
+- texto:
+    es: No es una hipótesis, porque es una previsión
+    en: It is not a hypothesis, because it is a forecast
+  porque:
+    es: 'Es algo que se cree y no se ha comprobado: una hipótesis.'
+    en: 'It is something believed and not checked: a hypothesis.'
+- texto:
+    es: De problema-solución
+    en: Problem-solution
+  porque:
+    es: Eso es un encaje, no un tipo de hipótesis.
+    en: That is a fit, not a type of hypothesis.
+- texto:
+    es: De valor
+    en: Value
+  porque:
+    es: No dice nada de si el producto resuelve algo.
+    en: It says nothing about whether the product solves something.
+- texto:
+    es: De crecimiento
+    en: Growth
+  correcta: true
+  porque:
+    es: Trata de cómo se llega a muchos clientes.
+    en: It is about how many customers are reached.
+pistas:
+- es: ¿Trata de lo que el producto resuelve o de cómo llegar a los clientes?
+  en: Is it about what the product solves or how to reach customers?
+explicacion:
+  es: Las [[hipotesis-de-negocio|hipótesis]] de crecimiento dicen cómo se llegará a muchos clientes; las
+    de valor, que el producto resuelve algo que quieren.
+  en: Growth [[hipotesis-de-negocio|hypotheses]] say how many customers will be reached; value ones, that
+    the product solves something they want.

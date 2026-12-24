@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- pivotar
+enunciado:
+  es: Una aplicación de facturación pensada para pequeñas tiendas no consigue que las tiendas paguen,
+    pero sí la pagan muchos fontaneros y electricistas autónomos. La startup decide venderla solo a ellos.
+    ¿Qué tipo de pivote es?
+  en: An invoicing app designed for small shops cannot get the shops to pay, but many self-employed plumbers
+    and electricians do pay for it. The start-up decides to sell it only to them. What type of pivot is
+    it?
+opciones:
+- texto:
+    es: De modelo de ingresos
+    en: Revenue model
+  porque:
+    es: No cambia cómo cobra.
+    en: It does not change how it charges.
+- texto:
+    es: De segmento de clientes
+    en: Customer segment
+  correcta: true
+  porque:
+    es: Cambia a quién vende; el producto es el mismo.
+    en: It changes whom it sells to; the product is the same.
+- texto:
+    es: De canal
+    en: Channel
+  porque:
+    es: No cambia cómo llega al cliente, sino quién es.
+    en: It does not change how it reaches the customer, but who the customer is.
+- texto:
+    es: De función
+    en: Feature
+  porque:
+    es: No convierte una parte del producto en el producto entero.
+    en: It does not turn a part of the product into the whole product.
+pistas:
+- es: ¿Qué es lo único que ha cambiado?
+  en: What is the only thing that has changed?
+explicacion:
+  es: '[[pivotar|Pivotar]] de segmento es cambiar a quién se vende, conservando el producto y lo aprendido.'
+  en: '[[pivotar|Pivoting]] segment is changing whom you sell to, keeping the product and what was learnt.'

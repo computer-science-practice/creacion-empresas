@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- pivotar
+enunciado:
+  es: 'Una red social para corredores descubre que casi nadie publica, pero todos usan una de sus funciones:
+    los mapas de rutas. Decide quedarse solo con los mapas. ¿Qué tipo de pivote es?'
+  en: 'A social network for runners finds that almost nobody posts, but everyone uses one of its features:
+    route maps. It decides to keep only the maps. What type of pivot is it?'
+opciones:
+- texto:
+    es: De segmento de clientes, porque cambia de usuarios
+    en: Customer segment, because it changes users
+  porque:
+    es: Sigue siendo para los mismos corredores.
+    en: It is still for the same runners.
+- texto:
+    es: No es un pivote, porque empieza otra empresa
+    en: It is not a pivot, because it starts another company
+  porque:
+    es: Conserva una parte del producto y lo aprendido.
+    en: It keeps part of the product and what was learnt.
+- texto:
+    es: De modelo de ingresos, porque cobra por otra cosa
+    en: Revenue model, because it charges for something else
+  porque:
+    es: El caso no dice nada de cómo cobra.
+    en: The case says nothing about how it charges.
+- texto:
+    es: 'De función: una parte pasa a ser todo el producto'
+    en: 'Feature: one part becomes the whole product'
+  correcta: true
+  porque:
+    es: Se queda con lo que sí funciona.
+    en: It keeps what works.
+pistas:
+- es: ¿Qué parte del producto sobrevive?
+  en: What part of the product survives?
+explicacion:
+  es: En un pivote de función, una parte del producto se convierte en el producto entero, o al revés ([[pivotar|pivotar]]).
+  en: In a feature pivot, one part of the product becomes the whole product, or the other way round ([[pivotar|pivot]]).

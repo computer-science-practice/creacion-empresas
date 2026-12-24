@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desarrollo-de-clientes
+enunciado:
+  es: Una startup tiene un producto que han probado gratis diez clientes. Sin haber cobrado a nadie, contrata
+    cinco comerciales y abre una oficina en otra ciudad. ¿Qué error comete según el desarrollo de clientes?
+  en: A start-up has a product that ten customers have tried for free. Without having charged anyone,
+    it hires five salespeople and opens an office in another city. What mistake does it make according
+    to customer development?
+opciones:
+- texto:
+    es: Tendría que haber contratado diez comerciales en vez de cinco
+    en: It should have hired ten salespeople instead of five
+  porque:
+    es: El problema no es cuántos, sino cuándo.
+    en: The problem is not how many, but when.
+- texto:
+    es: Salta a construir la empresa sin validar que los clientes compran
+    en: It jumps to building the company without validating that customers buy
+  correcta: true
+  porque:
+    es: Probar gratis no es comprar.
+    en: Trying for free is not buying.
+- texto:
+    es: No ha hecho el descubrimiento de clientes
+    en: It has not done customer discovery
+  porque:
+    es: 'Sí lo hizo: diez clientes han probado el producto.'
+    en: 'It did: ten customers have tried the product.'
+- texto:
+    es: 'Ninguno: diez clientes ya son una validación suficiente'
+    en: 'None: ten customers are already enough validation'
+  porque:
+    es: 'No han pagado: la validación pide que compren de verdad.'
+    en: 'They have not paid: validation requires them to really buy.'
+pistas:
+- es: ¿Ha comprobado alguien pagando?
+  en: Has anyone shown it by paying?
+explicacion:
+  es: En el [[desarrollo-de-clientes|desarrollo de clientes]], la validación pide ventas reales, sin regalos.
+    Contratar y abrir oficinas antes es acelerar algo que no se sabe si funciona.
+  en: In [[desarrollo-de-clientes|customer development]], validation requires real sales, without gifts.
+    Hiring and opening offices before that is accelerating something not known to work.

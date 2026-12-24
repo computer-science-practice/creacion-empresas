@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- encaje-producto-mercado
+enunciado:
+  es: ¿Cuál de estas señales apunta mejor a que hay encaje producto-mercado?
+  en: Which of these signs best points to product-market fit?
+opciones:
+- texto:
+    es: Muchos clientes nuevos llegan recomendados y casi nadie se da de baja
+    en: Many new customers arrive recommended and almost nobody cancels
+  correcta: true
+  porque:
+    es: Compran, se quedan y lo recomiendan.
+    en: They buy, stay and recommend it.
+- texto:
+    es: Los socios están muy contentos con el producto que han hecho
+    en: The partners are very happy with the product they have built
+  porque:
+    es: La opinión de los socios no dice nada del mercado.
+    en: The partners' opinion says nothing about the market.
+- texto:
+    es: Un periódico publicó un artículo muy elogioso sobre la startup
+    en: A newspaper published a very flattering article about the start-up
+  porque:
+    es: La fama no garantiza que los clientes se queden.
+    en: Fame does not guarantee that customers stay.
+- texto:
+    es: Una campaña de anuncios trajo 5000 usuarios en una semana
+    en: An ad campaign brought 5000 users in a week
+  porque:
+    es: 'Si se van pronto, no hay encaje: solo se ha comprado tráfico.'
+    en: 'If they leave soon, there is no fit: only traffic was bought.'
+pistas:
+- es: ¿Qué hacen los clientes después de llegar?
+  en: What do customers do after arriving?
+explicacion:
+  es: Las señales del [[encaje-producto-mercado|encaje producto-mercado]] son que los clientes compran,
+    se quedan y lo recomiendan.
+  en: The signs of [[encaje-producto-mercado|product-market fit]] are that customers buy, stay and recommend
+    it.

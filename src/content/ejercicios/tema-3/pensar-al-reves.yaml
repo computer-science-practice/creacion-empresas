@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- construir-medir-aprender
+enunciado:
+  es: Un equipo quiere saber si los conductores pagarían por avisos de plazas libres de aparcamiento.
+    ¿Por dónde debería empezar a planificar el ciclo?
+  en: A team wants to know whether drivers would pay for alerts about free parking spaces. Where should
+    it start planning the loop?
+opciones:
+- texto:
+    es: Por construir la aplicación entera, para tener algo que enseñar
+    en: By building the whole app, so as to have something to show
+  porque:
+    es: Empezar por construir lleva a construir de más.
+    en: Starting by building leads to building too much.
+- texto:
+    es: Por qué quiere aprender, luego qué medir y, al final, qué construir
+    en: By what it wants to learn, then what to measure and, finally, what to build
+  correcta: true
+  porque:
+    es: El ciclo se piensa al revés.
+    en: The loop is planned backwards.
+- texto:
+    es: Por medir cuántos coches hay en la ciudad y después decidir
+    en: By measuring how many cars there are in the city and then deciding
+  porque:
+    es: Medir sin saber qué se quiere aprender no ayuda a decidir.
+    en: Measuring without knowing what you want to learn does not help decide.
+- texto:
+    es: Por buscar inversores, antes de decidir qué probar
+    en: By seeking investors, before deciding what to test
+  porque:
+    es: No es un paso del ciclo.
+    en: It is not a step of the loop.
+pistas:
+- es: El ciclo se recorre construyendo primero, pero ¿se planifica igual?
+  en: The loop is travelled by building first, but is it planned the same way?
+explicacion:
+  es: 'El ciclo [[construir-medir-aprender|construir-medir-aprender]] se recorre en ese orden, pero se
+    piensa al revés: aprender, medir, construir.'
+  en: 'The [[construir-medir-aprender|build-measure-learn]] loop is travelled in that order, but planned
+    backwards: learn, measure, build.'

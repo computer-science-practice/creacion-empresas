@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desarrollo-de-clientes
+enunciado:
+  es: ¿Cuál es el primer paso del desarrollo de clientes?
+  en: What is the first step of customer development?
+opciones:
+- texto:
+    es: Programar el producto completo antes de enseñarlo
+    en: Programming the complete product before showing it
+  porque:
+    es: El método empieza hablando con clientes, no construyendo.
+    en: The method starts by talking to customers, not by building.
+- texto:
+    es: Descubrir quién tiene el problema y cómo de grave es
+    en: Discovering who has the problem and how serious it is
+  correcta: true
+  porque:
+    es: Se empieza por el problema, hablando con clientes.
+    en: It starts with the problem, talking to customers.
+- texto:
+    es: Contratar un equipo comercial para vender mucho
+    en: Hiring a sales team to sell a lot
+  porque:
+    es: Eso pertenece a construir la empresa, el último paso.
+    en: That belongs to company building, the last step.
+- texto:
+    es: Lanzar una campaña de publicidad para crear demanda
+    en: Launching an advertising campaign to create demand
+  porque:
+    es: Crear demanda es el tercer paso.
+    en: Creating demand is the third step.
+pistas:
+- es: ¿Qué se averigua antes de nada?
+  en: What is found out before anything else?
+explicacion:
+  es: El [[desarrollo-de-clientes|desarrollo de clientes]] va de descubrimiento a validación, creación
+    de clientes y construcción de la empresa.
+  en: '[[desarrollo-de-clientes|Customer development]] goes from discovery to validation, customer creation
+    and company building.'

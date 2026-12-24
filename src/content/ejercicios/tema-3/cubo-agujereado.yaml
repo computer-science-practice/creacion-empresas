@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- encaje-producto-mercado
+- desarrollo-de-clientes
+enunciado:
+  es: Una startup gasta 80 000 € en anuncios y consigue 4000 usuarios en un mes. Tres meses después quedan
+    200. Quiere gastar otros 80 000 €. ¿Qué le recomendarías?
+  en: A start-up spends €80 000 on ads and gets 4000 users in a month. Three months later 200 remain.
+    It wants to spend another €80 000. What would you recommend?
+opciones:
+- texto:
+    es: 'Parar y averiguar por qué se van: aún no hay encaje producto-mercado'
+    en: 'Stopping to find out why they leave: there is no product-market fit yet'
+  correcta: true
+  porque:
+    es: Gastar más es llenar un cubo agujereado.
+    en: Spending more is filling a leaky bucket.
+- texto:
+    es: 'Seguir igual: 200 usuarios fieles demuestran el encaje'
+    en: 'Carrying on as before: 200 loyal users prove the fit'
+  porque:
+    es: Que se vaya el 95 % es justo lo contrario del encaje.
+    en: 95% leaving is the very opposite of fit.
+- texto:
+    es: Gastar el doble, para que lleguen más usuarios que los que se van
+    en: Spending twice as much, so that more users arrive than leave
+  porque:
+    es: Los que lleguen se irán igual.
+    en: Those who arrive will leave just the same.
+- texto:
+    es: Contratar un equipo comercial para construir ya la empresa
+    en: Hiring a sales team to build the company now
+  porque:
+    es: Construir la empresa es el último paso, tras validar.
+    en: Building the company is the last step, after validating.
+pistas:
+- es: ¿Qué pasa con los usuarios después de llegar?
+  en: What happens to users after they arrive?
+explicacion:
+  es: Antes del [[encaje-producto-mercado|encaje producto-mercado]], gastar en captar clientes es inútil
+    si no se quedan. El [[desarrollo-de-clientes|desarrollo de clientes]] pone crecer después de validar.
+  en: Before [[encaje-producto-mercado|product-market fit]], spending on acquiring customers is useless
+    if they do not stay. [[desarrollo-de-clientes|Customer development]] puts growing after validating.

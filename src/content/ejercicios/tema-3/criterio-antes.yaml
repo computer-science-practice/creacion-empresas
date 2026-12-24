@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- experimento
+enunciado:
+  es: ¿Cuándo se fija el criterio de éxito de un experimento?
+  en: When is an experiment's success criterion set?
+opciones:
+- texto:
+    es: Cuando el experimento ha terminado y se presenta a los inversores
+    en: When the experiment is over and is presented to investors
+  porque:
+    es: 'Ya sería tarde: se acomodaría al resultado.'
+    en: 'It would be too late: it would be fitted to the result.'
+- texto:
+    es: Después de ver los datos, para ajustarlo a lo que ha pasado
+    en: After seeing the data, to fit it to what happened
+  porque:
+    es: Así cualquier resultado acaba pareciendo un éxito.
+    en: That way any result ends up looking like a success.
+- texto:
+    es: Antes de hacerlo, al diseñarlo
+    en: Before running it, when designing it
+  correcta: true
+  porque:
+    es: Así el resultado no se interpreta a conveniencia.
+    en: That way the result is not interpreted to suit oneself.
+- texto:
+    es: 'No hace falta fijarlo: basta con ver si los datos son buenos'
+    en: 'It need not be set: it is enough to see whether the data are good'
+  porque:
+    es: Sin criterio, "bueno" depende de lo que se quiera ver.
+    en: Without a criterion, "good" depends on what one wants to see.
+pistas:
+- es: Si lo fijas al final, ¿puede salir mal algún experimento?
+  en: If you set it at the end, can any experiment go wrong?
+explicacion:
+  es: El criterio de éxito de un [[experimento|experimento]] se fija antes de ver los datos.
+  en: An [[experimento|experiment]]'s success criterion is set before seeing the data.

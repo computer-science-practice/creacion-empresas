@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encaje-producto-mercado
+enunciado:
+  es: En la prueba del 40 %, ¿qué se pregunta a los usuarios?
+  en: In the 40% test, what are users asked?
+opciones:
+- texto:
+    es: Qué función nueva les gustaría que tuviera el producto
+    en: What new feature they would like the product to have
+  porque:
+    es: Eso no mide si lo necesitan.
+    en: That does not measure whether they need it.
+- texto:
+    es: Cómo se sentirían si ya no pudieran usar el producto
+    en: How they would feel if they could no longer use the product
+  correcta: true
+  porque:
+    es: Si al menos el 40 % dice "muy decepcionado", es buena señal.
+    en: If at least 40% say "very disappointed", it is a good sign.
+- texto:
+    es: Si recomendarían el producto a un amigo o compañero
+    en: Whether they would recommend the product to a friend or colleague
+  porque:
+    es: Es otra pregunta habitual, pero no la de esta prueba.
+    en: It is another common question, but not this test's.
+- texto:
+    es: Cuánto estarían dispuestos a pagar por el producto
+    en: How much they would be willing to pay for the product
+  porque:
+    es: No pregunta por el precio.
+    en: It does not ask about price.
+pistas:
+- es: La respuesta que cuenta es "muy decepcionado".
+  en: The answer that counts is "very disappointed".
+explicacion:
+  es: En la prueba del 40 %, una de las señales del [[encaje-producto-mercado|encaje producto-mercado]],
+    se pregunta cómo se sentirían sin el producto.
+  en: In the 40% test, one of the signs of [[encaje-producto-mercado|product-market fit]], users are asked
+    how they would feel without the product.

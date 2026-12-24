@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- pivotar
+enunciado:
+  es: ¿Verdadero o falso? Si un experimento confirma la hipótesis, lo razonable es perseverar y seguir
+    por el mismo camino.
+  en: True or false? If an experiment confirms the hypothesis, the sensible thing is to persevere and
+    carry on the same way.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué tres decisiones hay después de cada ciclo?
+  en: What three decisions are there after each loop?
+explicacion:
+  es: Verdadero. Tras cada ciclo se decide perseverar, [[pivotar|pivotar]] o abandonar; si la hipótesis
+    se confirma, se persevera.
+  en: True. After each loop you decide to persevere, [[pivotar|pivot]] or give up; if the hypothesis is
+    confirmed, you persevere.

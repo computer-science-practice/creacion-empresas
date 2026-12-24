@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- construir-medir-aprender
+enunciado:
+  es: ¿Cuáles son los tres pasos del ciclo del método lean startup, en el orden en que se recorren?
+  en: What are the three steps of the lean startup loop, in the order they are travelled?
+opciones:
+- texto:
+    es: Medir, construir y vender
+    en: Measure, build and sell
+  porque:
+    es: El ciclo termina en aprender, no en vender.
+    en: The loop ends in learning, not selling.
+- texto:
+    es: Planificar, ejecutar y vender
+    en: Plan, execute and sell
+  porque:
+    es: Eso se parece al plan de negocio tradicional.
+    en: That resembles the traditional business plan.
+- texto:
+    es: Aprender, vender y crecer
+    en: Learn, sell and grow
+  porque:
+    es: No son los pasos del ciclo.
+    en: They are not the steps of the loop.
+- texto:
+    es: Construir, medir y aprender
+    en: Build, measure and learn
+  correcta: true
+  porque:
+    es: Y se vuelve a empezar.
+    en: And it starts again.
+pistas:
+- es: El último paso es lo que mide el avance de una startup.
+  en: The last step is what measures a start-up's progress.
+explicacion:
+  es: 'El ciclo [[construir-medir-aprender|construir-medir-aprender]]: construir lo mínimo, medir qué
+    hacen los clientes y aprender.'
+  en: 'The [[construir-medir-aprender|build-measure-learn]] loop: build the minimum, measure what customers
+    do and learn.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- encaje-producto-mercado
+enunciado:
+  es: De 120 usuarios encuestados, 42 estarían muy decepcionados sin el producto. ¿Cuántos más deberían
+    contestar "muy decepcionado" (con los mismos 120) para llegar al 40 %?
+  en: Of 120 users surveyed, 42 would be very disappointed without the product. How many more would have
+    to answer "very disappointed" (with the same 120) to reach 40%?
+opciones:
+- texto:
+    es: 0 usuarios más
+    en: 0 more users
+  porque:
+    es: Hoy son el 35 %, por debajo del 40 %.
+    en: Today they are 35%, below 40%.
+- texto:
+    es: 48 usuarios más
+    en: 48 more users
+  porque:
+    es: Son los que hacen falta en total, no los que faltan.
+    en: That is how many are needed in total, not how many are missing.
+- texto:
+    es: 5 usuarios más
+    en: 5 more users
+  porque:
+    es: Resta porcentajes (40 % − 35 %) y da puntos, no usuarios.
+    en: It subtracts percentages (40% − 35%) and gives points, not users.
+- texto:
+    es: 6 usuarios más
+    en: 6 more users
+  correcta: true
+  porque:
+    es: 'El 40 % de 120 son 48, y hay 42: faltan 6.'
+    en: '40% of 120 is 48, and there are 42: 6 are missing.'
+pistas:
+- es: Calcula cuántos usuarios son el 40 % de 120.
+  en: Work out how many users 40% of 120 is.
+explicacion:
+  es: Hacen falta 0,4 · 120 = 48 respuestas "muy decepcionado"; hay 42 (un 35 %), así que faltan 6. La
+    prueba es una señal del [[encaje-producto-mercado|encaje producto-mercado]].
+  en: 0,4 · 120 = 48 "very disappointed" answers are needed; there are 42 (35%), so 6 are missing. The
+    test is a sign of [[encaje-producto-mercado|product-market fit]].

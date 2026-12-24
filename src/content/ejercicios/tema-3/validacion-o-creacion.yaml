@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- desarrollo-de-clientes
+enunciado:
+  es: Una startup ya ha comprobado que diez restaurantes le pagan sin descuentos y renuevan cada mes.
+    Ahora gasta en anuncios para llegar a otros mil restaurantes. ¿En qué paso del desarrollo de clientes
+    está?
+  en: A start-up has checked that ten restaurants pay it without discounts and renew every month. Now
+    it spends on ads to reach a thousand more restaurants. Which customer development step is it at?
+opciones:
+- texto:
+    es: Descubrimiento de clientes
+    en: Customer discovery
+  porque:
+    es: Ya sabe quién tiene el problema.
+    en: It already knows who has the problem.
+- texto:
+    es: Construcción de la empresa
+    en: Company building
+  porque:
+    es: 'Eso llega después: contratar y organizarse para crecer.'
+    en: 'That comes later: hiring and getting organised to grow.'
+- texto:
+    es: Creación de clientes
+    en: Customer creation
+  correcta: true
+  porque:
+    es: Con la venta validada, crea demanda para llegar a muchos.
+    en: With sales validated, it creates demand to reach many.
+- texto:
+    es: Validación de clientes
+    en: Customer validation
+  porque:
+    es: 'Ese paso ya lo ha superado: le pagan y renuevan.'
+    en: 'It has already passed that step: they pay and renew.'
+pistas:
+- es: ¿Qué hace ahora con el dinero?
+  en: What is it doing with the money now?
+explicacion:
+  es: En el [[desarrollo-de-clientes|desarrollo de clientes]], tras validar que compran se pasa a crear
+    demanda (creación de clientes) y después a construir la empresa.
+  en: In [[desarrollo-de-clientes|customer development]], after validating that they buy you move on to
+    creating demand (customer creation) and then to building the company.

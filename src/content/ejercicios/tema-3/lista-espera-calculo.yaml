@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- experimento
+- construir-medir-aprender
+enunciado:
+  es: Para probar una lista de espera sin programarla, una startup avisa a mano a los pacientes en espera
+    cada vez que alguien cancela. En un mes hay 60 cancelaciones y se llenan 39 huecos. El criterio, fijado
+    antes, era llenar al menos dos de cada tres. ¿Qué resultado da?
+  en: To test a waiting list without programming it, a start-up alerts waiting patients by hand every
+    time someone cancels. In a month there are 60 cancellations and 39 slots are filled. The criterion,
+    set beforehand, was to fill at least two in three. What is the result?
+opciones:
+- texto:
+    es: '65 % de huecos llenos: no se cumple'
+    en: '65% of slots filled: it is not met'
+  correcta: true
+  porque:
+    es: 39/60 = 65 %, y dos de cada tres son el 66,7 %.
+    en: 39/60 = 65%, and two in three is 66,7%.
+- texto:
+    es: '35 % de huecos llenos: no se cumple'
+    en: '35% of slots filled: it is not met'
+  porque:
+    es: Son los huecos que quedaron vacíos, no los llenos.
+    en: Those are the slots left empty, not the filled ones.
+- texto:
+    es: '153,846 % de huecos llenos: se cumple'
+    en: '153,846% of slots filled: it is met'
+  porque:
+    es: Divide al revés.
+    en: It divides the wrong way round.
+- texto:
+    es: '65 % de huecos llenos: se cumple'
+    en: '65% of slots filled: it is met'
+  porque:
+    es: El cálculo está bien, pero 65 % es menos que dos tercios.
+    en: The calculation is right, but 65% is less than two thirds.
+pistas:
+- es: ¿Cuánto es dos de cada tres en porcentaje?
+  en: What is two in three as a percentage?
+explicacion:
+  es: '39/60 = 65 %, por debajo de 2/3 = 66,7 %: no se cumple, aunque por poco. Como el criterio se fijó
+    antes del [[experimento|experimento]], no vale decir que "casi". Lo aprendido sirve para el siguiente
+    ciclo [[construir-medir-aprender|construir-medir-aprender]].'
+  en: '39/60 = 65%, below 2/3 = 66,7%: it is not met, although narrowly. As the criterion was set before
+    the [[experimento|experiment]], "almost" does not count. What was learnt feeds the next [[construir-medir-aprender|build-measure-learn]]
+    loop.'

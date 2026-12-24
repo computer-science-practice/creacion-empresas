@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- experimento
+enunciado:
+  es: ¿Verdadero o falso? En un experimento, que la gente diga en una encuesta que pagaría es tan fiable
+    como que pague.
+  en: True or false? In an experiment, people saying in a survey that they would pay is as reliable as
+    them paying.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuánto le cuesta a alguien decir que sí?
+  en: How much does it cost someone to say yes?
+explicacion:
+  es: 'Falso. Un buen [[experimento|experimento]] mide lo que la gente hace: cuanto más le cuesta al cliente,
+    más fiable es el resultado.'
+  en: 'False. A good [[experimento|experiment]] measures what people do: the more it costs the customer,
+    the more reliable the result.'

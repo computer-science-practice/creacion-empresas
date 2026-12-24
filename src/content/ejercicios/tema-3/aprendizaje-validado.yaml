@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- construir-medir-aprender
+enunciado:
+  es: Según el método lean startup, ¿qué mide mejor el avance de una startup?
+  en: According to the lean startup method, what best measures a start-up's progress?
+opciones:
+- texto:
+    es: Las horas que trabaja el equipo cada semana
+    en: The hours the team works each week
+  porque:
+    es: Trabajar mucho no dice si se va por buen camino.
+    en: Working hard does not say whether you are on the right track.
+- texto:
+    es: El número de funciones que tiene el producto
+    en: The number of features the product has
+  porque:
+    es: Más funciones no significa que alguien las quiera.
+    en: More features does not mean anyone wants them.
+- texto:
+    es: Las líneas de código que ha escrito el equipo
+    en: The lines of code the team has written
+  porque:
+    es: Se puede programar mucho sin aprender nada.
+    en: A lot can be programmed without learning anything.
+- texto:
+    es: Lo que ha comprobado con datos sobre sus clientes
+    en: What it has checked with data about its customers
+  correcta: true
+  porque:
+    es: Es el aprendizaje validado.
+    en: It is validated learning.
+pistas:
+- es: ¿Qué se obtiene al final de cada ciclo?
+  en: What is obtained at the end of each loop?
+explicacion:
+  es: 'En el ciclo [[construir-medir-aprender|construir-medir-aprender]], el avance es el aprendizaje
+    validado: lo comprobado con datos.'
+  en: 'In the [[construir-medir-aprender|build-measure-learn]] loop, progress is validated learning: what
+    has been checked with data.'

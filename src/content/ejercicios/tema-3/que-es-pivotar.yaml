@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pivotar
+enunciado:
+  es: ¿Qué es pivotar?
+  en: What is pivoting?
+opciones:
+- texto:
+    es: Bajar el precio cuando las ventas van peor de lo previsto
+    en: Lowering the price when sales are worse than expected
+  porque:
+    es: Puede ser un cambio pequeño, no necesariamente un pivote.
+    en: It may be a small change, not necessarily a pivot.
+- texto:
+    es: Empezar de cero con una idea que no tiene nada que ver
+    en: Starting from scratch with an unrelated idea
+  porque:
+    es: Eso es abandonar y empezar otra cosa.
+    en: That is giving up and starting something else.
+- texto:
+    es: Cambiar una parte importante de la estrategia conservando lo aprendido
+    en: Changing an important part of the strategy while keeping what was learnt
+  correcta: true
+  porque:
+    es: Se cambia una pieza, no todo.
+    en: One piece changes, not everything.
+- texto:
+    es: Seguir con el mismo plan aunque los datos digan que falla
+    en: Carrying on with the same plan even if the data say it fails
+  porque:
+    es: Eso es empeñarse; perseverar solo tiene sentido si los datos acompañan.
+    en: That is stubbornness; persevering only makes sense if the data support it.
+pistas:
+- es: ¿Se tira todo o se cambia una pieza?
+  en: Is everything thrown away or does one piece change?
+explicacion:
+  es: '[[pivotar|Pivotar]] es cambiar una pieza importante de la estrategia (cliente, problema, producto,
+    canal o forma de cobrar) sin perder lo aprendido.'
+  en: To [[pivotar|pivot]] is to change an important piece of the strategy (customer, problem, product,
+    channel or way of charging) without losing what was learnt.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encaje-problema-solucion
+enunciado:
+  es: ¿Qué se ha comprobado cuando hay encaje problema-solución?
+  en: What has been checked when there is problem-solution fit?
+opciones:
+- texto:
+    es: Que los clientes compran el producto, lo siguen usando y lo recomiendan
+    en: That customers buy the product, keep using it and recommend it
+  porque:
+    es: Eso es el encaje producto-mercado, que viene después.
+    en: That is product-market fit, which comes later.
+- texto:
+    es: Que el problema es tan grande que lo sufre toda la población
+    en: That the problem is so big that the whole population suffers it
+  porque:
+    es: Basta con que lo sufra un grupo de clientes de verdad.
+    en: It is enough for a real group of customers to suffer it.
+- texto:
+    es: Que el producto está terminado y no tiene errores de programación
+    en: That the product is finished and has no programming errors
+  porque:
+    es: El encaje se comprueba con clientes, no con pruebas del código.
+    en: Fit is checked with customers, not with code tests.
+- texto:
+    es: Que el problema importa y la solución lo resuelve, según los clientes
+    en: That the problem matters and the solution solves it, according to customers
+  correcta: true
+  porque:
+    es: Es el primer encaje, antes de construir el producto entero.
+    en: It is the first fit, before building the whole product.
+pistas:
+- es: ¿Se ha vendido ya algo?
+  en: Has anything been sold yet?
+explicacion:
+  es: El [[encaje-problema-solucion|encaje problema-solución]] se comprueba hablando con clientes y enseñándoles
+    la solución, antes de construirla entera.
+  en: '[[encaje-problema-solucion|Problem-solution fit]] is checked by talking to customers and showing
+    them the solution, before building it in full.'

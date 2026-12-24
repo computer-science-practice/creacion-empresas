@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pivotar
+enunciado:
+  es: 'Una startup de reservas de pistas de pádel no vende. Opción A: vender el mismo programa a los clubes
+    de tenis, que se han interesado. Opción B: dejarlo y crear una aplicación de recetas de cocina. ¿Cuál
+    es un pivote?'
+  en: 'A padel court booking start-up is not selling. Option A: selling the same program to tennis clubs,
+    which have shown interest. Option B: dropping it and creating a cooking recipe app. Which is a pivot?'
+opciones:
+- texto:
+    es: Solo la A, que conserva el producto
+    en: Only A, which keeps the product
+  correcta: true
+  porque:
+    es: Cambia el cliente y conserva el producto y lo aprendido.
+    en: It changes the customer and keeps the product and what was learnt.
+- texto:
+    es: Las dos, porque las dos cambian algo
+    en: Both, because both change something
+  porque:
+    es: La B no conserva nada de lo aprendido.
+    en: B keeps nothing of what was learnt.
+- texto:
+    es: 'Solo la B: cambia por completo de producto'
+    en: 'Only B: it changes product completely'
+  porque:
+    es: Eso es abandonar y empezar otra cosa.
+    en: That is giving up and starting something else.
+- texto:
+    es: 'Ninguna: pivotar es bajar el precio de lo que se vende'
+    en: 'Neither: pivoting is lowering the price of what is sold'
+  porque:
+    es: Pivotar es cambiar una pieza importante, no solo el precio.
+    en: Pivoting is changing an important piece, not just the price.
+pistas:
+- es: ¿Cuál de las dos conserva algo de lo que tenía?
+  en: Which of the two keeps something of what it had?
+explicacion:
+  es: '[[pivotar|Pivotar]] es cambiar una pieza de la estrategia conservando lo aprendido; empezar algo
+    sin relación es abandonar.'
+  en: To [[pivotar|pivot]] is to change one piece of the strategy while keeping what was learnt; starting
+    something unrelated is giving up.

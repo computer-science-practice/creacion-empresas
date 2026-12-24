@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- experimento
+enunciado:
+  es: Un experimento tenía como criterio de éxito que al menos el 5 % de los visitantes de la página dejara
+    una reserva. Entran 1200 visitantes y dejan una reserva 54. ¿Qué porcentaje ha reservado?
+  en: An experiments success criterion was that at least 5% of page visitors leave a booking. 1200 visitors
+    arrive and 54 leave a booking. What percentage has booked?
+opciones:
+- texto:
+    es: 5,4 %, así que se cumple el criterio
+    en: 5,4%, so the criterion is met
+  porque:
+    es: Divide 54 entre 10 en vez de entre 1200.
+    en: It divides 54 by 10 instead of by 1200.
+- texto:
+    es: 4,5 %, así que se cumple el criterio
+    en: 4,5%, so the criterion is met
+  porque:
+    es: El porcentaje está bien, pero 4,5 % es menos que 5 %.
+    en: The percentage is right, but 4,5% is less than 5%.
+- texto:
+    es: 22,222 %, así que se cumple el criterio
+    en: 22,222%, so the criterion is met
+  porque:
+    es: 'Divide al revés: visitantes entre reservas.'
+    en: 'It divides the wrong way round: visitors by bookings.'
+- texto:
+    es: 4,5 %, así que no se cumple el criterio
+    en: 4,5%, so the criterion is not met
+  correcta: true
+  porque:
+    es: 54/1200 = 4,5 %, por debajo del 5 %.
+    en: 54/1200 = 4,5%, below 5%.
+pistas:
+- es: Divide las reservas entre los visitantes.
+  en: Divide bookings by visitors.
+explicacion:
+  es: 'Del [[experimento|experimento]]: 54/1200 = 0,045, un 4,5 %. Como el criterio fijado antes era el
+    5 %, no se cumple.'
+  en: 'From the [[experimento|experiment]]: 54/1200 = 0,045, 4,5%. As the criterion set beforehand was
+    5%, it is not met.'

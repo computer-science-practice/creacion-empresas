@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- encaje-problema-solucion
+- encaje-producto-mercado
+enunciado:
+  es: 'Una startup ha entrevistado a 40 veterinarios: 30 pierden tiempo con las citas, y 22 de los que
+    vieron la maqueta quieren probarla. Todavía no ha vendido nada. ¿Qué encaje tiene?'
+  en: 'A start-up has interviewed 40 vets: 30 lose time with appointments, and 22 of those who saw the
+    mock-up want to try it. It has not sold anything yet. Which fit does it have?'
+opciones:
+- texto:
+    es: Problema-solución, pero todavía no producto-mercado
+    en: Problem-solution, but not yet product-market
+  correcta: true
+  porque:
+    es: Sabe que el problema importa y la solución gusta, pero nadie ha pagado.
+    en: It knows the problem matters and the solution appeals, but nobody has paid.
+- texto:
+    es: Los dos encajes a la vez
+    en: Both fits at once
+  porque:
+    es: Falta comprobar que compran y se quedan.
+    en: It remains to be checked that they buy and stay.
+- texto:
+    es: Ninguno, porque no ha construido el producto
+    en: Neither, because it has not built the product
+  porque:
+    es: El encaje problema-solución se comprueba antes de construir el producto entero.
+    en: Problem-solution fit is checked before building the whole product.
+- texto:
+    es: Producto-mercado, porque muchos quieren probarla
+    en: Product-market, because many want to try it
+  porque:
+    es: Querer probar no es comprar, seguir usando y recomendar.
+    en: Wanting to try is not buying, continuing to use and recommending.
+pistas:
+- es: ¿Ha comprobado que pagan y se quedan?
+  en: Has it checked that they pay and stay?
+explicacion:
+  es: Hay [[encaje-problema-solucion|encaje problema-solución]]; para el [[encaje-producto-mercado|encaje
+    producto-mercado]] hacen falta ventas, uso y recomendaciones.
+  en: There is [[encaje-problema-solucion|problem-solution fit]]; [[encaje-producto-mercado|product-market
+    fit]] requires sales, usage and recommendations.

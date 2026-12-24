@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- hipotesis-de-negocio
+- experimento
+enunciado:
+  es: Una startup de clases de guitarra por videollamada pone anuncios en dos redes sociales distintas,
+    con el mismo texto y el mismo precio, y compara cuántas personas reservan desde cada una. ¿Qué hipótesis
+    pone a prueba sobre todo?
+  en: A start-up offering guitar lessons by video call runs ads on two different social networks, with
+    the same text and price, and compares how many people book from each. Which hypothesis does it mainly
+    test?
+opciones:
+- texto:
+    es: Si el precio de las clases es el adecuado
+    en: Whether the price of the lessons is right
+  porque:
+    es: El precio es el mismo en los dos anuncios.
+    en: The price is the same in both ads.
+- texto:
+    es: 'Ninguna: comparar dos anuncios no es un experimento'
+    en: 'None: comparing two ads is not an experiment'
+  porque:
+    es: Lo es, si se diseña con un criterio antes.
+    en: It is, if designed with a criterion beforehand.
+- texto:
+    es: 'Una de crecimiento: por qué canal se llega mejor a los clientes'
+    en: 'A growth one: through which channel customers are best reached'
+  correcta: true
+  porque:
+    es: Lo único que cambia es la red social.
+    en: The only thing that changes is the social network.
+- texto:
+    es: 'Una de valor: si la gente quiere aprender guitarra'
+    en: 'A value one: whether people want to learn guitar'
+  porque:
+    es: El producto y el precio son iguales en los dos anuncios; lo que se compara es otra cosa.
+    en: Product and price are the same in both ads; something else is being compared.
+pistas:
+- es: ¿Qué es lo único que cambia entre los dos anuncios?
+  en: What is the only thing that differs between the two ads?
+explicacion:
+  es: Un [[experimento|experimento]] compara lo que se quiere probar y deja igual lo demás. Aquí cambia
+    el canal, así que prueba una [[hipotesis-de-negocio|hipótesis]] de crecimiento.
+  en: An [[experimento|experiment]] varies what is being tested and keeps the rest the same. Here the
+    channel changes, so it tests a growth [[hipotesis-de-negocio|hypothesis]].
