@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- costes-fijos-y-variables
+enunciado:
+  es: Una tienda de ropa paga 900 € al mes de alquiler del local. ¿Qué tipo de coste es?
+  en: A clothes shop pays €900 a month to rent its premises. What type of cost is it?
+opciones:
+- texto:
+    es: Fijo
+    en: Fixed
+  correcta: true
+  porque:
+    es: Se paga igual venda lo que venda.
+    en: It is paid the same whatever is sold.
+- texto:
+    es: Variable
+    en: Variable
+  porque:
+    es: No crece con cada prenda vendida.
+    en: It does not grow with each garment sold.
+- texto:
+    es: No es un coste
+    en: It is not a cost
+  porque:
+    es: Es un pago que hace la empresa.
+    en: It is a payment the business makes.
+- texto:
+    es: Mixto
+    en: Mixed
+  porque:
+    es: No tiene una parte que dependa de las ventas.
+    en: It has no part that depends on sales.
+pistas:
+- es: ¿Cambia si vende más?
+  en: Does it change if it sells more?
+explicacion:
+  es: 'Entre los [[costes-fijos-y-variables|costes fijos y variables]], el alquiler es fijo: no depende
+    de cuánto se vende.'
+  en: 'Among [[costes-fijos-y-variables|fixed and variable costs]], rent is fixed: it does not depend
+    on how much is sold.'

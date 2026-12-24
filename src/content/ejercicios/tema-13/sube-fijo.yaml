@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio
+enunciado:
+  es: Una empresa alquila un local más grande y sus costes fijos suben. El precio y el coste variable
+    no cambian. ¿Qué pasa con el punto de equilibrio?
+  en: A business rents larger premises and its fixed costs rise. Price and variable cost do not change.
+    What happens to the break-even point?
+opciones:
+- texto:
+    es: 'Sube: hay que vender más'
+    en: 'It rises: more must be sold'
+  correcta: true
+  porque:
+    es: Hay más fijos que cubrir con el mismo margen.
+    en: There are more fixed costs to cover with the same margin.
+- texto:
+    es: 'Desaparece: ya no hay punto de equilibrio'
+    en: 'It disappears: there is no break-even point any more'
+  porque:
+    es: Sigue habiendo uno, más alto.
+    en: There still is one, higher.
+- texto:
+    es: No cambia, porque el margen es el mismo
+    en: It does not change, because the margin is the same
+  porque:
+    es: Los fijos están en el numerador.
+    en: Fixed costs are in the numerator.
+- texto:
+    es: 'Baja: el local da más ventas'
+    en: 'It falls: the premises bring more sales'
+  porque:
+    es: El punto no depende de las ventas.
+    en: The point does not depend on sales.
+pistas:
+- es: Punto = fijos / margen.
+  en: Point = fixed costs / margin.
+explicacion:
+  es: Si los fijos suben y el margen no cambia, el [[punto-de-equilibrio|punto de equilibrio]] sube.
+  en: If fixed costs rise and the margin does not change, the [[punto-de-equilibrio|break-even point]]
+    rises.

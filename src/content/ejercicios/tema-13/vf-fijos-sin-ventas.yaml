@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- costes-fijos-y-variables
+enunciado:
+  es: ¿Verdadero o falso? Si una empresa no vende nada en un mes, tiene que pagar igualmente sus costes
+    fijos.
+  en: True or false? If a business sells nothing in a month, it still has to pay its fixed costs.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Dependen de las ventas?
+  en: Do they depend on sales?
+explicacion:
+  es: Verdadero. Los [[costes-fijos-y-variables|costes fijos]] no dependen de cuánto se vende y se pagan
+    aunque no se venda nada.
+  en: True. [[costes-fijos-y-variables|Fixed costs]] do not depend on how much is sold and are paid even
+    if nothing is sold.

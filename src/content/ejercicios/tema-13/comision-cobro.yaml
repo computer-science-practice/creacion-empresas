@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- costes-fijos-y-variables
+enunciado:
+  es: Una tienda en línea paga al banco el 1,5 % de cada cobro con tarjeta. ¿Qué tipo de coste es?
+  en: An online shop pays the bank 1,5% of each card payment. What type of cost is it?
+opciones:
+- texto:
+    es: Fijo
+    en: Fixed
+  porque:
+    es: Si no vende, no lo paga.
+    en: If it sells nothing, it does not pay it.
+- texto:
+    es: Un coste de captación
+    en: An acquisition cost
+  porque:
+    es: No sirve para conseguir clientes.
+    en: It does not serve to win customers.
+- texto:
+    es: Variable
+    en: Variable
+  correcta: true
+  porque:
+    es: Crece con cada venta.
+    en: It grows with each sale.
+- texto:
+    es: Mixto
+    en: Mixed
+  porque:
+    es: No tiene una parte fija.
+    en: It has no fixed part.
+pistas:
+- es: ¿Lo paga si no vende nada?
+  en: Does it pay it if it sells nothing?
+explicacion:
+  es: 'Una comisión por cobro es uno de los [[costes-fijos-y-variables|costes variables]]: crece con cada
+    venta.'
+  en: 'A payment fee is one of the [[costes-fijos-y-variables|variable costs]]: it grows with each sale.'

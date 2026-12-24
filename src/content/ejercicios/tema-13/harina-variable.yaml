@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- costes-fijos-y-variables
+enunciado:
+  es: En una panadería, ¿cuál de estos costes es variable?
+  en: In a bakery, which of these costs is variable?
+opciones:
+- texto:
+    es: El seguro del local
+    en: The premises insurance
+  porque:
+    es: No depende de las barras.
+    en: It does not depend on the loaves.
+- texto:
+    es: El sueldo fijo del panadero
+    en: The baker's fixed salary
+  porque:
+    es: No cambia con las ventas.
+    en: It does not change with sales.
+- texto:
+    es: El alquiler del obrador
+    en: The rent of the bakehouse
+  porque:
+    es: Se paga igual.
+    en: It is paid the same.
+- texto:
+    es: La harina de cada barra
+    en: The flour for each loaf
+  correcta: true
+  porque:
+    es: Crece con cada barra.
+    en: It grows with each loaf.
+pistas:
+- es: ¿Cuál sube si hace más barras?
+  en: Which goes up if it makes more loaves?
+explicacion:
+  es: Los [[costes-fijos-y-variables|costes variables]] crecen con cada unidad, como la harina de cada
+    barra.
+  en: '[[costes-fijos-y-variables|Variable costs]] grow with each unit, like the flour for each loaf.'

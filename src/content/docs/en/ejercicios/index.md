@@ -32,3 +32,4 @@ and explaining why each option is right or wrong. Many are about a short case or
 ## The numbers
 
 12. [Estimating demand](tema-12/) · [exam](tema-12/examen/)
+13. [Costs and the break-even point](tema-13/) · [exam](tema-13/examen/)

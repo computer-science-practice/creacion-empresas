@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-de-equilibrio
+enunciado:
+  es: Un servicio de comida a domicilio tiene 7000 € de costes fijos al mes, cobra 30 € por menú y cada
+    menú le cuesta 12 €. ¿Cuántos menús tiene que vender al mes para no perder dinero?
+  en: A home meal service has €7000 of fixed costs a month, charges €30 per meal and each meal costs it
+    €12. How many meals must it sell a month not to lose money?
+opciones:
+- texto:
+    es: '584'
+    en: '584'
+  porque:
+    es: Divide entre el coste variable.
+    en: It divides by the variable cost.
+- texto:
+    es: '234'
+    en: '234'
+  porque:
+    es: Divide entre el precio.
+    en: It divides by the price.
+- texto:
+    es: '388'
+    en: '388'
+  porque:
+    es: 'Redondea hacia abajo: con 388 todavía pierde.'
+    en: 'It rounds down: with 388 it still loses.'
+- texto:
+    es: '389'
+    en: '389'
+  correcta: true
+  porque:
+    es: '7000 / 18 ≈ 388,9, que se redondea hacia arriba: 389.'
+    en: '7000 / 18 ≈ 388,9, rounded up: 389.'
+pistas:
+- es: Fijos entre margen, y después, ¿hacia dónde se redondea?
+  en: Fixed costs divided by the margin, and then, which way do you round?
+explicacion:
+  es: 'El [[punto-de-equilibrio|punto de equilibrio]] es 7000 / (30 − 12) ≈ 388,9, y se redondea hacia
+    arriba: 389 menús.'
+  en: 'The [[punto-de-equilibrio|break-even point]] is 7000 / (30 − 12) ≈ 388,9, rounded up: 389 meals.'

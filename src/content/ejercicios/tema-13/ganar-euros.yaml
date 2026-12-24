@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-de-equilibrio-en-euros
+- punto-de-equilibrio
+enunciado:
+  es: Una tienda tiene un margen de contribución medio del 40 % y 6000 € de costes fijos al mes. ¿Cuánto
+    tiene que vender al mes para ganar 2000 €?
+  en: A shop has an average contribution margin of 40% and €6000 of fixed costs a month. How much must
+    it sell a month to make €2000?
+opciones:
+- texto:
+    es: 13 333,33 €
+    en: €13 333,33
+  porque:
+    es: Divide entre la parte del coste variable.
+    en: It divides by the variable cost share.
+- texto:
+    es: 5000 €
+    en: €5000
+  porque:
+    es: Olvida los fijos.
+    en: It forgets the fixed costs.
+- texto:
+    es: 20 000 €
+    en: €20 000
+  correcta: true
+  porque:
+    es: (6000 + 2000) / 0,40 = 20 000 €.
+    en: (6000 + 2000) / 0,40 = €20 000.
+- texto:
+    es: 15 000 €
+    en: €15 000
+  porque:
+    es: Es el punto de equilibrio, sin el beneficio.
+    en: That is break-even, without the profit.
+pistas:
+- es: Los fijos y el beneficio, entre el margen en porcentaje.
+  en: Fixed costs plus profit, divided by the margin as a percentage.
+explicacion:
+  es: 'Como en el [[punto-de-equilibrio-en-euros|punto de equilibrio en euros]], pero cubriendo también
+    el beneficio: (6000 + 2000) / 0,40 = 20 000 €.'
+  en: 'As in [[punto-de-equilibrio-en-euros|break-even sales]], but also covering the profit: (6000 +
+    2000) / 0,40 = €20 000.'

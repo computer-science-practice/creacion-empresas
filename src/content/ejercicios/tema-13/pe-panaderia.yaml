@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio
+- margen-de-contribucion
+enunciado:
+  es: Una panadería tiene 4500 € de costes fijos al mes. Vende cada barra a 1,20 € y cada una le cuesta
+    0,30 €. ¿Cuántas barras tiene que vender al mes para no perder dinero?
+  en: A bakery has €4500 of fixed costs a month. It sells each loaf for €1,20 and each costs it €0,30.
+    How many loaves must it sell a month not to lose money?
+opciones:
+- texto:
+    es: '5000'
+    en: '5000'
+  correcta: true
+  porque:
+    es: 4500 / (1,20 − 0,30) = 4500 / 0,90 = 5000.
+    en: 4500 / (1,20 − 0,30) = 4500 / 0,90 = 5000.
+- texto:
+    es: '3750'
+    en: '3750'
+  porque:
+    es: Divide entre el precio, no entre el margen.
+    en: It divides by the price, not the margin.
+- texto:
+    es: 15 000
+    en: 15 000
+  porque:
+    es: Divide entre el coste variable.
+    en: It divides by the variable cost.
+- texto:
+    es: '4050'
+    en: '4050'
+  porque:
+    es: Multiplica en lugar de dividir.
+    en: It multiplies instead of dividing.
+pistas:
+- es: Fijos entre margen de contribución.
+  en: Fixed costs divided by contribution margin.
+explicacion:
+  es: El [[punto-de-equilibrio|punto de equilibrio]] es fijos / margen de contribución = 4500 / 0,90 =
+    5000 barras.
+  en: The [[punto-de-equilibrio|break-even point]] is fixed costs / contribution margin = 4500 / 0,90
+    = 5000 loaves.

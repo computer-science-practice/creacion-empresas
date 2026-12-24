@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio
+- margen-de-contribucion
+enunciado:
+  es: Turnia tiene 10 200 € de costes fijos al mes y cada clínica le cuesta 6 €. Si sube el precio de
+    40 € a 46 € al mes, ¿cuántas clínicas necesita para no perder dinero?
+  en: Turnia has €10 200 of fixed costs a month and each clinic costs it €6. If it raises the price from
+    €40 to €46 a month, how many clinics does it need not to lose money?
+opciones:
+- texto:
+    es: '1700'
+    en: '1700'
+  porque:
+    es: Divide entre el coste variable.
+    en: It divides by the variable cost.
+- texto:
+    es: '255'
+    en: '255'
+  correcta: true
+  porque:
+    es: 10 200 / (46 − 6) = 255.
+    en: 10 200 / (46 − 6) = 255.
+- texto:
+    es: '222'
+    en: '222'
+  porque:
+    es: Divide entre el precio, no entre el margen.
+    en: It divides by the price, not the margin.
+- texto:
+    es: '300'
+    en: '300'
+  porque:
+    es: Usa el precio de antes.
+    en: It uses the old price.
+pistas:
+- es: El nuevo margen de contribución.
+  en: The new contribution margin.
+explicacion:
+  es: Con el nuevo [[margen-de-contribucion|margen de contribución]], 46 − 6 = 40 €, el [[punto-de-equilibrio|punto
+    de equilibrio]] baja a 10 200 / 40 = 255 clínicas.
+  en: With the new [[margen-de-contribucion|contribution margin]], 46 − 6 = €40, the [[punto-de-equilibrio|break-even
+    point]] falls to 10 200 / 40 = 255 clinics.

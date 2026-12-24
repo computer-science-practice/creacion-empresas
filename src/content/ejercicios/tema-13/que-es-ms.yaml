@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- margen-de-seguridad
+enunciado:
+  es: ¿Qué dice el margen de seguridad?
+  en: What does the margin of safety say?
+opciones:
+- texto:
+    es: Cuánto beneficio deja cada unidad vendida
+    en: How much profit each unit sold leaves
+  porque:
+    es: Eso es otra cosa.
+    en: That is something else.
+- texto:
+    es: Cuánto se puede bajar el precio sin perder
+    en: How far the price can fall without losing
+  porque:
+    es: Habla de ventas, no de precio.
+    en: It is about sales, not price.
+- texto:
+    es: Cuánto pueden bajar las ventas sin perder dinero
+    en: How far sales can fall without losing money
+  correcta: true
+  porque:
+    es: Antes de entrar en pérdidas.
+    en: Before making a loss.
+- texto:
+    es: Cuánto dinero hay en el banco de reserva
+    en: How much money there is in the bank in reserve
+  porque:
+    es: No mide dinero guardado.
+    en: It does not measure money saved.
+pistas:
+- es: Compara las ventas previstas con el punto de equilibrio.
+  en: Compare expected sales with the break-even point.
+explicacion:
+  es: El [[margen-de-seguridad|margen de seguridad]] es (ventas previstas − punto de equilibrio) / ventas
+    previstas.
+  en: The [[margen-de-seguridad|margin of safety]] is (expected sales − break-even point) / expected sales.

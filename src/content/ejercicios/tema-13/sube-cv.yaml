@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio
+- margen-de-contribucion
+enunciado:
+  es: Sube el precio del cacao y a una chocolatería cada tableta le cuesta más. No cambia ni el precio
+    de venta ni los fijos. ¿Qué pasa con su punto de equilibrio?
+  en: The price of cocoa rises and each bar costs a chocolate shop more. Neither the selling price nor
+    the fixed costs change. What happens to its break-even point?
+opciones:
+- texto:
+    es: Sube, porque cada tableta aporta menos margen
+    en: It rises, because each bar contributes less margin
+  correcta: true
+  porque:
+    es: Hacen falta más tabletas.
+    en: More bars are needed.
+- texto:
+    es: No cambia, porque los costes fijos son los mismos
+    en: It does not change, because fixed costs are the same
+  porque:
+    es: El margen es más pequeño.
+    en: The margin is smaller.
+- texto:
+    es: Baja, porque cada tableta vale más dinero
+    en: It falls, because each bar is worth more money
+  porque:
+    es: El precio de venta no cambia.
+    en: The selling price does not change.
+- texto:
+    es: Sube lo mismo que ha subido el cacao
+    en: It rises by as much as cocoa did
+  porque:
+    es: No sube en la misma proporción.
+    en: It does not rise in the same proportion.
+pistas:
+- es: ¿Qué le pasa al margen de contribución?
+  en: What happens to the contribution margin?
+explicacion:
+  es: Si sube el coste variable, baja el [[margen-de-contribucion|margen de contribución]] y sube el [[punto-de-equilibrio|punto
+    de equilibrio]].
+  en: If the variable cost rises, the [[margen-de-contribucion|contribution margin]] falls and the [[punto-de-equilibrio|break-even
+    point]] rises.

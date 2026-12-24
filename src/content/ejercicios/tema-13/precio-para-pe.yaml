@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precio-minimo
+enunciado:
+  es: Un programa para gestorías tiene 4000 € de costes fijos al mes y cada cliente le cuesta 5 € al mes.
+    Espera tener 250 clientes. ¿Por debajo de qué precio al mes perdería dinero?
+  en: A program for accounting firms has €4000 of fixed costs a month and each customer costs it €5 a
+    month. It expects to have 250 customers. Below what monthly price would it lose money?
+opciones:
+- texto:
+    es: 16 €
+    en: €16
+  porque:
+    es: Olvida el coste variable.
+    en: It forgets the variable cost.
+- texto:
+    es: 21 €
+    en: €21
+  correcta: true
+  porque:
+    es: 5 + 4000 / 250 = 5 + 16 = 21 €.
+    en: 5 + 4000 / 250 = 5 + 16 = €21.
+- texto:
+    es: 165 €
+    en: €165
+  porque:
+    es: Divide entre 25 en lugar de entre 250.
+    en: It divides by 25 instead of 250.
+- texto:
+    es: 5 €
+    en: €5
+  porque:
+    es: Olvida los fijos.
+    en: It forgets the fixed costs.
+pistas:
+- es: Coste variable + fijos entre clientes.
+  en: Variable cost + fixed costs divided by customers.
+explicacion:
+  es: El [[precio-minimo|precio mínimo]] con 250 clientes es 5 + 4000 / 250 = 21 € al mes.
+  en: The [[precio-minimo|minimum price]] with 250 customers is 5 + 4000 / 250 = €21 a month.

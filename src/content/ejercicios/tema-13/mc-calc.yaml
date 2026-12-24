@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- margen-de-contribucion
+enunciado:
+  es: Una panadería vende cada barra a 1,20 €, y la harina y la energía de cada una le cuestan 0,30 €.
+    ¿Cuál es el margen de contribución de cada barra?
+  en: A bakery sells each loaf for €1,20, and the flour and energy for each cost it €0,30. What is the
+    contribution margin of each loaf?
+opciones:
+- texto:
+    es: 0,90 €
+    en: €0,90
+  correcta: true
+  porque:
+    es: 1,20 − 0,30 = 0,90 €.
+    en: 1,20 − 0,30 = €0,90.
+- texto:
+    es: 1,50 €
+    en: €1,50
+  porque:
+    es: Suma en lugar de restar.
+    en: It adds instead of subtracting.
+- texto:
+    es: 1,20 €
+    en: €1,20
+  porque:
+    es: Es el precio.
+    en: That is the price.
+- texto:
+    es: 0,30 €
+    en: €0,30
+  porque:
+    es: Es el coste variable.
+    en: That is the variable cost.
+pistas:
+- es: Precio − coste variable por unidad.
+  en: Price − variable cost per unit.
+explicacion:
+  es: El [[margen-de-contribucion|margen de contribución]] es 1,20 − 0,30 = 0,90 € por barra.
+  en: The [[margen-de-contribucion|contribution margin]] is 1,20 − 0,30 = €0,90 per loaf.

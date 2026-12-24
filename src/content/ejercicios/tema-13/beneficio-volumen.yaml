@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-de-equilibrio
+- margen-de-contribucion
+enunciado:
+  es: Turnia cobra 40 € al mes por clínica, cada clínica le cuesta 6 € y tiene 10 200 € de costes fijos
+    al mes. ¿Cuánto gana al mes con 450 clínicas?
+  en: Turnia charges €40 a month per clinic, each clinic costs it €6 and it has €10 200 of fixed costs
+    a month. How much does it make a month with 450 clinics?
+opciones:
+- texto:
+    es: 18 000 €
+    en: €18 000
+  porque:
+    es: Son los ingresos, sin restar ningún coste.
+    en: That is the revenue, without subtracting any cost.
+- texto:
+    es: 7800 €
+    en: €7800
+  porque:
+    es: Usa el precio en lugar del margen.
+    en: It uses the price instead of the margin.
+- texto:
+    es: 15 300 €
+    en: €15 300
+  porque:
+    es: Olvida los fijos.
+    en: It forgets the fixed costs.
+- texto:
+    es: 5100 €
+    en: €5100
+  correcta: true
+  porque:
+    es: 34 · 450 − 10 200 = 15 300 − 10 200 = 5100 €.
+    en: 34 · 450 − 10 200 = 15 300 − 10 200 = €5100.
+pistas:
+- es: Lo que aportan las clínicas menos los fijos.
+  en: What the clinics contribute minus the fixed costs.
+explicacion:
+  es: 'Beneficio = margen de contribución · unidades − fijos = 34 · 450 − 10 200 = 5100 €. También: 150
+    clínicas por encima del [[punto-de-equilibrio|punto de equilibrio]], a 34 € cada una.'
+  en: 'Profit = contribution margin · units − fixed costs = 34 · 450 − 10 200 = €5100. Also: 150 clinics
+    above the [[punto-de-equilibrio|break-even point]], at €34 each.'

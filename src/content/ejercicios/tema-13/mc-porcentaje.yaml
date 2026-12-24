@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- margen-de-contribucion
+enunciado:
+  es: Un taller vende cada lámpara a 50 € y cada una le cuesta 20 € en materiales. ¿Qué parte del precio
+    es margen de contribución?
+  en: A workshop sells each lamp for €50 and each costs it €20 in materials. What share of the price is
+    contribution margin?
+opciones:
+- texto:
+    es: 30 %
+    en: 30%
+  porque:
+    es: Son los euros de margen, no el porcentaje.
+    en: That is the margin in euros, not the percentage.
+- texto:
+    es: 40 %
+    en: 40%
+  porque:
+    es: Es la parte del coste variable.
+    en: That is the variable cost share.
+- texto:
+    es: 150 %
+    en: 150%
+  porque:
+    es: Divide entre el coste, no entre el precio.
+    en: It divides by the cost, not the price.
+- texto:
+    es: 60 %
+    en: 60%
+  correcta: true
+  porque:
+    es: (50 − 20) / 50 = 0,60.
+    en: (50 − 20) / 50 = 0,60.
+pistas:
+- es: Margen entre precio.
+  en: Margin divided by price.
+explicacion:
+  es: El [[margen-de-contribucion|margen de contribución]] en porcentaje es (50 − 20) / 50 = 60 %.
+  en: The [[margen-de-contribucion|contribution margin]] as a percentage is (50 − 20) / 50 = 60%.

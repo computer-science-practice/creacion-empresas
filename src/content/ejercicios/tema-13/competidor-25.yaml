@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precio-minimo
+- punto-de-equilibrio
+enunciado:
+  es: Un competidor ofrece un programa de citas a 25 € al mes. Turnia tiene 10 200 € de fijos, cada clínica
+    le cuesta 6 € y espera 450 clínicas. ¿Puede bajar a 25 €?
+  en: A competitor offers an appointment program at €25 a month. Turnia has €10 200 of fixed costs, each
+    clinic costs it €6 and it expects 450 clinics. Can it go down to €25?
+opciones:
+- texto:
+    es: 'No: por debajo de 40 € siempre pierde dinero'
+    en: 'No: below €40 it always loses money'
+  porque:
+    es: Depende de cuántas clínicas tenga.
+    en: It depends on how many clinics it has.
+- texto:
+    es: 'Sí: ganaría más, porque vendería a más clínicas'
+    en: 'Yes: it would make more, because it would sell to more clinics'
+  porque:
+    es: No se sabe si vendería a tantas.
+    en: It is not known whether it would sell to that many.
+- texto:
+    es: 'Sí: 25 € está por encima de los 6 € de cada clínica'
+    en: 'Yes: €25 is above the €6 each clinic costs'
+  porque:
+    es: Cubre el variable, pero no los fijos.
+    en: It covers the variable cost, but not the fixed costs.
+- texto:
+    es: 'No sin perder: con 450, el mínimo es unos 28,67 €'
+    en: 'Not without losing: with 450, the minimum is about €28,67'
+  correcta: true
+  porque:
+    es: Con 25 € necesitaría 537 clínicas.
+    en: At €25 it would need 537 clinics.
+pistas:
+- es: Calcula el precio mínimo con 450 clínicas.
+  en: Calculate the minimum price with 450 clinics.
+explicacion:
+  es: Con 450 clínicas, el [[precio-minimo|precio mínimo]] es 6 + 10 200 / 450 ≈ 28,67 €. Con 25 €, el
+    margen es 19 € y el [[punto-de-equilibrio|punto de equilibrio]] sube a 10 200 / 19 ≈ 537 clínicas.
+  en: With 450 clinics, the [[precio-minimo|minimum price]] is 6 + 10 200 / 450 ≈ €28,67. At €25, the
+    margin is €19 and the [[punto-de-equilibrio|break-even point]] rises to 10 200 / 19 ≈ 537 clinics.

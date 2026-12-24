@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- margen-de-contribucion
+enunciado:
+  es: ¿Verdadero o falso? El margen de contribución de una unidad es el beneficio que deja esa unidad.
+  en: True or false? A unit's contribution margin is the profit that unit brings.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué falta por pagar con él?
+  en: What still has to be paid with it?
+explicacion:
+  es: Falso. El [[margen-de-contribucion|margen de contribución]] primero paga los fijos; solo es beneficio
+    cuando están cubiertos.
+  en: False. The [[margen-de-contribucion|contribution margin]] first pays the fixed costs; it is only
+    profit once they are covered.

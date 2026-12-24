@@ -1,0 +1,84 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio
+enunciado:
+  es: La gráfica muestra los ingresos y los costes de un taller de cerámica según las piezas que vende
+    al mes. ¿Cuál es su punto de equilibrio?
+  en: The graph shows the revenue and costs of a pottery workshop according to the pieces it sells a month.
+    What is its break-even point?
+figura:
+  grafica:
+    descripcion:
+      es: Ingresos y costes de un taller de cerámica según las piezas al mes, de 0 a 300. Costes fijos
+        de 3000 €. El coste total empieza en 3000 € y sube 10 € por pieza. Los ingresos empiezan en 0
+        y suben 25 € por pieza. Las dos rectas se cortan en 200 piezas y 5000 €.
+      en: Revenue and costs of a pottery workshop by pieces a month, from 0 to 300. Fixed costs of €3000.
+        Total cost starts at €3000 and rises €10 per piece. Revenue starts at 0 and rises €25 per piece.
+        The two lines cross at 200 pieces and €5000.
+    x:
+    - 0
+    - 300
+    y:
+    - 0
+    - 8000
+    paso:
+    - 50
+    - 1000
+    ancho: 440
+    ejes:
+    - es: piezas
+      en: pieces
+    - es: € al mes
+      en: € a month
+    curvas:
+    - f: 25*x
+      etiqueta:
+        es: Ingresos
+        en: Revenue
+      color: 1
+    - f: 3000 + 10*x
+      etiqueta:
+        es: Coste total
+        en: Total cost
+      color: 0
+    - f: '3000'
+      etiqueta:
+        es: Costes fijos
+        en: Fixed costs
+      color: 0
+      discontinua: true
+opciones:
+- texto:
+    es: 5000 piezas
+    en: 5000 pieces
+  porque:
+    es: Son los euros del punto, no las piezas.
+    en: Those are the euros at the point, not the pieces.
+- texto:
+    es: 300 piezas
+    en: 300 pieces
+  porque:
+    es: Divide los fijos entre el coste variable.
+    en: It divides the fixed costs by the variable cost.
+- texto:
+    es: 120 piezas
+    en: 120 pieces
+  porque:
+    es: Divide los fijos entre el precio.
+    en: It divides the fixed costs by the price.
+- texto:
+    es: 200 piezas
+    en: 200 pieces
+  correcta: true
+  porque:
+    es: Las rectas de ingresos y coste total se cortan en 200 piezas.
+    en: The revenue and total cost lines cross at 200 pieces.
+pistas:
+- es: ¿Dónde se cortan los ingresos y el coste total?
+  en: Where do revenue and total cost cross?
+explicacion:
+  es: 'El [[punto-de-equilibrio|punto de equilibrio]] está donde se cortan los ingresos y el coste total:
+    200 piezas, con 5000 €. Con los números: 3000 / (25 − 10) = 200.'
+  en: 'The [[punto-de-equilibrio|break-even point]] is where revenue and total cost cross: 200 pieces,
+    at €5000. With the numbers: 3000 / (25 − 10) = 200.'

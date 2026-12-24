@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- margen-de-seguridad
+enunciado:
+  es: Una academia necesita 120 alumnos para no perder dinero y espera tener 180. ¿Cuál es su margen de
+    seguridad?
+  en: A school needs 120 students not to lose money and expects to have 180. What is its margin of safety?
+opciones:
+- texto:
+    es: 33,3 %
+    en: 33,3%
+  correcta: true
+  porque:
+    es: (180 − 120) / 180 ≈ 0,333.
+    en: (180 − 120) / 180 ≈ 0,333.
+- texto:
+    es: 66,7 %
+    en: 66,7%
+  porque:
+    es: Es lo que supone el punto de equilibrio.
+    en: That is what the break-even point represents.
+- texto:
+    es: 50 %
+    en: 50%
+  porque:
+    es: Divide entre el punto de equilibrio.
+    en: It divides by the break-even point.
+- texto:
+    es: 150 %
+    en: 150%
+  porque:
+    es: Divide las ventas entre el punto.
+    en: It divides sales by the break-even point.
+pistas:
+- es: (Previstas − equilibrio) / previstas.
+  en: (Expected − break-even) / expected.
+explicacion:
+  es: 'El [[margen-de-seguridad|margen de seguridad]] es (180 − 120) / 180 ≈ 33,3 %: las ventas pueden
+    bajar un tercio antes de perder.'
+  en: 'The [[margen-de-seguridad|margin of safety]] is (180 − 120) / 180 ≈ 33,3%: sales can fall by a
+    third before making a loss.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- margen-de-seguridad
+enunciado:
+  es: Dos empresas tienen el mismo punto de equilibrio. La primera tiene un margen de seguridad del 5
+    % y la segunda, del 40 %. ¿Qué quiere decir?
+  en: Two businesses have the same break-even point. The first has a margin of safety of 5% and the second,
+    40%. What does it mean?
+opciones:
+- texto:
+    es: La segunda tiene los costes fijos más altos
+    en: The second has higher fixed costs
+  porque:
+    es: Tienen el mismo punto.
+    en: They have the same break-even point.
+- texto:
+    es: La primera gana más dinero que la segunda
+    en: The first makes more money than the second
+  porque:
+    es: Prevé vender menos.
+    en: It expects to sell less.
+- texto:
+    es: Un pequeño error en la previsión hunde a la primera
+    en: A small error in the forecast sinks the first
+  correcta: true
+  porque:
+    es: Si vende un 5 % menos, pierde.
+    en: If it sells 5% less, it loses.
+- texto:
+    es: Las dos corren el mismo riesgo
+    en: Both run the same risk
+  porque:
+    es: La primera está muy cerca de perder.
+    en: The first is very close to losing.
+pistas:
+- es: ¿Cuánto pueden bajar las ventas de cada una?
+  en: How far can each one's sales fall?
+explicacion:
+  es: Un [[margen-de-seguridad|margen de seguridad]] pequeño quiere decir que cualquier error en la previsión
+    lleva a pérdidas.
+  en: A small [[margen-de-seguridad|margin of safety]] means any error in the forecast leads to losses.

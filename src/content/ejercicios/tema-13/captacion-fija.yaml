@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- costes-fijos-y-variables
+- punto-de-equilibrio
+enunciado:
+  es: Turnia decide gastar 1700 € más al mes en anuncios. Sus clínicas dejan 34 € de margen cada una.
+    ¿Cuántas clínicas más necesita para no perder dinero?
+  en: Turnia decides to spend €1700 more a month on adverts. Its clinics bring €34 of margin each. How
+    many more clinics does it need not to lose money?
+opciones:
+- texto:
+    es: '1700 más: una por cada euro'
+    en: '1700 more: one per euro'
+  porque:
+    es: Cada una aporta 34 €.
+    en: Each one contributes €34.
+- texto:
+    es: 'Ninguna: los anuncios traen las clínicas que faltan'
+    en: 'None: the adverts bring the missing clinics'
+  porque:
+    es: Eso es lo que hay que comprobar.
+    en: That is what has to be checked.
+- texto:
+    es: '43 más: 1700 / 40'
+    en: '43 more: 1700 / 40'
+  porque:
+    es: Hay que dividir entre el margen, no el precio.
+    en: You divide by the margin, not the price.
+- texto:
+    es: '50 más: 1700 / 34'
+    en: '50 more: 1700 / 34'
+  correcta: true
+  porque:
+    es: Cada clínica cubre 34 € del gasto nuevo.
+    en: Each clinic covers €34 of the new spending.
+pistas:
+- es: El gasto en anuncios es un coste fijo.
+  en: Advertising spending is a fixed cost.
+explicacion:
+  es: 'Los anuncios son un [[costes-fijos-y-variables|coste fijo]]: suben el [[punto-de-equilibrio|punto
+    de equilibrio]] en 1700 / 34 = 50 clínicas. Los anuncios valen la pena si traen más de 50.'
+  en: 'Adverts are a [[costes-fijos-y-variables|fixed cost]]: they raise the [[punto-de-equilibrio|break-even
+    point]] by 1700 / 34 = 50 clinics. The adverts are worth it if they bring more than 50.'

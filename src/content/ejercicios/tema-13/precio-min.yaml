@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- precio-minimo
+enunciado:
+  es: Una empresa de mochilas tiene 3000 € de costes fijos al mes, cada mochila le cuesta 8 € y espera
+    vender 500 al mes. ¿Cuál es su precio mínimo?
+  en: A backpack company has €3000 of fixed costs a month, each backpack costs it €8 and it expects to
+    sell 500 a month. What is its minimum price?
+opciones:
+- texto:
+    es: 8 €
+    en: €8
+  porque:
+    es: Olvida la parte de los fijos.
+    en: It forgets the share of fixed costs.
+- texto:
+    es: 6,02 €
+    en: €6,02
+  porque:
+    es: Reparte también el variable entre todas.
+    en: It also spreads the variable cost over all of them.
+- texto:
+    es: 6 €
+    en: €6
+  porque:
+    es: Olvida el coste variable.
+    en: It forgets the variable cost.
+- texto:
+    es: 14 €
+    en: €14
+  correcta: true
+  porque:
+    es: 8 + 3000 / 500 = 8 + 6 = 14 €.
+    en: 8 + 3000 / 500 = 8 + 6 = €14.
+pistas:
+- es: Coste variable + fijos entre unidades.
+  en: Variable cost + fixed costs divided by units.
+explicacion:
+  es: El [[precio-minimo|precio mínimo]] es coste variable + fijos / unidades = 8 + 6 = 14 €.
+  en: The [[precio-minimo|minimum price]] is variable cost + fixed costs / units = 8 + 6 = €14.

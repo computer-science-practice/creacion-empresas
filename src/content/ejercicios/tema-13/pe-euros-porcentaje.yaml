@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio-en-euros
+enunciado:
+  es: Una tienda en línea tiene un margen de contribución del 25 % sobre lo que vende y 3000 € de costes
+    fijos al mes. ¿Cuánto tiene que vender al mes para no perder dinero?
+  en: An online shop has a contribution margin of 25% on what it sells and €3000 of fixed costs a month.
+    How much must it sell a month not to lose money?
+opciones:
+- texto:
+    es: 750 €
+    en: €750
+  porque:
+    es: Multiplica en lugar de dividir.
+    en: It multiplies instead of dividing.
+- texto:
+    es: 3750 €
+    en: €3750
+  porque:
+    es: Suma un 25 % a los fijos.
+    en: It adds 25% to the fixed costs.
+- texto:
+    es: 4000 €
+    en: €4000
+  porque:
+    es: Divide entre la parte del coste variable.
+    en: It divides by the variable cost share.
+- texto:
+    es: 12 000 €
+    en: €12 000
+  correcta: true
+  porque:
+    es: 3000 / 0,25 = 12 000 €.
+    en: 3000 / 0,25 = €12 000.
+pistas:
+- es: Fijos entre el margen en porcentaje.
+  en: Fixed costs divided by the margin as a percentage.
+explicacion:
+  es: El [[punto-de-equilibrio-en-euros|punto de equilibrio en euros]] es fijos / margen en porcentaje
+    = 3000 / 0,25 = 12 000 €.
+  en: '[[punto-de-equilibrio-en-euros|Break-even sales]] are fixed costs / margin as a percentage = 3000
+    / 0,25 = €12 000.'

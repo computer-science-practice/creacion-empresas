@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- punto-de-equilibrio
+enunciado:
+  es: ¿Verdadero o falso? Si el punto de equilibrio sale 294,1 unidades, basta con vender 294.
+  en: True or false? If the break-even point comes out at 294,1 units, selling 294 is enough.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Con 294, ¿se cubren del todo los fijos?
+  en: With 294, are the fixed costs fully covered?
+explicacion:
+  es: 'Falso. El [[punto-de-equilibrio|punto de equilibrio]] se redondea hacia arriba: con 294 todavía
+    hay pérdidas; hacen falta 295.'
+  en: 'False. The [[punto-de-equilibrio|break-even point]] is rounded up: with 294 there are still losses;
+    295 are needed.'

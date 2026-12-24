@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio
+enunciado:
+  es: Una academia cobra 60 € al mes por alumno, cada alumno le cuesta 15 € en materiales y tiene 5400
+    € de costes fijos al mes. ¿Cuántos alumnos necesita para no perder dinero?
+  en: A school charges €60 a month per student, each student costs it €15 in materials and it has €5400
+    of fixed costs a month. How many students does it need not to lose money?
+opciones:
+- texto:
+    es: '90'
+    en: '90'
+  porque:
+    es: Divide entre el precio.
+    en: It divides by the price.
+- texto:
+    es: '120'
+    en: '120'
+  correcta: true
+  porque:
+    es: 5400 / (60 − 15) = 120.
+    en: 5400 / (60 − 15) = 120.
+- texto:
+    es: '360'
+    en: '360'
+  porque:
+    es: Divide entre el coste variable.
+    en: It divides by the variable cost.
+- texto:
+    es: '72'
+    en: '72'
+  porque:
+    es: Suma el precio y el coste variable.
+    en: It adds the price and the variable cost.
+pistas:
+- es: Primero el margen de contribución.
+  en: First the contribution margin.
+explicacion:
+  es: Con un margen de 45 €, el [[punto-de-equilibrio|punto de equilibrio]] es 5400 / 45 = 120 alumnos.
+  en: With a margin of €45, the [[punto-de-equilibrio|break-even point]] is 5400 / 45 = 120 students.

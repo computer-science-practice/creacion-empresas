@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- margen-de-contribucion
+enunciado:
+  es: ¿Qué es el margen de contribución de una unidad?
+  en: What is a unit's contribution margin?
+opciones:
+- texto:
+    es: El beneficio de cada unidad vendida
+    en: The profit on each unit sold
+  porque:
+    es: Solo lo es cuando los fijos están cubiertos.
+    en: It only is once fixed costs are covered.
+- texto:
+    es: El precio menos todos los costes
+    en: The price minus all the costs
+  porque:
+    es: Los fijos no se restan unidad a unidad.
+    en: Fixed costs are not subtracted unit by unit.
+- texto:
+    es: El coste variable más los fijos
+    en: The variable cost plus the fixed costs
+  porque:
+    es: Eso no es un margen.
+    en: That is not a margin.
+- texto:
+    es: El precio menos su coste variable
+    en: The price minus its variable cost
+  correcta: true
+  porque:
+    es: Lo que aporta para pagar los fijos.
+    en: What it contributes to paying the fixed costs.
+pistas:
+- es: ¿Qué coste se resta?
+  en: Which cost is subtracted?
+explicacion:
+  es: 'El [[margen-de-contribucion|margen de contribución]] es precio − coste variable por unidad: lo
+    que cada unidad aporta para pagar los fijos.'
+  en: 'The [[margen-de-contribucion|contribution margin]] is price − variable cost per unit: what each
+    unit contributes to paying the fixed costs.'

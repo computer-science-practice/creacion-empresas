@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio
+enunciado:
+  es: En la gráfica del punto de equilibrio, ¿dónde hay pérdidas?
+  en: In the break-even graph, where are there losses?
+opciones:
+- texto:
+    es: Donde los costes fijos están por debajo de los ingresos
+    en: Where fixed costs are below revenue
+  porque:
+    es: Falta mirar los variables.
+    en: The variable costs must also be considered.
+- texto:
+    es: Solo justo en el punto de corte
+    en: Only exactly at the crossing point
+  porque:
+    es: En el punto ni se gana ni se pierde.
+    en: At the point there is neither gain nor loss.
+- texto:
+    es: Donde los ingresos van por encima del coste
+    en: Where revenue is above cost
+  porque:
+    es: Ahí hay beneficios.
+    en: There are profits there.
+- texto:
+    es: Donde el coste total va por encima de los ingresos
+    en: Where total cost is above revenue
+  correcta: true
+  porque:
+    es: A la izquierda del punto.
+    en: To the left of the point.
+pistas:
+- es: ¿Qué recta va más arriba?
+  en: Which line is higher?
+explicacion:
+  es: 'Por debajo del [[punto-de-equilibrio|punto de equilibrio]], el coste total va por encima de los
+    ingresos: pérdidas. Por encima, beneficios.'
+  en: 'Below the [[punto-de-equilibrio|break-even point]], total cost is above revenue: losses. Above
+    it, profits.'

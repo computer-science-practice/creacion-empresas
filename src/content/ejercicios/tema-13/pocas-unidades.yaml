@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- precio-minimo
+enunciado:
+  es: ¿Por qué el precio mínimo es más alto cuando se venden pocas unidades?
+  en: Why is the minimum price higher when few units are sold?
+opciones:
+- texto:
+    es: Cada una carga con una parte mayor de los fijos
+    en: Each carries a larger share of the fixed costs
+  correcta: true
+  porque:
+    es: Los fijos se reparten entre menos.
+    en: Fixed costs are spread over fewer.
+- texto:
+    es: Porque el coste variable sube con pocas unidades
+    en: Because the variable cost rises with few units
+  porque:
+    es: El variable por unidad es el mismo.
+    en: The variable cost per unit is the same.
+- texto:
+    es: 'No es así: el precio mínimo no cambia'
+    en: 'It is not so: the minimum price does not change'
+  porque:
+    es: Depende de las unidades.
+    en: It depends on the units.
+- texto:
+    es: Porque los clientes pagan más si hay pocas
+    en: Because customers pay more when there are few
+  porque:
+    es: El precio mínimo sale de los costes.
+    en: The minimum price comes from costs.
+pistas:
+- es: Precio mínimo = variable + fijos / unidades.
+  en: Minimum price = variable + fixed / units.
+explicacion:
+  es: 'En el [[precio-minimo|precio mínimo]], los fijos se dividen entre las unidades: con menos, a cada
+    una le toca más.'
+  en: 'In the [[precio-minimo|minimum price]], fixed costs are divided by the units: with fewer, each
+    gets more.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- costes-fijos-y-variables
+enunciado:
+  es: Una empresa de camisetas tiene 2000 € de costes fijos al mes y cada camiseta le cuesta 3 €. ¿Cuál
+    es su coste total un mes en que hace 500 camisetas?
+  en: A T-shirt company has €2000 of fixed costs a month and each T-shirt costs it €3. What is its total
+    cost in a month when it makes 500 T-shirts?
+opciones:
+- texto:
+    es: 2003 €
+    en: €2003
+  porque:
+    es: Suma el coste de una sola camiseta.
+    en: It adds the cost of a single T-shirt.
+- texto:
+    es: 1 001 500 €
+    en: €1 001 500
+  porque:
+    es: Multiplica también los fijos.
+    en: It also multiplies the fixed costs.
+- texto:
+    es: 1500 €
+    en: €1500
+  porque:
+    es: Olvida los fijos.
+    en: It forgets the fixed costs.
+- texto:
+    es: 3500 €
+    en: €3500
+  correcta: true
+  porque:
+    es: 2000 + 3 · 500 = 3500 €.
+    en: 2000 + 3 · 500 = €3500.
+pistas:
+- es: Fijos + coste variable por unidad · unidades.
+  en: Fixed + variable cost per unit · units.
+explicacion:
+  es: 'El coste total suma los [[costes-fijos-y-variables|costes fijos y variables]]: 2000 + 3 · 500 =
+    3500 €.'
+  en: 'Total cost adds [[costes-fijos-y-variables|fixed and variable costs]]: 2000 + 3 · 500 = €3500.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- costes-fijos-y-variables
+enunciado:
+  es: Turnia tiene 10 200 € de costes fijos con 300 clínicas. ¿Seguirán siendo 10 200 € si llega a 3000
+    clínicas?
+  en: Turnia has €10 200 of fixed costs with 300 clinics. Will they still be €10 200 if it reaches 3000
+    clinics?
+opciones:
+- texto:
+    es: 'Probablemente no: necesitará más gente'
+    en: 'Probably not: it will need more people'
+  correcta: true
+  porque:
+    es: Los fijos lo son dentro de un margen.
+    en: Fixed costs are fixed only within a range.
+- texto:
+    es: Sí, porque los costes fijos nunca cambian
+    en: Yes, because fixed costs never change
+  porque:
+    es: Solo no cambian dentro de un margen.
+    en: They only stay the same within a range.
+- texto:
+    es: 'No: los fijos pasan a ser variables'
+    en: 'No: fixed costs become variable'
+  porque:
+    es: Siguen siendo fijos, más altos.
+    en: They are still fixed, but higher.
+- texto:
+    es: 'No: se multiplicarán por diez, como las clínicas'
+    en: 'No: they will multiply by ten, like the clinics'
+  porque:
+    es: Eso los haría variables.
+    en: That would make them variable.
+pistas:
+- es: ¿Bastan Nerea e Ilyas para 3000 clínicas?
+  en: Are Nerea and Ilyas enough for 3000 clinics?
+explicacion:
+  es: 'Los [[costes-fijos-y-variables|costes fijos]] lo son dentro de un margen: con muchas más ventas,
+    suben de golpe.'
+  en: '[[costes-fijos-y-variables|Fixed costs]] are fixed only within a range: with far more sales, they
+    jump.'

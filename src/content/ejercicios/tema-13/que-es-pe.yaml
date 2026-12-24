@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- punto-de-equilibrio
+enunciado:
+  es: ¿Qué es el punto de equilibrio?
+  en: What is the break-even point?
+opciones:
+- texto:
+    es: Lo que hay que vender para no ganar ni perder
+    en: What must be sold to neither gain nor lose
+  correcta: true
+  porque:
+    es: Ingresos iguales al coste total.
+    en: Revenue equal to total cost.
+- texto:
+    es: Lo que hay que vender para cubrir los variables
+    en: What must be sold to cover variable costs
+  porque:
+    es: También hay que cubrir los fijos.
+    en: Fixed costs must also be covered.
+- texto:
+    es: El precio al que se venden más unidades
+    en: The price at which most units are sold
+  porque:
+    es: No es un precio.
+    en: It is not a price.
+- texto:
+    es: Lo que hay que vender para ganar dinero
+    en: What must be sold to make money
+  porque:
+    es: En el punto no se gana todavía.
+    en: At that point there is no profit yet.
+pistas:
+- es: ¿Qué pasa con el beneficio justo en ese punto?
+  en: What happens to profit exactly at that point?
+explicacion:
+  es: 'El [[punto-de-equilibrio|punto de equilibrio]] es la cantidad con la que los ingresos son iguales
+    al coste total: ni se gana ni se pierde.'
+  en: 'The [[punto-de-equilibrio|break-even point]] is the quantity at which revenue equals total cost:
+    neither gain nor loss.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- precio-minimo
+enunciado:
+  es: ¿Qué pasa si una empresa vende por debajo del coste variable?
+  en: What happens if a business sells below the variable cost?
+opciones:
+- texto:
+    es: Nada, si el margen de seguridad es alto
+    en: Nothing, if the margin of safety is high
+  porque:
+    es: El margen sería negativo.
+    en: The margin would be negative.
+- texto:
+    es: Pierde al principio, pero gana al vender mucho
+    en: It loses at first, but gains by selling a lot
+  porque:
+    es: Cada venta hace perder más.
+    en: Each sale loses more.
+- texto:
+    es: Cubre los fijos, aunque no los variables
+    en: It covers the fixed costs, but not the variable ones
+  porque:
+    es: No cubre ninguno.
+    en: It covers neither.
+- texto:
+    es: Pierde dinero con cada venta, venda las que venda
+    en: It loses money on each sale, however many it makes
+  correcta: true
+  porque:
+    es: No cubre ni lo que cuesta cada unidad.
+    en: It does not even cover each unit's cost.
+pistas:
+- es: ¿Cuál es el margen de contribución?
+  en: What is the contribution margin?
+explicacion:
+  es: 'El [[precio-minimo|precio mínimo]] nunca puede estar por debajo del coste variable: el margen de
+    contribución sería negativo.'
+  en: 'The [[precio-minimo|minimum price]] can never be below the variable cost: the contribution margin
+    would be negative.'

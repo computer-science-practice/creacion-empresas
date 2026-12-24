@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-de-equilibrio
+enunciado:
+  es: La panadería de 4500 € de fijos al mes, que gana 0,90 € por barra después de pagar la harina y la
+    energía, quiere ganar 900 € al mes. ¿Cuántas barras tiene que vender?
+  en: The bakery with €4500 of fixed costs a month, which makes €0,90 per loaf after paying for flour
+    and energy, wants to make €900 a month. How many loaves must it sell?
+opciones:
+- texto:
+    es: '6000'
+    en: '6000'
+  correcta: true
+  porque:
+    es: (4500 + 900) / 0,90 = 6000.
+    en: (4500 + 900) / 0,90 = 6000.
+- texto:
+    es: '5000'
+    en: '5000'
+  porque:
+    es: Es el punto de equilibrio, sin el beneficio.
+    en: That is the break-even point, without the profit.
+- texto:
+    es: '4000'
+    en: '4000'
+  porque:
+    es: Resta el beneficio en lugar de sumarlo.
+    en: It subtracts the profit instead of adding it.
+- texto:
+    es: '1000'
+    en: '1000'
+  porque:
+    es: Olvida los fijos.
+    en: It forgets the fixed costs.
+pistas:
+- es: El margen tiene que cubrir los fijos y el beneficio.
+  en: The margin must cover the fixed costs and the profit.
+explicacion:
+  es: 'Para ganar una cantidad, unidades = (fijos + beneficio) / margen de contribución: el [[punto-de-equilibrio|punto
+    de equilibrio]] más lo que cubre el beneficio.'
+  en: 'To make a given profit, units = (fixed + profit) / contribution margin: the [[punto-de-equilibrio|break-even
+    point]] plus what covers the profit.'

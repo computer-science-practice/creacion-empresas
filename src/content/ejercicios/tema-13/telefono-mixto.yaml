@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- costes-fijos-y-variables
+enunciado:
+  es: Una tarifa de teléfono cuesta 20 € al mes más 0,05 € por cada minuto. ¿Qué tipo de coste es?
+  en: A phone tariff costs €20 a month plus €0,05 per minute. What type of cost is it?
+opciones:
+- texto:
+    es: 'Mixto: una parte fija y otra variable'
+    en: 'Mixed: a fixed part and a variable part'
+  correcta: true
+  porque:
+    es: Se separan las dos.
+    en: The two are separated.
+- texto:
+    es: Fijo, porque hay una cuota cada mes
+    en: Fixed, because there is a monthly fee
+  porque:
+    es: Los minutos lo hacen variar.
+    en: The minutes make it vary.
+- texto:
+    es: 'Ni fijo ni variable: no se puede saber'
+    en: 'Neither fixed nor variable: it cannot be known'
+  porque:
+    es: Tiene las dos partes.
+    en: It has both parts.
+- texto:
+    es: Variable, porque se paga por minuto
+    en: Variable, because it is paid per minute
+  porque:
+    es: También tiene una cuota fija.
+    en: It also has a fixed fee.
+pistas:
+- es: ¿Qué parte se paga aunque no se llame?
+  en: Which part is paid even with no calls?
+explicacion:
+  es: Algunos [[costes-fijos-y-variables|costes]] son mixtos, y se separan en su parte fija y su parte
+    variable.
+  en: Some [[costes-fijos-y-variables|costs]] are mixed, and are split into their fixed and variable parts.
