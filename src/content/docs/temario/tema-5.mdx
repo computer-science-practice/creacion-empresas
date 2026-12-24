@@ -1,0 +1,160 @@
+---
+title: 'Tema 5. Entrevistar a clientes'
+description: Cómo se prepara y se hace una entrevista de problema, por qué se pregunta por hechos y no por opiniones, los sesgos que la estropean, las señales de compromiso y cuándo se da un problema por validado.
+sidebar:
+  label: '5. Entrevistar a clientes'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+En el tema 4 se buscaba un problema que valiera la pena; en este se comprueba si existe de verdad. La forma
+más barata y rápida es **hablar con quien lo tiene**. Parece fácil, pero casi todo el mundo lo hace mal la
+primera vez: explica su idea, pregunta si le gusta y vuelve a casa convencido, con un montón de opiniones
+amables que no valen nada. Este tema enseña a sacar de una conversación datos en los que se pueda confiar.
+
+## La entrevista de problema
+
+<Explica concepto="entrevista-de-problema">
+
+Una **entrevista de problema** es una conversación con un posible cliente para entender su problema **antes
+de construir nada**. Es el primer paso del [[desarrollo-de-clientes|desarrollo de clientes]]: sirve para
+comprobar las [[hipotesis-de-negocio|hipótesis]] sobre el problema y sobre quién lo tiene.
+
+Tiene una estructura sencilla, de unos 20 o 30 minutos:
+
+1. **Presentarse y explicar el motivo**, sin vender: "estamos estudiando cómo gestionan las clínicas sus
+   citas".
+2. **Entender el contexto**: quién es, cómo trabaja, cuántas personas son.
+3. **Pedir la historia de la última vez** que le pasó el problema: qué ocurrió, qué hizo, cuánto le costó.
+4. **Ver cómo lo resuelve hoy**: qué usa, qué ha probado, cuánto gasta.
+5. **Cerrar pidiendo algo concreto**: otra reunión, el contacto de alguien más, probar algo cuando lo haya.
+
+Tres reglas durante toda la entrevista:
+
+- **No se enseña la solución.** En cuanto se habla de la idea, el entrevistado empieza a opinar de ella y
+  deja de contar su problema. La solución se enseña después, en otra entrevista (tema 8).
+- **Se escucha más de lo que se habla.** Si el entrevistador habla más de la mitad del tiempo, algo va mal.
+- **Se apunta todo**, mejor entre dos: una persona pregunta y otra toma notas literales.
+
+</Explica>
+
+<Explica concepto="preguntas-sobre-hechos">
+
+## Preguntar por hechos
+
+La regla más importante es preguntar por **lo que el cliente ha hecho de verdad**, en el pasado y en casos
+concretos, no por lo que opina ni por lo que haría en el futuro.
+
+| Mal | Por qué | Mejor |
+|---|---|---|
+| ¿Usarías una aplicación que recuerde las citas? | Futuro: decir que sí no cuesta nada | ¿Qué hiciste la última vez que un paciente no vino? |
+| ¿Te parece buena idea? | Opinión sobre la idea | ¿Cómo intentas evitar las ausencias ahora? |
+| ¿Pagarías 40 € al mes? | Dinero que no tiene que sacar | ¿Cuánto gastas hoy en evitarlo? ¿En qué? |
+| ¿Es un problema para ti? | Se responde sí o no, y empuja al sí | ¿Cuántos pacientes faltaron la semana pasada? |
+
+Lo que alguien hizo no se puede adornar: o llamó a los pacientes o no los llamó. Lo que haría, sí: casi todo
+el mundo se imagina más ordenado, más generoso y más moderno de lo que es.
+
+Algunas preguntas que casi siempre funcionan:
+
+- "Cuéntame la última vez que te pasó."
+- "¿Qué hiciste entonces?"
+- "¿Por qué es eso un problema? ¿Qué te cuesta?"
+- "¿Qué has probado para arreglarlo? ¿Por qué no te sirvió?"
+- "¿Con quién más debería hablar?"
+
+Si el cliente nunca ha intentado resolver el problema, ni siquiera a medias, probablemente no le duele tanto
+como dice.
+
+</Explica>
+
+<Explica concepto="sesgos-en-la-entrevista">
+
+## Los sesgos
+
+Un **sesgo** es un error que hace que la entrevista diga lo que no es. Los más habituales vienen del propio
+entrevistador:
+
+- **Confirmación**: oír solo lo que confirma la idea y olvidar lo que la contradice. Si Nerea está convencida
+  de que las ausencias son el gran problema, apuntará cada queja sobre ellas y no oirá que la clínica pierde
+  mucho más tiempo cobrando a las aseguradoras.
+- **Preguntas dirigidas**: preguntas que llevan a la respuesta. "Seguro que te molesta mucho que los pacientes
+  no avisen, ¿verdad?" solo admite un sí.
+- **A quién se pregunta**: entrevistar solo a amigos, a familiares o a quien es más fácil de encontrar. Los
+  amigos de Nerea no quieren decepcionarla, y quizá no se parezcan a las clínicas que Turnia necesita.
+
+Y otro del entrevistado:
+
+- **Cortesía**: casi todo el mundo quiere ser amable con quien le pregunta, y dice lo que cree que el otro
+  quiere oír. Por eso se oyen tantos "¡qué buena idea!".
+
+Contra los sesgos: preguntas sobre hechos, no enseñar la idea, entrevistar a desconocidos del segmento que
+interesa, apuntar las frases literales y releer las notas buscando lo que **contradice** la hipótesis.
+
+</Explica>
+
+<Explica concepto="senales-de-compromiso">
+
+### Halagos, promesas y compromisos
+
+Al final de la entrevista, lo que dice el cliente se puede clasificar en tres:
+
+- **Halagos**: "¡me encanta!", "qué buena idea". Son cortesía. No valen nada.
+- **Promesas**: "cuando lo tengáis, lo compraré seguro", "avísame cuando esté". Son halagos sobre el futuro.
+  Tampoco valen mucho: no cuesta nada decirlas.
+- **Compromisos**: el cliente da algo que **le cuesta**. Son las **señales de compromiso**.
+
+| Lo que da | Ejemplo |
+|---|---|
+| **Tiempo** | Otra reunión, probar un prototipo, contestar a un formulario largo |
+| **Reputación** | Presentarte a su jefe, a su socio o a otros clientes |
+| **Dinero** | Una señal, una preventa, una carta en la que se compromete a comprar |
+
+Cuanto más le cuesta, más fiable es. Una entrevista que acaba con un halago y sin ningún compromiso es, casi
+siempre, una mala señal, aunque haya sido muy agradable.
+
+**Ejemplo.** Al final de dos entrevistas, una clínica dice "me encanta, avísame cuando esté". Otra pide
+probarlo un mes y presenta a Nerea a dos clínicas vecinas. La primera no ha dado nada; la segunda ha dado
+tiempo y reputación.
+
+</Explica>
+
+<Explica concepto="criterio-de-validacion">
+
+## Cuándo se valida
+
+Como en cualquier [[experimento|experimento]], el **criterio de validación** se fija **antes de empezar**.
+Dice:
+
+- **A quién** se entrevista: un segmento concreto, por ejemplo, clínicas de dos a cinco profesionales.
+- **Cuántas** entrevistas: lo habitual es empezar con unas diez o veinte por segmento.
+- **Qué tiene que pasar**: por ejemplo, qué parte de los entrevistados describe el problema **sin que se le
+  sugiera**, o cuántos dan una señal de compromiso.
+
+**Ejemplo.** Nerea e Ilyas fijan: 20 entrevistas a clínicas de dos a cinco profesionales; el problema estará
+validado si al menos el 60 % (12 de 20) cuenta, sin que se lo sugieran, que las ausencias le cuestan dinero.
+Lo cuentan 15 de 20, el 75 %: validado.
+
+Solo cuenta quien menciona el problema **por su cuenta**. Si se pregunta "¿te molestan las ausencias?", casi
+todos dirán que sí, y eso no demuestra nada.
+
+Otra señal de que se puede parar es la **saturación**: cuando las últimas entrevistas ya no traen nada nuevo,
+porque se repiten las mismas historias, más entrevistas al mismo segmento aportan poco.
+
+Y si las entrevistas van mezclando tipos de clientes (clínicas pequeñas, hospitales, fisioterapeutas que
+trabajan solos), hay que contar cada segmento por separado: un 50 % de la mezcla no dice nada de ninguno.
+
+</Explica>
+
+## Para practicar
+
+- Reescribe estas preguntas para que pregunten por hechos: "¿Te gustaría una aplicación para dividir los
+  gastos del piso?", "¿Pagarías por ello?", "¿Es un problema para ti?".
+- ¿Qué sesgo hay en esta pregunta: "¿No crees que sería genial poder reservar pista de pádel desde el móvil?"?
+- Clasifica en halago, promesa o compromiso: "qué buena idea", "te presento a mi jefa", "cuando lo tengas, lo
+  compro", "te pago 50 € por adelantado".
+- Fijas como criterio que al menos el 50 % de 16 entrevistados mencione el problema sin sugerírselo. Lo
+  mencionan 7. ¿Está validado? ¿Qué harías?
+- Prepara el guion de una entrevista de problema para un servicio de comidas para personas mayores que viven
+  solas.

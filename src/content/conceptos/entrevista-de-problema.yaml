@@ -1,0 +1,13 @@
+nombre: { es: "Entrevista de problema", en: "Problem interview" }
+tipo: metodo
+definicion:
+  es: 'Conversación con un posible cliente para entender su problema antes de construir nada: cómo le pasa, cuándo fue la última vez, cuánto le cuesta y qué hace hoy para resolverlo. No se enseña la solución, se escucha más de lo que se habla y se acaba pidiendo algo concreto.'
+  en: 'A conversation with a possible customer to understand their problem before building anything: how it happens to them, when it last happened, how much it costs them and what they do today to solve it. The solution is not shown, you listen more than you talk and you finish by asking for something concrete.'
+ejemplo:
+  es: 'Nerea pregunta a la dueña de una clínica cuántos pacientes faltaron la semana pasada, qué hizo con esos huecos y cómo intenta evitarlo, sin mencionar Turnia. Al final le pide el contacto de otras dos clínicas.'
+  en: 'Nerea asks a clinic owner how many patients missed appointments last week, what she did with those slots and how she tries to prevent it, without mentioning Turnia. At the end she asks for the contact of two other clinics.'
+alias: { es: ["entrevista con clientes", "entrevistar clientes", "entrevista de descubrimiento", "guion de entrevista"], en: ["customer interview", "discovery interview", "interview script"] }
+relacionados: [preguntas-sobre-hechos, sesgos-en-la-entrevista, senales-de-compromiso]
+errores:
+  - es: 'Convertirla en una presentación de la idea: en cuanto se enseña la solución, el entrevistado opina de ella y deja de contar su problema.'
+    en: 'Turning it into a pitch of the idea: as soon as the solution is shown, the interviewee gives opinions about it and stops talking about their problem.'

@@ -1,0 +1,13 @@
+nombre: { es: "Sesgos en la entrevista", en: "Interview biases" }
+tipo: definicion
+definicion:
+  es: 'Errores que hacen que una entrevista diga lo que no es. Del entrevistador: oír solo lo que confirma su idea (confirmación), hacer preguntas que llevan a la respuesta (dirigidas) y elegir a quién preguntar mal (amigos, familia). Del entrevistado: decir lo que cree que el otro quiere oír, por cortesía.'
+  en: 'Errors that make an interview say what is not so. On the interviewer''s side: hearing only what confirms their idea (confirmation), asking questions that lead to the answer (leading) and choosing badly whom to ask (friends, family). On the interviewee''s side: saying what they think the other wants to hear, out of politeness.'
+ejemplo:
+  es: '"Seguro que te molesta mucho que los pacientes no avisen, ¿verdad?" es una pregunta dirigida. Entrevistar solo a amigos fisioterapeutas de Nerea, que no quieren decepcionarla, añade cortesía.'
+  en: '"I bet it really bothers you when patients do not warn you, right?" is a leading question. Interviewing only Nerea''s physiotherapist friends, who do not want to disappoint her, adds politeness.'
+alias: { es: ["sesgo de confirmación", "preguntas dirigidas", "sesgo de cortesía", "complacencia", "deseabilidad social", "sesgo de muestra"], en: ["confirmation bias", "leading questions", "politeness bias", "social desirability", "sampling bias"] }
+relacionados: [preguntas-sobre-hechos, entrevista-de-problema, senales-de-compromiso]
+errores:
+  - es: 'Tomar los halagos ("¡qué buena idea!") como datos: son cortesía y no comprometen a nada.'
+    en: 'Taking compliments ("what a great idea!") as data: they are politeness and commit to nothing.'

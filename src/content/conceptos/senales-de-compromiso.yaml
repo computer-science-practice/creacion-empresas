@@ -1,0 +1,13 @@
+nombre: { es: "Señales de compromiso", en: "Commitment signals" }
+tipo: definicion
+definicion:
+  es: 'Lo que el cliente da al final de una entrevista y que le cuesta algo: su tiempo (otra reunión, probar un prototipo), su reputación (presentarte a su jefe o a otros clientes) o su dinero (una señal, una preventa). Son mucho más fiables que los halagos y las promesas.'
+  en: 'What the customer gives at the end of an interview that costs them something: their time (another meeting, trying a prototype), their reputation (introducing you to their boss or other customers) or their money (a deposit, a pre-order). They are far more reliable than compliments and promises.'
+ejemplo:
+  es: 'Una clínica que dice "me encanta, avísame cuando esté" no se compromete a nada. Otra que pide probarlo un mes con sus pacientes y presenta a Nerea a dos clínicas vecinas da tiempo y reputación.'
+  en: 'A clinic that says "I love it, let me know when it is ready" commits to nothing. Another that asks to try it for a month with its patients and introduces Nerea to two neighbouring clinics gives time and reputation.'
+alias: { es: ["compromiso", "compromisos", "halagos", "promesas", "preventa", "señal de pago"], en: ["commitment", "compliments", "promises", "pre-order", "deposit"] }
+relacionados: [entrevista-de-problema, sesgos-en-la-entrevista, criterio-de-validacion]
+errores:
+  - es: 'Contar como compromiso una promesa de futuro ("lo compraré seguro"): no cuesta nada decirla.'
+    en: 'Counting a promise about the future ("I will definitely buy it") as commitment: it costs nothing to say.'

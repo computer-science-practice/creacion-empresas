@@ -1,0 +1,15 @@
+nombre: { es: "Criterio de validación", en: "Validation criterion" }
+tipo: regla
+definicion:
+  es: 'Lo que tiene que pasar en las entrevistas para dar el problema por validado, fijado antes de empezar: cuántas entrevistas, con qué clientes y qué parte tiene que describir el problema sin que se le sugiera. Se para cuando las entrevistas dejan de traer cosas nuevas y se cumple el criterio.'
+  en: 'What has to happen in the interviews to consider the problem validated, set before starting: how many interviews, with which customers and what share must describe the problem without being prompted. You stop when interviews stop bringing anything new and the criterion is met.'
+ejemplo:
+  es: 'Antes de empezar, Nerea e Ilyas fijan: 20 entrevistas a clínicas de dos a cinco profesionales; validado si al menos 12 cuentan, sin que se lo sugieran, que las ausencias les cuestan dinero. Lo cuentan 15: validado.'
+  en: 'Before starting, Nerea and Ilyas set: 20 interviews with clinics of two to five professionals; validated if at least 12 say, without being prompted, that no-shows cost them money. 15 say so: validated.'
+alias: { es: ["cuándo se valida", "cuántas entrevistas", "saturación", "umbral de validación", "validar el problema"], en: ["when it is validated", "how many interviews", "saturation", "validation threshold"] }
+relacionados: [entrevista-de-problema, senales-de-compromiso]
+errores:
+  - es: 'Contar a quienes reconocen el problema cuando se lo sugieres: solo cuenta quien lo menciona solo.'
+    en: 'Counting those who recognise the problem when you suggest it: only those who mention it on their own count.'
+  - es: 'Mezclar segmentos en el recuento: si la mitad de las entrevistas son de otro tipo de cliente, el porcentaje no dice nada de ninguno.'
+    en: 'Mixing segments in the count: if half the interviews are with another type of customer, the percentage says nothing about either.'

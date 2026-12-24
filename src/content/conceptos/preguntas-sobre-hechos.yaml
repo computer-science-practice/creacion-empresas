@@ -1,0 +1,15 @@
+nombre: { es: "Preguntas sobre hechos", en: "Questions about facts" }
+tipo: regla
+definicion:
+  es: 'En una entrevista se pregunta por lo que el cliente ha hecho de verdad, en el pasado y en casos concretos ("¿qué hiciste la última vez que…?"), no por opiniones ("¿te parece buena idea?") ni por lo que haría en el futuro ("¿lo usarías?"). Lo que alguien hizo no se puede adornar; lo que haría, sí.'
+  en: 'In an interview you ask about what the customer has really done, in the past and in specific cases ("what did you do the last time…?"), not about opinions ("do you think it is a good idea?") or what they would do in future ("would you use it?"). What someone did cannot be embellished; what they would do can.'
+ejemplo:
+  es: '"¿Usarías una aplicación que te recordara las citas?" casi siempre recibe un sí que no vale nada. "¿Cuántos pacientes faltaron la semana pasada y qué hiciste?" da un dato.'
+  en: '"Would you use an app that reminded you of appointments?" almost always gets a worthless yes. "How many patients missed appointments last week and what did you do?" gives a fact.'
+alias: { es: ["preguntas abiertas", "preguntar por el pasado", "la última vez que", "preguntas hipotéticas", "preguntas de opinión"], en: ["open questions", "ask about the past", "the last time", "hypothetical questions", "opinion questions"] }
+relacionados: [entrevista-de-problema, sesgos-en-la-entrevista]
+errores:
+  - es: 'Preguntar "¿pagarías por esto?": todo el mundo es generoso con el dinero que no tiene que sacar. Es mejor preguntar cuánto gasta hoy en resolverlo.'
+    en: 'Asking "would you pay for this?": everyone is generous with money they do not have to spend. It is better to ask how much they spend on solving it today.'
+  - es: 'Hacer preguntas que se responden con sí o no: dan poca información y empujan a contestar lo que se espera.'
+    en: 'Asking yes-or-no questions: they give little information and push people to answer what is expected.'

@@ -1,0 +1,159 @@
+---
+title: 'Topic 5. Interviewing customers'
+description: How to prepare and run a problem interview, why you ask about facts and not opinions, the biases that spoil it, commitment signals and when a problem is considered validated.
+sidebar:
+  label: '5. Interviewing customers'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Topic 4 looked for a problem worth solving; this one checks whether it really exists. The cheapest, fastest
+way is **to talk to whoever has it**. It seems easy, but almost everyone does it badly the first time: they
+explain their idea, ask whether the other person likes it and go home convinced, with a pile of kind opinions
+that are worth nothing. This topic teaches how to get data you can trust out of a conversation.
+
+## The problem interview
+
+<Explica concepto="entrevista-de-problema">
+
+A **problem interview** is a conversation with a possible customer to understand their problem **before
+building anything**. It is the first step of [[desarrollo-de-clientes|customer development]]: it is used to
+check the [[hipotesis-de-negocio|hypotheses]] about the problem and about who has it.
+
+It has a simple structure, of about 20 or 30 minutes:
+
+1. **Introduce yourself and explain the reason**, without selling: "we are studying how clinics manage their
+   appointments".
+2. **Understand the context**: who they are, how they work, how many people there are.
+3. **Ask for the story of the last time** the problem happened: what occurred, what they did, what it cost.
+4. **See how they solve it today**: what they use, what they have tried, how much they spend.
+5. **Close by asking for something concrete**: another meeting, someone else's contact, trying something when
+   there is something.
+
+Three rules throughout the interview:
+
+- **The solution is not shown.** As soon as the idea is mentioned, the interviewee starts giving opinions on it
+  and stops talking about their problem. The solution is shown later, in another interview (topic 8).
+- **You listen more than you talk.** If the interviewer talks more than half the time, something is wrong.
+- **Everything is written down**, preferably in pairs: one person asks and the other takes word-for-word notes.
+
+</Explica>
+
+<Explica concepto="preguntas-sobre-hechos">
+
+## Asking about facts
+
+The most important rule is to ask about **what the customer has really done**, in the past and in specific
+cases, not about what they think or what they would do in future.
+
+| Bad | Why | Better |
+|---|---|---|
+| Would you use an app that reminds you of appointments? | Future: saying yes costs nothing | What did you do the last time a patient did not turn up? |
+| Do you think it is a good idea? | Opinion about the idea | How do you try to prevent no-shows now? |
+| Would you pay €40 a month? | Money they do not have to spend | How much do you spend today to prevent it? On what? |
+| Is it a problem for you? | Answered yes or no, and pushes towards yes | How many patients missed appointments last week? |
+
+What someone did cannot be embellished: either they called the patients or they did not. What they would do
+can: almost everyone imagines themselves tidier, more generous and more modern than they are.
+
+Some questions that almost always work:
+
+- "Tell me about the last time it happened."
+- "What did you do then?"
+- "Why is that a problem? What does it cost you?"
+- "What have you tried to fix it? Why did it not work?"
+- "Who else should I talk to?"
+
+If the customer has never tried to solve the problem, not even halfway, it probably does not hurt as much as
+they say.
+
+</Explica>
+
+<Explica concepto="sesgos-en-la-entrevista">
+
+## Biases
+
+A **bias** is an error that makes the interview say what is not so. The most common come from the interviewer:
+
+- **Confirmation**: hearing only what confirms the idea and forgetting what contradicts it. If Nerea is
+  convinced that no-shows are the big problem, she will note every complaint about them and not hear that the
+  clinic loses much more time billing insurers.
+- **Leading questions**: questions that lead to the answer. "I bet it really bothers you when patients do not
+  warn you, right?" only allows a yes.
+- **Whom you ask**: interviewing only friends, relatives or whoever is easiest to find. Nerea's friends do not
+  want to disappoint her, and may not resemble the clinics Turnia needs.
+
+And one from the interviewee:
+
+- **Politeness**: almost everyone wants to be kind to whoever is asking, and says what they think the other
+  wants to hear. That is why you hear so many "what a great idea!".
+
+Against biases: questions about facts, not showing the idea, interviewing strangers from the segment of
+interest, writing down exact phrases and rereading the notes looking for what **contradicts** the hypothesis.
+
+</Explica>
+
+<Explica concepto="senales-de-compromiso">
+
+### Compliments, promises and commitments
+
+At the end of the interview, what the customer says can be sorted into three:
+
+- **Compliments**: "I love it!", "what a great idea". They are politeness. They are worth nothing.
+- **Promises**: "when you have it, I will definitely buy it", "let me know when it is ready". They are
+  compliments about the future. They are not worth much either: they cost nothing to say.
+- **Commitments**: the customer gives something that **costs them**. These are the **commitment signals**.
+
+| What they give | Example |
+|---|---|
+| **Time** | Another meeting, trying a prototype, filling in a long form |
+| **Reputation** | Introducing you to their boss, their partner or other customers |
+| **Money** | A deposit, a pre-order, a letter committing to buy |
+
+The more it costs them, the more reliable it is. An interview that ends with a compliment and no commitment
+is, almost always, a bad sign, even if it was very pleasant.
+
+**Example.** At the end of two interviews, one clinic says "I love it, let me know when it is ready". Another
+asks to try it for a month and introduces Nerea to two neighbouring clinics. The first has given nothing; the
+second has given time and reputation.
+
+</Explica>
+
+<Explica concepto="criterio-de-validacion">
+
+## When it is validated
+
+As in any [[experimento|experiment]], the **validation criterion** is set **before starting**. It says:
+
+- **Whom** you interview: a specific segment, for example, clinics with two to five professionals.
+- **How many** interviews: it is usual to start with about ten or twenty per segment.
+- **What has to happen**: for example, what share of interviewees describe the problem **without being
+  prompted**, or how many give a commitment signal.
+
+**Example.** Nerea and Ilyas set: 20 interviews with clinics of two to five professionals; the problem will be
+validated if at least 60% (12 out of 20) say, without being prompted, that no-shows cost them money. 15 out of
+20 say so, 75%: validated.
+
+Only those who mention the problem **on their own** count. If you ask "do no-shows bother you?", almost all
+will say yes, and that proves nothing.
+
+Another sign that you can stop is **saturation**: when the last interviews bring nothing new, because the same
+stories repeat, more interviews with the same segment add little.
+
+And if the interviews mix types of customer (small clinics, hospitals, physiotherapists who work alone), each
+segment must be counted separately: 50% of the mix says nothing about any of them.
+
+</Explica>
+
+## Practice
+
+- Rewrite these questions so that they ask about facts: "Would you like an app for splitting flat expenses?",
+  "Would you pay for it?", "Is it a problem for you?".
+- What bias is there in this question: "Don't you think it would be great to book a padel court from your
+  phone?"?
+- Classify as compliment, promise or commitment: "what a great idea", "let me introduce you to my boss", "when
+  you have it, I will buy it", "I will pay you €50 in advance".
+- You set as a criterion that at least 50% of 16 interviewees mention the problem without being prompted. 7
+  mention it. Is it validated? What would you do?
+- Prepare a problem interview script for a meal service for older people who live alone.

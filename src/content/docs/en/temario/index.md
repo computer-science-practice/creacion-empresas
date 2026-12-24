@@ -17,7 +17,7 @@ A full explanation of each topic in the subject. Topics are published one at a t
 ## From problem to solution
 
 4. [Finding a problem](tema-4/)
-5. Interviewing customers
+5. [Interviewing customers](tema-5/)
 6. Customers and competitors
 7. Coming up with the solution
 8. Minimum viable product and prototypes
